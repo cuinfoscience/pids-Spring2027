@@ -195,12 +195,12 @@ All deadlines are 11:59 p.m.\ Mountain Time.
 \item[Portfolio Pieces]~(4 $\times$ 15\% = 60\%). Each module ends in one piece. Every piece has four parts: (1) a \textbf{technical artifact}, a reproducible notebook or small repository that a classmate can clone and run; (2) a \textbf{public text} in the module's genre, written for a named audience at the module's level of government; (3) an \textbf{installed-base note} of about 300 words that names the pressure you met, the installed-base elements your work built or still lacks, and your provenance, license, and AI-use disclosure; and (4) for INFO 5871 students only, a \textbf{graduate methods memo} of 750--1,000 words that situates the piece in at least five scholarly sources and defends one methodological choice. Pieces are scored out of 100: technical soundness and reproducibility (30), the public text's argument, evidence, and genre fit (30), the installed-base note (20), and critical framing of the pressure, value, lineage, and counter-case (20; graduate memos are assessed here).
 \begin{itemize}
     \item \textbf{Piece 1 (Journalism / City).} Reproduce one published finding and extend it with responsibly collected city data and a provenance file; write a 750-word op-ed for a named local outlet, with a pitch.
-    \item \textbf{Piece 2 (Law / County).} File a Colorado Open Records Act (CORA) request to Boulder County as part of the class's coordinated requests; turn the released (or fallback) records into a table; build an exemptions and remedy ledger; write testimony of about 1,000 words and record a 3--5 minute oral statement for a Board of County Commissioners hearing.
+    \item \textbf{Piece 2 (Law / County).} Choose records that Boulder County has already released under the Colorado Open Records Act (CORA), from the Public Records Archive of its Open Records Center; turn them into a table; build an exemptions and remedy ledger; write testimony of about 1,000 words and record a 3--5 minute oral statement for a Board of County Commissioners hearing.
     \item \textbf{Piece 3 (Assurance / State).} Run a disaggregated audit with a manifest, thresholds, changelog, and tests in continuous integration; write a report section of about 2,000 words (executive summary, methods, findings, recommendations) for a named Colorado state body.
     \item \textbf{Piece 4 (Planning / Federal).} Audit the erosion of a federal dataset (link rot, Wayback recovery, datasheet) and write a stewardship plan or a refusal specification; write a substantive public comment on a live federal rulemaking, ready to submit on regulations.gov.
 \end{itemize}
 
-\item[Final Project]~(25\%). Choose one of your four pieces and take it further. \textbf{Deepen} the analysis (new data, a second level of government, a comparison with the counter-case, or a fix for the gaps in your installed-base note); \textbf{recast} it in a different genre from the one you used (INFO 5871 students may write a research proposal); \textbf{archive} the final artifact and text on Zenodo or the Internet Archive with a persistent identifier; and \textbf{reflect} in a 500-word critical-reflection memo on whose interests the work serves and might harm, which affected communities were not consulted, where the framework fails for your case, and what you would do with more time or different resources. A submission without the reflection memo or the deposit is incomplete. Due \textbf{Thu, Apr 29}.
+\item[Final Project]~(25\%). Choose one of your four pieces and take it further. \textbf{Deepen} the analysis (new data, a second level of government, a comparison with the counter-case, or a fix for the gaps in your installed-base note); \textbf{recast} it in a different genre from the one you used (INFO 5871 students may write a research proposal); \textbf{archive} the final artifact and text on Zenodo (or another repository that mints a DOI) with a DOI; and \textbf{reflect} in a 500-word critical-reflection memo on whose interests the work serves and might harm, which affected communities were not consulted, where the framework fails for your case, and what you would do with more time or different resources. A submission without the reflection memo or the DOI deposit is incomplete. With the instructor's approval, you may also file a new CORA request for your final project; file early, because agencies typically have 3 working days to respond and can extend by up to 7 more. Due \textbf{Thu, Apr 29}.
 
 \end{description}
 
@@ -288,7 +288,7 @@ Fri, Mar 26 & Piece 3 (Assurance / State / Report) & Canvas + portfolio repo \\
 Fri, Apr 2 & Book contribution: pull request opened & Textbook repository \\
 Fri, Apr 16 & Piece 4 (Planning / Federal / Public comment) & Canvas + portfolio repo \\
 Thu, Apr 22 & Book contribution: merged and presented & In class \\
-Thu, Apr 29 & Final project (with deposit and reflection memo) & Canvas + Zenodo or Internet Archive \\
+Thu, Apr 29 & Final project (with deposit and reflection memo) & Canvas + Zenodo (DOI) \\
 \bottomrule
 \end{tabular}
 \caption{Deadlines. All are due at 11:59 p.m.\ Mountain Time unless presented in class.}
@@ -329,7 +329,7 @@ Reproduce the false positive and false negative rates from ProPublica's COMPAS d
 Licensing as governance; what makes a city dataset reusable; city data portals versus city meeting records. \textbf{Read:} Ch 6; Keegan (2026), ``Openness'' and Case 1, ``Mining municipal archives.''
 
 \meeting{Thu, Jan 28}{Lab: a responsible scraper and a city dataset}
-\texttt{robots.txt}, terms of service, and rate limiting; ingest, clean, and document a city dataset. \textbf{File the class's coordinated CORA requests to Boulder County} for Module 2.
+\texttt{robots.txt}, terms of service, and rate limiting; ingest, clean, and document a city dataset. Preview Module 2: browse Boulder County's Public Records Archive and shortlist released requests.
 
 \subsection*{Week 5}
 \meeting{Tue, Feb 2}{The op-ed}
@@ -340,21 +340,21 @@ Hook, nut graf, argument, and ask; pitching; local outlets; who gets published w
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Module 2: Law at the County Level (Weeks 6--8)}
-\textit{Exemption $\rightarrow$ oversight as rights, duties, and remedy.} \textbf{Anchors:} \textit{Sandvig v.\ Barr} and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system). \textbf{Counter-case:} \textit{NJCM v.\ the Netherlands} (SyRI). \textbf{County case:} the class's coordinated CORA requests to Boulder County. If a response is late, costly, or withheld, you will use Boulder County's public records (Board of County Commissioners agendas, minutes, and packets; budget documents) instead, and the withholding itself becomes evidence.
+\textit{Exemption $\rightarrow$ oversight as rights, duties, and remedy.} \textbf{Anchors:} \textit{Sandvig v.\ Barr} and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system). \textbf{Counter-case:} \textit{NJCM v.\ the Netherlands} (SyRI). \textbf{County case:} records that Boulder County has already released under CORA, from the Public Records Archive of its Open Records Center. You will not file new requests in this module; the archive's request and response metadata (dates, offices, outcomes, exemptions cited, fees) is data too. Board of County Commissioners agendas, minutes, and packets and county budget documents can supplement it.
 
 \subsection*{Week 6}
 \meeting{Tue, Feb 9}{Exemption: who must answer?}
 Legal carve-outs, trade secrecy, terms of service as regulation, and the CFAA's chilling effect; public interest lawyering and its two tiers. \textbf{Read:} Ch 8, Ch 9; Pasquale (2016), \textit{The Black Box Society}, selections (framing); Eubanks (2018), \textit{Automating Inequality}, introduction and Allegheny chapter (critical); Albiston (2017), ``Public interest law organizations and the two-tier system of access to justice'' (supplementary).
 
 \meeting{Thu, Feb 11}{Lab: the records tracker and the evidence ledger}
-A CORA tracker in SQLite; an evidence ledger for a deployed system. \textbf{Read:} Warren et al.\ (2025), ``RequestAtlas'' (supplementary). \due{Book contribution proposal issue due Fri, Feb 12.}
+A records tracker in SQLite built from the county's Public Records Archive; an evidence ledger for a deployed system. \textbf{Read:} Warren et al.\ (2025), ``RequestAtlas'' (supplementary). \due{Book contribution proposal issue due Fri, Feb 12.}
 
 \subsection*{Week 7}
 \meeting{Tue, Feb 16}{Oversight as remedy}
 Routine auditability versus episodic audits; escalation pathways; discovery; the state as adversary. \textbf{Read:} Ch 10; Nielsen \& Albiston (2006), ``The organization of public interest practice'' (critical); SyRI judgment, selections; Amnesty International (2021), ``Xenophobic Machines'' (supplementary).
 
 \meeting{Thu, Feb 18}{Lab: from released PDFs to a table}
-Extract tables and text from county records; log the CORA exemptions cited; draft a remedy and escalation ledger.
+Extract tables and text from released county records; log the CORA exemptions cited; draft a remedy and escalation ledger.
 
 \subsection*{Week 8}
 \meeting{Tue, Feb 23}{Testimony, and studio for Piece 2}
@@ -421,7 +421,7 @@ Notice-and-comment rulemaking; the substantive comment standard; the regulations
 
 \subsection*{Week 16}
 \meeting{Tue, Apr 20}{The limits of the framework; archiving}
-Realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat. Workshop: deposit to Zenodo or the Internet Archive. \textbf{Read:} Ch 22, Ch 23; Keegan (2026), ``Anticipating critiques'' and ``Discussion'' (framing); one critical reading the class selects in Week 15. INFO 5871: Ch 21.
+Realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat. Workshop: deposit to the Zenodo sandbox and mint a DOI. \textbf{Read:} Ch 22, Ch 23; Keegan (2026), ``Anticipating critiques'' and ``Discussion'' (framing); one critical reading the class selects in Week 15. INFO 5871: Ch 21.
 
 \meeting{Thu, Apr 22}{Book showcase and final studio}
 Present your merged chapter-scale contribution: what you changed, why, and what the book still gets wrong. \due{Book contribution merged and presented.}

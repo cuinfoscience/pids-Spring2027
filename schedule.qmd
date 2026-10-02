@@ -23,7 +23,7 @@ readings and cases for each meeting; [slides](slides/index.qmd) and
 | 3 | Tue Jan 19 | Enclosure and the watchdog | Ch 4, Ch 5; Bruns (2019); Zong and Matias (2024) |
 | 3 | Thu Jan 21 | **Lab:** reproduce "Machine Bias" | Angwin et al. (2016); Flores et al. (2016) |
 | 4 | Tue Jan 26 | Openness: posting is not publishing | Ch 6; Keegan (2026), Case 1 |
-| 4 | Thu Jan 28 | **Lab:** a responsible scraper and a city dataset; **file CORA requests** | |
+| 4 | Thu Jan 28 | **Lab:** a responsible scraper and a city dataset; preview the county's Public Records Archive | |
 | 5 | Tue Feb 2 | The op-ed | Ch 7; OpEd Project handbook; McMillan Cottom, *Thick* |
 | 5 | Thu Feb 4 | **Studio:** Piece 1 | **Piece 1 due Fri Feb 5** |
 

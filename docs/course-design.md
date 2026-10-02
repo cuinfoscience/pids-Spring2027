@@ -180,9 +180,9 @@ archives."
 
 **Thu Jan 28: Lab: a responsible scraper and a city dataset.**
 `robots.txt`, terms of service, rate limiting; ingest, clean, and document a
-city dataset (Boulder campaign finance or a Denver open data table). **File
-the class's coordinated CORA requests to Boulder County** (see Module 2) so
-that records come back in time.
+city dataset (Boulder campaign finance or a Denver open data table). Preview
+Module 2: browse the **Public Records Archive** in Boulder County's Open
+Records Center and shortlist released requests to analyze.
 
 ### Week 5
 
@@ -204,16 +204,18 @@ McMillan Cottom, *Thick*, selections (critical).
 *Pressure → value:* exemption → oversight (as rights, duties, and remedy).
 *Anchors:* *Sandvig v. Barr* and the CFAA (US federal courts); the Allegheny
 Family Screening Tool (a US county system). *Counter-case:* *NJCM v. the
-Netherlands* (SyRI) (non-US). *County case:* Colorado Open Records Act (CORA)
-requests to **Boulder County** and analysis of what comes back.
+Netherlands* (SyRI) (non-US). *County case:* records that **Boulder County**
+has already released under the Colorado Open Records Act (CORA), as posted in
+the Public Records Archive of the county's Open Records Center.
 
-CORA logistics: the class files a **coordinated set of requests** (about six
-to eight, not one per student) during the Week 4 lab, so that no single county
-office gets too many. Each student analyzes the records from one request. If a
-response is late, costly, or withheld, the student uses Boulder County's
-public records (Board of County Commissioners agendas, minutes, and packets;
-budget documents) as a fallback corpus, and the withholding itself becomes
-evidence for the piece.
+Records logistics: students **do not file new CORA requests in Module 2**. Each
+student chooses one or more requests that someone else already filed and the
+county already answered, works with the released records, and treats the
+archive's request and response metadata (dates, offices, outcomes, exemptions
+cited, fees) as data in its own right. Boulder County's other public records
+(Board of County Commissioners agendas, minutes, and packets; budget documents)
+can supplement the archive. Filing a new CORA request is an option for the
+final project (Section 6).
 
 ### Week 6
 
@@ -225,7 +227,8 @@ Read: Book Ch 8, Ch 9. Pasquale (2016), *The Black Box Society*, selections
 chapter (critical); Albiston (2017) (supplementary).
 
 **Thu Feb 11: Lab: the records tracker and the evidence ledger.**
-A CORA tracker in SQLite (agency, date, response, redactions, follow-ups,
+A records tracker in SQLite built from the county's Public Records Archive
+(office, dates requested and closed, outcome, redactions, exemptions cited,
 fees); an evidence ledger for a deployed system (what you know, from where, and
 what you cannot learn).
 Read: Warren et al. (2025), "RequestAtlas" (supplementary).
@@ -241,8 +244,9 @@ interest practice" (critical); SyRI judgment, selections (supplementary);
 Amnesty International (2021), "Xenophobic Machines" (supplementary).
 
 **Thu Feb 18: Lab: from released PDFs to a table.**
-Extract tables and text from released county records; log which CORA
-exemptions were cited and how often; draft a remedy and escalation log.
+Extract tables and text from records the county released through its Public
+Records Archive; log which CORA exemptions were cited and how often; draft a
+remedy and escalation log.
 
 ### Week 8
 
@@ -379,7 +383,7 @@ mass comment campaigns and who is heard (critical).
 Realist, critical, libertarian, positivist, and pessimist critiques of public
 interest data infrastructuring. US-centrism; records over refusal; thin
 treatment of labor; the state as partner and threat. Workshop: deposit to
-Zenodo or the Internet Archive and mint a DOI.
+Zenodo (practice in the Zenodo sandbox) and mint a DOI.
 Read: Book Ch 22, Ch 23. Keegan (2026), "Anticipating critiques" and
 "Discussion" (framing); one critical reading the class chose in Week 15.
 Graduate students: Book Ch 21.
@@ -440,7 +444,7 @@ Every piece has the same four parts:
 | Piece | Technical artifact | Public text |
 |---|---|---|
 | 1. Journalism / City | Reproduce one published finding (from "Machine Bias" or a local data story) and extend it with city data that you scraped or downloaded responsibly, with a documented provenance file | 750-word op-ed for a named local outlet, plus a one-paragraph pitch |
-| 2. Law / County | CORA request letter and tracker entry; extraction notebook that turns released (or fallback) Boulder County records into a table; an exemptions and remedy ledger | Written testimony (about 1,000 words) and a timed oral statement (recorded, 3–5 minutes) for a Boulder County Board of County Commissioners hearing |
+| 2. Law / County | Tracker entries for the released request(s) you chose from Boulder County's Public Records Archive; an extraction notebook that turns the released records into a table; an exemptions and remedy ledger | Written testimony (about 1,000 words) and a timed oral statement (recorded, 3–5 minutes) for a Boulder County Board of County Commissioners hearing |
 | 3. Assurance / State | Disaggregated audit with manifest, thresholds, changelog, and tests that run in continuous integration | Report section for a named Colorado state body: executive summary, methods, findings, recommendations (about 2,000 words) |
 | 4. Planning / Federal | Erosion audit of a federal dataset (link rot, Wayback recovery, datasheet) plus either a stewardship plan or a refusal specification | Substantive public comment on a live federal rulemaking, ready to submit on regulations.gov |
 
@@ -467,17 +471,21 @@ Choose one of your four pieces and take it further:
 - **Recast** it in a different genre from the four in the course (for example,
   turn the Piece 3 audit into an op-ed, or the Piece 2 records into a report).
   Graduate students may use the research-proposal genre (Book Ch 21).
-- **Archive** the final technical artifact and text on Zenodo or the Internet
-  Archive with a persistent identifier.
+- **Archive** the final technical artifact and text on Zenodo, or another
+  repository that mints a **DOI**. A DOI is required; an Internet Archive item
+  identifier does not meet the requirement.
+- **Optional: file a new CORA request.** A student who deepens Piece 2 (or
+  another piece with a county or state angle) may file a CORA request for new
+  records, with the instructor's approval. Colorado agencies typically have 3
+  working days to respond, extendable by up to 7 more, so file early enough for
+  the records to arrive before the deadline.
 - **Reflect** in a 500-word critical-reflection memo: whose interests the work
   serves and might harm; which affected communities were not consulted; where
   the framework fails for this case; and what you would do with more time.
 
 A submission without the reflection memo or the deposit is incomplete.
 
-**Rubric for the final project (100 points, proposed):** deepened analysis (30),
-recast public text and genre fit (30), deposit with complete metadata and a
-persistent identifier (20), critical-reflection memo (20).
+**Rubric for the final project:** to be decided.
 
 ## Late work
 
@@ -544,14 +552,19 @@ its anchor, counter-, and local cases, and its portfolio piece.
   Accounting and Auditing (new Ch 12), because the audit is now taught in
   Module 3.
 - Oversight (new Ch 10) gets a remedy-focused tutorial: an exemptions and
-  escalation ledger built from CORA responses.
+  escalation ledger built from the county's released CORA responses.
 
 # 9. Open items to verify before the term
 
 - [ ] Re-check the academic calendar dates.
 - [ ] Re-check the Colorado AI Act's (SB 24-205) effective date and amendments.
-- [ ] Confirm the current Boulder County CORA portal, fee schedule, and response
-      times, and coordinate the class's requests with the county records office.
+- [ ] Confirm that the Boulder County Open Records Center's Public Records
+      Archive is still public and has enough released requests for the class;
+      shortlist candidate requests before Week 4.
+- [ ] Decide the rules for optional final-project CORA requests (approval,
+      filing deadline, who pays fees). Boulder County Policy 5.04 section G
+      lets the county treat related requests from one group as a single
+      request for fees.
 - [ ] Pick the live federal rulemaking(s) on regulations.gov for Piece 4 in
       early April 2027.
 - [ ] Choose the critical readings marked "a reading on…" in Weeks 8, 12, and
@@ -559,5 +572,7 @@ its anchor, counter-, and local cases, and its portfolio piece.
 - [ ] Choose the local data story for Piece 1.
 - [ ] Set the classroom location and office hours.
 - [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created) and how the Piece 2 recording is uploaded.
-- [ ] Decide whether an Internet Archive item identifier (no DOI) meets the final project's persistent-identifier requirement.
-- [ ] Boulder County Policy 5.04 section G lets the county treat related requests from one group as a single request for fees; word the class's coordinated CORA requests with this in mind and tell the County Attorney's Office in advance.
+- [ ] Decide the final-project rubric.
+- [ ] Decide the handout rules that the design does not yet state: asking
+      before submitting an op-ed or testifying for real; no requests to the
+      Sheriff or District Attorney; no deposits without approval.

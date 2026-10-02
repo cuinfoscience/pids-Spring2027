@@ -26,11 +26,13 @@ first, then search the repository for the old value and update each artifact.
 - [ ] Set classroom and office hours in `syllabus/syllabus.tex`
       (`\classroom`, `\instructorofficehours`) and `index.qmd`.
 - [ ] Re-check the Colorado AI Act (SB 24-205): effective date and amendments.
-- [ ] Contact the Boulder County records office about the class's coordinated
-      CORA requests (six to eight, filed Thu Jan 28); confirm the portal, fees,
-      and response times; update `handouts/module-2/`.
+- [ ] Confirm that Boulder County's Public Records Archive (Open Records
+      Center) is public and has enough released requests for Module 2;
+      shortlist candidates and update `handouts/module-2/`.
+- [ ] Set the rules for optional final-project CORA requests.
 - [ ] Choose the local data story for Piece 1.
 - [ ] Choose the live federal rulemaking(s) for Piece 4 in early April.
+- [ ] Decide the final-project rubric and the pending handout rules.
 - [ ] Choose the critical readings marked "a reading on…" (Weeks 8, 12, 15).
 - [ ] Resolve the `TODO` notes in slides, handouts, and the textbook
       (`grep -rn "TODO" slides handouts`).
