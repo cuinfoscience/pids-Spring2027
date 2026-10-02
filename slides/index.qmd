@@ -6,8 +6,14 @@ subtitle: "Outline decks for all 28 class meetings"
 Each class meeting has an outline deck (Quarto reveal.js). Tuesdays are ideas
 (lecture, cases, readings); Thursdays are labs mapped to a chapter of the
 companion textbook, and the last Thursday of each module is a studio for the
-portfolio piece. There is no class on Thu Feb 25 (Midsemester Reading Day) or
-during Week 11 (Spring Break, March 16 and 18).
+portfolio piece (in Module 2 the studio shares Tue Feb 23 with the public
+comment, because Thu Feb 25 is a reading day). There is no class on Thu Feb 25
+(Midsemester Reading Day) or during Week 11 (Spring Break, March 16 and 18).
+
+The four modules climb the levels of government: journalism at the city,
+planning at the county, law at the state, and assurance at the national level.
+The textbook is grouped by theme, so the course assigns its chapters out of
+order.
 
 Press `S` in a deck for speaker notes, `F` for full screen, and `Esc` for the
 slide overview.
@@ -31,38 +37,38 @@ slide overview.
 | 5 | Tue Feb 2 | [Deck](week-05/2027-02-02-tue.html) | The op-ed |
 | 5 | Thu Feb 4 | [Deck](week-05/2027-02-04-thu.html) | Studio: Piece 1 |
 
-## Module 2: Law at the county level (Piece 2 due Fri Feb 26)
+## Module 2: Planning at the county level (Piece 2 due Fri Feb 26)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
-| 6 | Tue Feb 9 | [Deck](week-06/2027-02-09-tue.html) | Exemption: who must answer? |
-| 6 | Thu Feb 11 | [Deck](week-06/2027-02-11-thu.html) | Lab: the records tracker and the evidence ledger |
-| 7 | Tue Feb 16 | [Deck](week-07/2027-02-16-tue.html) | Oversight as remedy |
-| 7 | Thu Feb 18 | [Deck](week-07/2027-02-18-thu.html) | Lab: from released PDFs to a table |
-| 8 | Tue Feb 23 | [Deck](week-08/2027-02-23-tue.html) | Testimony, and studio for Piece 2 |
+| 6 | Tue Feb 9 | [Deck](week-06/2027-02-09-tue.html) | Erosion and the planner's conscience |
+| 6 | Thu Feb 11 | [Deck](week-06/2027-02-11-thu.html) | Lab: an erosion audit of county records |
+| 7 | Tue Feb 16 | [Deck](week-07/2027-02-16-tue.html) | Ownership, sovereignty, and refusal |
+| 7 | Thu Feb 18 | [Deck](week-07/2027-02-18-thu.html) | Lab: stewardship plan or refusal specification |
+| 8 | Tue Feb 23 | [Deck](week-08/2027-02-23-tue.html) | The public comment, and studio for Piece 2 |
 | 8 | Thu Feb 25 | (no class) | Midsemester Reading Day |
 
-## Module 3: Assurance at the state level (Piece 3 due Fri Mar 26)
+## Module 3: Law at the state level (Piece 3 due Fri Mar 26)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
-| 9 | Tue Mar 2 | [Deck](week-09/2027-03-02-tue.html) | Accounting's public interest mandate, and audit-washing |
-| 9 | Thu Mar 4 | [Deck](week-09/2027-03-04-thu.html) | Lab: a disaggregated audit |
-| 10 | Tue Mar 9 | [Deck](week-10/2027-03-09-tue.html) | Engineering's duty to the public; procurement as governance |
-| 10 | Thu Mar 11 | [Deck](week-10/2027-03-11-thu.html) | Lab: test the audit |
+| 9 | Tue Mar 2 | [Deck](week-09/2027-03-02-tue.html) | Exemption: who must answer? |
+| 9 | Thu Mar 4 | [Deck](week-09/2027-03-04-thu.html) | Lab: the evidence ledger and the statute |
+| 10 | Tue Mar 9 | [Deck](week-10/2027-03-09-tue.html) | Oversight as remedy |
+| 10 | Thu Mar 11 | [Deck](week-10/2027-03-11-thu.html) | Lab: from state documents to a table |
 | 11 | Mar 16, 18 | (no class) | Spring Break |
-| 12 | Tue Mar 23 | [Deck](week-12/2027-03-23-tue.html) | The report |
+| 12 | Tue Mar 23 | [Deck](week-12/2027-03-23-tue.html) | Testimony, at the state capitol |
 | 12 | Thu Mar 25 | [Deck](week-12/2027-03-25-thu.html) | Studio: Piece 3 |
 
-## Module 4: Planning at the federal level (Piece 4 due Fri Apr 16)
+## Module 4: Assurance at the national level (Piece 4 due Fri Apr 16)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
-| 13 | Tue Mar 30 | [Deck](week-13/2027-03-30-tue.html) | Erosion and the planner's conscience |
-| 13 | Thu Apr 1 | [Deck](week-13/2027-04-01-thu.html) | Lab: an erosion audit of a federal dataset |
-| 14 | Tue Apr 6 | [Deck](week-14/2027-04-06-tue.html) | Ownership, sovereignty, and refusal |
-| 14 | Thu Apr 8 | [Deck](week-14/2027-04-08-thu.html) | Lab: stewardship plan or refusal specification |
-| 15 | Tue Apr 13 | [Deck](week-15/2027-04-13-tue.html) | The public comment |
+| 13 | Tue Mar 30 | [Deck](week-13/2027-03-30-tue.html) | Accounting's public interest mandate, and audit-washing |
+| 13 | Thu Apr 1 | [Deck](week-13/2027-04-01-thu.html) | Lab: a disaggregated audit |
+| 14 | Tue Apr 6 | [Deck](week-14/2027-04-06-tue.html) | Engineering's duty to the public; procurement as governance |
+| 14 | Thu Apr 8 | [Deck](week-14/2027-04-08-thu.html) | Lab: test the audit |
+| 15 | Tue Apr 13 | [Deck](week-15/2027-04-13-tue.html) | The report |
 | 15 | Thu Apr 15 | [Deck](week-15/2027-04-15-thu.html) | Studio: Piece 4 |
 
 ## Closing (final project due Thu Apr 29)

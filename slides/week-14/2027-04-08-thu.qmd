@@ -1,153 +1,180 @@
 ---
-title: "Lab: stewardship plan or refusal specification"
-subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Planning at the federal level"
+title: "Lab: test the audit"
+subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Assurance at the national level"
 ---
 
 ## Today's goals
 
 By the end of lab you can:
 
-1. Run a **category audit** on a classification schema and treat missingness as a finding.
-2. Write **either** a stewardship plan (tiered access, a threat model, and retention, migration, custody, and wind-down) **or** a refusal specification (what not to collect, what to collect differently, who decides).
-3. Defend your design to a classmate playing a skeptical agency reviewer.
+1. Write shape, range, and regression tests for your audit pipeline against a small committed fixture.
+2. Introduce a bug on purpose and watch a test catch it.
+3. Run the tests in continuous integration on every push.
+4. Write a short post-incident review.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; confirm each student's path |
-| 15 | Step 1: category audit (everyone) |
-| 30 | Step 2: Path A (stewardship) or Path B (refusal) |
-| 10 | Step 3: skeptical-reviewer swap |
-| 5 | Commit your work |
-| 5 | Exit ticket |
-| 5 | Buffer for help queue |
+| 5 | Goals; why tests are how you earn the right to publish a number |
+| 10 | Build the fixture |
+| 15 | Shape and range tests |
+| 10 | Regression test against a snapshot |
+| 10 | Introduce a bug; watch it fail; fix it |
+| 10 | Continuous integration with GitHub Actions |
+| 10 | Post-incident review |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Planning (Weeks 13–15)
-- **Level of government:** **Federal**
-- **Pressure → value:** Erosion → **Ownership**
-- **Genre:** public comment (Tuesday)
-- **Piece 4 due:** **Fri Apr 16**; today builds the "stewardship plan or refusal specification"
+- **Module:** M4, Assurance (Weeks 13–15)
+- **Level of government:** **Nation** (national ACS audit; a federal audience)
+- **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
+- **Genre:** report (Week 15)
+- **Piece 4 due:** **Fri Apr 16**: "tests that run in continuous integration" is part of the technical artifact
 
-## Setup and prerequisites
+## Setup and prerequisites {.smaller .scrollable}
 
-- Your `erosion-audit/` repository from Week 13; branch `week-14`.
-- Your federal dataset (or a documented sample) with its categorical fields identified.
-- **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
+- Your `audit-pipeline/` from Week 13, pushed to GitHub; `pytest` installed; branch `week-14`.
+- Refactor so `audit.py` exposes `load_input(path)` and `run_audit(df)`; tests import them.
+- **Checkpoint 0:** `pytest` runs (even with zero tests).
+
+```
+audit-pipeline/
+├── audit.py  manifest.yaml  thresholds.yaml  CHANGELOG.md  Makefile
+├── tests/
+│   ├── fixtures/tiny_acs.csv  fixtures/expected_metrics.json
+│   ├── test_shape.py  test_ranges.py  test_regression.py
+└── .github/workflows/ci.yml
+```
 
 ::: {.notes}
-If a student's federal dataset has few categorical fields, let them audit a related federal classification schema (for example, a code list the dataset uses) instead.
-TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
+Book Ch 10 builds on a COMPAS fixture; we adapt it to the national ACS audit.
 :::
 
-## Step 1: category audit (Book Ch 19) {.smaller .scrollable}
+## Step 1: the fixture
 
-1. Inventory every categorical field: value counts and percentages, **including missing and "not collected."**
-2. For each field, a provenance note: who defined the categories, when, for what administrative need, what changed.
-3. Cross-tabulate missingness against a grouping variable (site, region, year) where available.
-4. **Checkpoint 1:** `category_audit.csv` and one paragraph per field.
+1. Sample about 50 rows from your audit input (or build synthetic rows with the same columns and types).
+2. Commit it as `tests/fixtures/tiny_acs.csv`; it must run in under a second, offline.
+3. **Checkpoint 1:** `load_input("tests/fixtures/tiny_acs.csv")` returns a DataFrame with your expected columns.
+
+::: {.notes}
+ACS PUMS microdata are public, but prefer synthetic rows if students are unsure; say so in the fixture's README.
+:::
+
+## Step 2: shape and range tests {.smaller .scrollable}
 
 ```python
-def audit_field(s):
-    counts = s.value_counts(dropna=False).to_frame("n")
-    counts["pct"] = (counts["n"] / len(s) * 100).round(2)
-    counts["field"] = s.name
-    return counts.reset_index(names="value")
+# tests/test_ranges.py
+import pytest
+from audit import load_input
 
-audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
+@pytest.fixture
+def df():
+    return load_input("tests/fixtures/tiny_acs.csv")
+
+def test_columns_present(df):
+    assert {"AGEP", "SEX", "RAC1P", "WKHP"} <= set(df.columns)
+
+@pytest.mark.parametrize("col,low,high", [("AGEP", 0, 120), ("SEX", 1, 2)])
+def test_bounds(df, col, low, high):
+    assert df[col].between(low, high).all(), f"{col} out of range"
 ```
 
+- Test **ranges and distributions**, not exact row counts; data move.
+- **Checkpoint 2:** at least three shape tests and three parametrized range tests pass.
+
 ::: {.notes}
-Book Ch 19 uses Denver HMIS as its example; students apply the method to their federal dataset.
-Missing values can be a signal of distrust or refusal, not just poor quality.
+TODO: set bounds from the ACS PUMS data dictionary for the variables students use; the values above are placeholders.
+Missing Manual (Ch 10): reach for `parametrize` early.
 :::
 
-## Step 2, Path A: stewardship plan {.smaller .scrollable}
+## Step 3: regression test on a snapshot {.smaller .scrollable}
 
-1. **Tiers** (Book Ch 18): public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
-2. `access_policy.yaml`: audience, contents, authentication, logging, review, revocation for each tier.
-3. `threat_model.md`: assets, actors and motivations, attack paths, current mitigations, **gaps**.
-4. `preservation_plan.md` (Book Ch 22): **retention, migration, custody, wind-down**, and access/refusal conditions.
-5. **Checkpoint 2A:** all four files committed.
+1. Run the audit on the fixture; save metrics by group to `expected_metrics.json`.
+2. Test that a rerun matches within a small tolerance.
+3. **Checkpoint 3:** `pytest -v` green.
+
+```python
+def test_audit_matches_snapshot():
+    results = run_audit(load_input(FIXTURE))
+    expected = json.loads(SNAPSHOT.read_text())
+    for group, metrics in expected.items():
+        for name, value in metrics.items():
+            assert abs(results[group][name] - value) < 1e-6
+```
+
+## Step 4: break it on purpose
+
+1. `git switch -c demo/recode-bug`.
+2. Introduce a plausible bug, for example swap two codes in your `SEX` or `RAC1P` mapping.
+3. Commit with an honest message: `demo: introduce recoding bug`.
+4. Run `pytest`; read the failure; fix; commit again.
+5. **Checkpoint 4:** two commits (bug, fix) and a failing-then-passing test run.
+
+::: {.notes}
+Book Ch 10 uses a cents-to-dollars bug; a recoding bug is closer to how audits actually go wrong.
+:::
+
+## Step 5: continuous integration {.smaller .scrollable}
 
 ```yaml
-tiers:
-  public:     {audience: anyone, contents: "aggregates, k >= TODO", logging: request-level}
-  researcher: {audience: [TODO], contents: "rows, no direct identifiers"}
-  restricted: {audience: case-by-case, approval: two stewards + one community member}
+# .github/workflows/ci.yml
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt pytest
+      - run: pytest -v
 ```
 
-::: {.notes}
-Book Ch 18 builds tiers over the Boulder campaign finance file; Ch 22 supplies the preservation plan's four questions. Students adapt both to their federal dataset.
-The threat model's "Gaps" section is where honest installed-base notes come from.
-:::
-
-## Step 2, Path B: refusal specification {.smaller .scrollable}
-
-1. YAML front matter with four sections (Book Ch 19):
-   - `would_not_collect` (field + rationale)
-   - `collect_differently` (current vs. proposed)
-   - `collect_under_community_governance`
-   - `decision_process`: who decides, by what process, appeals
-2. Markdown body explaining each choice with evidence from your category audit.
-3. Name the **governance body** and why it has authority (refer to CARE: authority to control).
-4. **Checkpoint 2B:** `refusal_spec.md` with all four sections, including a decision process.
-
-```yaml
-would_not_collect:
-  - field: TODO
-    rationale: |
-      TODO: harm enabled by collection; who could subpoena or link it.
-decision_process:
-  who_decides: TODO
-  by_what_process: TODO
-  appeals: TODO
-```
+- Push the bug branch and open a PR: CI should go **red**. Push the fix: **green**.
+- **Checkpoint 5:** a link to a green CI run.
 
 ::: {.notes}
-Book Ch 19 uses Denver HMIS for its refusal specification; the structure transfers.
-Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
+TODO: check the current major versions of the checkout and setup-python actions before class.
+Students need a `requirements.txt`; pin versions you used in Week 13.
 :::
 
-## Step 3: skeptical-reviewer swap
+## Step 6: post-incident review
 
-- Swap with someone on the **other** path.
-- Reviewer plays an agency official: "Why can't we just collect it?" / "Who pays for the steward?" / "What if the community board never meets?"
-- Author answers in three sentences each (testimony habit from Week 8).
-- Record the hardest question in your `CHANGELOG.md` or README.
+Write `reviews/2027-04-08-recode-bug.md` (one page):
 
-::: {.notes}
-Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa.
-:::
+1. Summary · 2. Timeline (UTC) · 3. Impact · 4. Contributing factors · 5. What we are changing (assigned, dated)
+
+- Add a `CHANGELOG.md` entry referencing the review.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add erosion-audit/
-git commit -m "lab 09: category audit; stewardship plan (or refusal spec)"
+git add tests/ .github/ reviews/ CHANGELOG.md requirements.txt
+git commit -m "lab 09: tests, CI, post-incident review"
 git push
 ```
 
 ## Common pitfalls
 
-- A category audit that reports counts but no provenance.
-- Treating "Data not collected" as noise to drop.
-- Tiers defined without a minimum cell size for aggregates.
-- A threat model with no gaps listed (every real one has gaps).
-- A refusal spec with no decision process or appeals: a wish list.
-- Speaking *for* a community in a governance section without saying how its authority is established.
+- Tests that need the network or the full dataset; CI fails or takes forever.
+- Exact-equality assertions on moving data.
+- Forgetting `requirements.txt`; CI cannot install your dependencies.
+- Fixing the bug and the snapshot in one commit, so the test never shows it worked.
+- A blameful review ("Alex broke it") instead of contributing factors.
 
 ## Exit ticket
 
-> Paste the single most important line of your access policy or refusal specification, and the question your reviewer pushed hardest on.
+> Paste the link to your red CI run and your green CI run.
 
 ## Before next time (Tue Apr 13)
 
-- **Read:** Book Ch 20 (Public Comments).
-- **Read (framing):** a guide to effective public comment (TODO: instructor to assign).
-- **Read (critical):** a reading on mass comment campaigns and who is heard (TODO: instructor to assign).
-- Request a free regulations.gov API key (via api.data.gov) if you will use the API.
+- **Read:** Book Ch 15 (Reports).
+- **Read (framing):** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections.
+- **Read (critical):** a reading on the "report and forget" cycle (TODO: instructor to assign).
+- Choose your Piece 4 audience: a **named** federal body (for example, the GAO, an inspector general, a congressional committee, or NIST).
+- Your **book pull request** should be in review: respond to reviewers, and review a classmate's PR if you have not reached three.
 - Come ready to **vote on the critical reading** for Week 16.

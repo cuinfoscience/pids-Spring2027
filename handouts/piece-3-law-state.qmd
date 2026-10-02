@@ -1,0 +1,210 @@
+---
+title: "Piece 3: Law at the state level"
+subtitle: "Technical artifact plus written and oral testimony. Due Fri Mar 26, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 3: an evidence ledger for a deployed system, an extraction notebook that turns state documents or released records into a table, an exemptions and remedy ledger mapped to state law, and testimony for a Colorado General Assembly committee hearing."
+---
+
+| | |
+|---|---|
+| **Module** | 3: Law (Weeks 9, 10, and 12) |
+| **Level of government** | State: Colorado |
+| **Pressure → value** | Exemption → oversight (as rights, duties, and remedy) |
+| **Genre** | Testimony for a Colorado General Assembly committee hearing: written (about 1,000 words) and oral (recorded, 3–5 minutes) |
+| **Weight** | 15% of the course grade |
+| **Due** | **Friday, March 26, 2027, 11:59 pm** |
+
+Spring break (March 15–19) falls in the middle of this module on purpose: you
+build your ledgers before the break and prepare your testimony after it, while
+the Colorado General Assembly is in session.
+
+## The question
+
+Some systems are exempt from scrutiny by design: trade secrecy, legal
+carve-outs, terms of service that make research a violation, statutes that
+chill testing. Public interest law answers exemption with procedure: rights to
+records, duties to answer, and remedies when the answer is no. In Colorado, the
+rules for much of that procedure are written at the state level. The Colorado
+Open Records Act (CORA) is a state statute: it decides what a county must
+release and lists the exemptions a county can cite when it does not.
+The Colorado AI Act (SB 24-205) assigns duties for some automated decision
+systems. Both are made, and remade, by the Colorado General Assembly.
+
+In this piece you work like a public interest lawyer at the state level. You
+build an **evidence ledger** for a deployed system, **turn state documents or
+released records into a table**, map **which exemptions were cited to the
+sections of state law that authorize them and what remedies exist**, and
+**testify** to a Colorado General Assembly committee on a named bill or issue.
+
+## Cases
+
+- **National anchors:** *Sandvig v. Barr* and the Computer Fraud and Abuse Act
+  (US federal courts); the Allegheny Family Screening Tool (a US county system).
+- **Non-US counter-case:** *NJCM v. the Netherlands* (SyRI).
+- **State case:** Colorado law as the rule maker: CORA as a statute, with its
+  exemptions and remedies; the Colorado AI Act (SB 24-205) and its amendments;
+  and the Colorado General Assembly, whose regular session runs from January to
+  May, as the audience for testimony.
+
+<!-- TODO: verify before the term. Re-check the Colorado AI Act's (SB 24-205)
+effective date, amendments, and current status, and update this sheet and the
+Week 9 and Week 10 slides to match. -->
+
+The Colorado AI Act's status and dates have changed since it passed. Check its
+current status on the Colorado General Assembly's site before you cite it, and
+cite the version you checked, with the date.
+
+## Where the evidence comes from
+
+You **do not file new CORA requests** for this piece. Your evidence comes from
+three places:
+
+- **Your Module 2 tracker.** The exemptions Boulder County cited in the
+  released requests you logged from its Public Records Archive are the starting
+  point for your exemptions ledger. In the Week 9 lab you map each one to the
+  section of state law that authorizes it. The [guide to Boulder County's
+  released CORA records](module-2/cora-boulder-county.qmd#reading-exemptions)
+  explains how to read them.
+- **State documents:** bill text, fiscal notes, and agency reports, from the
+  Colorado General Assembly and state agencies.
+- **Released records:** more requests from the county's Public Records Archive,
+  if your bill or issue needs them.
+
+Filing a new CORA request is an option only for the [final
+project](final-project.qmd), with the instructor's approval.
+
+## Choosing your bill or issue
+
+Your testimony addresses a **named Colorado General Assembly committee** on a
+**named bill or issue** before it during the 2027 regular session. The
+instructor posts a short list of bills and issues before committees in March
+2027, with notes on how committees take written and remote testimony. You may
+propose a different bill or issue if it connects to your ledgers; clear it with
+the instructor by the Week 10 lab.
+
+<!-- TODO: verify before the term. Pick bills or issues before Colorado
+General Assembly committees in March 2027, check how committees take remote and
+written testimony, and post both on Canvas (course design, Section 9). -->
+
+## Deliverables
+
+All four parts go in `piece-3/` in your portfolio repository.
+
+### 1. Technical artifact
+
+1. **An evidence ledger for a deployed system**, following the tutorial in
+   Book Ch 4 (exemption): a data or automated decision system that a Colorado state or
+   local agency uses, ideally one your bill or issue touches. For each source,
+   record what it tells you and what it does not; treat silences (what no
+   public document states) as entries, with the date you looked.
+2. **An extraction notebook**, following the tutorial in Book Ch 7, that turns state
+   documents (bill text, fiscal notes, agency reports) or released records into
+   a table. Raw files stay untouched in `data/raw/`; every step to the table is
+   in code; each row keeps a link back to the source document and page.
+3. **An exemptions and remedy ledger**, following the tutorial in Book Ch 4
+   (oversight): which exemptions or other grounds were cited, how often, for
+   which kinds of records; **the section of state law that authorizes each
+   one** (or a note that you could not tell); what you could not learn and why;
+   and, for each gap, the escalation or remedy path that exists (or does not),
+   and who holds it.
+
+Do not commit personal information about private individuals that appears in
+released records, including requesters' names. Describe what you removed and
+why in your installed-base note.
+
+### 2. Public text: testimony
+
+- **Written testimony of about 1,000 words** addressed to a named Colorado
+  General Assembly committee on a named bill or issue, in the form of a
+  written statement for the record (Book Ch 17): who you are, your position on
+  the bill or issue, the evidence, and the specific action the committee can
+  take (for example, an amendment, a vote, or a question for the bill's
+  sponsors or the agency).
+- **A recorded oral statement of 3–5 minutes**, timed. Oral testimony is not
+  the written testimony read aloud: it makes one argument, gives one or two
+  pieces of evidence a listener can hold in their head, and ends with the ask.
+  Commit a transcript to `piece-3/` and upload the recording to Canvas.
+
+You are not required to testify at a real hearing. If you want to, talk with
+the instructor first.
+<!-- TODO: instructor decision pending. The rule to ask before testifying for
+real is not yet in the course design. -->
+
+### 3. Installed-base note (about 300 words)
+
+Use the [template](common/installed-base-note.qmd). The pressure is
+exemption. Remedy and authority are usually the elements to examine most
+closely here: who must answer, under which section of state law, and what
+happens if they do not?
+
+### 4. Graduate methods memo (INFO 5871 only, 750–1,000 words)
+
+Use the [template](common/graduate-methods-memo.qmd). Natural choices to
+defend: how you mapped a cited ground to a section of state law when the county
+did not name one, how you coded exemptions and redactions, or treating a
+withheld record as evidence.
+
+## Milestones
+
+| When | In class | Book | What you should have done by the end of it |
+|---|---|---|---|
+| Tue Mar 2 | Exemption: who must answer? | Ch 4 (exemption), Ch 7 | Read Pasquale (2016) and Eubanks (2018). Picked the deployed system for your evidence ledger and a candidate bill or issue. |
+| **Thu Mar 4** | [Lab: the evidence ledger and the statute](labs/lab-week-09.qmd) | Ch 4 (exemption) and Ch 7 tutorials | Evidence ledger started, with at least one documented silence. Every exemption in your Module 2 tracker is mapped to a section of state law, or flagged as unclear. |
+| Tue Mar 9 | Oversight as remedy | Ch 4 (oversight) | Read Nielsen and Albiston (2006) and the SyRI judgment selections. Listed the remedy paths that exist at the state level for your case. |
+| **Thu Mar 11** | [Lab: from state documents to a table](labs/lab-week-10.qmd) | Ch 7 and Ch 4 (oversight) tutorials | Extraction notebook produces your table; exemptions and remedy ledger drafted. Bill or issue and committee chosen. |
+| Mar 15–19 | Spring break | | Rest. If you work, outline the testimony. |
+| **Tue Mar 23** | Testimony, at the state capitol | Ch 17 | Draft written testimony. Practiced your oral statement in a small group and timed it. |
+| **Thu Mar 25** | Studio: Piece 3 | | Oral statement recorded; full draft of the written testimony; artifact runs from a fresh clone; installed-base note drafted. |
+| **Fri Mar 26** | | | **Submit by 11:59 pm.** |
+
+## Submission checklist
+
+- [ ] `piece-3/README.md` says what to install, what to run, and what you will see.
+- [ ] The evidence ledger names the deployed system, records each source's date, and includes documented silences.
+- [ ] Raw state documents and released records are in `data/raw/`, unchanged, or described with retrieval instructions and hashes if they should not be redistributed.
+- [ ] The extraction notebook runs from a fresh clone and produces your table, with each row traceable to a document and page.
+- [ ] The exemptions and remedy ledger names each cited exemption, the section of state law behind it (or says you could not tell), the gaps, and who holds each remedy path.
+- [ ] No personal information about private individuals is committed.
+- [ ] `public-text.md` holds about 1,000 words of written testimony addressed to a named General Assembly committee on a named bill or issue, with a specific ask.
+- [ ] The oral statement recording (3–5 minutes) is uploaded to Canvas, and its transcript is committed.
+- [ ] Any claim about the Colorado AI Act cites the version you checked, with the date.
+- [ ] `installed-base-note.md` follows the template and ends with an AI-use disclosure.
+- [ ] INFO 5871: `methods-memo.md` is 750–1,000 words with at least five scholarly sources.
+- [ ] Everything is committed and pushed, and your Canvas submission links to `piece-3/` at your final commit.
+
+## Rubric (100 points)
+
+### Technical soundness and reproducibility (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | The evidence ledger is sourced and dated, and its silences are explicit. The extraction notebook turns every document into a clean table, every row traces to a source page, and it runs from a fresh clone. The exemptions and remedy ledger is systematic: every exemption is logged verbatim, mapped to a section of state law, coded consistently, and counted, and every gap names who holds the remedy. |
+| **Proficient** | The ledgers and extraction are complete, with minor manual steps, inconsistencies in coding, or a few exemptions left unmapped without explanation. Runs with small fixes. |
+| **Developing** | Evidence ledger missing or undated, extraction partly manual or incomplete, rows not traceable to sources, exemptions not mapped to state law, ledger anecdotal, or the notebook does not run. |
+
+### Public text: argument, evidence, and genre fit (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | The written testimony names the committee and the bill or issue, states who you are and what you ask in the first paragraph, and supports the ask with evidence from your ledgers (including what was withheld, and under which section of state law). The oral statement makes one argument within 3–5 minutes, is delivered clearly, and anticipates a likely question. The ask is something the committee can actually do. |
+| **Proficient** | Clear testimony with evidence and an ask, but the ask is vague or outside the committee's authority, or the oral statement runs long or reads the written text aloud. |
+| **Developing** | Reads as an essay or report rather than testimony, has no ask or no named committee and bill or issue, misstates the evidence or the law, or the recording is missing or well outside the time limit. |
+
+### Installed-base note: provenance, documentation, honest gaps (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Complete provenance for every document and record (bill number and version, archive request identifier, dates, retrieval date, what was released and withheld), license or terms stated, personal-information handling explained, missing elements named precisely, specific AI disclosure. |
+| **Proficient** | Provenance for the main documents and records, elements named, some generally. AI disclosure present. |
+| **Developing** | Missing provenance, elements claimed but not built, or no AI disclosure. |
+
+### Critical framing: pressure, value, lineage, and the counter-case (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Uses exemption and oversight precisely, and treats oversight as remedy: who must answer, under which law, and what happens if they do not. Shows what public interest law's methods contribute (records rights, procedure, escalation) and their limits (cost, delay, the two-tier structure). Engages SyRI or another non-US case. Graduate memo meets the excellent standard. |
+| **Proficient** | Names the pressure, value, and lineage correctly, with some engagement with the counter-case. Graduate memo is proficient. |
+| **Developing** | Framework terms used as labels, or the counter-case is absent. Graduate memo missing or developing. |
+
+Late work loses one letter grade for each day after the deadline without an
+approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
+submission mechanics and the AI policy.

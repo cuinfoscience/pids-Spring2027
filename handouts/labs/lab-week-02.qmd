@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 2: First request, first pull request"
-subtitle: "Thursday, January 14, 2027 · Opening · Book Ch 1, Ch 2, Ch 3"
+subtitle: "Thursday, January 14, 2027 · Opening · Book Ch 1, Ch 2, Ch 11"
 description: "Use git, GitHub, and Quarto; call the Wikimedia pageviews API; build a minimum viable installed base; open an introduction pull request to the course repository."
 ---
 
@@ -14,8 +14,10 @@ these steps without help.
 
 - Finish the [setup handout](../common/setup.qmd). Bring any error you could
   not fix, with its full text.
-- Read Book Ch 2 ("Six elements" and "A minimum viable installed base") and
-  skim the Ch 1 tutorial ("The Wikimedia pageviews API").
+- Read Book Ch 2 (the installed base), especially its six elements and its
+  tutorial on a minimum viable installed base, and skim the Ch 1 tutorial on
+  the Wikimedia pageviews API. Read Book Ch 11 (public interest technology and
+  data for good).
 
 ## Steps
 
@@ -92,6 +94,6 @@ graded complete or incomplete.
 
 ## Looking ahead
 
-Next week's lab reproduces "Machine Bias." Read Book Ch 4 and Ch 5 before
-Tuesday. Start thinking about the chapter-scale book revision you will propose
+Next week's lab reproduces "Machine Bias." Read Book Ch 3 (enclosure) and
+Ch 6 before Tuesday. Start thinking about the chapter-scale book revision you will propose
 by February 12 (see [Book contributions](../common/book-contributions.qmd)).

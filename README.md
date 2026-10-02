@@ -11,7 +11,7 @@ University of Colorado Boulder, Spring 2027.
 ## Design at a glance
 
 Four three-week modules. Each borrows one public interest lineage, works at one
-level of government (city → county → state → federal), and ends in one portfolio
+level of government (city → county → state → nation), and ends in one portfolio
 piece: a technical artifact plus a public text in the lineage's genre. The final
 project deepens one piece, recasts it in a new genre, and archives it with a DOI.
 
@@ -19,9 +19,9 @@ project deepens one piece, recasts it in a new genre, and archives it with a DOI
 |---|---|---|---|---|---|
 | Opening | 1–2 | All five | — | All six, introduced | — |
 | M1 | 3–5 | Journalism | City | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Law | County | Exemption → oversight | Testimony |
-| M3 | 9–10, 12 | Assurance (accounting + engineering) | State | Audit-washing → oversight | Report |
-| M4 | 13–15 | Planning, civic tech, refusal | Federal | Erosion → ownership | Public comment |
+| M2 | 6–8 | Planning, civic tech, refusal | County | Erosion → ownership | Public comment |
+| M3 | 9–10, 12 | Law | State | Exemption → oversight | Testimony |
+| M4 | 13–15 | Assurance (accounting + engineering) | Nation | Audit-washing → oversight | Report |
 | Closing | 16 | — | — | Limits of the framework | Archival deposit |
 
 Grading: participation including a required textbook contribution (15%), four
