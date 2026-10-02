@@ -76,17 +76,17 @@ Have TAs or early finishers circulate to fix PATH and authentication problems fi
 ## Lab steps: git, GitHub, Quarto {.smaller .scrollable}
 
 1. `git clone` your course repository; `cd` into it.
-2. Create a branch: `git switch -c lab-01`.
-3. Create `labs/lab-01.qmd` with a title and one paragraph; run `quarto render labs/lab-01.qmd`.
-4. `git add`, `git commit -m "lab 01: first render"`, `git push -u origin lab-01`.
+2. Create a branch: `git switch -c week-02`.
+3. Create `labs/week-02/first-render.qmd` with a title and one paragraph; run `quarto render labs/week-02/first-render.qmd`.
+4. `git add`, `git commit -m "week 02: first render"`, `git push -u origin week-02`.
 5. **Checkpoint 1:** your commit is visible on GitHub.
 
 ```bash
-git switch -c lab-01
-quarto render labs/lab-01.qmd
-git add labs/lab-01.qmd
-git commit -m "lab 01: first render"
-git push -u origin lab-01
+git switch -c week-02
+quarto render labs/week-02/first-render.qmd
+git add labs/week-02/first-render.qmd
+git commit -m "week 02: first render"
+git push -u origin week-02
 ```
 
 ::: {.notes}
@@ -139,7 +139,7 @@ Missing Manual point from Ch 2: a UUID is not an identifier unless some office c
 
 ## Your first pull request
 
-1. Push your `lab-01` branch and open a pull request in **your** course repository (self-review is fine).
+1. Push your `week-02` branch and open a pull request in **your** course repository (self-review is fine).
 2. Then open an **introduction pull request** to the class course repository: a short file introducing yourself and one public data system you care about.
 3. Follow the template in the setup handout; keep personal details to what you are comfortable making public.
 4. **Checkpoint 4:** your introduction PR link pasted into the exit ticket.

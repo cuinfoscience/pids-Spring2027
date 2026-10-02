@@ -9,8 +9,8 @@ By the end of class you can:
 
 1. State the realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring, and apply one to your own work.
 2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, the state as partner and threat.
-3. Deposit a test record to the Zenodo sandbox (or an Internet Archive item) with complete metadata.
-4. Plan the real deposit and persistent identifier for your final project.
+3. Deposit a test record to the Zenodo sandbox with complete metadata.
+4. Plan the real Zenodo deposit and DOI for your final project.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -20,7 +20,7 @@ By the end of class you can:
 | 20 | Five critiques (Keegan 2026, "Anticipating critiques") |
 | 5 | Four blind spots of this course |
 | 10 | Discussion: Keegan (2026) and the class-chosen critical reading |
-| 30 | Workshop: deposit to Zenodo or the Internet Archive; mint a DOI |
+| 30 | Workshop: deposit to Zenodo (practice in the Zenodo sandbox) and mint a DOI |
 | 5 | Exit ticket |
 | **75** | |
 
@@ -37,11 +37,17 @@ By the end of class you can:
 Choose one of your four pieces and:
 
 - **Deepen** it: new data, a second level of government, a comparison with the non-US counter-case, or a fix for the gaps in your installed-base note.
-- **Recast** it in a genre other than the course's four (INFO 5871 may use the research proposal, Book Ch 21).
-- **Archive** the final artifact and text on Zenodo or the Internet Archive with a persistent identifier.
+- **Recast** it in a different one of the course's four genres (for example, the Piece 3 audit as an op-ed; INFO 5871 may use the research proposal, Book Ch 21).
+- **Archive** the final artifact and text on Zenodo, or another repository that mints a **DOI**. A DOI is required; an Internet Archive item identifier does not meet the requirement.
+- **Optional:** file a new CORA request for new records, with the instructor's approval. Agencies typically have 3 working days, extendable by up to 7, so file early.
 - **Reflect** in a 500-word memo: whose interests it serves and might harm; who was not consulted; where the framework fails for this case; what you would do with more time.
 
-A submission without the reflection memo or the deposit is incomplete.
+A submission without the reflection memo or the deposit is incomplete. **Rubric:** to be decided.
+
+::: {.notes}
+TODO: the final-project rubric is still to be decided (course-design.md section 9); update this slide once it is.
+TODO: the rules for optional final-project CORA requests (approval, filing deadline, who pays fees) are still to be decided (course-design.md section 9).
+:::
 
 ## Five critiques {.smaller .scrollable}
 
@@ -118,21 +124,21 @@ Book Ch 22 has the full four-step script. Sandbox DOIs are not real; publishing 
 TODO: confirm current Zenodo token scopes and sandbox behavior the week of class.
 :::
 
-## Workshop: Internet Archive alternative
+## Optional: an Internet Archive mirror
 
-- `pip install internetarchive`; run `ia configure` once.
-- Choose a permanent, descriptive identifier; upload with Dublin Core metadata.
+- **The DOI is required; the mirror is not.** An Internet Archive item identifier alone does not meet the final-project requirement.
+- If you want a second copy: `pip install internetarchive`; run `ia configure` once; choose a permanent, descriptive identifier; upload with Dublin Core metadata.
 - **Verify:** fetch the item back and compare server checksums to yours; an HTTP 200 does not guarantee non-empty files.
-- The Internet Archive gives a stable item URL; Zenodo mints a DOI. Using both, with `related_identifiers` linking them, is a federated pair.
+- Link the mirror to your Zenodo record with `related_identifiers`: a federated pair.
 
 ::: {.notes}
 Book Ch 22: the client can report success on uploads that produced zero-byte files; always verify.
-TODO: decide whether the course requires a DOI specifically or accepts an Internet Archive identifier alone for the final project (the design says "Zenodo or the Internet Archive with a persistent identifier").
+Only cover this if time allows; the Zenodo sandbox workshop comes first.
 :::
 
 ## Exit ticket
 
-> Paste your sandbox record URL (or Internet Archive test item), and name the critique you will address in your reflection memo.
+> Paste your Zenodo sandbox record URL, and name the critique you will address in your reflection memo.
 
 ## Before next time (Thu Apr 22)
 

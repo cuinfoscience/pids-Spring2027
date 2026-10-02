@@ -16,12 +16,12 @@ By the end of class you can:
 
 | Min | Block |
 |---:|---|
-| 5 | Announcements: **book-contribution issue due Fri Feb 12**; CORA status |
+| 5 | Announcements: **book-contribution issue due Fri Feb 12**; your released request(s) |
 | 15 | Exemption: legal carve-outs, trade secrecy, terms of service, fragmentation |
 | 10 | The lineage: public interest lawyering and its two tiers |
 | 10 | US anchor: the CFAA and *Sandvig v. Barr* |
 | 10 | Cases: Allegheny Family Screening Tool (US county); SyRI (Netherlands) |
-| 5 | County case: our Boulder County requests |
+| 5 | County case: Boulder County's released CORA records |
 | 15 | Discussion: Pasquale (2016) and Eubanks (2018) |
 | 5 | Exit ticket |
 | **75** | |
@@ -35,7 +35,7 @@ By the end of class you can:
 
 ::: {.notes}
 TODO: show the book's issue template (if one exists) and one example of a well-scoped issue.
-Suggest students propose revisions tied to a case they will work on (for example, the Boulder County CORA experience for Ch 9 or Ch 10).
+Suggest students propose revisions tied to a case they will work on (for example, working with Boulder County's released CORA records for Ch 9 or Ch 10).
 :::
 
 ## Where we are
@@ -112,18 +112,18 @@ TODO: verify deployment date and any statistics (referral volume) against Book C
 TODO: verify the judgment date and holding; consider showing one paragraph of the judgment (SyRI judgment selections are supplementary next week).
 :::
 
-## County case: Boulder County CORA requests
+## County case: Boulder County's released CORA records
 
 ::: {.case-local}
-- Our coordinated requests went out on Jan 28. What has come back?
-- Status board: acknowledged, fee estimate, extension, partial release, denial, silence.
-- Each status is evidence: delay, cost, and withholding are forms of practical exemption.
-- Fallback corpus: Board of County Commissioners agendas, minutes, packets; budget documents.
+- We work with requests **someone else filed and the county already answered**, from the **Public Records Archive** in Boulder County's Open Records Center. No new requests in Module 2.
+- The archive's metadata is data: office, dates requested and closed, outcome, redactions, exemptions cited, fees.
+- Each outcome is evidence: delay, cost, redaction, and withholding are forms of practical exemption.
+- Supplement with Board of County Commissioners agendas, minutes, packets, and budget documents.
 :::
 
 ::: {.notes}
-TODO: update the status board from the class tracker before class.
-TODO: verify CORA's statutory response deadlines before stating them; Book Ch 9 gives figures to check.
+Ask two or three students to show a request from their Week 4 shortlist and what the archive says about it.
+County Policy 5.04 (as checked October 2026): the county is typically required to respond within 3 working days, extendable to 10 under extenuating circumstances. TODO: re-check against the county's current CORA page and Book Ch 9 before class.
 :::
 
 ## Discussion: framing and critical readings
@@ -134,7 +134,7 @@ TODO: verify CORA's statutory response deadlines before stating them; Book Ch 9 
 
 1. Pasquale's remedy is largely transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
 2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
-3. Which tier of public interest practice could act on your CORA findings, and what would it need from you?
+3. Which tier of public interest practice could act on what your released records show, and what would it need from you?
 
 ::: {.notes}
 Pairs for prompt 1 (5 min), whole class for 2 and 3.
@@ -142,11 +142,11 @@ Pairs for prompt 1 (5 min), whole class for 2 and 3.
 
 ## Exit ticket
 
-> In one sentence: what is the most likely form of exemption your CORA request will run into (legal or practical), and why?
+> In one sentence: what form of exemption (legal or practical) does the released request you are leaning toward show, and how can you tell from the archive?
 
 ## Before next time (Thu Feb 11, lab)
 
 - **Supplementary:** Warren et al. (2025), "RequestAtlas."
 - Skim the Book Ch 9 tutorial ("A CORA tracker in SQLite") and the Ch 8 evidence ledger section.
-- Bring any correspondence from Boulder County on your group's request.
+- Choose your released request(s) from your Week 4 shortlist; download the released records and note every date the archive shows.
 - **Open your book-contribution issue by Fri Feb 12.**

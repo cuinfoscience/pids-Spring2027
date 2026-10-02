@@ -16,7 +16,7 @@ By the end of class you can:
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; CORA status and fallback decisions |
+| 5 | Goals; Piece 2 check-in: your released records |
 | 10 | Written vs. oral testimony |
 | 10 | The timed statement and the written addendum |
 | 5 | Anticipating questions |
@@ -111,7 +111,7 @@ TODO: select one civil society submission or joint statement (organization, date
 
 1. Testimony is a performance in a public forum. When does the performance help the record, and when does it replace it?
 2. Who is never invited to testify about the systems that affect them? How could your testimony make room for them rather than speak for them?
-3. Your evidence is records you requested. What is the equivalent of a whistleblower's "inside knowledge" in your piece?
+3. Your evidence is records the county released to someone else's request. What is the equivalent of a whistleblower's "inside knowledge" in your piece?
 
 ::: {.notes}
 TODO: choose the critical reading (open item in course-design.md section 9).
@@ -131,7 +131,7 @@ TODO: verify the Board's current public hearing and public comment procedures (s
 
 ## Studio: Piece 2 checklist
 
-1. **Technical artifact**: CORA request letter and tracker entry; extraction notebook turning released (or fallback) Boulder County records into a table; an exemptions and remedy ledger.
+1. **Technical artifact**: tracker entries for the released request(s) you chose from Boulder County's Public Records Archive; an extraction notebook that turns the released records into a table; an exemptions and remedy ledger.
 2. **Public text**: written testimony (~1,000 words) and a timed oral statement (recorded, 3–5 minutes) for a Board of County Commissioners hearing.
 3. **Installed-base note** (~300 words): pressure met; elements built and missing; provenance, license, AI-use disclosure.
 4. **Graduate methods memo** (INFO 5871, 750–1,000 words; at least five scholarly sources).
@@ -139,7 +139,7 @@ TODO: verify the Board's current public hearing and public comment procedures (s
 **Rubric:** technical 30 · public text 30 · installed-base note 20 · critical framing 20.
 
 ::: {.notes}
-If a request was late, costly, or withheld: use the fallback corpus and make the withholding part of the evidence.
+If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) can fill in the rest.
 :::
 
 ## Studio: practice delivery in triads

@@ -7,7 +7,7 @@ subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law at the county level"
 
 By the end of lab you can:
 
-1. Inventory released records with file hashes and page counts.
+1. Inventory the records Boulder County released through its Public Records Archive, with file hashes and page counts.
 2. Extract text and tables from born-digital PDFs, and OCR scanned pages.
 3. Log which CORA exemptions were cited, where, and how often.
 4. Draft a remedy and escalation log for Piece 2.
@@ -16,7 +16,7 @@ By the end of lab you can:
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; status of each group's release |
+| 5 | Goals; what each released request contains |
 | 10 | Step 1: inventory and hash the release |
 | 20 | Step 2: extract text and tables (text layer first, OCR second) |
 | 15 | Step 3: the exemptions log |
@@ -28,7 +28,7 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Level of government:** **County** (Boulder County releases, or the fallback corpus)
+- **Level of government:** **County** (records Boulder County released through its Public Records Archive, plus supplementary county records)
 - **Pressure → value:** Exemption → **Oversight (remedy)**
 - **Genre:** testimony; today you build the "extraction notebook" and "exemptions and remedy ledger" in Piece 2's technical artifact
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
@@ -40,7 +40,7 @@ Turn what the county released (or withheld) into **tables you can cite**: one fo
 ## Setup and prerequisites
 
 - `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`.
-- Folder `releases/` with your group's files (do not rename originals).
+- Folder `releases/` with the files you downloaded from the Public Records Archive (do not rename originals).
 - Your `cora_tracker.sqlite` from Week 6.
 - **Checkpoint 0:** `releases/` listed with file sizes.
 
@@ -123,7 +123,7 @@ For each finding or withholding, write a row:
 |---|---|
 | `trigger` | What did you find, or what was withheld? |
 | `authority` | Which office or body can act on it? |
-| `remedy_available` | Appeal, narrower request, public comment, hearing, none? |
+| `remedy_available` | Court review, a new or narrower request, public comment, hearing, none? |
 | `deadline` | Is there a statutory or procedural clock? |
 | `next_step` | What will you do, and by when? |
 
@@ -137,7 +137,7 @@ TODO: verify CORA's appeal and enforcement routes before suggesting them as reme
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/lab-05/ data/extracted/ exemptions_log.csv escalation_log.yaml
+git add labs/week-07/ data/extracted/ exemptions_log.csv escalation_log.yaml
 git commit -m "lab 05: extracted county records; exemptions and remedy logs"
 git push
 ```
@@ -154,7 +154,7 @@ git push
 
 ## Exit ticket
 
-> Paste your exemptions frequency table (or "nothing released yet") and one sentence on what the pattern suggests.
+> Paste your exemptions frequency table (or "no exemptions cited") and one sentence on what the pattern suggests.
 
 ## Before next time (Tue Feb 23)
 

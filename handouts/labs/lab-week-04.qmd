@@ -1,14 +1,16 @@
 ---
-title: "Lab, Week 4: A responsible scraper, a city dataset, and the class's CORA requests"
+title: "Lab, Week 4: A responsible scraper, a city dataset, and the Public Records Archive"
 subtitle: "Thursday, January 28, 2027 · Module 1: Journalism / City · Book Ch 4, Ch 6, Ch 9"
-description: "Build a scraper that respects robots.txt, terms of service, and rate limits; ingest, clean, and document a city dataset; and file the class's coordinated CORA requests to Boulder County."
+description: "Build a scraper that respects robots.txt, terms of service, and rate limits; ingest, clean, and document a city dataset; and preview Module 2 by browsing Boulder County's Public Records Archive and shortlisting released requests."
 ---
 
 ## Goal
 
 Two jobs today. First, collect the city data for Piece 1 the responsible way and
-document it. Second, file the class's coordinated CORA requests to Boulder
-County now, so that records come back in time for Module 2.
+document it. Second, preview Module 2: browse the **Public Records Archive** in
+Boulder County's Open Records Center, where the county posts records it has
+already released under CORA, and shortlist requests you might analyze for
+Piece 2. You do not file any requests.
 
 ## Before the lab
 
@@ -16,8 +18,8 @@ County now, so that records come back in time for Module 2.
   example: Boulder campaign finance."
 - Pick your city dataset: Boulder campaign finance, or a Denver open data table.
   Find its license or terms of use.
-- Read the [CORA guide](../module-2/cora-boulder-county.qmd) and the candidate
-  request topics the instructor posted.
+- Read the [guide to Boulder County's released CORA
+  records](../module-2/cora-boulder-county.qmd).
 
 ## Part A: a responsible scraper and a city dataset (about 45 minutes)
 
@@ -44,20 +46,22 @@ Work in `labs/week-04/`.
 does not yet contain one. Students should collect from the live portal; confirm
 the current portal location before the lab. -->
 
-## Part B: file the class's CORA requests (about 30 minutes)
+## Part B: browse the Public Records Archive (about 30 minutes)
 
-1. **Join your request group.** The instructor assigns about six to eight
-   groups, one per request.
-2. **Scope the request** using the guide: one office, named record types, a
-   specific subject, a short date range, electronic format.
-3. **Draft it** from the [letter template](../module-2/cora-boulder-county.qmd#letter-template).
-   The instructor reviews each draft before it is filed.
-4. **One named member files it** through the Boulder County Open Records Center.
-5. **Log it** in the class tracker right away: request number, office, date,
-   filer, request text.
-6. **Note which request you will analyze** for Piece 2.
+1. **Open the Public Records Archive** in the [Boulder County Open Records
+   Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx).
+2. **Search and browse** for requests that concern a data system, a vendor, a
+   policy, or a program the county runs or buys. Use the
+   [guide's criteria](../module-2/cora-boulder-county.qmd#finding-and-choosing-released-requests):
+   a system you could testify about, released records you can turn into a
+   table, and some trace of process (an extension, a fee, a redaction).
+3. **Shortlist two or three requests.** For each, record what the archive shows:
+   the request identifier, office, dates requested and closed, outcome, any
+   exemptions cited, any fees, and the URL.
+4. **Note what the archive does not show.** A missing field is a finding.
 
-Do not pay any deposit or fee without the instructor's approval.
+You do not file any CORA requests in this lab or in Module 2. You commit to
+your request(s) by the Week 6 lab.
 
 ## Deliverable
 
@@ -65,8 +69,9 @@ Commit and push by the end of the day:
 
 - `labs/week-04/` with your scraper or downloader, `data/raw/`, `data/clean/`,
   `provenance.yaml`, and the dataset `README.md`
-- `labs/week-04/cora-request.md`: your group's request text, the request number,
-  and which request you will analyze
+- `labs/week-04/records-shortlist.md`: your two or three candidate requests
+  from the Public Records Archive, with the metadata above and one sentence
+  each on why it might work for Piece 2
 
 Labs are graded complete or incomplete.
 
@@ -75,10 +80,10 @@ Labs are graded complete or incomplete.
 - [ ] `provenance.yaml` records the `robots.txt` and terms check, the source URL, and the retrieval date.
 - [ ] Your code identifies itself and rate-limits.
 - [ ] The raw file is unchanged; every cleaning step is in code.
-- [ ] Your group's CORA request is filed and logged in the tracker.
+- [ ] Your shortlist names two or three released requests with their metadata and URLs.
 
 ## Connects to
 
 [Piece 1](../piece-1-journalism-city.qmd) (this is your city data) and
-[Piece 2](../piece-2-law-county.qmd) (these are your records). Book
+[Piece 2](../piece-2-law-county.qmd) (your shortlist of released records). Book
 contribution issues are due Friday, February 12.

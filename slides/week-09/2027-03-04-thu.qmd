@@ -44,7 +44,7 @@ The `fairlearn` audit lives in Book Ch 12 (folktables `ACSIncome`, `states=["CO"
 
 ## Setup and prerequisites {.smaller .scrollable}
 
-- `pip install folktables fairlearn scikit-learn pandas pyyaml`; branch `lab-06`; folder `audit-pipeline/`.
+- `pip install folktables fairlearn scikit-learn pandas pyyaml`; branch `week-09`; folder `audit-pipeline/`.
 - **Checkpoint 0:** `features.shape` and `label.mean()` printed.
 
 ```python

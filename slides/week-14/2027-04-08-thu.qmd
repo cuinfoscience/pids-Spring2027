@@ -34,7 +34,7 @@ By the end of lab you can:
 
 ## Setup and prerequisites
 
-- Your `erosion-audit/` repository from Week 13; branch `lab-09`.
+- Your `erosion-audit/` repository from Week 13; branch `week-14`.
 - Your federal dataset (or a documented sample) with its categorical fields identified.
 - **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
 

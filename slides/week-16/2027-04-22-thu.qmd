@@ -60,13 +60,15 @@ Collect patterns on the board; they are input for the next edition of the course
 ## Final project checklist {.smaller .scrollable}
 
 - [ ] **Deepen** one piece: new data, a second level of government, a non-US comparison, or a fix for the gaps in your installed-base note.
-- [ ] **Recast** it in a different genre from the course's four (INFO 5871 may use the research proposal, Book Ch 21).
-- [ ] **Archive** the final artifact and text on Zenodo or the Internet Archive with a persistent identifier; verify it resolves.
+- [ ] **Recast** it in a different one of the course's four genres (INFO 5871 may use the research proposal, Book Ch 21).
+- [ ] **Archive** the final artifact and text on Zenodo, or another repository that mints a **DOI**; verify the DOI resolves. An Internet Archive item identifier does not meet the requirement (a mirror there is optional).
+- [ ] **Optional:** if you filed a new CORA request (with the instructor's approval), log its records and dates.
 - [ ] **Reflect** in a 500-word memo: whose interests it serves and might harm; which communities were not consulted; where the framework fails for this case; what you would do with more time.
 - A submission without the reflection memo or the deposit is **incomplete**.
+- **Rubric:** to be decided.
 
 ::: {.notes}
-TODO: post the final-project rubric (course-design.md specifies weight, 25%, and components; the scoring rubric is not yet specified).
+TODO: the final-project rubric is still to be decided (course-design.md section 9); post it once decided.
 :::
 
 ## Final studio: peer review of plans
@@ -75,7 +77,7 @@ TODO: post the final-project rubric (course-design.md specifies weight, 25%, and
 
 1. Author states the piece, the deepening, and the new genre in three sentences.
 2. Reviewer asks: Who is the audience for the new genre? What can they do with it?
-3. Reviewer asks: What will the deposit contain, under which license, with which identifier?
+3. Reviewer asks: What will the deposit contain, under which license, and where will its DOI come from?
 4. Reviewer names one question the reflection memo must answer honestly.
 
 **Help queue** runs in parallel: deposit problems, genre choice, scope.
@@ -90,7 +92,7 @@ Thank the class; remind them of course evaluations (TODO: dates and link).
 
 ## Before the deadline (Thu Apr 29, 11:59 pm)
 
-- **Final project** due: deepened artifact, recast text, archival deposit with persistent identifier, 500-word reflection memo.
-- Verify your DOI or Internet Archive identifier resolves in a logged-out browser before you submit.
+- **Final project** due: deepened artifact, recast text, archival deposit with a DOI, 500-word reflection memo.
+- Verify your DOI resolves in a logged-out browser before you submit.
 - Keep reviewing: if you have not completed **three** substantive reviews of classmates' book PRs, finish them now.
 - TODO: submission location and late-work reminder (one letter grade per day without an approved excuse).

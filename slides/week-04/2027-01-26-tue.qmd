@@ -22,7 +22,7 @@ By the end of class you can:
 | 10 | What makes a city dataset reusable: README and datasheet |
 | 10 | Cases: ProPublica's release (US); collaborative openness (non-US); Boulder records (local) |
 | 15 | Discussion: Keegan (2026), "Openness" and Case 1 |
-| 5 | Preview Thursday: coordinated CORA requests |
+| 5 | Preview Thursday: Boulder County's Public Records Archive |
 | 5 | Exit ticket |
 | **75** | |
 
@@ -127,15 +127,16 @@ TODO: show one Boulder City Council packet and one portal dataset side by side (
 No separate critical reading this session; prompt 3 supplies the critical turn.
 :::
 
-## Preview: Thursday we file CORA requests
+## Preview: Thursday we browse released county records
 
-- Module 2 (law, county level) needs records back from **Boulder County** in time for Piece 2.
-- Thursday the class files a **coordinated set** of about **six to eight** Colorado Open Records Act requests, not one per student.
-- Each of you will later analyze the records from one request.
+- Module 2 (law, county level) works with records **Boulder County has already released** under the Colorado Open Records Act (CORA).
+- They are posted in the **Public Records Archive** of the county's Open Records Center. We **do not file new requests** in Module 2.
+- Thursday you browse the archive and shortlist two or three released requests; for Piece 2 you choose one or more.
+- The archive's metadata (office, dates, outcome, exemptions cited, fees) is data too.
 - Come with one idea: *what county record would show how a data-driven decision is made?*
 
 ::: {.notes}
-TODO: before Thursday, confirm the current Boulder County CORA portal, fee schedule, and response times with the county records office, and draft the request menu (course-design.md section 9).
+TODO: before Thursday, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9).
 :::
 
 ## Exit ticket
@@ -145,6 +146,6 @@ TODO: before Thursday, confirm the current Boulder County CORA portal, fee sched
 ## Before next time (Thu Jan 28, lab)
 
 - Re-read the Book Ch 4 tutorial ("A responsible scraper, from scratch") and the Ch 6 tutorial (Boulder campaign finance).
-- Skim Book Ch 9's CORA letter section (we will use its structure Thursday; full chapter in Week 6).
-- Bring one idea for a Boulder County records request.
+- Read the handout on Boulder County's released CORA records (full Book Ch 9 in Week 6).
+- Bring one idea for a county record you would want to find in the Public Records Archive.
 - Bring a laptop with `pandas` and `requests`; identify the city dataset you will use.

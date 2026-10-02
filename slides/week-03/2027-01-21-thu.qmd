@@ -49,7 +49,7 @@ Impossibility result (Chouldechova; cited in Ch 5): with different base rates, e
 
 ## Setup and prerequisites {.smaller .scrollable}
 
-- Python with `pandas`; the course repository cloned; a new branch `lab-02`.
+- Python with `pandas`; the course repository cloned; a new branch `week-03`.
 - Source: `propublica/compas-analysis`, file `compas-scores-two-years.csv`.
 - **Pin a commit hash** and record it; do not read from a moving branch for your final artifact.
 - **Checkpoint 0:** `df.shape` prints the row and column counts; compare with the Ch 5 tutorial.
@@ -126,7 +126,7 @@ Pair discussion, 5 minutes, then share. Tie back to openness: publication enable
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/lab-02-machine-bias.ipynb labs/lab-02-methods-note.md
+git add labs/week-03/machine-bias.ipynb labs/week-03/methods-note.md
 git commit -m "lab 02: reproduce Machine Bias FPR/FNR; methods note"
 git push
 ```

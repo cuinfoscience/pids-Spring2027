@@ -41,7 +41,7 @@ the difference would change what your piece can claim. Some examples, by piece:
 | Piece | Examples of a defensible choice |
 |---|---|
 | 1. Journalism / City | Which fairness metric you reproduced and why it fits the claim; treating a scraped city table as a population rather than a sample; reproducing rather than re-deriving a published finding |
-| 2. Law / County | How you scoped the records request; how you coded exemptions and redactions; treating a withheld record as evidence |
+| 2. Law / County | How you chose released requests from the Public Records Archive; how you coded exemptions and redactions; treating a withheld record as evidence |
 | 3. Assurance / State | Which groups you disaggregated by and how you handled small cells; where you set audit thresholds; what your regression fixture tests and what it does not |
 | 4. Planning / Federal | How you classified link rot (what counts as "rotted"); choosing a stewardship plan over a refusal specification, or the reverse; who your stakeholder map leaves out |
 

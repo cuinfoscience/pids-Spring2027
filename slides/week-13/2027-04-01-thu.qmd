@@ -35,7 +35,7 @@ By the end of lab you can:
 
 ## Setup and prerequisites
 
-- `requests`, `pandas`; branch `lab-08`; folder `erosion-audit/`.
+- `requests`, `pandas`; branch `week-13`; folder `erosion-audit/`.
 - `urls.txt`: 20–30 URLs about your federal dataset.
 - A `User-Agent` naming you and the course.
 - **Checkpoint 0:** `urls.txt` loads into a list.

@@ -82,9 +82,10 @@ resident to contest a score, and the Board of County Commissioners is the body
 that could require one in the next contract renewal" is a finding.
 
 **Provenance.** A reader should be able to get the same raw data you got. Record
-the retrieval date, because public data changes. For records you requested, give
-the request identifier from the class tracker. For anything scraped, record the
-`robots.txt` and terms-of-service check you did.
+the retrieval date, because public data changes. For released public records,
+give the request identifier and URL from the county's Public Records Archive.
+For anything scraped, record the `robots.txt` and terms-of-service check you
+did.
 
 **License.** Public data is not always openly licensed, and "it was on a
 government website" is not a license. If terms are unclear, say so and describe

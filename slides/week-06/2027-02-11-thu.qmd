@@ -7,19 +7,19 @@ subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law at the county level"
 
 By the end of lab you can:
 
-1. Build a CORA tracker in SQLite with requests, responses, follow-ups, documents, and fees.
-2. Load the class's Boulder County requests and query for stale ones.
+1. Build a records tracker in SQLite with requests, responses, follow-ups, documents, and fees.
+2. Load the released requests you chose from Boulder County's Public Records Archive and query how long each took to close.
 3. Build a two-column evidence ledger (what a source tells us, what it does not) for a deployed system.
-4. Turn ledger gaps into follow-up questions for a records request or for testimony.
+4. Turn ledger gaps into questions for testimony (or, for the final project, a possible new records request).
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | CORA status round; book issue reminder (due tomorrow) |
-| 25 | Part A: the CORA tracker in SQLite (Ch 9) |
+| 5 | Which released request(s) did you choose?; book issue reminder (due tomorrow) |
+| 25 | Part A: the records tracker in SQLite, built from the Public Records Archive (Ch 9) |
 | 25 | Part B: the evidence ledger (Ch 8) |
-| 10 | Discuss: RequestAtlas and what a shared tracker makes visible |
+| 10 | Discuss: RequestAtlas and what request metadata makes visible |
 | 5 | Commit your work |
 | 5 | Exit ticket |
 | **75** | |
@@ -30,33 +30,34 @@ By the end of lab you can:
 - **Level of government:** **County** (Boulder County)
 - **Pressure → value:** Exemption → **Oversight** (remedy)
 - **Genre:** testimony; the tracker and ledger become exhibits for your written statement
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact includes your request letter and tracker entry)
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact includes tracker entries for the released request(s) you chose)
 
 ## Lab goal
 
-Make the class's records work **legible and iterable**: every request, response, follow-up, redaction, and fee in one place, plus a ledger that treats absences as findings.
+Make the county's released records **legible and iterable**: every archived request you chose, with its dates, outcome, redactions, exemptions cited, and fees in one place, plus a ledger that treats absences as findings.
 
 > "An absence that has a citation is an absence you can litigate." (Book Ch 8)
 
 ## Setup and prerequisites
 
-- Python with `pandas` and the standard-library `sqlite3`; branch `lab-04`.
-- The class tracker CSV from Week 4 (agency, date submitted, description, requester, confirmation, status).
-- Any response files your group has received.
+- Python with `pandas` and the standard-library `sqlite3`; branch `week-06`.
+- Your Week 4 shortlist, narrowed to the released request(s) you chose, with what the archive shows (office, dates requested and closed, outcome, exemptions cited, fees, URL).
+- The released files, downloaded from the Public Records Archive, with your retrieval date.
 - **Checkpoint 0:** `cora_tracker.sqlite` created with four tables.
 
 ::: {.notes}
-TODO: post the cleaned class tracker CSV before lab (remove personal contact details).
+TODO: verify what fields each Public Records Archive entry displays, so students know which tracker columns they can fill and which they must mark missing.
+Remind students: record requests by identifier; do not enter requesters' names.
 :::
 
 ## Part A: the CORA tracker (Book Ch 9) {.smaller .scrollable}
 
 1. Create the schema: `requests`, `responses`, `followups`, `documents` (status and type values are constrained with `CHECK`).
 2. **Add fees** (not in the book's schema yet): a `fees` table with `request_id`, `date`, `amount_estimated`, `amount_paid`, `waiver_requested`, `notes`.
-3. Load the class's requests from the Week 4 CSV with `insert_request()`.
-4. Record any responses with `record_response()`; hash each received file into `documents` (SHA-256).
-5. Run `open_and_stale(days=…)` and list requests needing a reminder.
-6. **Checkpoint 1:** a query that returns each request with its latest status, redactions noted, and fees.
+3. Load your chosen archived request(s) with `insert_request()`; add other archived requests to the same office if you can, for comparison.
+4. Record each release with `record_response()`; hash each downloaded file into `documents` (SHA-256).
+5. Compute working days from request to close for each request; list those beyond 3 working days and beyond 10.
+6. **Checkpoint 1:** a query that returns each request with its outcome, redactions and exemptions cited, and fees.
 
 ```sql
 CREATE TABLE IF NOT EXISTS fees (
@@ -72,17 +73,18 @@ CREATE TABLE IF NOT EXISTS fees (
 
 ::: {.notes}
 Students append this table to the `SCHEMA` string from Ch 9.
-The `days` threshold for staleness should match CORA's response deadline plus any extension. TODO: verify the deadline before setting the default.
+County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 9 helpers fit archived (already closed) requests.
+When the archive does not show a field, record it as missing; that absence is a finding.
 Missing Manual point (Ch 9): design the tracker for iteration; redactions are metadata.
 :::
 
 ## Part B: the evidence ledger (Book Ch 8) {.smaller .scrollable}
 
 1. Start from the Ch 8 AFST ledger (five rows) to see the shape.
-2. Build your own for the **county system or process your CORA request concerns**: one row per public source.
+2. Build your own for the **county system or process your released request(s) concern**: one row per public source.
 3. Columns: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
 4. Sort by date; export the gaps (`date`, `source`, `what_it_doesnt`) to CSV.
-5. For each gap, write the follow-up: a narrower records request, a question for testimony, or a "cannot learn" note.
+5. For each gap, write the follow-up: another archived request to check, a question for testimony, or a "cannot learn" note.
 6. **Checkpoint 2:** at least five rows and a gaps CSV committed.
 
 ```python
@@ -93,16 +95,16 @@ gaps.to_csv("ledger_gaps.csv", index=False)
 ```
 
 ::: {.notes}
-If a group has no response yet, they build the ledger from the fallback corpus (Board of County Commissioners agendas, minutes, packets; budget documents).
+Supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) are good ledger sources alongside the released records.
 :::
 
-## Discussion: what a shared tracker makes visible
+## Discussion: what request metadata makes visible
 
 **Supplementary:** Warren et al. (2025), "RequestAtlas"
 
-- One requester sees a delay. A class sees a **pattern** of delays, fees, and exemption citations.
-- Pooled requests can describe an agency's practice with more confidence than any single request.
-- Prompt: **What should be public in a class tracker, and what should not (requester names, correspondence, fee disputes)?**
+- One requester sees a delay. An archive of many requests shows a **pattern** of delays, fees, and exemption citations.
+- Pooled archived requests can describe an agency's practice with more confidence than any single request.
+- Prompt: **The requests we reuse were filed by other people. What should we publish from them, and what should we not (requester names, correspondence, fee disputes)?**
 
 ::: {.notes}
 TODO: summarize the RequestAtlas paper's main contribution in one line after re-reading it; do not paraphrase from memory.
@@ -111,12 +113,12 @@ TODO: summarize the RequestAtlas paper's main contribution in one line after re-
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/lab-04/ cora_tracker.sqlite ledger_gaps.csv
-git commit -m "lab 04: CORA tracker with fees; evidence ledger"
+git add labs/week-06/ cora_tracker.sqlite ledger_gaps.csv
+git commit -m "lab 04: records tracker from the Public Records Archive; evidence ledger"
 git push
 ```
 
-- Do not commit personal contact information or unredacted personal data that came back in a release.
+- Do not commit requesters' names, personal contact information, or unredacted personal data that appears in a release.
 - Push by end of day.
 
 ## Common pitfalls
@@ -137,4 +139,4 @@ git push
 - **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice."
 - **Supplementary:** SyRI judgment, selections; Amnesty International (2021), "Xenophobic Machines."
 - **Book-contribution issue due Fri Feb 12.**
-- Send any reminders your stale-request query flagged (coordinate with your group's named requester).
+- Pick the released documents you will extract on Thursday and put them, unedited, in `data/raw/`.

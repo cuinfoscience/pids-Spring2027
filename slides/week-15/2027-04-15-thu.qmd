@@ -95,5 +95,5 @@ TODO: confirm submission mechanism and naming convention.
 - **Read (framing):** Keegan (2026), "Anticipating critiques" and "Discussion."
 - **Read (critical):** the reading the class chose on Tuesday.
 - **INFO 5871:** Book Ch 21 (Research Proposals).
-- Create accounts on **Zenodo** (and the Zenodo sandbox) and the **Internet Archive** before Tuesday's archiving workshop.
+- Create accounts on **Zenodo** and the **Zenodo sandbox** before Tuesday's archiving workshop (an Internet Archive account is optional, for a mirror).
 - Decide which piece you will take forward for the final project.

@@ -1,5 +1,5 @@
 ---
-title: "Lab: a responsible scraper, a city dataset, and our CORA requests"
+title: "Lab: a responsible scraper, a city dataset, and the Public Records Archive"
 subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism at the city level"
 ---
 
@@ -10,16 +10,16 @@ By the end of lab you can:
 1. Check `robots.txt` and terms of service before collecting, and record what you read.
 2. Fetch data with a polite function: named `User-Agent`, rate limit, retries, loud failures (Book Ch 4).
 3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 6).
-4. **File the class's coordinated CORA requests to Boulder County** and log each one.
+4. **Browse Boulder County's Public Records Archive** and shortlist released CORA requests for Piece 2.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; why CORA requests go out today |
+| 5 | Goals; preview of Module 2 |
 | 15 | Part A: `robots.txt`, terms of service, `polite_get()` (Ch 4) |
 | 20 | Part B: ingest, clean, and document a city dataset (Ch 6) |
-| 25 | Part C: draft, review, and file the coordinated CORA requests |
+| 25 | Part C: browse the Public Records Archive and shortlist released requests |
 | 5 | Commit your work |
 | 5 | Exit ticket |
 | **75** | |
@@ -27,20 +27,20 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5), with a hand-off to M2
-- **Level of government:** **City** for the dataset; **County** for the CORA requests
-- **Pressure → value:** Enclosure → **Openness**; CORA previews Exemption → Oversight
+- **Level of government:** **City** for the dataset; **County** for the Public Records Archive
+- **Pressure → value:** Enclosure → **Openness**; the archive previews Exemption → Oversight
 - **Genre:** op-ed (Piece 1); today builds the "city data you scraped or downloaded responsibly, with provenance" half
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm** · **Piece 2 due:** Fri Feb 26
 
 ## Setup and prerequisites
 
-- Python with `pandas`, `requests`; a branch `lab-03`.
+- Python with `pandas`, `requests`; a branch `week-04`.
 - Your chosen city dataset: Boulder campaign finance (book file `boulder_campaign_finance_raw.csv`) or a Denver open data table.
-- The CORA request menu and letter template (posted before class).
+- The handout on Boulder County's released CORA records.
 - **Checkpoint 0:** you can load the raw city file with `dtype=str`.
 
 ::: {.notes}
-TODO: post the CORA request menu and letter template (from Book Ch 9 "Drafting the letter") to the course site before class; link any CORA handout the handouts folder provides.
+TODO: link the handout on Boulder County's released CORA records (handouts/module-2/cora-boulder-county.qmd) from the course site before class.
 TODO: confirm where the book's raw campaign finance file lives and link it.
 :::
 
@@ -86,44 +86,44 @@ Three habits from Ch 6: keep originals next to cleaned columns; coerce and count
 Datasette publishing (Ch 6) is optional extension work, not required today.
 :::
 
-## Part C: our coordinated CORA requests
+## Part C: preview Module 2 with the Public Records Archive
 
-- **Why coordinated:** about six to eight requests for the whole class, so no single county office is flooded.
-- **Why today:** responses must come back in time for Module 2 labs (Feb 11, Feb 18) and Piece 2 (Feb 26).
-- **Who analyzes what:** each student is assigned to one request and analyzes the records it returns.
-- **Fallback:** if a response is late, costly, or withheld, you use Boulder County's public records (Board of County Commissioners agendas, minutes, packets; budget documents). The withholding itself becomes evidence for Piece 2.
+- Boulder County posts records it has **already released** under CORA in the **Public Records Archive** of its Open Records Center.
+- **We do not file new CORA requests** today or in Module 2. For Piece 2, each of you chooses one or more requests someone else filed and the county already answered.
+- The archive's request and response metadata (office, dates requested and closed, outcome, redactions, exemptions cited, fees) is **data in its own right**.
+- Board of County Commissioners agendas, minutes, and packets, and budget documents, can supplement the archive.
 
 ::: {.notes}
-TODO: confirm the current Boulder County CORA submission portal or email, fee schedule, and statutory response times; coordinate the class's requests with the county records office before class (course-design.md section 9).
-TODO: decide who is the named requester on each request (instructor or a student lead) and how follow-ups and fee notices are handled.
+Portal: https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx (county CORA page: https://bouldercounty.gov/records/colorado-open-records-act/).
+TODO: before class, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9).
+TODO: verify how the archive is searched and what each archived entry displays, and demo it live.
+Filing a new CORA request is only an optional final-project activity, with instructor approval.
 :::
 
-## Part C steps: draft and file {.smaller .scrollable}
+## Part C steps: browse and shortlist {.smaller .scrollable}
 
-1. Form request groups (one group per request; TODO: group size depends on enrollment).
-2. Pick a request from the menu; narrow it to a date range and enumerated record categories.
-3. Draft the letter using the Ch 9 structure: statutory citation, enumerated categories, fee paragraph with a contact-me-first cap, request to cite withholding grounds and release segregable portions.
-4. **Instructor review** of every letter before it goes out.
-5. Submit through the county's channel; save the confirmation (email, ticket number).
-6. Log it in the class tracker: agency, date submitted, description, requester, confirmation, status `open`.
-7. **Checkpoint 3:** every group's request is filed and logged.
+1. Open the Public Records Archive in the Boulder County Open Records Center.
+2. Search and browse for requests about a data system, a vendor, a policy, or a program the county runs or buys.
+3. Prefer requests with released records you can turn into a table, and some trace of process (an extension, a fee, a redaction).
+4. Shortlist **two or three** requests. For each, record: request identifier, office, dates requested and closed, outcome, exemptions cited, fees, URL.
+5. Note what the archive does **not** show; a missing field is a finding.
+6. **Checkpoint 3:** `labs/week-04/records-shortlist.md` lists your candidates with their metadata.
 
 ::: {.notes}
-TODO: finalize the 6–8 request topics in advance (for example, contracts, data-sharing agreements, or policies for specific county data systems); verify each is a county (not city) record.
-TODO: set the fee cap stated in letters.
-The class tracker can be a shared CSV today; in Week 6 we move it into the SQLite tracker from Book Ch 9.
+Steer students away from requests about a private individual's personal matter; Piece 2 is about how the county governs.
+You commit to your request(s) by the Week 6 lab (Thu Feb 11), where the metadata goes into the SQLite tracker from Book Ch 9.
 :::
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/lab-03/ data/README.md data/provenance.md
+git add labs/week-04/ data/README.md data/provenance.md
 git commit -m "lab 03: polite scraper, cleaned city dataset, README"
 git push
 ```
 
 - Push by end of day. Do **not** commit secrets, tokens, or personal data you did not need.
-- Your CORA group also commits its final letter text (without personal contact details) to the class tracker.
+- Also commit your records shortlist (no requesters' names or other personal information).
 
 ## Common pitfalls
 
@@ -131,12 +131,12 @@ git push
 - No sleep between requests; retrying 4xx errors that will never succeed.
 - Editing the raw file in a spreadsheet program; overwriting `amount` without keeping `amount_raw`.
 - Dropping rows with bad dates instead of flagging them.
-- CORA letters that are too broad ("all records about AI") invite denial; enumerate categories and dates.
-- Forgetting to save the submission confirmation.
+- Shortlisting a request with nothing tabular in it; check the released files, not only the request text.
+- Forgetting to record the archive URL and the retrieval date.
 
 ## Exit ticket
 
-> Paste your CORA request's tracker row (agency, date, one-line description) and the URL or file path of your cleaned city dataset.
+> Paste one shortlisted request's metadata (office, dates, outcome, one-line description) and the URL or file path of your cleaned city dataset.
 
 ## Before next time (Tue Feb 2)
 

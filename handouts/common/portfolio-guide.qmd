@@ -174,8 +174,9 @@ When in doubt, disclose and ask.
 ## The final project
 
 The final project takes one of your four pieces further: you **deepen** it,
-**recast** it in a new genre, **archive** it with a persistent identifier, and
-**reflect** on it in a 500-word memo. See the [final project
+**recast** it in a new genre, **archive** it on Zenodo (or another repository
+that mints a DOI) with a **DOI**, and **reflect** on it in a 500-word memo. Its
+rubric is to be decided. See the [final project
 handout](../final-project.qmd).
 
 ## Where to find each piece's sheet

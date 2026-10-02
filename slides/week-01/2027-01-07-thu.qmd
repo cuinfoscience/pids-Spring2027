@@ -128,7 +128,7 @@ Every piece has four parts:
 3. **Installed-base note** (~300 words): provenance, license, AI-use disclosure, honest gaps
 4. **Graduate methods memo** (INFO 5871 only, 750–1,000 words)
 
-**Final project (25%):** deepen one piece, recast it in a new genre, archive it with a persistent identifier, and write a 500-word reflection memo. Due **Thu Apr 29, 11:59 pm**.
+**Final project (25%):** deepen one piece, recast it in a new genre, archive it on Zenodo (or another repository that mints a DOI) with a DOI, and write a 500-word reflection memo. Due **Thu Apr 29, 11:59 pm**.
 
 ::: {.notes}
 Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam.

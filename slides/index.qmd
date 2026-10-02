@@ -27,7 +27,7 @@ slide overview.
 | 3 | Tue Jan 19 | [Deck](week-03/2027-01-19-tue.html) | Enclosure and the watchdog |
 | 3 | Thu Jan 21 | [Deck](week-03/2027-01-21-thu.html) | Lab: reproduce "Machine Bias" |
 | 4 | Tue Jan 26 | [Deck](week-04/2027-01-26-tue.html) | Openness: posting is not publishing |
-| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Lab: a responsible scraper, a city dataset, and our CORA requests |
+| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Lab: a responsible scraper, a city dataset, and the Public Records Archive |
 | 5 | Tue Feb 2 | [Deck](week-05/2027-02-02-tue.html) | The op-ed |
 | 5 | Thu Feb 4 | [Deck](week-05/2027-02-04-thu.html) | Studio: Piece 1 |
 

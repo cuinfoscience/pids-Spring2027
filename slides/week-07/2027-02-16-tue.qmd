@@ -16,7 +16,7 @@ By the end of class you can:
 
 | Min | Block |
 |---:|---|
-| 5 | CORA status board |
+| 5 | Released-records check-in: what did your request(s) yield? |
 | 15 | Routine auditability vs. episodic audits |
 | 10 | Remedy and escalation pathways |
 | 10 | Discovery; the state as adversary; records laws turned against the public |
@@ -54,7 +54,7 @@ Source: Book Ch 10, "Routine auditability versus episodic audits."
 - Prompt: **For your county system, who would be notified, and what could they actually do?**
 
 ::: {.notes}
-Thursday's lab builds a remedy and escalation log from CORA responses.
+Thursday's lab builds a remedy and escalation log from the county's responses to the released requests students chose from the Public Records Archive.
 :::
 
 ## Discovery, and the state as adversary
@@ -62,7 +62,7 @@ Thursday's lab builds a remedy and escalation log from CORA responses.
 - **Discovery** in litigation compels production that no records request would dislodge, under oath; but material is often under a protective order (usable in the case, not releasable).
 - When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 8 Missing Manual).
 - Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 9).
-- Prompt: **Should our class tracker or extracted tables ever be withheld? From whom?**
+- Prompt: **Should our trackers or extracted tables, built from records released to other people, ever be withheld? From whom?**
 
 ::: {.notes}
 TODO: if you cite a specific instance of records laws being used for immigration enforcement, add a verified source.
@@ -97,7 +97,7 @@ TODO: summarize one documented redesign (what changed, when, and who reported it
 ## County case: who in Boulder County can act?
 
 ::: {.case-local}
-- Map the authority for the system your CORA request concerns: department, county attorney, Board of County Commissioners, state oversight, courts.
+- Map the authority for the system your released request(s) concern: department, county attorney, Board of County Commissioners, state oversight, courts.
 - What remedy exists today for a resident harmed by it?
 - Your testimony (Piece 2) will ask a body that can act to do one specific thing.
 :::
@@ -113,10 +113,10 @@ TODO: confirm the Board of County Commissioners' public hearing and public comme
 
 1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
 2. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
-3. If a Boulder County resident were harmed by the system your group requested records about, what is their path today? Draw it.
+3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Draw it.
 
 ::: {.notes}
-Prompt 3 as a quick sketch exercise in CORA groups; collect sketches as input for testimony.
+Prompt 3 as a quick sketch exercise in small groups (students who chose related requests together); collect sketches as input for testimony.
 :::
 
 ## Exit ticket
@@ -125,6 +125,6 @@ Prompt 3 as a quick sketch exercise in CORA groups; collect sketches as input fo
 
 ## Before next time (Thu Feb 18, lab)
 
-- Bring all released records (PDFs, spreadsheets, emails) your group has received; if none, download fallback records (Board of County Commissioners agendas, minutes, packets; budget documents).
+- Bring the released records (PDFs, spreadsheets, emails) you downloaded from the Public Records Archive, plus any supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
 - Install PDF tools per the lab notes (`pdfplumber`; optional `tesseract` and `poppler` for scanned pages).
 - Re-read Book Ch 9, "Analyzing a small corpus of released records."

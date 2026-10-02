@@ -36,7 +36,7 @@ By the end of lab you can:
 
 ## Setup and prerequisites {.smaller .scrollable}
 
-- Your `audit-pipeline/` from Week 9, pushed to GitHub; `pytest` installed; branch `lab-07`.
+- Your `audit-pipeline/` from Week 9, pushed to GitHub; `pytest` installed; branch `week-10`.
 - Refactor so `audit.py` exposes `load_input(path)` and `run_audit(df)`; tests import them.
 - **Checkpoint 0:** `pytest` runs (even with zero tests).
 
