@@ -1,0 +1,171 @@
+---
+title: "Piece 4: Planning at the federal level"
+subtitle: "Erosion audit plus a public comment. Due Fri Apr 16, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 4: an erosion audit of a federal dataset, a stewardship plan or refusal specification, and a substantive public comment on a live federal rulemaking."
+---
+
+| | |
+|---|---|
+| **Module** | 4: Planning, with civic tech and refusal (Weeks 13–15) |
+| **Level of government** | Federal |
+| **Pressure → value** | Erosion → ownership (stewardship, collective governance, sovereignty, and refusal) |
+| **Genre** | Public comment on a live federal rulemaking |
+| **Weight** | 15% of the course grade |
+| **Due** | **Friday, April 16, 2027, 11:59 pm** |
+
+## The question
+
+Public knowledge erodes quietly: links rot, datasets are deprecated, a page is
+"temporarily unavailable" for years. Planning, at its best, is the profession
+that thinks in infrastructure time, asks who was missing from the room, and
+plans for the people a project will outlast. Ownership answers erosion, but it
+has more than one meaning: stewardship by an institution, collective governance
+by a community, sovereignty for peoples whose data was taken, and sometimes
+refusal, the decision that some data should not be collected or kept at all.
+
+In this piece you work like an advocacy planner at the federal level. You
+**audit the erosion** of a federal dataset, **recover what you can**, **document
+it**, decide whether it needs a **stewardship plan** or a **refusal
+specification**, and write a **substantive public comment** on a live federal
+rulemaking.
+
+## Cases
+
+- **Anchors:** federal environmental and public health dataset removals and the
+  volunteer preservation response (EDGI, DataRefuge, and successors) (US);
+  federal research infrastructure in Boulder (NOAA, NIST, NCAR) as the local
+  face of federal memory.
+- **Non-US counter-cases:** Māori data sovereignty (Te Mana Raraunga), the CARE
+  Principles, and First Nations OCAP principles.
+- **Refusal case:** the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US).
+- **Federal case:** a federal dataset at risk and a live federal rulemaking on
+  regulations.gov (Keegan 2026, Case 3).
+
+The instructor posts a short list of live rulemakings open for comment in early
+April 2027. You may propose a different open docket if it connects to your
+dataset; clear it with the instructor by the Week 14 lab.
+
+<!-- TODO: verify before the term. Pick the live federal rulemaking(s) on
+regulations.gov for Piece 4 in early April 2027 and post them on Canvas. -->
+
+## Deliverables
+
+All four parts go in `piece-4/` in your portfolio repository.
+
+### 1. Technical artifact
+
+1. **An erosion audit of a federal dataset** (Book Chapter 16): a link-rot
+   audit of the dataset's landing pages, documentation, and download links
+   (classified as live, redirected, client error, server error, timeout, and
+   so on), with the date of each check.
+2. **Wayback Machine recovery**: for what has rotted, what can be recovered
+   from archived captures, from when, and what cannot.
+3. **A datasheet** for the dataset (Book Chapter 16; Gebru et al. 2021): what
+   it is, who made it, how, for whom, and what is now missing.
+4. **Either a stewardship plan or a refusal specification** (Book Chapters 18
+   and 19):
+   - A **stewardship plan** covers tiered access with a threat model,
+     retention, migration, custody, and wind-down: who keeps this, how, for how
+     long, and what happens when they stop.
+   - A **refusal specification** states what should not be collected, kept,
+     linked, or released, for whom, why, and how the refusal is enforced and
+     revisited, informed by a category audit of the dataset's classification
+     schema.
+
+   Say in your README which you chose and why.
+
+### 2. Public text: public comment
+
+A **substantive public comment** on a live federal rulemaking, **ready to
+submit on regulations.gov** (Book Chapter 20):
+
+- Name the agency, the docket number, and the document you are commenting on.
+- Answer one or more of the notice's **explicit questions** where you can, and
+  say which question you are answering.
+- Bring **evidence the agency does not already have**: your erosion audit, your
+  datasheet, your stakeholder map. Substantive comments are the ones an agency
+  must respond to; opinions without evidence are not.
+- Make **specific requests** for changes to the proposed text or its
+  implementation.
+- There is no fixed word limit. Make it as long as the questions you answer
+  require, and no longer.
+
+You are not required to submit the comment. Public comments, including your
+name, are generally posted publicly. If you decide to submit, read the docket's
+instructions, keep a copy of your confirmation, and note in your installed-base
+note that you submitted.
+
+### 3. Installed-base note (about 300 words)
+
+Use the [template](common/installed-base-note.qmd). The pressure is erosion.
+Continuity is the obvious element to examine, but ask also who has authority
+over the dataset's future and whether its subjects have any remedy, or any say.
+
+### 4. Graduate methods memo (INFO 5871 only, 750–1,000 words)
+
+Use the [template](common/graduate-methods-memo.qmd). Natural choices to
+defend: how you classified link rot, or why you chose stewardship over refusal
+(or the reverse).
+
+## Milestones
+
+| When | In class | Book | What you should have done by the end of it |
+|---|---|---|---|
+| Tue Mar 30 | Erosion and the planner's conscience | Ch 16, Ch 17 | Read Davidoff (1965) and Denton et al. (2021). Picked a candidate federal dataset. |
+| **Thu Apr 1** | [Lab: an erosion audit of a federal dataset](labs/lab-week-13.qmd) | Ch 16 and Ch 17 tutorials | Link-rot audit run and dated; Wayback recovery attempted; datasheet started; stakeholder map drafted. |
+| Fri Apr 2 | | | Book contribution pull request due (see [Book contributions](common/book-contributions.qmd)). |
+| Tue Apr 6 | Ownership, sovereignty, and refusal | Ch 18, Ch 19 | Read Carroll et al. (2020). Decided between a stewardship plan and a refusal specification. |
+| **Thu Apr 8** | [Lab: stewardship plan or refusal specification](labs/lab-week-14.qmd) | Ch 18 and Ch 19 tutorials | Draft stewardship plan or refusal specification committed. Rulemaking chosen. |
+| Tue Apr 13 | The public comment | Ch 20 | Read the notice; listed its explicit questions; chose which you will answer. |
+| **Thu Apr 15** | Studio: Piece 4 | | Full draft comment; artifact runs from a fresh clone; installed-base note drafted. |
+| **Fri Apr 16** | | | **Submit by 11:59 pm.** |
+
+## Submission checklist
+
+- [ ] `piece-4/README.md` says what to install, what to run, what you will see, and whether you chose a stewardship plan or a refusal specification.
+- [ ] The link-rot audit runs from a fresh clone and records the date of each check.
+- [ ] Wayback recovery results are recorded, including what could not be recovered.
+- [ ] A datasheet for the dataset is committed.
+- [ ] A stewardship plan (tiered access and threat model; retention, migration, custody, wind-down) or a refusal specification (with category audit) is committed.
+- [ ] `public-text.md` names the agency, docket number, and document; answers at least one explicit question; brings your evidence; and makes specific requests.
+- [ ] `installed-base-note.md` follows the template and ends with an AI-use disclosure.
+- [ ] INFO 5871: `methods-memo.md` is 750–1,000 words with at least five scholarly sources.
+- [ ] Everything is committed and pushed, and your Canvas submission links to `piece-4/` at your final commit.
+
+## Rubric (100 points)
+
+### Technical soundness and reproducibility (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | The audit is systematic, dated, and correctly classifies rot (including redirects to generic pages). Recovery is thorough and honest about what is lost. The datasheet is complete. The stewardship plan or refusal specification is concrete, enforceable, and justified. Runs from a fresh clone. |
+| **Proficient** | The audit and recovery are correct but narrow; the datasheet or plan has gaps. Runs with small fixes. |
+| **Developing** | The audit is ad hoc or undated, recovery is missing, the datasheet or plan is missing or generic, or the artifact does not run. |
+
+### Public text: argument, evidence, and genre fit (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Correctly identifies the docket and document. Answers the notice's explicit questions with evidence the agency does not have. Requests are specific and actionable. Tone and format fit the substantive comment standard. Ready to submit. |
+| **Proficient** | Identifies the docket and uses evidence, but answers questions loosely or makes general requests. |
+| **Developing** | Reads as an op-ed or essay, does not engage the notice, offers opinion without evidence, or misidentifies the docket. |
+
+### Installed-base note: provenance, documentation, honest gaps (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Complete provenance (URLs, check dates, Wayback capture URLs), license and terms stated, built elements tied to files, missing elements named precisely (including who has authority and whether subjects have a say), specific AI disclosure. |
+| **Proficient** | Provenance for main sources, elements named, some generally. AI disclosure present. |
+| **Developing** | Missing provenance, elements claimed but not built, or no AI disclosure. |
+
+### Critical framing: pressure, value, lineage, and the counter-case (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Uses erosion and ownership precisely and distinguishes stewardship, collective governance, sovereignty, and refusal. Shows what planning (infrastructure time, advocacy, who was missing) contributes and where it fails. Engages Indigenous data sovereignty (Te Mana Raraunga, CARE, OCAP) or the refusal case seriously, not as a checkbox. Graduate memo meets the excellent standard. |
+| **Proficient** | Names the pressure, value, and lineage correctly, with some engagement with a counter-case. Graduate memo is proficient. |
+| **Developing** | Framework terms used as labels, or no counter-case. Graduate memo missing or developing. |
+
+Late work loses one letter grade for each day after the deadline without an
+approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
+submission mechanics and the AI policy.

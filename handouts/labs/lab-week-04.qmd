@@ -1,0 +1,84 @@
+---
+title: "Lab, Week 4: A responsible scraper, a city dataset, and the class's CORA requests"
+subtitle: "Thursday, January 28, 2027 · Module 1: Journalism / City · Book Ch 4, Ch 6, Ch 9"
+description: "Build a scraper that respects robots.txt, terms of service, and rate limits; ingest, clean, and document a city dataset; and file the class's coordinated CORA requests to Boulder County."
+---
+
+## Goal
+
+Two jobs today. First, collect the city data for Piece 1 the responsible way and
+document it. Second, file the class's coordinated CORA requests to Boulder
+County now, so that records come back in time for Module 2.
+
+## Before the lab
+
+- Read Book Ch 4, "A responsible scraper, from scratch," and Ch 6, "The running
+  example: Boulder campaign finance."
+- Pick your city dataset: Boulder campaign finance, or a Denver open data table.
+  Find its license or terms of use.
+- Read the [CORA guide](../module-2/cora-boulder-county.qmd) and the candidate
+  request topics the instructor posted.
+
+## Part A: a responsible scraper and a city dataset (about 45 minutes)
+
+Work in `labs/week-04/`.
+
+1. **Check before you collect.** For your source, read `robots.txt` and the
+   terms of service. Write down what they allow, in `labs/week-04/provenance.yaml`.
+   If there is a download or an API, use it instead of scraping.
+2. **Build the scraper or downloader** from the Book Ch 4 tutorial: it sends a
+   `User-Agent` that identifies you, checks `robots.txt`, waits between
+   requests, retries transient errors, and fails loudly on permanent ones.
+3. **Save the raw file untouched** in `data/raw/`, with the retrieval date in
+   the provenance file.
+4. **Clean it in code** (Book Ch 6 tutorial): read everything as strings first;
+   parse dates to ISO 8601; strip currency symbols; normalize names; flag, do
+   not drop, malformed rows. Write the cleaned table to `data/clean/`.
+5. **Document it:** a `README.md` for the dataset with columns, units, known
+   problems, and license. Note anything the portal does not tell you (no
+   versioning, no changelog, undocumented codes). That gap is evidence for your
+   op-ed.
+
+<!-- TODO: verify with the book. Ch 6 says the book provides
+`boulder_campaign_finance_raw.csv` in its data folder, but the book repository
+does not yet contain one. Students should collect from the live portal; confirm
+the current portal location before the lab. -->
+
+## Part B: file the class's CORA requests (about 30 minutes)
+
+1. **Join your request group.** The instructor assigns about six to eight
+   groups, one per request.
+2. **Scope the request** using the guide: one office, named record types, a
+   specific subject, a short date range, electronic format.
+3. **Draft it** from the [letter template](../module-2/cora-boulder-county.qmd#letter-template).
+   The instructor reviews each draft before it is filed.
+4. **One named member files it** through the Boulder County Open Records Center.
+5. **Log it** in the class tracker right away: request number, office, date,
+   filer, request text.
+6. **Note which request you will analyze** for Piece 2.
+
+Do not pay any deposit or fee without the instructor's approval.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- `labs/week-04/` with your scraper or downloader, `data/raw/`, `data/clean/`,
+  `provenance.yaml`, and the dataset `README.md`
+- `labs/week-04/cora-request.md`: your group's request text, the request number,
+  and which request you will analyze
+
+Labs are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] `provenance.yaml` records the `robots.txt` and terms check, the source URL, and the retrieval date.
+- [ ] Your code identifies itself and rate-limits.
+- [ ] The raw file is unchanged; every cleaning step is in code.
+- [ ] Your group's CORA request is filed and logged in the tracker.
+
+## Connects to
+
+[Piece 1](../piece-1-journalism-city.qmd) (this is your city data) and
+[Piece 2](../piece-2-law-county.qmd) (these are your records). Book
+contribution issues are due Friday, February 12.

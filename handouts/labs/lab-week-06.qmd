@@ -1,0 +1,81 @@
+---
+title: "Lab, Week 6: The records tracker and the evidence ledger"
+subtitle: "Thursday, February 11, 2027 · Module 2: Law / County · Book Ch 8, Ch 9"
+description: "Build the class CORA tracker in SQLite and an evidence ledger for a deployed system."
+---
+
+## Goal
+
+Turn the class's CORA requests into a structured record that can carry
+evidence, and start a ledger of what you know (and cannot learn) about the
+county office or system your request concerns. Both feed Piece 2.
+
+## Before the lab
+
+- Read Book Ch 9, "Tutorial: a CORA tracker in SQLite," and Ch 8, "The evidence
+  ledger."
+- Check the Open Records Center for every message about your group's request.
+  Bring the request number and every date.
+- Optional: Warren et al. (2025), "RequestAtlas."
+
+## Steps
+
+### 1. The class tracker (Book Ch 9 tutorial)
+
+1. Create the tracker database from the Ch 9 schema: requests, responses,
+   follow-ups, and documents. Make sure it captures the fields the course needs:
+   **agency, dates, response, redactions (the grounds cited, verbatim),
+   follow-ups, and fees.**
+2. Enter your group's request and everything that has happened to it: each
+   response, each fee estimate, each clarification or reminder.
+3. Use the tutorial's working-day clock to compute when a response was due.
+   Pass the county's holiday calendar, not one you assume.
+4. Write a query that lists requests past their due date with no response.
+   This is the query that drafts reminders.
+5. Contribute your group's rows to the shared class tracker.
+
+<!-- TODO: verify with instructor. Say where the shared class tracker lives and
+how each group adds its rows (for example, a pull request to a class repository). -->
+
+### 2. The evidence ledger (Book Ch 8 tutorial)
+
+In `labs/week-06/evidence-ledger.ipynb`, build a ledger for the county office
+or system your request concerns:
+
+1. Find every public document you can about it: Board of County Commissioners
+   agendas and packets, budget lines, contracts already posted, news coverage.
+2. For each, record `source`, `date`, `type`, `what_it_tells_us`, and
+   `what_it_doesnt`.
+3. Treat silences as entries. If no document states something you need, add a
+   row that says so, with the date you looked.
+4. Mark which gaps your CORA request could fill, and which it cannot.
+
+### 3. Decide on your corpus
+
+Today is about ten working days after the Week 4 filing. If your request has
+produced usable records, plan to extract them next week. If not, **start the
+fallback corpus now** (see the [CORA guide](../module-2/cora-boulder-county.qmd#the-fallback-corpus))
+and keep tracking the request.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- `labs/week-06/tracker.ipynb` (or `.py`) that creates the schema, inserts your
+  group's rows, computes the clock, and runs the overdue query
+- `labs/week-06/evidence-ledger.ipynb` and the ledger exported to CSV
+- one line in `labs/week-06/README.md`: released records or fallback corpus?
+
+Labs are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] Your request's rows are in the tracker with verbatim grounds and every date.
+- [ ] The overdue query runs.
+- [ ] Your ledger has at least five rows, including at least one documented silence.
+- [ ] You know which corpus you will extract next week.
+
+## Connects to
+
+[Piece 2](../piece-2-law-county.qmd). **Book contribution issues are due
+tomorrow, Friday, February 12** (see [Book contributions](../common/book-contributions.qmd)).

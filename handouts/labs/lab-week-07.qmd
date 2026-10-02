@@ -1,0 +1,78 @@
+---
+title: "Lab, Week 7: From released PDFs to a table"
+subtitle: "Thursday, February 18, 2027 · Module 2: Law / County · Book Ch 9, Ch 10"
+description: "Extract tables and text from released (or fallback) county records, log the CORA exemptions cited, and draft a remedy and escalation ledger."
+---
+
+## Goal
+
+Turn county records into a table you can analyze, and turn the county's
+redactions and withholdings into evidence. By the end of the lab you have
+Piece 2's extraction notebook and a first draft of its exemptions and remedy
+ledger.
+
+## Before the lab
+
+- Read Book Ch 9's tutorial on going from a county PDF to a table, and Book Ch
+  10 on remedy and escalation.
+- Put your released records (or your fallback documents) in
+  `labs/week-07/data/raw/`. Do not edit them.
+- Install the PDF library the tutorial uses: `pip install pdfplumber`.
+
+## Steps
+
+### 1. Extract (Book Ch 9 tutorial)
+
+1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can
+   confirm they have the same documents.
+2. **Try the text layer first.** Born-digital PDFs have one; open them with
+   `pdfplumber` and extract text and tables.
+3. **Only if a file is a scan,** use OCR as the tutorial describes, and note in
+   your table which rows came from OCR.
+4. **Build one table** in which every row records its source file and page.
+   Parse dates and amounts in code.
+5. **Spot-check ten rows** against the PDFs by hand, and record the result.
+
+### 2. Log the exemptions
+
+Make `exemptions.csv` with one row per redaction or withholding: document,
+page (if any), the ground cited **verbatim**, and the kind of record. Then count:
+which grounds are cited most, for which kinds of records? If your request was
+not answered, log that as a row too, with dates.
+
+### 3. Draft the remedy and escalation ledger (Book Ch 10)
+
+For each gap (each thing withheld, redacted, or never answered), record:
+
+- what you could not learn;
+- the remedy or escalation path that exists (a follow-up to the custodian,
+  review by a court, a question to the Board of County Commissioners in public
+  comment, a request to another office);
+- **who holds it** (a named office or body); and
+- what it would cost in time and money.
+
+You document these paths; you do not pursue them.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- `labs/week-07/extract.ipynb`, the output table in `data/clean/`, and a file of
+  hashes
+- `labs/week-07/exemptions.csv`
+- `labs/week-07/remedy-ledger.csv` (or `.yaml`)
+
+Do not commit personal information about private individuals that appears in
+released records. Labs are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] Every row of your table traces to a file and page.
+- [ ] Your ten-row spot check is recorded.
+- [ ] Every redaction or withholding is in `exemptions.csv` with the verbatim ground.
+- [ ] Every gap in the remedy ledger names who holds the next step.
+
+## Connects to
+
+[Piece 2](../piece-2-law-county.qmd). Next Tuesday is the testimony workshop
+and studio: bring a one-paragraph draft of what you will ask the Board to do.

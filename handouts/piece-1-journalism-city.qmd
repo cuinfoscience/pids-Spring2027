@@ -1,0 +1,158 @@
+---
+title: "Piece 1: Journalism at the city level"
+subtitle: "Technical artifact plus a 750-word op-ed. Due Fri Feb 5, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 1: reproduce a published finding, extend it with responsibly collected city data, and argue for openness in an op-ed for a named local outlet."
+---
+
+| | |
+|---|---|
+| **Module** | 1: Journalism (Weeks 3–5) |
+| **Level of government** | City: City of Boulder or City and County of Denver |
+| **Pressure → value** | Enclosure → openness |
+| **Genre** | Op-ed, with a one-paragraph pitch |
+| **Weight** | 15% of the course grade |
+| **Due** | **Friday, February 5, 2027, 11:59 pm** |
+
+## The question
+
+Journalism's public interest role is to watch power and to show its work.
+ProPublica's "Machine Bias" published its data and notebook so that anyone
+could check the finding, and Flores, Bechtel, and Lowenkamp did. That is
+openness as a practice, not a slogan. Meanwhile, the platforms and agencies
+whose data watchdogs need are closing doors: API price changes, retired
+datasets, portals that post files nobody can interpret. That is enclosure.
+
+In this piece you work like a data journalist at the city level. You
+**reproduce one published finding**, **extend it with city data** you
+collected responsibly, document where every number came from, and **argue in
+an op-ed** for what your city should open, keep open, or publish differently.
+
+## Cases
+
+- **National anchor:** ProPublica, "Machine Bias" (2016), and its published
+  data and methods.
+- **Non-US counter-case:** the Pegasus Project and Forbidden Stories'
+  cross-border collaborations.
+- **Enclosure cases:** Reddit API pricing and the end of Pushshift (US); EU
+  Digital Services Act Article 40 researcher access (non-US).
+- **City case:** City of Boulder and City and County of Denver open data and
+  council records (Keegan 2026, Case 1, "Mining municipal archives").
+
+## Deliverables
+
+All four parts go in `piece-1/` in your portfolio repository. See the
+[portfolio guide](common/portfolio-guide.qmd) for the folder layout.
+
+### 1. Technical artifact
+
+A reproducible notebook or small repository that:
+
+1. **Reproduces one published finding**, either from "Machine Bias" (for
+   example, the false positive and false negative rates by race) or from a
+   local data story the instructor posts. Show your number next to the
+   published number, and explain any divergence.
+2. **Extends it with city data** from Boulder or Denver that you scraped or
+   downloaded responsibly: you checked `robots.txt` and the terms of service,
+   identified yourself, and rate-limited your requests.
+3. **Includes a provenance file** (for example `provenance.yaml`, as in Book
+   Chapter 2) that records each source, its URL, the retrieval date, the
+   license or terms, and every transformation between raw and analysis-ready.
+
+<!-- TODO: verify with instructor. Post the local data story option for
+Piece 1 (course design open item: "Choose the local data story for Piece 1"). -->
+
+"Extend" can take several forms. You might test whether the city publishes
+enough data to ask the same question locally (and document what is missing);
+compare a city dataset to the records the city's council actually discussed;
+or show how a city table's undocumented categories change the answer. The
+extension must use real city data and must connect to the finding you
+reproduced.
+
+### 2. Public text: op-ed and pitch
+
+- A **750-word op-ed** (aim for 700–800) for a **named local outlet**: for
+  example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado
+  Sun. Read that outlet's opinion submission guidelines and follow them.
+- A **one-paragraph pitch** to that outlet's opinion editor: the argument in
+  one sentence, why now, why you, and the word count.
+- Structure from Book Chapter 7: a hook, a nut graf, an argument built on your
+  evidence, and a concrete **ask** of a city body or official that can act.
+
+You are not required to submit the op-ed to the outlet. If you want to, talk
+with the instructor first.
+
+### 3. Installed-base note (about 300 words)
+
+Use the [template](common/installed-base-note.qmd). For this piece, the
+pressure is enclosure. Be specific about which elements your city data has
+(often linkability and some interpretability) and which it lacks (often
+continuity and remedy).
+
+### 4. Graduate methods memo (INFO 5871 only, 750–1,000 words)
+
+Use the [template](common/graduate-methods-memo.qmd). A natural choice to
+defend: which error-rate or fairness measure you reproduced, and why it fits
+the claim your op-ed makes.
+
+## Milestones
+
+| When | In class | Book | What you should have done by the end of it |
+|---|---|---|---|
+| Tue Jan 19 | Enclosure and the watchdog | Ch 4, Ch 5 | Read Bruns (2019) and Zong and Matias (2024). Start a list of city datasets you might use. |
+| **Thu Jan 21** | [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd) | Ch 5 tutorial | Reproduced the false positive and false negative rates; logged divergences; read the Flores, Bechtel, and Lowenkamp rejoinder. Decide whether "Machine Bias" or the local story is your finding. |
+| Tue Jan 26 | Openness: posting is not publishing | Ch 6 | Picked your city dataset. Wrote down its license or terms. |
+| **Thu Jan 28** | [Lab: a responsible scraper and a city dataset](labs/lab-week-04.qmd) | Ch 4 and Ch 6 tutorials | Collected, cleaned, and documented your city data with a provenance file. (This lab also files the class's CORA requests for Piece 2.) |
+| Tue Feb 2 | The op-ed | Ch 7 | Chose your outlet and read its submission rules. Drafted your hook, nut graf, and ask. |
+| **Thu Feb 4** | Studio: Piece 1 | | Full draft of the op-ed and pitch; artifact runs from a fresh clone; installed-base note drafted. Trade drafts with a classmate. |
+| **Fri Feb 5** | | | **Submit by 11:59 pm.** |
+
+## Submission checklist
+
+- [ ] `piece-1/README.md` says what to install, what to run, and what you will see.
+- [ ] The artifact runs from a fresh clone of your repository.
+- [ ] Your reproduced number appears next to the published number, with any divergence explained.
+- [ ] Your city data has a provenance file with URL, retrieval date, license or terms, and transformations.
+- [ ] Your collection code identifies itself, respects `robots.txt`, and rate-limits.
+- [ ] `public-text.md` holds the op-ed (700–800 words) and the pitch paragraph, and names the outlet.
+- [ ] The op-ed makes a concrete ask of a named city body or official.
+- [ ] `installed-base-note.md` follows the template and ends with an AI-use disclosure.
+- [ ] INFO 5871: `methods-memo.md` is 750–1,000 words with at least five scholarly sources.
+- [ ] Everything is committed and pushed, and your Canvas submission links to `piece-1/` at your final commit.
+
+## Rubric (100 points)
+
+### Technical soundness and reproducibility (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | The published finding is reproduced and every divergence is explained. The city extension is correct, uses real data collected responsibly, and connects clearly to the finding. A classmate can run everything from a fresh clone and get the same numbers. |
+| **Proficient** | The finding is reproduced with minor unexplained divergence. The extension is sound but loosely connected to the finding. The artifact runs with small fixes. |
+| **Developing** | The reproduction is incomplete or wrong, the extension does not use real city data, collection was not responsible, or the artifact does not run from a fresh clone. |
+
+### Public text: argument, evidence, and genre fit (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | A single clear argument for openness, carried by your evidence. The hook and nut graf would make an editor keep reading. The ask names a city body that can act. Length and style match the named outlet. The pitch is short and persuasive. |
+| **Proficient** | The argument is clear and uses your evidence, but the hook, nut graf, or ask is generic. Mostly fits the outlet. The pitch is present. |
+| **Developing** | Reads as a report or essay rather than an op-ed, the evidence does not support the argument, no named outlet or ask, or well outside the length limit. |
+
+### Installed-base note: provenance, documentation, honest gaps (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Complete provenance and license for every source. Built elements are tied to files. Missing elements are named precisely, with who could act. Specific AI disclosure. |
+| **Proficient** | Provenance and license for the main sources. Built and missing elements named, some generally. AI disclosure present. |
+| **Developing** | Missing provenance or license, elements claimed but not built, or no AI disclosure. |
+
+### Critical framing: pressure, value, lineage, and the counter-case (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Uses enclosure and openness precisely, and shows what journalism's methods (verification, provenance, showing your work) contribute and where they stop. Engages the Pegasus Project counter-case or another non-US case to test the argument. Graduate memo meets the excellent standard. |
+| **Proficient** | Names the pressure, value, and lineage correctly, with some engagement with the counter-case. Graduate memo is proficient. |
+| **Developing** | Framework terms are used as labels rather than tools, or the counter-case is absent. Graduate memo is missing or developing. |
+
+Late work loses one letter grade for each day after the deadline without an
+approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
+submission mechanics and the AI policy.

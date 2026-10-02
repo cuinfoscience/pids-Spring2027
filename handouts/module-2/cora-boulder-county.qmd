@@ -1,0 +1,298 @@
+---
+title: "Requesting Boulder County records under CORA"
+subtitle: "A practical guide for Module 2 and Piece 2"
+description: "What CORA is, the class's coordinated-request plan, scoping a request, a letter template, the class tracker, what to do when records are late, costly, or withheld, and etiquette toward records staff."
+---
+
+Piece 2 asks you to work with records that Boulder County releases to the
+class under the Colorado Open Records Act. This guide covers the practical side.
+Book Chapter 9 ("FOIA, CORA, and the statutory geometry" and the tutorial that
+follows it) covers the legal and analytical side; read both.
+
+> **Where the county-specific facts come from.** The Boulder County procedures,
+> timelines, and fees below are summarized from the county's [Colorado Open
+> Records Act page](https://bouldercounty.gov/records/colorado-open-records-act/)
+> and its Policy 5.04, "Guidelines for Handling Requests for Public Records,"
+> linked from that page, as checked in October 2026. Procedures and fees change.
+> Read the current versions before you file, and if anything here disagrees with
+> them, the county's current policy wins.
+
+<!-- TODO: verify before the term. Re-check the Boulder County CORA page,
+Policy 5.04, the Open Records Center URL, the fee schedule, and the response
+timelines, and coordinate the class's requests with the County Attorney's
+Office (course design open item). -->
+
+## What CORA is
+
+The **Colorado Open Records Act** (CORA), C.R.S. 24-72-200.1 et seq., makes
+the records of Colorado state and local governments, including counties, open
+to public inspection unless a specific exception applies. It is Colorado's
+counterpart to the federal Freedom of Information Act, and it differs from FOIA
+in ways that matter: shorter deadlines, a different list of exceptions, and
+fees for staff time. Criminal justice records fall under a separate statute, the
+Colorado Criminal Justice Records Act (CCJRA), under which the custodian has
+more discretion to withhold. Book Chapter 9 explains why that difference shapes
+how you word a request.
+
+Three things to keep in mind:
+
+- **CORA covers existing records.** The county does not have to create a record,
+  compile a new dataset, or reformat data for you. Ask for records that already
+  exist.
+- **A request is a negotiation, not a transaction.** The first response may be
+  partial, redacted, delayed, or a cost estimate. Plan for follow-ups.
+- **Redactions and withholdings are data.** Which exceptions the county cites,
+  and for which kinds of records, is evidence about how the county governs
+  access. Log it.
+
+## How Boulder County handles requests
+
+As of October 2026, according to the county's page and Policy 5.04:
+
+- **Check first whether the record is already public.** The county asks
+  requesters to search the Recording Division's public records database and the
+  [County Commissioners' meeting and video archives](https://bouldercounty.gov/government/public-meetings/)
+  before filing. The Open Records Center also has a **Public Records Archive** of
+  records released to earlier requesters.
+- **File through the Boulder County Open Records Center,** the county's online
+  portal, at
+  [bouldercountyco.govqa.us](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx).
+  Requests made by phone or e-mail are redirected there. The **County Attorney's
+  Office** manages requests that come through the portal.
+- **A request must include** your name; the name of your organization, if any;
+  a mailing or e-mail address (a phone number is optional); a statement that
+  clearly identifies it as a Colorado Open Records Act or "CORA" request; and a
+  description of the records. Requests without these are not accepted.
+- **Some offices are separate.** The Sheriff's Office, the District Attorney's
+  Office, and the Clerk and Recorder's Office do not typically take requests
+  through the Open Records Center. The class does not file with those offices.
+- **Timelines.** The policy says the county is typically required to respond
+  within **three working days**, extendable to **ten working days** when
+  extenuating circumstances apply. The clock starts the working day after the
+  request is received in the portal.
+- **Fees.** The county waives the fee for the **first hour** of research and
+  retrieval. If its estimate exceeds one hour, the county sends a **deposit
+  request** through the portal, and you may pay or **revise the request to
+  reduce the time and cost**. The hourly rate is capped by statute; check the
+  county's current rate before you file. The policy lists paper copies at $0.25
+  per page; records released electronically through the portal are how the class
+  will receive them.
+- **Requests can be closed.** The policy closes a request if the
+  requester does not pay a deposit or answer a request for clarification
+  within ten working days, and closes requests open longer than 30 working days
+  unless both sides agree in writing to another timeline. Watch your e-mail.
+- **Related requests may be combined for fees.** The policy allows the county
+  to treat multiple requests from the same person, entity, or group on the same
+  or similar subject as a single request when it assesses fees. This is one
+  reason the class coordinates its requests.
+
+<!-- TODO: verify with instructor. Policy 5.04 section G allows the county to
+treat related requests from one "group" as a single request for fee purposes.
+Decide how the class's coordinated requests should be worded and timed with
+that in mind, and whether to tell the County Attorney's Office in advance. -->
+
+## The class plan: coordinated requests
+
+The class files a **coordinated set of about six to eight requests**, not one
+per student, during the **Week 4 lab on Thursday, January 28**. Filing early
+means records can come back before the Week 6 and Week 7 labs need them, and
+coordinating means no single county office is flooded.
+
+How it works:
+
+1. **Before the lab,** the instructor posts a list of candidate request topics,
+   each aimed at one county office and one kind of record related to data
+   systems the county uses or buys (for example, contracts, data-sharing
+   agreements, or policies governing a specific system).
+2. **In the lab,** you join a request group. Each group scopes and drafts one
+   request using the template below, the instructor reviews it, and **one
+   named member files it** through the Open Records Center.
+3. **The filer logs the request** in the class tracker immediately, with the
+   portal's request number.
+4. **Each student analyzes the records from one request** for Piece 2. Several
+   students may analyze the same request from different angles.
+5. **No one pays a deposit or fee** without the instructor's approval.
+
+<!-- TODO: verify with instructor. Post the 6-8 candidate request topics and
+offices before Jan 28; decide whether filers name the course or university as
+their "organization" on the request; decide who pays any deposit; decide which
+e-mail address filers should use. -->
+
+## Scoping a request narrowly
+
+A narrow request comes back faster, costs less, and is harder to refuse. Every
+request should name:
+
+- **the office** that holds the records;
+- **the type of record** (contract, statement of work, data-sharing agreement,
+  policy, procedure, training material, invoice, meeting packet);
+- **the subject,** as specifically as you can name it (a system, a vendor, a
+  program);
+- **a date range,** as short as your question allows; and
+- **the format** you want: electronic copies, in the format the county already
+  keeps them, delivered through the portal.
+
+Compare:
+
+> Too broad: "All records about algorithms used by Boulder County."
+>
+> Narrow: "Contracts, statements of work, and data-sharing agreements between
+> [office] and any vendor of [named type of system], executed between January 1,
+> 2024 and the date of this request."
+
+The broad version invites a large cost estimate, an extension for "extenuating
+circumstances," or a request for clarification. The narrow version names
+categories a records custodian can search for.
+
+More tips:
+
+- **Ask for documents, not answers.** "Why did the county choose this vendor?"
+  is a question, not a record. "The evaluation memo or scoring sheet for the
+  [named] procurement" is a record.
+- **Avoid "all e-mails mentioning X."** E-mail searches are slow, expensive, and
+  heavily reviewed. Ask for named documents first; e-mail can come later.
+- **Stay out of criminal justice records.** Their separate statute gives the
+  custodian more discretion, and those offices are outside the class plan.
+- **Ask what exists.** If you do not know what a record is called, a first
+  request for a records retention schedule, an index, or a list of contracts
+  with a vendor can tell you what to ask for next.
+- **Write as if it will be public.** Records released to one requester may be
+  posted in the portal's public archive.
+
+## Letter template
+
+Paste this into the Open Records Center's request description and replace
+each bracketed part. Keep it short, specific, and polite. (Book Chapter 9 has
+an annotated example.)
+
+```text
+This is a request under the Colorado Open Records Act (CORA),
+C.R.S. 24-72-200.1 et seq.
+
+I request copies of the following records maintained by [office or department]:
+
+1. [Record type] concerning [specific subject], dated or executed between
+   [start date] and [end date or "the date of this request"].
+2. [Second record type, if needed, with the same subject and date range.]
+
+I request electronic copies, in the format in which the county maintains them,
+delivered through the Open Records Center.
+
+If the estimated cost of research and retrieval exceeds the free first hour,
+please send the estimate before proceeding so that I can narrow the request.
+
+If any record or part of a record is withheld or redacted, please identify the
+legal basis for each withholding or redaction and release all reasonably
+segregable non-exempt portions.
+
+Thank you for your help.
+
+[Your name]
+[Organization, if any, per the instructor's guidance]
+[E-mail address]
+```
+
+The required elements (your name, contact address, the words "Colorado Open
+Records Act" or "CORA," and a description of the records) are all in the
+template. Do not remove them.
+
+## Tracking in the class SQLite tracker
+
+The class keeps **one shared tracker**, a SQLite database built in the [Week 6
+lab](../labs/lab-week-06.qmd) from the schema in Book Chapter 9. Every request
+gets a row the day it is filed, and every event after that gets logged the day
+it happens.
+
+<!-- TODO: verify with instructor. Say where the shared tracker lives (for
+example, a file in a class repository) and how students submit updates
+(pull request, shared drive, or the instructor). -->
+
+Log at least:
+
+| What | Examples |
+|---|---|
+| **The request** | Portal request number, office, date filed, filer, request text, status |
+| **Each response** | Date received, what was released, number of documents and pages |
+| **Redactions and withholdings** | Each exception or ground cited, and which documents it applied to |
+| **Fees** | Each estimate or deposit request, the amount, and what you did about it |
+| **Follow-ups** | Each clarification, narrowing, or reminder you sent, with the date |
+
+Two habits make the tracker useful as evidence:
+
+- **Log the county's words, not your summary.** Paste the stated reason for a
+  redaction or extension exactly.
+- **Log dates, so you can count working days.** Whether a response was timely
+  is a claim you will make in testimony; the tracker is where you prove it.
+
+## When records are late, costly, or withheld
+
+Something will go wrong with at least one of the class's requests. That is not
+a failure of your piece. It is part of what Piece 2 is about.
+
+### If the records are late
+
+1. Check the Open Records Center for messages, including any notice of
+   extenuating circumstances.
+2. If the deadline has passed with no response, send one polite follow-up
+   through the portal, citing the request number and the date filed. Log it.
+3. By the [Week 6 lab](../labs/lab-week-06.qmd) (February 11), roughly ten
+   working days will have passed since the Week 4 filing. If you have nothing by
+   then, start the fallback corpus in parallel, and keep tracking the request.
+
+### If the records are costly
+
+1. Read the estimate: how many hours, for which steps?
+2. **Do not pay.** Bring the estimate to the instructor.
+3. Usually the answer is to **narrow** the request (shorter date range, fewer
+   record types, one office), which the county's policy explicitly allows.
+4. Log the estimate, the amount, and the revision. A large estimate for a
+   narrow request is itself a finding about access.
+
+### If the records are withheld or redacted
+
+1. Record each ground the county cited, exactly, and which documents it applied
+   to.
+2. Check whether non-exempt portions were released. If an entire document was
+   withheld for a reason that seems to apply to only part of it, you may ask,
+   politely, whether a redacted version can be released.
+3. **The withholding itself is evidence.** Your exemptions and remedy ledger
+   (Week 7 lab) counts what was withheld and why, and asks what remedy exists.
+   CORA provides for review by a court when a requester is denied; in this
+   course you **document** that path, who holds it, and what it would cost, and
+   you do not pursue it.
+
+### The fallback corpus
+
+If your request does not produce usable records in time, build your table from
+Boulder County's public records instead:
+
+- **Board of County Commissioners agendas, minutes, and meeting packets,** from
+  the county's [public meetings page](https://bouldercounty.gov/government/public-meetings/)
+  and the meetings and records archive it links to; and
+- **budget documents,** from the county's [budget
+  page](https://bouldercounty.gov/government/budget-and-finance/county-budget/).
+
+Pick documents that bear on the same office, system, or vendor as your request.
+Compare what the public record says with what you asked for and did not get.
+In your testimony, "here is what the county discusses in public, and here is
+what it would not release" is a strong structure.
+
+## Etiquette toward records staff
+
+Records staff are public servants doing a demanding job under statutory
+deadlines, often with many requests at once. They are not the adversary, and
+how you treat them reflects on everyone in the class and on everyone who files
+after you.
+
+- **Be precise.** A clear request is the most respectful thing you can send.
+- **Be prompt.** Answer clarification requests the same day if you can. The
+  policy closes requests whose requesters do not answer within ten working days.
+- **Use one channel.** Communicate through the portal, from the filer only. Do
+  not have several classmates contact the office about the same request.
+- **Do not flood.** File only the requests the class plan calls for. Do not
+  file extra requests on your own without talking to the instructor.
+- **Be courteous in writing,** especially when you disagree. Your messages are
+  public records too.
+- **Say thank you** when records arrive.
+- **Do not use generative AI to draft or send requests in bulk.** Each request
+  must be one your group scoped, read, and can stand behind.

@@ -1,0 +1,93 @@
+---
+title: "Graduate methods memo"
+subtitle: "INFO 5871 only: part 4 of every portfolio piece"
+description: "Guidance and a template for the 750–1,000 word methods memo that situates each piece in at least five scholarly sources and defends one methodological choice."
+---
+
+If you are enrolled in **INFO 5871**, each of your four portfolio pieces
+includes a methods memo. If you are enrolled in INFO 4871, you do not write one.
+
+## What the memo is for
+
+Graduate learning objective 7 asks you to **situate each piece in the research
+literature and defend its methodological choices against that literature.** The
+memo is where you do that. It is not a literature review and it is not a summary
+of your piece. It is an argument about **one choice** you made, written for a
+reader who knows the research and is skeptical.
+
+## Requirements
+
+- **Length:** 750–1,000 words, not counting references.
+- **Sources:** at least **five scholarly sources** (peer-reviewed articles,
+  scholarly books or chapters, or archival conference proceedings). Course
+  readings count. Reports, news articles, and documentation may appear in
+  addition to the five, not as part of them.
+- **One methodological choice,** named in the first paragraph and defended
+  against the literature.
+- **References** in any consistent author-date style, with a DOI or stable URL
+  for each source where one exists.
+- **File:** `piece-N/methods-memo.md` in your portfolio repository.
+
+Every source you cite must be one you have opened and read. AI tools invent
+plausible citations; checking each reference against the publisher's page is
+part of the assignment. The analysis and argument in the memo must be your own
+(see the [AI policy](portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+
+## What counts as a methodological choice
+
+Pick a decision that a competent researcher could have made differently, where
+the difference would change what your piece can claim. Some examples, by piece:
+
+| Piece | Examples of a defensible choice |
+|---|---|
+| 1. Journalism / City | Which fairness metric you reproduced and why it fits the claim; treating a scraped city table as a population rather than a sample; reproducing rather than re-deriving a published finding |
+| 2. Law / County | How you scoped the records request; how you coded exemptions and redactions; treating a withheld record as evidence |
+| 3. Assurance / State | Which groups you disaggregated by and how you handled small cells; where you set audit thresholds; what your regression fixture tests and what it does not |
+| 4. Planning / Federal | How you classified link rot (what counts as "rotted"); choosing a stewardship plan over a refusal specification, or the reverse; who your stakeholder map leaves out |
+
+## The template
+
+Copy this into `piece-N/methods-memo.md`. The word ranges are guides, not rules.
+
+```markdown
+# Methods memo: Piece N
+
+**The choice.** (100–150 words) [Name the one methodological choice. Say what
+you did, what the main alternative was, and what would change in your piece's
+claims if you had chosen the alternative.]
+
+**The literature.** (300–400 words) [Situate the choice in at least five
+scholarly sources. Group them by position, not by author: who would support
+your choice, who would object, and on what grounds. Name the strongest
+objection.]
+
+**The defense.** (200–300 words) [Answer the strongest objection directly.
+Use your evidence: what in your data, records, or case makes your choice the
+better one here? Concede what you must.]
+
+**Limits.** (100–150 words) [What would make you change the choice? What
+would a follow-up study do differently? Connect this to the "still missing"
+paragraph of your installed-base note where you can.]
+
+## References
+
+[Author-date entries, each with a DOI or stable URL where one exists.]
+```
+
+## How it is assessed
+
+The memo is scored inside the **critical framing** criterion (20 points) of the
+piece rubric. Graduate pieces are graded out of the same 100 points as
+undergraduate pieces, with higher expectations in that row.
+
+| Level | What it looks like |
+|---|---|
+| **Excellent** | The choice is specific and consequential. Sources are grouped by position and the strongest objection is stated fairly. The defense uses the piece's own evidence and concedes real limits. At least five scholarly sources, all real and correctly cited. |
+| **Proficient** | The choice is clear. Five sources are present and relevant, though some are summarized rather than put in conversation. The defense is reasonable but answers a weaker objection than the strongest available. |
+| **Developing** | The memo describes the piece rather than defending a choice, or discusses several choices thinly. Fewer than five scholarly sources, or sources that do not bear on the choice. Any unverifiable citation places the memo here. |
+
+## Building on the memos
+
+Your four memos are the start of a literature base for the final project. If
+you choose the research-proposal genre for the final project (Book Chapter 21),
+the strongest of your memos is the natural seed for its background section.

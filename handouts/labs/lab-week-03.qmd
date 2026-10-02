@@ -1,0 +1,66 @@
+---
+title: "Lab, Week 3: Reproduce \"Machine Bias\""
+subtitle: "Thursday, January 21, 2027 · Module 1: Journalism / City · Book Ch 5"
+description: "Reproduce ProPublica's false positive and false negative rates from the COMPAS data, document divergences, and read the Flores, Bechtel, and Lowenkamp rejoinder."
+---
+
+## Goal
+
+Reproduce a published data-journalism finding from the published data, explain
+where your numbers differ, and see what the rejoinder argues. This is the first
+half of Piece 1's technical artifact if you choose "Machine Bias" as your
+finding.
+
+## Before the lab
+
+- Read Angwin et al. (2016), "Machine Bias," and its methods note.
+- Read Flores, Bechtel, and Lowenkamp (2016), "False positives, false
+  negatives, and false analyses."
+- Skim Book Ch 5, "The running example: reproducing *Machine Bias*."
+
+## Steps (Book Ch 5 tutorial)
+
+Work in `labs/week-03/machine-bias.ipynb`.
+
+1. **Pin your source.** Load `compas-scores-two-years.csv` from ProPublica's
+   `propublica/compas-analysis` repository. Record the commit hash of the
+   version you loaded, not just the branch name.
+2. **Apply ProPublica's filters** as in the tutorial (screening date window,
+   recidivism flag, charge degree, score text). Check that your row count
+   matches the count in the tutorial and in ProPublica's notebook. If it does
+   not, find out why before you go on.
+3. **Recode the score** into "high risk" (medium or high) and "low risk," as the
+   tutorial does.
+4. **Compute false positive and false negative rates by race.** Put your
+   numbers in a table next to the published numbers.
+5. **Log every divergence.** For each difference, write one line on its likely
+   source (library version, binarization rule, filtering, data changes since
+   2016).
+6. **Read the rejoinder against your table.** In a Markdown cell, write a short
+   paragraph: which of Flores and colleagues' criticisms your reproduction can
+   speak to, and which would need data ProPublica did not release.
+7. **Start a provenance file,** `labs/week-03/provenance.yaml`: source URL,
+   commit hash, retrieval date, license or terms, filters, binarization rule.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- `labs/week-03/machine-bias.ipynb`, with the comparison table, divergence log,
+  and rejoinder paragraph
+- `labs/week-03/provenance.yaml`
+
+Labs are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] Your filtered row count matches the tutorial's, or you explain why not.
+- [ ] Your rates and the published rates are side by side.
+- [ ] Every divergence has a one-line explanation.
+- [ ] The provenance file pins the source to a commit hash.
+
+## Connects to
+
+[Piece 1](../piece-1-journalism-city.qmd): decide by next Tuesday whether
+"Machine Bias" or the posted local data story is the finding you will
+reproduce. Next week's lab collects the city data you will use to extend it.

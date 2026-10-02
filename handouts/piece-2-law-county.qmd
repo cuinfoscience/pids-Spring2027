@@ -1,0 +1,165 @@
+---
+title: "Piece 2: Law at the county level"
+subtitle: "Technical artifact plus written and oral testimony. Due Fri Feb 26, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 2: request and extract Boulder County records under CORA, build an exemptions and remedy ledger, and testify to the Board of County Commissioners."
+---
+
+| | |
+|---|---|
+| **Module** | 2: Law (Weeks 6–8) |
+| **Level of government** | County: Boulder County |
+| **Pressure → value** | Exemption → oversight (as rights, duties, and remedy) |
+| **Genre** | Testimony: written (about 1,000 words) and oral (recorded, 3–5 minutes) |
+| **Weight** | 15% of the course grade |
+| **Due** | **Friday, February 26, 2027, 11:59 pm** |
+
+## The question
+
+Some systems are exempt from scrutiny by design: trade secrecy, legal
+carve-outs, terms of service that make research a violation, statutes that
+chill testing. Public interest law answers exemption with procedure: rights to
+records, duties to answer, and remedies when the answer is no. The Colorado
+Open Records Act (CORA) is one such procedure, and it works at every level of
+Colorado government, including the county.
+
+In this piece you work like a public interest lawyer at the county level. You
+**request records** from Boulder County under CORA (as part of the class's
+coordinated requests), **turn what comes back into a table**, log **which
+exemptions were cited and what remedies exist**, and **testify** to the Boulder
+County Board of County Commissioners about what the records show, or about what
+their absence shows.
+
+## Cases
+
+- **National anchors:** *Sandvig v. Barr* and the Computer Fraud and Abuse Act
+  (US federal courts); the Allegheny Family Screening Tool (a US county system).
+- **Non-US counter-case:** *NJCM v. the Netherlands* (SyRI).
+- **County case:** CORA requests to Boulder County and analysis of what comes
+  back.
+
+## How the CORA requests work
+
+The class files a **coordinated set of about six to eight requests** during the
+Week 4 lab on Thursday, January 28, not one per student, so that no single
+county office is overloaded. Each student analyzes the records from **one**
+request. If a response is late, costly, or withheld, you use Boulder County's
+public records (Board of County Commissioners agendas, minutes, and packets;
+budget documents) as a **fallback corpus**, and **the withholding itself becomes
+evidence** for your piece.
+
+The practical details (scoping, the letter, the tracker, what to do when
+records do not arrive, and etiquette toward records staff) are in the
+[CORA guide](module-2/cora-boulder-county.qmd). Read it before the Week 4 lab.
+
+## Deliverables
+
+All four parts go in `piece-2/` in your portfolio repository.
+
+### 1. Technical artifact
+
+1. **The CORA request letter** your group filed (or a copy of the request text
+   as submitted), and **your request's entry in the class tracker** (exported
+   to CSV or shown as a query in your notebook), including every follow-up.
+2. **An extraction notebook** that turns the released records (or your fallback
+   corpus) into a table. Raw files stay untouched in `data/raw/`; every step to
+   the table is in code; each row keeps a link back to the source document and
+   page.
+3. **An exemptions and remedy ledger**: which CORA exemptions or other grounds
+   the county cited, how often, for which kinds of records; what you could not
+   learn and why; and, for each gap, the escalation or remedy path that exists
+   (or does not), and who holds it.
+
+Do not commit personal information about private individuals that appears in
+released records. Describe what you removed and why in your installed-base note.
+
+### 2. Public text: testimony
+
+- **Written testimony of about 1,000 words** addressed to the Boulder County
+  Board of County Commissioners, in the format of written comment for a public
+  hearing (Book Chapter 11): who you are, what you are asking for, the evidence,
+  and the specific action the Board can take.
+- **A recorded oral statement of 3–5 minutes**, timed. Oral testimony is not
+  the written testimony read aloud: it makes one argument, gives one or two
+  pieces of evidence a listener can hold in their head, and ends with the ask.
+  Commit a transcript to `piece-2/` and upload the recording to Canvas.
+
+You are not required to testify at a real hearing. If you want to, talk with
+the instructor first.
+
+### 3. Installed-base note (about 300 words)
+
+Use the [template](common/installed-base-note.qmd). The pressure is
+exemption. Remedy and authority are usually the elements to examine most
+closely here: who must answer, and what happens if they do not?
+
+### 4. Graduate methods memo (INFO 5871 only, 750–1,000 words)
+
+Use the [template](common/graduate-methods-memo.qmd). Natural choices to
+defend: how your request was scoped, how you coded exemptions and redactions,
+or treating a withheld record as evidence.
+
+## Milestones
+
+| When | In class | Book | What you should have done by the end of it |
+|---|---|---|---|
+| **Thu Jan 28** | [Lab, Week 4](labs/lab-week-04.qmd): file the class's CORA requests | Ch 9 ("Drafting the letter") | Your group's request is filed and logged. You know which request you will analyze. |
+| Tue Feb 9 | Exemption: who must answer? | Ch 8, Ch 9 | Read Pasquale and Eubanks. Checked the status of your request. |
+| **Thu Feb 11** | [Lab: the records tracker and the evidence ledger](labs/lab-week-06.qmd) | Ch 9 and Ch 8 tutorials | Your request is in the class SQLite tracker with every response and follow-up. You have an evidence ledger for the system or office your request concerns. If records have not arrived, you have started the fallback corpus. |
+| Fri Feb 12 | | | Book contribution issue due (see [Book contributions](common/book-contributions.qmd)). |
+| Tue Feb 16 | Oversight as remedy | Ch 10 | Read the SyRI judgment selections. Listed the remedy paths that exist for your county case. |
+| **Thu Feb 18** | [Lab: from released PDFs to a table](labs/lab-week-07.qmd) | Ch 9 and Ch 10 tutorials | Extraction notebook produces your table; exemptions log and remedy and escalation ledger drafted. |
+| **Tue Feb 23** | Testimony, and studio for Piece 2 | Ch 11 | Draft written testimony. Practiced your oral statement in a small group and timed it. |
+| Thu Feb 25 | No class (Midsemester Reading Day) | | Record the oral statement; finish the piece. |
+| **Fri Feb 26** | | | **Submit by 11:59 pm.** |
+
+## Submission checklist
+
+- [ ] `piece-2/README.md` says what to install, what to run, and what you will see.
+- [ ] The request letter (or submitted request text) and your tracker entry are in the folder.
+- [ ] Raw released (or fallback) files are in `data/raw/`, unchanged, or described with retrieval instructions if they cannot be redistributed.
+- [ ] The extraction notebook runs from a fresh clone and produces your table, with each row traceable to a document and page.
+- [ ] The exemptions and remedy ledger names cited exemptions, gaps, and who holds each remedy path.
+- [ ] No personal information about private individuals is committed.
+- [ ] `public-text.md` holds about 1,000 words of written testimony addressed to the Board of County Commissioners, with a specific ask.
+- [ ] The oral statement recording (3–5 minutes) is uploaded to Canvas, and its transcript is committed.
+- [ ] `installed-base-note.md` follows the template and ends with an AI-use disclosure.
+- [ ] INFO 5871: `methods-memo.md` is 750–1,000 words with at least five scholarly sources.
+- [ ] Everything is committed and pushed, and your Canvas submission links to `piece-2/` at your final commit.
+
+## Rubric (100 points)
+
+### Technical soundness and reproducibility (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | The tracker entry is complete and current. The extraction notebook turns every released (or fallback) document into a clean table, every row traces to a source page, and it runs from a fresh clone. The ledger is systematic: every exemption and gap is logged, coded consistently, and counted. |
+| **Proficient** | The tracker and extraction are complete, with minor manual steps or inconsistencies in coding. The ledger covers the main exemptions and gaps. Runs with small fixes. |
+| **Developing** | Tracker entry missing or stale, extraction partly manual or incomplete, rows not traceable to sources, ledger missing or anecdotal, or the notebook does not run. |
+
+### Public text: argument, evidence, and genre fit (30)
+
+| Level | Description |
+|---|---|
+| **Excellent** | The written testimony is addressed correctly, states who you are and what you ask in the first paragraph, and supports the ask with evidence from your records (or their absence). The oral statement makes one argument within 3–5 minutes, is delivered clearly, and anticipates a likely question. The ask is something the Board can actually do. |
+| **Proficient** | Clear testimony with evidence and an ask, but the ask is vague or outside the Board's authority, or the oral statement runs long or reads the written text aloud. |
+| **Developing** | Reads as an essay or report rather than testimony, has no ask, misstates the evidence, or the recording is missing or well outside the time limit. |
+
+### Installed-base note: provenance, documentation, honest gaps (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Complete provenance for every record (request identifier, dates, what was released and withheld), license or terms stated, personal-information handling explained, missing elements named precisely, specific AI disclosure. |
+| **Proficient** | Provenance for the main records, elements named, some generally. AI disclosure present. |
+| **Developing** | Missing provenance, elements claimed but not built, or no AI disclosure. |
+
+### Critical framing: pressure, value, lineage, and the counter-case (20)
+
+| Level | Description |
+|---|---|
+| **Excellent** | Uses exemption and oversight precisely, and treats oversight as remedy: who must answer and what happens if they do not. Shows what public interest law's methods contribute (records rights, procedure, escalation) and their limits (cost, delay, the two-tier structure). Engages SyRI or another non-US case. Graduate memo meets the excellent standard. |
+| **Proficient** | Names the pressure, value, and lineage correctly, with some engagement with the counter-case. Graduate memo is proficient. |
+| **Developing** | Framework terms used as labels, or the counter-case is absent. Graduate memo missing or developing. |
+
+Late work loses one letter grade for each day after the deadline without an
+approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
+submission mechanics and the AI policy.

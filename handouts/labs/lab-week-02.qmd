@@ -1,0 +1,97 @@
+---
+title: "Lab, Week 2: First request, first pull request"
+subtitle: "Thursday, January 14, 2027 · Opening · Book Ch 1, Ch 2, Ch 3"
+description: "Use git, GitHub, and Quarto; call the Wikimedia pageviews API; build a minimum viable installed base; open an introduction pull request to the course repository."
+---
+
+## Goal
+
+Leave the lab with a working toolchain, two small artifacts in your portfolio,
+and your first pull request open. Every later lab assumes you can do each of
+these steps without help.
+
+## Before the lab
+
+- Finish the [setup handout](../common/setup.qmd). Bring any error you could
+  not fix, with its full text.
+- Read Book Ch 2 ("Six elements" and "A minimum viable installed base") and
+  skim the Ch 1 tutorial ("The Wikimedia pageviews API").
+
+## Steps
+
+### 1. Check your toolchain (10 minutes)
+
+Activate your environment, start Jupyter, and run the pageviews cell from the
+setup handout. Run `git status` inside `pids-portfolio`. If anything fails, ask
+now.
+
+### 2. A first request (Book Ch 1 tutorial)
+
+In `labs/week-02/pageviews.ipynb`:
+
+1. Follow the Ch 1 tutorial to request monthly pageviews for an article from
+   the Wikimedia pageviews API, with a `User-Agent` that names you.
+2. Load the response into a `pandas` DataFrame, parse the timestamps, and plot
+   views over time.
+3. Repeat for an article about a Colorado public institution of your choice,
+   and compare.
+4. In a Markdown cell, write three sentences: what the API lets you observe,
+   what it does not, and who decided.
+
+### 3. A minimum viable installed base (Book Ch 2 tutorial)
+
+Work through the Ch 2 tutorial on the book's small-city procurement log. In
+`labs/week-02/installed-base/`, produce:
+
+- a cleaned table in which every row has a stable identifier (**linkability**);
+- `provenance.yaml` documenting sources and transformations, including the
+  undocumented currency conversion the tutorial asks you to find
+  (**interpretability**);
+- `retention.yaml` (**continuity**);
+- a short description of who may see what (**safe scrutiny** and **authority**);
+  and
+- `escalation.yaml` (**remedy**).
+
+<!-- TODO: verify with the book. Ch 2 says the book provides the procurement
+log, but the book repository does not yet contain a data folder. Post the
+file's location before the lab. -->
+
+### 4. Your first pull request (course repository)
+
+Introduce yourself to the class through a pull request to
+[cuinfoscience/pids-Spring2027](https://github.com/cuinfoscience/pids-Spring2027):
+
+1. In your fork of the course repository, make a branch: `git switch -c intro-<your-github-username>`.
+2. Add a short Markdown file introducing yourself: your name, your program, one
+   public institution whose data you would like to understand better, and why.
+3. Commit, push, and open a pull request to `cuinfoscience/pids-Spring2027`
+   (`gh pr create --web`, or **Create Pull Request** in GitHub Desktop).
+4. Review one classmate's introduction pull request with a comment.
+
+<!-- TODO: verify with instructor. Name the folder and file convention for
+introductions in the course repository (for example
+`introductions/<github-username>.md`). -->
+
+## Deliverable
+
+Commit and push to `pids-portfolio` by the end of the day:
+
+- `labs/week-02/pageviews.ipynb`
+- `labs/week-02/installed-base/` with the cleaned table and the three YAML files
+
+and have your introduction pull request open on the course repository. Labs are
+graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] Your notebook returns pageviews and plots them, with your `User-Agent`.
+- [ ] Every row of your cleaned procurement table has an identifier.
+- [ ] `provenance.yaml` names the undocumented transformation.
+- [ ] Your introduction pull request is open and you have commented on a classmate's.
+- [ ] `git log` in `pids-portfolio` shows your lab commits, and they are pushed.
+
+## Looking ahead
+
+Next week's lab reproduces "Machine Bias." Read Book Ch 4 and Ch 5 before
+Tuesday. Start thinking about the chapter-scale book revision you will propose
+by February 12 (see [Book contributions](../common/book-contributions.qmd)).

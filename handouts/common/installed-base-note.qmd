@@ -1,0 +1,113 @@
+---
+title: "The installed-base note"
+subtitle: "About 300 words, part 3 of every portfolio piece"
+description: "Template and guidance for the installed-base note: pressure met, installed-base elements built and missing, provenance, license, and AI-use disclosure."
+---
+
+Every portfolio piece includes a short note that answers one question: **what
+did your artifact add to the installed base of public knowledge, and what is
+still missing?** It is about 300 words. It counts for 20 of the piece's 100
+points ("provenance, documentation, honest gaps"), and it is the part of the
+piece a future reader (including you, in the final project) will use to decide
+whether to trust and reuse your work.
+
+The vocabulary comes from Book Chapter 2 and Keegan (2026). Read Chapter 2's
+"Six elements" section before you write your first note.
+
+## The six elements, in one line each
+
+| Element | The question to ask of your artifact |
+|---|---|
+| **Linkability** | Does each record have a stable identifier that lets someone cite it, compare it, and join it to other records over time? |
+| **Interpretability** | Are the categories, units, and transformations documented well enough that a qualified outsider can argue with them? |
+| **Continuity** | Will this evidence still exist and still make sense after a vendor change, a reorganization, or the end of the semester? |
+| **Safe scrutiny** | Can people examine this system or dataset without legal, institutional, or personal risk? |
+| **Authority** | Is there a named person or office responsible for acting on what the evidence shows? |
+| **Remedy** | Do the people affected have a path to contest, correct, or be repaired? |
+
+The order matters: later elements depend on earlier ones. Most student
+artifacts build something for the first three and can only *point to* the last
+three. That is normal. Say so.
+
+## The template
+
+Copy this into `piece-N/installed-base-note.md` and replace each bracketed
+prompt. Keep the headings so the instructor can find each part.
+
+```markdown
+# Installed-base note: Piece N
+
+**Pressure met.** [Enclosure, exemption, or erosion. Name the specific
+instance you met: which dataset was closed, which system was exempt, which
+record was eroding. One or two sentences.]
+
+**Elements built.** [Which of the six elements did your artifact build or
+strengthen, and how? Point to the file that does it. For example:
+"Linkability: every row keeps the county's original record number in
+`record_id`, and my cleaned table joins back to the raw release on it
+(`artifact/clean.py`, lines 20-35)."]
+
+**Elements still missing.** [Which elements are absent, and what would it
+take to build them? Who would have to act? This is the most important
+paragraph. Be specific and be honest.]
+
+**Provenance.** [For each data source: who published it, where you got it
+(URL or request number), when you retrieved it, and what you changed between
+the original and your analysis. Point to your provenance file if you have one.]
+
+**License.** [The license or terms under which you received each source, and
+the license you are releasing your own work under. If a source has no stated
+license, say so and say what you did about it.]
+
+**AI-use disclosure.** [Each tool you used and what you used it for, or
+"None." See the course AI policy.]
+```
+
+## Guidance for each part
+
+**Pressure met.** Name the instance, not just the category. "Enclosure" is a
+category. "The city's council-meeting video archive has no machine-readable
+index, so finding every agenda item on surveillance technology meant scraping
+agendas one meeting at a time" is an instance.
+
+**Elements built.** Claim only what a file in your repository does. "My
+datasheet improves interpretability" is a claim; "my datasheet
+(`artifact/datasheet.md`) documents that the `status` column uses three codes,
+and that code `X` was undocumented in the source and I inferred its meaning
+from two released memos" is evidence.
+
+**Elements still missing.** The best notes name who would have to act. "Remedy
+is missing" is a start. "Remedy is missing: there is no published process for a
+resident to contest a score, and the Board of County Commissioners is the body
+that could require one in the next contract renewal" is a finding.
+
+**Provenance.** A reader should be able to get the same raw data you got. Record
+the retrieval date, because public data changes. For records you requested, give
+the request identifier from the class tracker. For anything scraped, record the
+`robots.txt` and terms-of-service check you did.
+
+**License.** Public data is not always openly licensed, and "it was on a
+government website" is not a license. If terms are unclear, say so and describe
+what you redistributed and what you only described. For your own work, the
+course default is CC BY 4.0 for text and MIT for code, matching the course site,
+but you may choose otherwise and say why.
+
+**AI-use disclosure.** Name the tool and the purpose. "ChatGPT" is not enough;
+"ChatGPT, to suggest a regular expression for the date column, which I then
+tested on 50 rows" is. Remember the limits in the [portfolio
+guide](portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose):
+no AI for the primary analytical, argumentative, or critical-reflection content.
+
+## A note on length
+
+About 300 words means 250–400. A note under 200 words almost always skips the
+"still missing" paragraph. A note over 450 words is usually doing the work of
+the public text or the methods memo; move that material where it belongs.
+
+## How it is assessed
+
+| Level | What it looks like |
+|---|---|
+| **Excellent** | Every source has complete provenance and a license statement. Built elements are tied to specific files. Missing elements are named precisely, with who could act. The AI disclosure is specific. |
+| **Proficient** | Provenance and license are present for the main sources. Built and missing elements are named, though some claims are general. The AI disclosure is present. |
+| **Developing** | Provenance or license is missing for at least one source. Elements are listed but not tied to files, or the note claims elements the artifact does not build. The AI disclosure is missing or vague. |

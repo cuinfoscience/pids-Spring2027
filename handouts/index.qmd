@@ -1,0 +1,63 @@
+---
+title: "Handouts"
+subtitle: "INFO 4871/5871 · Public Interest Data Science · Spring 2027"
+description: "Every student-facing handout for the course, with what each is for."
+toc: false
+---
+
+Handouts are the reference pages for the course: how to set up, what each
+portfolio piece asks for, how the book contribution works, and what to do in
+each Thursday lab. The [course design](../docs/course-design.md) is the
+authoritative source for dates and requirements; if a handout disagrees with
+it, tell the instructor.
+
+## Start here
+
+| Handout | Purpose |
+|---|---|
+| [Getting set up](common/setup.qmd) | Install Python, Jupyter, git, and Quarto; fork the book and course repositories; create your portfolio repository. Do it before Tue Jan 12. |
+| [Portfolio guide](common/portfolio-guide.qmd) | How the four pieces and the final project work: the four parts of every piece, the rubric, submission, late work, and the AI policy. |
+| [Book contributions](common/book-contributions.qmd) | The required chapter-scale revision to the textbook: deadlines, what counts, issue and pull request skeletons, peer review, and assessment. |
+
+## Every piece
+
+| Handout | Purpose |
+|---|---|
+| [The installed-base note](common/installed-base-note.qmd) | Template and guidance for the 300-word note on pressure, installed-base elements, provenance, license, and AI use. |
+| [Graduate methods memo](common/graduate-methods-memo.qmd) | INFO 5871 only: template and guidance for the 750–1,000 word memo that defends one methodological choice. |
+
+## Portfolio pieces and final project
+
+| Handout | Purpose | Due |
+|---|---|---|
+| [Piece 1: Journalism at the city level](piece-1-journalism-city.qmd) | Reproduce a published finding, extend it with city data, and write an op-ed. | Fri Feb 5 |
+| [Piece 2: Law at the county level](piece-2-law-county.qmd) | Request and extract Boulder County records, log exemptions and remedies, and testify. | Fri Feb 26 |
+| [Piece 3: Assurance at the state level](piece-3-assurance-state.qmd) | Run and test a disaggregated audit, and write a report section for a Colorado state body. | Fri Mar 26 |
+| [Piece 4: Planning at the federal level](piece-4-planning-federal.qmd) | Audit a federal dataset's erosion, plan its stewardship or specify a refusal, and write a public comment. | Fri Apr 16 |
+| [Final project](final-project.qmd) | Deepen one piece, recast it in a new genre, archive it with a persistent identifier, and reflect. | Thu Apr 29 |
+
+## Module 2
+
+| Handout | Purpose |
+|---|---|
+| [Requesting Boulder County records under CORA](module-2/cora-boulder-county.qmd) | The class's coordinated-request plan, scoping, a letter template, tracking, fallbacks, and etiquette toward records staff. |
+
+## Thursday labs
+
+| Lab | Date | Purpose |
+|---|---|---|
+| [Week 2: First request, first pull request](labs/lab-week-02.qmd) | Thu Jan 14 | Toolchain check, the Wikimedia pageviews API, a minimum viable installed base, and an introduction pull request. |
+| [Week 3: Reproduce "Machine Bias"](labs/lab-week-03.qmd) | Thu Jan 21 | Reproduce ProPublica's error rates, document divergences, and read the rejoinder. |
+| [Week 4: A responsible scraper, a city dataset, and CORA requests](labs/lab-week-04.qmd) | Thu Jan 28 | Collect and document city data responsibly; file the class's CORA requests. |
+| [Week 6: The records tracker and the evidence ledger](labs/lab-week-06.qmd) | Thu Feb 11 | Build the class SQLite tracker and an evidence ledger for a county system. |
+| [Week 7: From released PDFs to a table](labs/lab-week-07.qmd) | Thu Feb 18 | Extract county records into a table; log exemptions; draft a remedy ledger. |
+| [Week 9: A disaggregated audit](labs/lab-week-09.qmd) | Thu Mar 4 | Audit a Colorado ACS model by intersectional group, with manifest, thresholds, and changelog. |
+| [Week 10: Test the audit](labs/lab-week-10.qmd) | Thu Mar 11 | Shape, range, and regression tests; a deliberate bug; continuous integration; a post-incident review. |
+| [Week 13: An erosion audit of a federal dataset](labs/lab-week-13.qmd) | Thu Apr 1 | Link rot, Wayback recovery, a datasheet, and a stakeholder map. |
+| [Week 14: Stewardship plan or refusal specification](labs/lab-week-14.qmd) | Thu Apr 8 | A category audit, then a stewardship plan or a refusal specification. |
+
+The other Thursdays are studios for the portfolio pieces (Feb 4, Mar 25, Apr
+15), the Midsemester Reading Day (Feb 25, no class), and the book showcase and
+final studio (Apr 22). Labs are graded complete or incomplete as part of
+participation; commit your lab work to your portfolio repository by the end of
+the day.
