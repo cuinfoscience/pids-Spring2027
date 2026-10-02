@@ -26,8 +26,11 @@ records, duties to answer, and remedies when the answer is no. In Colorado, the
 rules for much of that procedure are written at the state level. The Colorado
 Open Records Act (CORA) is a state statute: it decides what a county must
 release and lists the exemptions a county can cite when it does not.
-The Colorado AI Act (SB 24-205) assigns duties for some automated decision
-systems. Both are made, and remade, by the Colorado General Assembly.
+The Colorado AI Act shows how quickly those duties can change: the 2024 law
+(SB 24-205) was repealed and reenacted as SB 26-189 (signed May 14, 2026;
+effective January 1, 2027), which replaces impact assessments with disclosure
+duties for automated decision-making technology. Both laws are made, and
+remade, by the Colorado General Assembly.
 
 In this piece you work like a public interest lawyer at the state level. You
 build an **evidence ledger** for a deployed system, **turn state documents or
@@ -41,13 +44,13 @@ sections of state law that authorize them and what remedies exist**, and
   (US federal courts); the Allegheny Family Screening Tool (a US county system).
 - **Non-US counter-case:** *NJCM v. the Netherlands* (SyRI).
 - **State case:** Colorado law as the rule maker: CORA as a statute, with its
-  exemptions and remedies; the Colorado AI Act (SB 24-205) and its amendments;
+  exemptions and remedies; the Colorado AI Act (SB 24-205, repealed and
+  reenacted as SB 26-189, effective January 1, 2027);
   and the Colorado General Assembly, whose regular session runs from January to
   May, as the audience for testimony.
 
-<!-- TODO: verify before the term. Re-check the Colorado AI Act's (SB 24-205)
-effective date, amendments, and current status, and update this sheet and the
-Week 9 and Week 10 slides to match. -->
+<!-- TODO: verify before the term. Re-check SB 26-189's status and any court
+challenge (a federal court paused enforcement of SB 24-205 in April 2026). -->
 
 The Colorado AI Act's status and dates have changed since it passed. Check its
 current status on the Colorado General Assembly's site before you cite it, and

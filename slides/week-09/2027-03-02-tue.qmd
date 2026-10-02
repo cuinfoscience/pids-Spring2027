@@ -105,7 +105,7 @@ TODO: verify the judgment date and holding; consider showing one paragraph of th
 ::: {.case-local}
 - **CORA as a statute:** the county records you tracked in Module 2 were released, redacted, or withheld under state law. Each exemption the county cited should point back to a law that authorizes it, usually a section of CORA or another state statute.
 - **Exemptions and remedies:** the statute that lets an agency withhold also says what a requester can do about it.
-- **The Colorado AI Act (SB 24-205)** and its amendments: state rules for high-risk AI systems used in consequential decisions.
+- **The Colorado AI Act:** SB 24-205 (2024) was repealed and reenacted as SB 26-189 (signed May 14, 2026; effective January 1, 2027), which drops impact assessments for disclosure duties on automated decision-making technology. Exemption, negotiated in the open.
 - **The Colorado General Assembly** (regular session January to May) is the audience for Piece 3 testimony.
 - Prompt: **Which exemption in your Module 2 tracker would you most want the legislature to revisit?**
 :::

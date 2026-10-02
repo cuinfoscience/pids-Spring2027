@@ -25,7 +25,8 @@ first, then search the repository for the old value and update each artifact.
       last class Thu Apr 22; finals Apr 26–30).
 - [ ] Set classroom and office hours in `syllabus/syllabus.tex`
       (`\classroom`, `\instructorofficehours`) and `index.qmd`.
-- [ ] Re-check the Colorado AI Act (SB 24-205): effective date and amendments.
+- [ ] Re-check SB 26-189 (replacing the Colorado AI Act, SB 24-205) and any
+      court challenge.
 - [ ] Confirm that Boulder County's Public Records Archive (Open Records
       Center) is public and has enough released requests for Module 2;
       shortlist candidates and update `handouts/module-2/`.
