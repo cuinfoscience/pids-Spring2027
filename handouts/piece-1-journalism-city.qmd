@@ -75,7 +75,7 @@ reproduced.
   Sun. Read that outlet's opinion submission guidelines and follow them.
 - A **one-paragraph pitch** to that outlet's opinion editor: the argument in
   one sentence, why now, why you, and the word count.
-- Structure from Book Chapter 7: a hook, a nut graf, an argument built on your
+- Structure from Book Ch 14 (op-eds): a hook, a nut graf, an argument built on your
   evidence, and a concrete **ask** of a city body or official that can act.
 
 You are not required to submit the op-ed to the outlet. If you want to, talk
@@ -100,11 +100,11 @@ the claim your op-ed makes.
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Jan 19 | Enclosure and the watchdog | Ch 4, Ch 5 | Read Bruns (2019) and Zong and Matias (2024). Start a list of city datasets you might use. |
-| **Thu Jan 21** | [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd) | Ch 5 tutorial | Reproduced the false positive and false negative rates; logged divergences; read the Flores, Bechtel, and Lowenkamp rejoinder. Decide whether "Machine Bias" or the local story is your finding. |
-| Tue Jan 26 | Openness: posting is not publishing | Ch 6 | Picked your city dataset. Wrote down its license or terms. |
-| **Thu Jan 28** | [Lab: a responsible scraper and a city dataset](labs/lab-week-04.qmd) | Ch 4 and Ch 6 tutorials | Collected, cleaned, and documented your city data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
-| Tue Feb 2 | The op-ed | Ch 7 | Chose your outlet and read its submission rules. Drafted your hook, nut graf, and ask. |
+| Tue Jan 19 | Enclosure and the watchdog | Ch 3 (enclosure), Ch 6 | Read Bruns (2019) and Zong and Matias (2024). Start a list of city datasets you might use. |
+| **Thu Jan 21** | [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd) | Ch 6 tutorial | Reproduced the false positive and false negative rates; logged divergences; read the Flores, Bechtel, and Lowenkamp rejoinder. Decide whether "Machine Bias" or the local story is your finding. |
+| Tue Jan 26 | Openness: posting is not publishing | Ch 3 (openness) | Picked your city dataset. Wrote down its license or terms. |
+| **Thu Jan 28** | [Lab: a responsible scraper and a city dataset](labs/lab-week-04.qmd) | Ch 3 (enclosure and openness) tutorials | Collected, cleaned, and documented your city data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
+| Tue Feb 2 | The op-ed | Ch 14 | Chose your outlet and read its submission rules. Drafted your hook, nut graf, and ask. |
 | **Thu Feb 4** | Studio: Piece 1 | | Full draft of the op-ed and pitch; artifact runs from a fresh clone; installed-base note drafted. Trade drafts with a classmate. |
 | **Fri Feb 5** | | | **Submit by 11:59 pm.** |
 

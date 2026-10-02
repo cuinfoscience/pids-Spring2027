@@ -1,72 +1,103 @@
 ---
-title: "Lab, Week 10: Test the audit"
-subtitle: "Thursday, March 11, 2027 · Module 3: Assurance / State · Book Ch 13"
-description: "Add shape, range, and regression tests to the audit, catch a deliberate bug, run the tests in continuous integration, and write a post-incident review."
+title: "Lab, Week 10: From state documents to a table"
+subtitle: "Thursday, March 11, 2027 · Module 3: Law / State · Book Ch 4 (oversight), Ch 7"
+description: "Extract tables and text from Colorado state documents (bill text, fiscal notes, agency reports) or released records, and build an exemptions and remedy ledger mapped to state law."
 ---
 
 ## Goal
 
-Make the audit fail loudly when something goes wrong. An audit that silently
-produces different numbers after a library update is not assurance. By the end
-of the lab your Piece 3 pipeline is tested, the tests run on every push, and
-you have practiced the engineering habit of reviewing an incident without blame.
+Turn state documents, or records the county released through its Public
+Records Archive, into a table you can analyze, and turn withholdings, redactions,
+and silences into evidence with a remedy attached. By the end of the lab you
+have Piece 3's extraction notebook and a first draft of its exemptions and
+remedy ledger.
 
 ## Before the lab
 
-- Read Book Ch 13, "From the Ch 12 audit to a tested pipeline" through
-  "Continuous integration."
-- Have last week's audit running. Install `pytest` if you have not:
-  `pip install pytest`.
+- Read the tutorial in Book Ch 7 (law) on going from a PDF to a table, and the
+  exemptions and remedy ledger tutorial in Book Ch 4 (oversight). Both work on
+  county documents; you apply the same steps to your state documents or
+  released records.
+- **Gather your corpus** in `labs/week-10/data/raw/` and do not edit it: state
+  documents that bear on your bill or issue (bill text and its versions, fiscal
+  notes, agency reports) from the Colorado General Assembly and state agencies,
+  or released records from the county's Public Records Archive.
+- Bring last week's `exemptions-to-statute.csv`.
+- Install the PDF library the tutorial uses: `pip install pdfplumber`.
 
-## Steps (Book Ch 13 tutorial)
+## Steps
 
-Work in `labs/week-10/` (copy your Week 9 pipeline in, or work in `piece-3/`
-directly).
+Work in `labs/week-10/`.
 
-1. **Make a fixture.** Build a small synthetic file with the same columns as
-   your evaluation set, as the tutorial describes, so that every intersectional
-   cell has both positive and negative labels. It can be committed and runs in
-   under a second with no network.
-2. **Shape tests** (`tests/test_shape.py`): the audit output has the groups and
-   columns you expect.
-3. **Range tests** (`tests/test_ranges.py`): rates are between 0 and 1; group
-   sizes are positive; nothing is `NaN` where it should not be.
-4. **A regression test** (`tests/test_regression.py`): the audit on the fixture
-   reproduces a saved snapshot of results.
-5. **Run `pytest`** and get everything passing.
-6. **Introduce a bug on purpose,** as the tutorial does (for example, flip a
-   label or drop a group). Confirm that a test catches it. If none does, write
-   the test that would have.
-7. **Add continuous integration.** Create a GitHub Actions workflow in your
-   portfolio repository's `.github/workflows/` folder that installs your
-   dependencies and runs `pytest` on every push. Push and watch it run on
-   GitHub's **Actions** tab. Get it green.
-8. **Write a post-incident review** of the deliberate bug in
-   `labs/week-10/post-incident-review.md`: what happened, how it was detected,
-   what the impact would have been, and what you changed. No blame, only
-   mechanisms.
-9. **Add a changelog entry** for the tests.
+### 1. Extract (Book Ch 7 tutorial)
+
+1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can
+   confirm they have the same documents.
+2. **Record each document's identity:** for state documents, the bill number,
+   version, or report title and date; for released records, the archive
+   request identifier.
+3. **Try the text layer first.** Born-digital PDFs have one; open them with
+   `pdfplumber` and extract text and tables.
+4. **Only if a file is a scan,** use OCR as the tutorial describes, and note in
+   your table which rows came from OCR.
+5. **Build one table** in which every row records its source file and page.
+   Parse dates and amounts in code.
+6. **Spot-check ten rows** against the PDFs by hand, and record the result.
+
+### 2. The exemptions and remedy ledger
+
+Follow the tutorial in Book Ch 4 (oversight).
+
+Start from last week's mapping. Make `labs/week-10/exemptions-remedy-ledger.csv`
+with one row per redaction, withholding, or unanswered question: document, page
+(if any), the ground cited **verbatim**, the **section of state law** behind it
+(from your Week 9 mapping, or "unclear"), and the kind of record. If a request
+was closed without records, log that as a row too, with dates. Then count:
+which grounds and sections are cited most, for which kinds of records?
+
+For each gap (each thing withheld, redacted, or never answered), add:
+
+- what you could not learn;
+- the remedy or escalation path that exists (a new request to the custodian,
+  review by a court, a question to a General Assembly committee in testimony,
+  an amendment to the statute, a complaint to the body the law makes
+  responsible for enforcement);
+- **who holds it** (a named office, body, or committee); and
+- what it would cost in time and money.
+
+You document these paths; you do not pursue them. If your bill or issue
+concerns the Colorado AI Act, record which body the current text makes
+responsible for enforcement, and cite the version you checked, with the date.
+
+### 3. Choose your bill or issue
+
+Choose the bill or issue and the General Assembly committee you will testify to
+for Piece 3, from the instructor's list (or clear another with the instructor
+today). Record them in `labs/week-10/README.md`, with the hearing date if one is
+set.
 
 ## Deliverable
 
 Commit and push by the end of the day:
 
-- the fixture, the three test files, and the workflow file
-- `labs/week-10/post-incident-review.md`
-- an updated `CHANGELOG.md`
+- `labs/week-10/extract.ipynb`, the output table in `data/clean/`, and a file of
+  hashes
+- `labs/week-10/exemptions-remedy-ledger.csv` (or `.yaml`)
+- `labs/week-10/README.md` with your bill or issue and committee
 
-A green check on your latest commit on GitHub is part of the deliverable. Labs
-are graded complete or incomplete.
+Do not commit personal information about private individuals that appears in
+released records. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] `pytest` passes locally.
-- [ ] Your deliberate bug made at least one test fail.
-- [ ] The Actions workflow ran on GitHub and passed.
-- [ ] The post-incident review names a mechanism, not a person.
+- [ ] Every row of your table traces to a file and page.
+- [ ] Your ten-row spot check is recorded.
+- [ ] Every redaction or withholding is in the ledger with the verbatim ground and a section of state law (or "unclear").
+- [ ] Every gap in the ledger names who holds the next step.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance-state.qmd). Spring break follows. After it, the
-report workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due Fri
-Mar 26.
+[Piece 3](../piece-3-law-state.qmd). Spring break follows. After it, the
+testimony workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due
+Fri Mar 26. Bring a one-paragraph draft of what you will ask the committee to
+do.

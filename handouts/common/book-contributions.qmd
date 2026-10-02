@@ -24,7 +24,7 @@ weaknesses:
 - **Explanations written from the far side of understanding:** correct, but
   skipping the step where a first-time reader gets stuck.
 - **Examples that decay:** a portal moves, an endpoint changes, a dataset is
-  retired. (Module 4 is about exactly this.)
+  retired. (Module 2 is about exactly this.)
 
 You are reading the material for the first time, and you are doing the labs
 against live public data. That makes you the book's best reviewer for the
@@ -98,18 +98,26 @@ a piece. Each row below is chapter-scale when it includes the parts above.
 | **Local case** | The chapter's running example could be a Colorado city, county, or state case you worked on | A section that runs the chapter's method on that case, with public data you can redistribute or a fetch script |
 | **Counter-case** | The chapter's argument is US-centric or untested elsewhere | A section on a non-US case that tests the chapter's claim, with sources |
 | **Lineage method** | A profession's method from the course (verification, discovery, workpapers, advocacy planning) is named but never taught | A section that teaches the method as data practice, with a tutorial |
-| **Critique** | The chapter overclaims, or the framework fails for a case you know | A section that states the limit, with evidence, and what a reader should do about it (Chapter 23 on the limits of the framework is new this term and especially open to this) |
+| **Critique** | The chapter overclaims, or the framework fails for a case you know | A section that states the limit, with evidence, and what a reader should do about it (Chapter 20 on the limits of the framework is new this term and especially open to this) |
 | **Exercises** | A chapter's exercises are vague, unverifiable, or do not reach real public data | A new graduated exercise set (guided to open-ended) with expected outputs and at least one exercise runnable on a laptop against real public data |
 
-Part V genre chapters (op-eds, testimony, reports, public comments, research
-proposals, archival deposits) must end with a submittable artifact. A
+The genre chapters in Part IV (op-eds, reports, research proposals,
+testimony, public comments, and archival deposits) must end with a submittable
+artifact. A
 contribution to one of those chapters should keep that promise or strengthen
 it.
 
-The book is being restructured this term to match the course modules. Chapter
-numbers on this page follow the new order (for example, Chapter 9 is Law and
-Chapter 12 is Accounting and Auditing). Before you propose a change, check that
-the section you want to change still exists on the book's `main` branch.
+The book is being regrouped by theme this term, independent of the course:
+Part I, pressures and values (Chapters 1–5); Part II, lineages (6–10); Part
+III, adjacent conversations (11–13); Part IV, genres (14–19); and Part V,
+closing (20). Chapters 3, 4, and 5 each pair a pressure with the value that
+answers it (enclosure and openness, exemption and oversight, erosion and
+ownership). The course assigns the chapters out of order, module by module.
+Chapter numbers on this page follow the regrouped numbering (for example,
+Chapter 7 is Law and Chapter 8 is Accounting and Auditing). Until the
+regrouping reaches the book's `main` branch, chapter file names may still carry
+older numbers, so find your chapter by its title. Before you propose a change,
+check that the section you want to change still exists on `main`.
 
 ## Step 1: open the issue (by Fri Feb 12)
 
@@ -122,12 +130,13 @@ Your issue is that proposal.
    and pull requests first. If someone already proposed your idea, comment on
    theirs and pick a different one, or propose to divide the work.
 2. Click **New issue**. Title it with the chapter and the change, for example
-   `Ch 9: rewrite the CORA tracker tutorial around a released Boulder County corpus`.
+   `Ch 7: rewrite the CORA tracker tutorial around a released Boulder County corpus`.
 3. Paste the skeleton below and replace each bracketed prompt.
 
 ```markdown
-**Chapter and section:** [file name and nearest heading, for example
-`ch-09-law.qmd`, "Tutorial: a CORA tracker in SQLite"; or "new section after ..."]
+**Chapter and section:** [chapter number and topic, its file name on `main`,
+and the nearest heading; for example, Ch 7 (law), its CORA tracker tutorial;
+or "new section after ..."]
 
 **Kind of revision:** [broken tutorial / missing step / local case /
 counter-case / lineage method / critique / exercises]
@@ -164,7 +173,7 @@ With `gh` (in your clone of the fork from the [setup handout](setup.qmd)):
 ```bash
 cd ~/pids/Public-Interest-Data-Science-Book
 git fetch upstream                         # gh set up "upstream" when you forked
-git switch -c ch09-cora-corpus upstream/main   # one branch for your contribution
+git switch -c ch07-cora-corpus upstream/main   # one branch for your contribution
 ```
 
 If `git fetch upstream` fails, add the remote once:
@@ -190,12 +199,13 @@ Run the book's own pre-submission checks from `claude.md`:
 
 ```bash
 cd ~/pids/Public-Interest-Data-Science-Book
+CHAPTER=ch-NN-topic.qmd                     # replace with your chapter's file name on main
 quarto render --to html                     # clean build of the whole book
-wc -w ch-09-law.qmd                         # use your chapter's file name
-python -c "import sys; [print(n, l.rstrip()) for n, l in enumerate(open(sys.argv[1], encoding='utf-8'), 1) if chr(0x2014) in l]" ch-09-law.qmd
+wc -w "$CHAPTER"
+python -c "import sys; [print(n, l.rstrip()) for n, l in enumerate(open(sys.argv[1], encoding='utf-8'), 1) if chr(0x2014) in l]" "$CHAPTER"
                                             # prints nothing if there are no em-dashes
-grep -n 'callout-tip title="The Missing Manual"' ch-09-law.qmd
-grep -n 'callout-note title="In the Public Interest"' ch-09-law.qmd
+grep -n 'callout-tip title="The Missing Manual"' "$CHAPTER"
+grep -n 'callout-note title="In the Public Interest"' "$CHAPTER"
 ```
 
 Render the whole book, not only your chapter: a chapter rendered alone shows
@@ -212,7 +222,7 @@ to the book repository before the term, describe it here. -->
 With `gh`:
 
 ```bash
-git push -u origin ch09-cora-corpus
+git push -u origin ch07-cora-corpus
 gh pr create --repo cuinfoscience/Public-Interest-Data-Science-Book --base main --web
 ```
 
@@ -226,9 +236,9 @@ GitHub opens the form in your browser. Check that the **base repository** is
 
 Give the pull request a title that names the change, not the fact of a change:
 
-> Not this: "Update ch-09-law.qmd"
+> Not this: "Update the law chapter"
 >
-> This: "Ch 9: rewrite the CORA tutorial around a released county corpus"
+> This: "Ch 7: rewrite the CORA tutorial around a released county corpus"
 
 Paste this description and replace each bracketed prompt:
 

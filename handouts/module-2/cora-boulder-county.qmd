@@ -1,17 +1,31 @@
 ---
 title: "Using Boulder County's released CORA records"
-subtitle: "A practical guide for Module 2 and Piece 2"
-description: "What CORA is, how to find and choose requests Boulder County has already answered in its Public Records Archive, what metadata to record, how to read exemptions, the ethics of reusing records that name people, and filing your own request for the final project."
+subtitle: "A practical guide for Modules 2 and 3 (Pieces 2 and 3)"
+description: "What CORA is, how to find and choose requests Boulder County has already answered in its Public Records Archive, what metadata to record, how to read exemptions against state law, the ethics of reusing records that name people, and filing your own request for the final project."
 ---
 
-Piece 2 asks you to work with records that Boulder County has **already
+Modules 2 and 3 work with records that Boulder County has **already
 released** under the Colorado Open Records Act. You do not file new requests in
-Module 2. Instead, you choose one or more requests that someone else already
-filed and the county already answered, from the **Public Records Archive** in
-the county's Open Records Center, and you treat both the released records and
-the archive's request and response metadata as evidence. This guide covers the
-practical side. Book Chapter 9 ("FOIA, CORA, and the statutory geometry" and
-the tutorial that follows it) covers the legal and analytical side; read both.
+either module. Instead, you choose one or more requests that someone else
+already filed and the county already answered, from the **Public Records
+Archive** in the county's Open Records Center, and you treat both the released
+records and the archive's request and response metadata as evidence.
+
+The same records serve two modules:
+
+- **Module 2 (planning, county): what the county keeps and releases.** In
+  Piece 2 you log the requests you chose in a records tracker, alongside an
+  erosion audit of county records, as evidence of what Boulder County keeps,
+  loses, and gives out.
+- **Module 3 (law, state): how state law shapes what the county releases.** In
+  Piece 3 you return to the grounds the county cited for redacting or
+  withholding records and map each one to the section of state law that
+  authorizes it. CORA is a state statute: the county applies it, but the
+  Colorado General Assembly writes it.
+
+This guide covers the practical side. Book Ch 7 (law), with its discussion of
+FOIA and CORA and its CORA tracker tutorial, covers the legal and analytical
+side; read both.
 
 > **Where the county-specific facts come from.** The Boulder County procedures,
 > timelines, and fees below are summarized from the county's [Colorado Open
@@ -34,7 +48,7 @@ counterpart to the federal Freedom of Information Act, and it differs from FOIA
 in ways that matter: shorter deadlines, a different list of exceptions, and
 fees for staff time. Criminal justice records fall under a separate statute, the
 Colorado Criminal Justice Records Act (CCJRA), under which the custodian has
-more discretion to withhold. Book Chapter 9 explains why that difference
+more discretion to withhold. Book Ch 7 (law) explains why that difference
 matters.
 
 Three things to keep in mind:
@@ -59,7 +73,7 @@ As of October 2026, according to the county's page and Policy 5.04:
   Requests made by phone or e-mail are redirected there. The **County Attorney's
   Office** manages requests that come through the portal.
 - **The Open Records Center has a Public Records Archive** of records released
-  to earlier requesters. This is where Module 2 starts.
+  to earlier requesters. This is where Modules 2 and 3 start.
 - **Other records are already public.** The county asks requesters to search the
   Recording Division's public records database and the [County Commissioners'
   meeting and video archives](https://bouldercounty.gov/government/public-meetings/)
@@ -93,23 +107,25 @@ deposit went unpaid tell three different stories about access.
 
 Start in the **Public Records Archive** of the [Open Records
 Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx). Browse
-and search it for requests that bear on a data system, a vendor, a policy, or a
-program the county runs or buys.
+and search it for requests that bear on a plan, a land use matter, a records
+series, a data system, a vendor, or a program the county runs or buys.
+Planning and land use offices are a good place to start.
 
 <!-- TODO: verify before the term. Describe how the Public Records Archive is
 searched and browsed (keywords, offices, date filters) and what each archived
 entry displays, from a current look at the portal. -->
 
-A good choice for Piece 2:
+A good choice serves both modules:
 
-- **Concerns a system or decision you can testify about** to the Board of
-  County Commissioners: something with a public consequence and an office that
-  answers for it.
-- **Has released records you can turn into a table**: contracts, invoices,
-  policies, logs, spreadsheets, or meeting packets, not a single letter.
+- **Bears on a county matter you can comment on** (Piece 2): a plan, a land
+  use decision, a records series, or a system with a public consequence and an
+  office that answers for it, ideally one that connects to a live matter
+  before the Planning Commission or the Board of County Commissioners.
+- **Has released records you can work with**: contracts, invoices, policies,
+  logs, spreadsheets, plans, or meeting packets, not a single letter.
 - **Shows the process, not only the result**: an extension, a cost estimate, a
-  redaction, or a partial release gives your exemptions and remedy ledger
-  something to count.
+  redaction, or a partial release gives your tracker something to count in
+  Module 2, and gives you exemptions to map to state law in Module 3.
 - **Is not about a private individual's personal matter.** Choose requests
   about how the county governs, not about a neighbor.
 
@@ -142,7 +158,8 @@ Two habits make the tracker useful as evidence:
 - **Log the county's words, not your summary.** Paste the stated reason for a
   redaction or extension exactly.
 - **Log dates, so you can count working days.** Whether a response was timely
-  is a claim you may make in testimony; the tracker is where you prove it.
+  is a claim you may make in a public comment or in testimony; the tracker is
+  where you prove it.
 
 When the archive does not show a field, record that it is missing. "The
 archive does not say which exception was cited" is itself a finding about
@@ -151,13 +168,15 @@ what the public can learn.
 ## Reading exemptions
 
 When a released record is redacted or a record is withheld, the county should
-say why. In your exemptions ledger (Week 7 lab):
+say why. In Module 2 you record the grounds in your tracker; in Module 3 you
+read them against state law (the [Week 9](../labs/lab-week-09.qmd) and [Week
+10](../labs/lab-week-10.qmd) labs):
 
 1. Record each ground the county cited, **verbatim**, and which documents and
    pages it applied to.
-2. Match each ground to the provision of CORA (or another statute) it invokes,
-   using Book Chapter 9. If you cannot tell which provision a ground invokes,
-   log that.
+2. Match each ground to the section of state law it invokes (CORA, or another
+   statute such as the CCJRA), using the current statute text and Book Ch 7
+   (law). If you cannot tell which section a ground invokes, log that.
 3. Check whether non-exempt portions were released. A whole document withheld
    for a reason that seems to apply to only part of it is worth noting.
 4. Count: which grounds are cited most, for which kinds of records, by which
@@ -170,17 +189,23 @@ say why. In your exemptions ledger (Week 7 lab):
 
 Boulder County's other public records can fill in what the archive leaves out:
 
+- **planning documents and land use dockets,** including staff reports and
+  draft plans;
+- **Planning Commission agendas, minutes, and meeting packets;**
 - **Board of County Commissioners agendas, minutes, and meeting packets,** from
   the county's [public meetings page](https://bouldercounty.gov/government/public-meetings/)
   and the meetings and records archive it links to; and
 - **budget documents,** from the county's [budget
   page](https://bouldercounty.gov/government/budget-and-finance/county-budget/).
 
-Pick documents that bear on the same office, system, or vendor as your
+<!-- TODO: verify before the term. Add links to the county's planning
+documents, land use dockets, and Planning Commission agendas and packets. -->
+
+Pick documents that bear on the same office, plan, system, or vendor as your
 request. Compare what the county discusses in public with what was released,
-redacted, or withheld. In your testimony, "here is what the county discusses
-in public, and here is what it released (or would not release) when asked" is
-a strong structure.
+redacted, or withheld. In your public comment or testimony, "here is what the
+county discusses in public, and here is what it released (or would not
+release) when asked" is a strong structure.
 
 ## Ethics of reusing records that name people
 
@@ -208,8 +233,8 @@ name people.
 ## Filing your own request (final project only)
 
 Filing a new CORA request is an **optional final-project activity**, with the
-**instructor's approval**, for a student who deepens Piece 2 (or another piece
-with a county or state angle). Talk to the instructor before you draft
+**instructor's approval**, for a student who deepens Piece 2 or Piece 3 (or
+another piece with a county or state angle). Talk to the instructor before you draft
 anything.
 
 <!-- TODO: instructor decision pending. Decide the rules for optional
@@ -257,7 +282,7 @@ records released to you may be posted in the Public Records Archive.
 ### Letter template
 
 Paste this into the Open Records Center's request description and replace
-each bracketed part. (Book Chapter 9 has an annotated example.)
+each bracketed part. Book Ch 7 (law) has an annotated example.
 
 ```text
 This is a request under the Colorado Open Records Act (CORA),

@@ -1,30 +1,73 @@
 ---
-title: "Lab, Week 6: The records tracker and the evidence ledger"
-subtitle: "Thursday, February 11, 2027 · Module 2: Law / County · Book Ch 8, Ch 9"
-description: "Build a records tracker in SQLite from Boulder County's Public Records Archive and an evidence ledger for a deployed system."
+title: "Lab, Week 6: An erosion audit of county records"
+subtitle: "Thursday, February 11, 2027 · Module 2: Planning / County · Book Ch 5 (erosion), Ch 7, Ch 9"
+description: "Audit link rot for Boulder County planning pages and documents, recover what you can from the Wayback Machine, write a datasheet, and build a SQLite records tracker from the county's Public Records Archive."
 ---
 
 ## Goal
 
-Turn the released requests you chose from Boulder County's Public Records
-Archive into a structured record that can carry evidence, and start a ledger of
-what you know (and cannot learn) about the county office or system your
-request(s) concern. Both feed Piece 2.
+Measure how part of Boulder County's public record is eroding, recover what can
+be recovered, document what it is, and turn the released requests you chose
+from the county's Public Records Archive into a structured record of what the
+county keeps and releases. These are the core of Piece 2's technical artifact.
 
 ## Before the lab
 
-- Read Book Ch 9, "Tutorial: a CORA tracker in SQLite," and Ch 8, "The evidence
-  ledger."
+- Read the erosion tutorial in Book Ch 5 (erosion): the link-rot audit, Wayback
+  recovery, and the datasheet. The tutorial's example is a federal dataset; you
+  run the same steps on county records.
+- Read the CORA tracker tutorial in Book Ch 7 (law).
+- **Choose a county records series or dataset.** Good candidates have pages,
+  documents, and download links you can list: for example, a county plan and
+  its supporting documents, a land use docket, or a run of Planning Commission
+  or Board of County Commissioners agendas, minutes, and packets. Bring a list
+  of at least 20 URLs connected to it: landing pages, documents, data files,
+  older versions, and pages that link to it.
 - Choose your request(s) from your Week 4 shortlist. Download the released
   records and note each request's identifier, URL, and every date the archive
   shows.
 - Optional: Warren et al. (2025), "RequestAtlas."
 
+<!-- TODO: verify before the term. Post links to Boulder County's planning,
+land use docket, and Planning Commission pages that are suitable for the
+link-rot audit. -->
+
 ## Steps
 
-### 1. The records tracker (Book Ch 9 tutorial)
+Work in `labs/week-06/`.
 
-1. Create the tracker database from the Ch 9 schema: requests, responses,
+### 1. The link-rot audit
+
+Follow the tutorial in Book Ch 5 (erosion).
+
+1. Put your URLs in `labs/week-06/urls.csv` with a column saying what each one
+   is (landing page, document, data file, linking page).
+2. Use the tutorial's classifier to request each URL, with a `User-Agent` that
+   identifies you and a pause between requests.
+3. Classify each result: live, redirected on the same host, redirected
+   off-site, client error, server error, timeout, DNS failure, other. Record the
+   **date and time** of each check.
+4. Look harder at redirects. A redirect to a generic landing page returns a
+   success code and gives you nothing; the tutorial shows how to catch it.
+5. Summarize: how much of this part of the county's public record is intact?
+
+### 2. Wayback recovery
+
+For each rotted URL, check the Internet Archive's Wayback Machine for captures,
+as the Ch 5 (erosion) tutorial shows. Record the closest capture's URL and date, and whether it
+contains what the original did (a page shell without the document is not a
+recovery). List what could not be recovered.
+
+### 3. The datasheet
+
+Following Book Ch 5 (erosion) and Gebru et al. (2021), start
+`labs/week-06/datasheet.md` for the records series or dataset: motivation, composition, collection, preprocessing, uses, distribution, and
+maintenance. Add a section the county did not have to write: **what is now
+missing**, from your audit.
+
+### 4. The records tracker (Book Ch 7 tutorial)
+
+1. Create the tracker database from the tutorial's schema: requests, responses,
    follow-ups, and documents. Make sure it captures the fields the archive
    gives you: **office, dates requested and closed, outcome, redactions (the
    grounds cited, verbatim), exemptions cited, and fees**, plus the archive URL
@@ -42,51 +85,40 @@ request(s) concern. Both feed Piece 2.
    three-working-day window, and those that took longer than the extended
    ten-working-day window.
 
-<!-- TODO: verify with the book. Confirm the Ch 9 tutorial's schema and
+Keep the cited grounds verbatim: in Module 3 (the Week 9 lab) you map each one
+to the section of state law that authorizes it.
+
+<!-- TODO: verify with the book. Confirm the Ch 7 tutorial's schema and
 working-day clock fit archived (already closed) requests, and whether
 students should pool tracker rows in a class repository. -->
-
-### 2. The evidence ledger (Book Ch 8 tutorial)
-
-In `labs/week-06/evidence-ledger.ipynb`, build a ledger for the county office
-or system your request(s) concern:
-
-1. Find every public document you can about it: Board of County Commissioners
-   agendas and packets, budget lines, contracts already posted, news coverage.
-2. For each, record `source`, `date`, `type`, `what_it_tells_us`, and
-   `what_it_doesnt`.
-3. Treat silences as entries. If no document states something you need, add a
-   row that says so, with the date you looked.
-4. Mark which gaps the released records fill, and which they do not.
-
-### 3. Decide on your corpus
-
-Confirm that the released records you chose can become a table next week. If
-they are too thin, choose another request from the archive now, or plan
-supplementary county records (Board of County Commissioners agendas, minutes,
-and packets; budget documents; see the
-[guide](../module-2/cora-boulder-county.qmd#supplementing-the-archive)).
 
 ## Deliverable
 
 Commit and push by the end of the day:
 
+- `labs/week-06/urls.csv`, the audit notebook or script, and the dated results
+- the Wayback recovery table
+- `labs/week-06/datasheet.md` (a draft is fine)
 - `labs/week-06/tracker.ipynb` (or `.py`) that creates the schema, inserts your
   rows from the archive, computes the working-day clock, and runs the
   timeliness query
-- `labs/week-06/evidence-ledger.ipynb` and the ledger exported to CSV
-- one line in `labs/week-06/README.md`: which released request(s) you chose, and any supplementary records
+- one line in `labs/week-06/README.md`: which records series or dataset you
+  audited, and which released request(s) you chose
 
-Labs are graded complete or incomplete.
+Do not commit personal information about private individuals that appears in
+released records. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
+- [ ] Every URL has a classification and a check date.
+- [ ] Redirects to generic pages are caught, not counted as live.
+- [ ] Every rotted URL has a recovery result, including "not recoverable."
 - [ ] Your chosen request(s) are in the tracker with verbatim grounds, every date, and the archive URL.
 - [ ] The timeliness query runs.
-- [ ] Your ledger has at least five rows, including at least one documented silence.
-- [ ] You know which corpus you will extract next week.
 
 ## Connects to
 
-[Piece 2](../piece-2-law-county.qmd). **Book contribution issues are due
+[Piece 2](../piece-2-planning-county.qmd). **Book contribution issues are due
 tomorrow, Friday, February 12** (see [Book contributions](../common/book-contributions.qmd)).
+Next week you decide whether this records series or dataset needs a
+stewardship plan or a refusal specification.

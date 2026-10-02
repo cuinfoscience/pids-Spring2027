@@ -1,94 +1,73 @@
 ---
-title: "Lab, Week 14: Stewardship plan or refusal specification"
-subtitle: "Thursday, April 8, 2027 · Module 4: Planning / Federal · Book Ch 18, Ch 19"
-description: "Audit a classification schema, then write either a stewardship plan (tiered access with a threat model; retention, migration, custody, wind-down) or a refusal specification."
+title: "Lab, Week 14: Test the audit"
+subtitle: "Thursday, April 8, 2027 · Module 4: Assurance / Nation · Book Ch 10"
+description: "Add shape, range, and regression tests to the national audit, catch a deliberate bug, run the tests in continuous integration, and write a post-incident review."
 ---
 
 ## Goal
 
-Decide what your federal dataset needs: someone to keep it well, or a decision
-that parts of it should not be kept, linked, or released at all. Then write that
-decision down precisely enough that someone else could carry it out. This is
-the last part of Piece 4's technical artifact.
+Make the audit fail loudly when something goes wrong. An audit that silently
+produces different numbers after a library update is not assurance. By the end
+of the lab your Piece 4 pipeline is tested, the tests run on every push, and
+you have practiced the engineering habit of reviewing an incident without blame.
 
 ## Before the lab
 
-- Read Book Ch 18, "The tutorial: tiering the Boulder campaign finance file"
-  (including the threat model), and Book Ch 19, "Technical component 1: the
-  category audit" and "Technical component 2: the refusal specification."
-- Read Carroll et al. (2020), the CARE Principles.
-- Bring last week's datasheet and stakeholder map.
+- Read the test-suite tutorial in Book Ch 10 (engineering), which takes the
+  Ch 8 audit to a tested pipeline, through its section on continuous
+  integration.
+- Have last week's audit running. Install `pytest` if you have not:
+  `pip install pytest`.
 
-## Steps
+## Steps (Book Ch 10 tutorial)
 
-### 1. Everyone: a category audit (Book Ch 19 tutorial)
+Work in `labs/week-14/` (copy your Week 13 pipeline in, or work in `piece-4/`
+directly).
 
-Audit your dataset's classification schema in `labs/week-14/category-audit.ipynb`:
-
-1. List each categorical field and its categories.
-2. For each, ask: who defined it, whom does it describe, who is merged into
-   "other" or left out, and what does the category make easy or hard to see?
-3. Count how many records fall into residual or unknown categories, by field.
-4. Note where the people described had any say in the categories (CARE's
-   "authority to control").
-
-### 2. Choose your path
-
-Use the audit, your stakeholder map, and the CARE Principles to decide.
-Write the decision and one paragraph of reasons in `labs/week-14/README.md`.
-
-### 3a. If you choose a stewardship plan (Book Ch 18 tutorial)
-
-Write `labs/week-14/stewardship-plan.md` and supporting files:
-
-- **Tiered access:** who may see what, at what level of detail, as in the
-  tutorial's views and `access_policy.yaml`.
-- **A threat model:** assets, actors and motivations, attack paths, current
-  mitigations, and gaps.
-- **Retention:** what is kept, for how long, and why.
-- **Migration:** what happens when formats, platforms, or hosts change.
-- **Custody:** who holds the data and who holds them accountable.
-- **Wind-down:** what happens when the steward can no longer continue.
-
-### 3b. If you choose a refusal specification (Book Ch 19 tutorial)
-
-Write `labs/week-14/refusal-spec.md` in the tutorial's structure:
-
-- **What is refused:** which fields, linkages, releases, or uses.
-- **For whom and by whom:** whose interests the refusal protects, and who
-  decided.
-- **Why:** grounded in your category audit and stakeholder map.
-- **Enforcement:** how the refusal is implemented and checked.
-- **Revisiting:** when and by whom the refusal is reconsidered.
-
-Compare your specification with the Stop LAPD Spying Coalition's "Algorithmic
-Ecology" in a short paragraph.
-
-### 4. Pick your rulemaking
-
-Choose the federal rulemaking you will comment on for Piece 4 from the
-instructor's list (or clear another open docket with the instructor today).
-Record the agency, docket number, and comment deadline in your README.
+1. **Make a fixture.** Build a small synthetic file with the same columns as
+   your evaluation set, as the tutorial describes, so that every intersectional
+   cell has both positive and negative labels. It can be committed and runs in
+   under a second with no network, which matters more than ever now that the
+   real data is national.
+2. **Shape tests** (`tests/test_shape.py`): the audit output has the groups and
+   columns you expect.
+3. **Range tests** (`tests/test_ranges.py`): rates are between 0 and 1; group
+   sizes are positive; nothing is `NaN` where it should not be.
+4. **A regression test** (`tests/test_regression.py`): the audit on the fixture
+   reproduces a saved snapshot of results.
+5. **Run `pytest`** and get everything passing.
+6. **Introduce a bug on purpose,** as the tutorial does (for example, flip a
+   label or drop a group). Confirm that a test catches it. If none does, write
+   the test that would have.
+7. **Add continuous integration.** Create a GitHub Actions workflow in your
+   portfolio repository's `.github/workflows/` folder that installs your
+   dependencies and runs `pytest` on every push. Push and watch it run on
+   GitHub's **Actions** tab. Get it green.
+8. **Write a post-incident review** of the deliberate bug in
+   `labs/week-14/post-incident-review.md`: what happened, how it was detected,
+   what the impact would have been, and what you changed. No blame, only
+   mechanisms.
+9. **Add a changelog entry** for the tests.
 
 ## Deliverable
 
 Commit and push by the end of the day:
 
-- `labs/week-14/category-audit.ipynb`
-- `labs/week-14/README.md` with your decision, reasons, and chosen docket
-- `stewardship-plan.md` with its supporting files, **or** `refusal-spec.md`
+- the fixture, the three test files, and the workflow file
+- `labs/week-14/post-incident-review.md`
+- an updated `CHANGELOG.md`
 
-Labs are graded complete or incomplete.
+A green check on your latest commit on GitHub is part of the deliverable. Labs
+are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] The category audit counts residual or unknown categories.
-- [ ] Your decision is justified with your own audit and map, not only in general terms.
-- [ ] The plan or specification is concrete enough for someone else to carry out.
-- [ ] Your docket is recorded.
+- [ ] `pytest` passes locally.
+- [ ] Your deliberate bug made at least one test fail.
+- [ ] The Actions workflow ran on GitHub and passed.
+- [ ] The post-incident review names a mechanism, not a person.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning-federal.qmd). Next Tuesday covers the public
-comment; read the notice for your docket and list its explicit questions before
-class.
+[Piece 4](../piece-4-assurance-nation.qmd). Next comes the report workshop
+(Tue Apr 13) and the studio (Thu Apr 15), with Piece 4 due Fri Apr 16.

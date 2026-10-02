@@ -8,7 +8,7 @@ description: "Take one portfolio piece further: deepen the analysis, recast it i
 |---|---|
 | **Weight** | 25% of the course grade |
 | **Due** | **Thursday, April 29, 2027, 11:59 pm** (finals period is April 26–30) |
-| **Book** | Ch 21 (Research Proposals, graduate option), Ch 22 (Archival Deposits), Ch 23 (The Limits of the Framework) |
+| **Book** | Ch 16 (Research Proposals, graduate option), Ch 19 (Archival Deposits), Ch 20 (The Limits of the Framework) |
 | **Folder** | `final-project/` in your portfolio repository |
 
 ## The idea
@@ -28,7 +28,8 @@ Take the analysis further in at least one of these ways:
   from Boulder County's Public Records Archive, or records from a new CORA
   request (see below).
 - **A second level of government:** carry a city finding to the county or
-  state, or a federal finding down to Boulder.
+  state, a county finding to the state, or a national finding down to Colorado
+  or Boulder.
 - **A comparison with the non-US counter-case:** run the same method, or test
   the same claim, against the module's counter-case.
 - **A fix for the gaps in your installed-base note:** build one of the elements
@@ -38,8 +39,8 @@ Your final README says which you chose and points to the new work.
 
 #### Optional: file a new CORA request
 
-A student who deepens Piece 2 (or another piece with a county or state angle)
-may file a CORA request for new records, **with the instructor's approval**.
+A student who deepens Piece 2 or Piece 3 (or another piece with a county or
+state angle) may file a CORA request for new records, **with the instructor's approval**.
 Colorado agencies typically have 3 working days to respond, extendable by up to
 7 more, so **file early** enough for the records to arrive before the deadline.
 The [guide to Boulder County's released CORA
@@ -53,12 +54,12 @@ final-project CORA requests: approval, latest filing date, and who pays fees
 ### 2. Recast
 
 Rewrite the piece in **one of the course's other genres**: any of the four
-except the one the piece was first written in. For example, turn the Piece 3 audit into an
-op-ed, or the Piece 2 records into a report. The genres are op-ed (Book Ch 7),
-testimony (Ch 11), report (Ch 15), and public comment (Ch 20).
+except the one the piece was first written in. For example, turn the Piece 4
+audit into an op-ed, or the Piece 2 records into a report. The genres are op-ed
+(Book Ch 14), public comment (Ch 18), testimony (Ch 17), and report (Ch 15).
 
 **Graduate students (INFO 5871)** may instead use the **research-proposal**
-genre (Book Ch 21): for example, a specific-aims page with a data management
+genre (Book Ch 16): for example, a specific-aims page with a data management
 plan, proposing the study your piece suggests.
 
 The recast text must be written for a **named audience** that fits the new
@@ -69,7 +70,7 @@ and the evidence you foreground should all change.
 ### 3. Archive
 
 Deposit the final technical artifact and the recast text on **Zenodo**, or
-another repository that mints a **DOI** (Book Ch 22). **A DOI is required.** An
+another repository that mints a **DOI** (Book Ch 19). **A DOI is required.** An
 Internet Archive item identifier does not meet the requirement. You may also
 mirror the deposit on the Internet Archive if you like, linking the two
 records, but the mirror is optional and does not replace the DOI.
@@ -108,7 +109,7 @@ that answers four questions:
 1. **Whose interests does this work serve, and whom might it harm?**
 2. **Which affected communities were not consulted?**
 3. **Where does the framework fail for this case?** (pressures, values, the
-   installed base, the lineage you borrowed from; see Book Ch 23)
+   installed base, the lineage you borrowed from; see Book Ch 20)
 4. **What would you do with more time?**
 
 **The reflection memo must be entirely your own.** No AI assistance of any
@@ -137,7 +138,7 @@ left out of it and why.
 | When | What |
 |---|---|
 | By Tue Apr 20 | Choose your piece and how you will deepen it. Recommended: have a draft deposit ready to try in the sandbox. |
-| **Tue Apr 20** | The limits of the framework; archiving workshop: deposit to Zenodo (practice in the Zenodo sandbox) and mint a DOI (Book Ch 22, Ch 23; graduate students also Ch 21). |
+| **Tue Apr 20** | The limits of the framework; archiving workshop: deposit to Zenodo (practice in the Zenodo sandbox) and mint a DOI (Book Ch 19, Ch 20; graduate students also Ch 16). |
 | **Thu Apr 22** | Book showcase and final studio. Bring your recast draft. |
 | Apr 23–28 | Finish the deepened artifact and recast text; publish the deposit; verify the DOI; write the reflection memo. |
 | **Thu Apr 29** | **Submit by 11:59 pm.** |
