@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - schedule.qmd
+    - docs/*.qmd
+    - docs/*.md
+    - handouts/**/*.qmd
+    - slides/**/*.qmd
+  resources:
+    - syllabus/syllabus.pdf
+
+website:
+  title: "INFO 4871/5871 · Public Interest Data Science"
+  site-url: "https://cuinfoscience.github.io/pids-Spring2027/"
+  repo-url: "https://github.com/cuinfoscience/pids-Spring2027"
+  repo-actions: [edit, issue]
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: schedule.qmd
+        text: Schedule
+      - href: syllabus/syllabus.pdf
+        text: Syllabus (PDF)
+      - href: handouts/index.qmd
+        text: Handouts
+      - href: slides/index.qmd
+        text: Slides
+      - text: Textbook
+        href: "https://cuinfoscience.github.io/Public-Interest-Data-Science-Book/"
+    right:
+      - href: docs/course-design.md
+        text: Course design
+  page-footer:
+    left: "INFO 4871/5871 · Spring 2027 · University of Colorado Boulder"
+    right: "Text CC BY 4.0 · Code MIT"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    code-copy: true
+    link-external-newwindow: true
+
+execute:
+  eval: false

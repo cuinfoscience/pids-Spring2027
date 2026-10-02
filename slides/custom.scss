@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+// CU Boulder brand colors
+$cu-gold: #CFB87C;
+$cu-black: #000000;
+$cu-dark-gray: #565A5C;
+$cu-light-gray: #A2A4A3;
+
+$link-color: #2a6496;
+$presentation-heading-color: $cu-black;
+
+/*-- scss:rules --*/
+.reveal h1, .reveal h2 { border-bottom: 3px solid $cu-gold; padding-bottom: 0.15em; }
+.reveal .slide-number, .reveal .footer { color: $cu-dark-gray; }
+.reveal .callout { font-size: 0.8em; }
+.case-us { border-left: 6px solid #2a6496; padding-left: 0.5em; }
+.case-nonus { border-left: 6px solid #8a5a00; padding-left: 0.5em; }
+.case-local { border-left: 6px solid $cu-gold; padding-left: 0.5em; }

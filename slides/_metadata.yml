@@ -1,0 +1,10 @@
+format:
+  revealjs:
+    theme: [default, ../slides/custom.scss]
+    slide-number: true
+    preview-links: auto
+    chalkboard: false
+    footer: "INFO 4871/5871 · Public Interest Data Science · Spring 2027"
+    incremental: false
+    smaller: false
+toc: false

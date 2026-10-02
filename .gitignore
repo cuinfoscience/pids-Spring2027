@@ -1,0 +1,25 @@
+# Quarto
+/.quarto/
+/_site/
+**/*.quarto_ipynb
+*_files/
+
+# LaTeX build products (syllabus.pdf is committed)
+syllabus/*.aux
+syllabus/*.log
+syllabus/*.out
+syllabus/*.fls
+syllabus/*.fdb_latexmk
+syllabus/*.synctex.gz
+syllabus/*.toc
+syllabus/*.bbl
+syllabus/*.blg
+
+# Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# macOS
+.DS_Store

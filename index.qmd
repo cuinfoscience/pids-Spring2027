@@ -1,0 +1,49 @@
+---
+title: "Public Interest Data Science"
+subtitle: "INFO 4871 / INFO 5871 · Spring 2027 · University of Colorado Boulder"
+toc: false
+---
+
+Data-driven systems increasingly govern housing, labor, policing, public health,
+elections, and the environment, yet access to the data needed to scrutinize them
+is narrowing. This course asks how democratic societies can observe, audit, and
+hold accountable the data-intensive systems that now mediate public life, and
+what data scientists can do about it.
+
+|  |  |
+|---|---|
+| **Meets** | Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027) |
+| **Instructor** | Brian Keegan, Ph.D. · <brian.keegan@colorado.edu> |
+| **Textbook** | The open-source [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) book, which we read and revise together |
+| **Syllabus** | [PDF](syllabus/syllabus.pdf) |
+| **Submissions** | Canvas |
+
+## How the course works
+
+The course has four three-week modules. Each module borrows the methods of one
+public interest profession, works at one level of government, and ends with one
+portfolio piece: a technical artifact plus a public text.
+
+| Module | Weeks | Lineage | Level | Pressure → value | Genre | Piece due |
+|---|---|---|---|---|---|---|
+| Opening | 1–2 | All five | — | All six, introduced | — | — |
+| M1 | 3–5 | Journalism | City | Enclosure → openness | Op-ed | Fri Feb 5 |
+| M2 | 6–8 | Law | County | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
+| M3 | 9–10, 12 | Assurance (accounting and engineering) | State | Audit-washing → oversight (verification) | Report | Fri Mar 26 |
+| M4 | 13–15 | Planning, civic tech, refusal | Federal | Erosion → ownership | Public comment | Fri Apr 16 |
+| Closing | 16 | — | — | Limits of the framework | Archival deposit | Final project Thu Apr 29 |
+
+**Tuesdays** are for ideas: lecture, cases, and paired framing and critical
+readings. **Thursdays** are for labs that follow the textbook's tutorials, or
+for studio time on the current piece.
+
+## Grading
+
+| Component | Weight |
+|---|---|
+| Participation, including a required chapter-scale contribution to the textbook | 15% |
+| Four portfolio pieces (15% each) | 60% |
+| Final project | 25% |
+
+See the [schedule](schedule.qmd), the [handouts](handouts/index.qmd), and the
+[course design specification](docs/course-design.md) for details.
