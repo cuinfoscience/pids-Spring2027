@@ -97,14 +97,14 @@ TODO: verify the current legal basis and status of federal AI use-case inventori
 
 ::: {.case-us}
 - **NYC Local Law 144 (city):** employers using automated employment decision tools must commission a "bias audit" and publish a summary (Book Ch 8). It leaves open who is an adequate auditor, how data are collected, and what happens when an audit finds a problem.
-- **The Colorado AI Act, SB 24-205 (state):** obligations for developers and deployers of high-risk AI systems used in consequential decisions; amended since passage (Module 3).
+- **The Colorado AI Act (state):** SB 24-205 would have required impact assessments; it was repealed and reenacted as SB 26-189 (effective January 1, 2027), which keeps disclosure duties instead (Module 3).
 - **Audit-washing** (Goodman and Trehu 2023): the form of oversight without its substance.
 - Prompt: **What three things would a published audit need to show before you trusted it?**
 :::
 
 ::: {.notes}
 TODO: verify LL144's effective date and any compliance-rate figures before stating numbers (Book Ch 4, oversight, and Ch 8 cite estimates; check primary sources). Show one real published LL144 audit summary (anonymize the employer if appropriate).
-TODO: re-check SB 24-205's effective date, amendments, and status before class (course-design.md section 9).
+TODO: re-check SB 26-189's status and any court challenge before class (course-design.md section 9).
 :::
 
 ## Non-US counter-case: EU AI Act conformity assessment

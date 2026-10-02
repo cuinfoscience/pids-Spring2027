@@ -98,7 +98,7 @@ TODO: summarize one documented redesign (what changed, when, and who reported it
 ## State case: who in Colorado can act?
 
 ::: {.case-local}
-- **The Colorado AI Act (SB 24-205):** who enforces it, with what powers, and can a harmed resident go to court?
+- **The Colorado AI Act (SB 26-189, replacing SB 24-205):** who enforces it, with what powers, and can a harmed resident go to court?
 - **CORA:** what can a requester do when a record is withheld, and who pays for the fight?
 - Map the authority for the system in your evidence ledger: the deploying agency, the Attorney General, a General Assembly committee, the courts.
 - Your testimony (Piece 3) will ask a General Assembly committee to do one specific thing.

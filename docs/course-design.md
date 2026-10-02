@@ -283,10 +283,10 @@ mass comment campaigns and who is heard (critical).
 Family Screening Tool (a US county system). *Counter-case:* *NJCM v. the
 Netherlands* (SyRI) (non-US). *State case:* **Colorado law as the rule maker**:
 the Colorado Open Records Act (CORA) as a statute, with its exemptions and
-remedies; the Colorado AI Act (SB 24-205) and its amendments; and the Colorado
-General Assembly, whose regular session runs from January to May, as the
-audience for testimony. Re-check the AI Act's effective date and current status
-before the term.
+remedies; the Colorado AI Act (SB 24-205, repealed and reenacted as SB 26-189,
+signed May 14, 2026 and effective January 1, 2027); and the Colorado General
+Assembly, whose regular session runs from January to May, as the audience for
+testimony.
 
 ### Week 9
 
@@ -549,7 +549,8 @@ repository); the three pressure-and-value chapters are paired chapters of about
 # 9. Open items to verify before the term
 
 - [ ] Re-check the academic calendar dates.
-- [ ] Re-check the Colorado AI Act's (SB 24-205) effective date and amendments.
+- [ ] Re-check SB 26-189 (the Colorado AI Act's 2026 replacement) and any court
+      challenge before the term.
 - [ ] Confirm that the Boulder County Open Records Center's Public Records
       Archive is still public and has enough released requests for the class;
       shortlist candidate requests (planning and land use offices first)
