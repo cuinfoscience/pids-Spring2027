@@ -31,7 +31,9 @@ first, then search the repository for the old value and update each artifact.
       shortlist candidates and update `handouts/module-2/`.
 - [ ] Set the rules for optional final-project CORA requests.
 - [ ] Choose the local data story for Piece 1.
-- [ ] Choose the live federal rulemaking(s) for Piece 4 in early April.
+- [ ] Choose live Boulder County planning or land use matters open for comment
+      in February (Piece 2) and Colorado General Assembly bills or hearings in
+      March (Piece 3); shortlist federal bodies for Piece 4 reports.
 - [ ] Decide the final-project rubric and the pending handout rules.
 - [ ] Choose the critical readings marked "a reading on…" (Weeks 8, 12, 15).
 - [ ] Resolve the `TODO` notes in slides, handouts, and the textbook
