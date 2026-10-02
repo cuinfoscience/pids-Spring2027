@@ -8,8 +8,8 @@ subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism at the city le
 By the end of lab you can:
 
 1. Check `robots.txt` and terms of service before collecting, and record what you read.
-2. Fetch data with a polite function: named `User-Agent`, rate limit, retries, loud failures (Book Ch 4).
-3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 6).
+2. Fetch data with a polite function: named `User-Agent`, rate limit, retries, loud failures (Book Ch 3, enclosure).
+3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 3, openness).
 4. **Browse Boulder County's Public Records Archive** and shortlist released CORA requests for Piece 2.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,8 +17,8 @@ By the end of lab you can:
 | Min | Block |
 |---:|---|
 | 5 | Goals; preview of Module 2 |
-| 15 | Part A: `robots.txt`, terms of service, `polite_get()` (Ch 4) |
-| 20 | Part B: ingest, clean, and document a city dataset (Ch 6) |
+| 15 | Part A: `robots.txt`, terms of service, `polite_get()` (Ch 3, enclosure) |
+| 20 | Part B: ingest, clean, and document a city dataset (Ch 3, openness) |
 | 25 | Part C: browse the Public Records Archive and shortlist released requests |
 | 5 | Commit your work |
 | 5 | Exit ticket |
@@ -28,7 +28,7 @@ By the end of lab you can:
 
 - **Module:** M1, Journalism (Weeks 3–5), with a hand-off to M2
 - **Level of government:** **City** for the dataset; **County** for the Public Records Archive
-- **Pressure → value:** Enclosure → **Openness**; the archive previews Exemption → Oversight
+- **Pressure → value:** Enclosure → **Openness**; the archive previews Module 2's Erosion → Ownership (what the county keeps and releases)
 - **Genre:** op-ed (Piece 1); today builds the "city data you scraped or downloaded responsibly, with provenance" half
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm** · **Piece 2 due:** Fri Feb 26
 
@@ -44,7 +44,7 @@ TODO: link the handout on Boulder County's released CORA records (handouts/modul
 TODO: confirm where the book's raw campaign finance file lives and link it.
 :::
 
-## Part A: read before you scrape (Book Ch 4) {.smaller .scrollable}
+## Part A: read before you scrape (Book Ch 3, enclosure) {.smaller .scrollable}
 
 1. Fetch and parse `robots.txt` for your target site; test `can_fetch()` for your paths.
 2. Read the site's terms of service; note which clauses you rely on and any you depart from, and why.
@@ -60,11 +60,11 @@ rp.can_fetch("PIDS-Spring2027 (you@colorado.edu)", "/path/you/want")
 ```
 
 ::: {.notes}
-`polite_get()` is in Book Ch 4; students can copy it into a `scraper.py` module and reuse it all term.
-*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 4). We return to this in Module 2.
+`polite_get()` is in Book Ch 3 (enclosure); students can copy it into a `scraper.py` module and reuse it all term.
+*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 3, enclosure). We return to this in Module 3 (law at the state level).
 :::
 
-## Part B: ingest, clean, document (Book Ch 6) {.smaller .scrollable}
+## Part B: ingest, clean, document (Book Ch 3, openness) {.smaller .scrollable}
 
 1. Read everything as strings first (`dtype=str`, `keep_default_na=False`).
 2. Snake-case column names; parse dates with `errors="coerce"` and **count** the failures.
@@ -82,8 +82,8 @@ df["date"].isna().sum()   # report this number in your README
 ```
 
 ::: {.notes}
-Three habits from Ch 6: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline.
-Datasette publishing (Ch 6) is optional extension work, not required today.
+Three habits from Ch 3 (openness): keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline.
+Datasette publishing (Ch 3, openness) is optional extension work, not required today.
 :::
 
 ## Part C: preview Module 2 with the Public Records Archive
@@ -91,7 +91,7 @@ Datasette publishing (Ch 6) is optional extension work, not required today.
 - Boulder County posts records it has **already released** under CORA in the **Public Records Archive** of its Open Records Center.
 - **We do not file new CORA requests** today or in Module 2. For Piece 2, each of you chooses one or more requests someone else filed and the county already answered.
 - The archive's request and response metadata (office, dates requested and closed, outcome, redactions, exemptions cited, fees) is **data in its own right**.
-- Board of County Commissioners agendas, minutes, and packets, and budget documents, can supplement the archive.
+- Boulder County's planning documents, land use dockets, Board of County Commissioners and Planning Commission agendas, minutes, and packets, and budget documents supplement the archive.
 
 ::: {.notes}
 Portal: https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx (county CORA page: https://bouldercounty.gov/records/colorado-open-records-act/).
@@ -103,7 +103,7 @@ Filing a new CORA request is only an optional final-project activity, with instr
 ## Part C steps: browse and shortlist {.smaller .scrollable}
 
 1. Open the Public Records Archive in the Boulder County Open Records Center.
-2. Search and browse for requests about a data system, a vendor, a policy, or a program the county runs or buys.
+2. Search and browse for requests about planning and land use first, then about a records series, a data system, or a program the county runs.
 3. Prefer requests with released records you can turn into a table, and some trace of process (an extension, a fee, a redaction).
 4. Shortlist **two or three** requests. For each, record: request identifier, office, dates requested and closed, outcome, exemptions cited, fees, URL.
 5. Note what the archive does **not** show; a missing field is a finding.
@@ -111,7 +111,7 @@ Filing a new CORA request is only an optional final-project activity, with instr
 
 ::: {.notes}
 Steer students away from requests about a private individual's personal matter; Piece 2 is about how the county governs.
-You commit to your request(s) by the Week 6 lab (Thu Feb 11), where the metadata goes into the SQLite tracker from Book Ch 9.
+You commit to your request(s) by the Week 6 lab (Thu Feb 11), where the metadata goes into a SQLite tracker adapted from the Book Ch 7 (Law) tutorial. Module 3 reuses the same tracker.
 :::
 
 ## Commit your work {.smaller .scrollable}
@@ -140,7 +140,7 @@ git push
 
 ## Before next time (Tue Feb 2)
 
-- **Read:** Book Ch 7 (Op-Eds).
+- **Read:** Book Ch 14 (Op-Eds).
 - **Read (framing):** The OpEd Project handbook, selections.
 - **Read (critical):** Tressie McMillan Cottom, *Thick*, selections.
 - Read one recent op-ed in Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun; bring the link.
