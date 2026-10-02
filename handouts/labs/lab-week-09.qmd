@@ -1,0 +1,72 @@
+---
+title: "Lab, Week 9: A disaggregated audit"
+subtitle: "Thursday, March 4, 2027 · Module 3: Assurance / State · Book Ch 12"
+description: "Run a disaggregated, intersectional audit of a model trained on Colorado ACS data with fairlearn and scikit-learn, and wrap it in a manifest, thresholds, and a changelog."
+---
+
+## Goal
+
+Run an audit that refuses the single accuracy number, and make it verifiable:
+an outsider should be able to see what you audited, what you would have counted
+as a finding before you looked, and every change you made. This is the core of
+Piece 3's technical artifact.
+
+## Before the lab
+
+- Read Book Ch 12, "From financial audit to algorithmic audit" and the running
+  example that follows it.
+- Install the audit libraries in your course environment:
+
+  ```bash
+  pip install folktables fairlearn scikit-learn joblib
+  ```
+
+- Run the tutorial's first cell at home, because it **downloads ACS data** for
+  Colorado. Do not leave the download for the classroom network.
+
+## Steps (Book Ch 12 tutorial)
+
+Work in `labs/week-09/`, structured as the tutorial structures it.
+
+1. **Load the task.** Use `folktables` to load the `ACSIncome` task for
+   Colorado (`states=["CO"]`), with the survey year the tutorial uses. Split
+   into training and evaluation sets with a fixed random seed.
+2. **Train a simple model** with `scikit-learn`, as in the tutorial. The model is
+   deliberately ordinary; the audit is the point.
+3. **Write `thresholds.yaml` now, before you look at group results.** State
+   which metric gaps would count as a finding (for example, a difference in
+   false positive rates between groups larger than a value you choose), and give
+   a one-line reason for each. Commit it.
+4. **Disaggregate.** Use `fairlearn`'s `MetricFrame` to compute, by group:
+   `n`, selection rate, accuracy, false positive rate, and false negative rate.
+   Do it by race, by sex, and by **race and sex together** (intersectional).
+   Keep the `n` column: it tells your reader which numbers mean anything.
+5. **Compare to thresholds.** Write the result as pass, fail, or "too few cases
+   to say" for each group and metric.
+6. **Write `manifest.yaml`:** data source and vintage, task, model and
+   parameters, random seed, library versions, date.
+7. **Start `CHANGELOG.md`** with a dated entry for this run. Every later change
+   to data, code, or thresholds gets a new entry.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- `labs/week-09/audit.py` (or a notebook) that reruns the whole audit
+- `labs/week-09/thresholds.yaml`, `manifest.yaml`, and `CHANGELOG.md`
+- the by-group results as CSV
+
+Labs are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] `git log` shows `thresholds.yaml` committed before the results file.
+- [ ] Results include an intersectional breakdown with group sizes.
+- [ ] Rerunning the audit from a fresh clone produces the same numbers.
+- [ ] The manifest records library versions and the seed.
+
+## Connects to
+
+[Piece 3](../piece-3-assurance-state.qmd). Next week you test this pipeline and
+run the tests in continuous integration. Begin noting which Colorado state body
+should receive your report.

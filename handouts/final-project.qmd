@@ -1,0 +1,173 @@
+---
+title: "Final project"
+subtitle: "Deepen, recast, archive, reflect. Due Thu Apr 29, 2027, 11:59 pm"
+description: "Take one portfolio piece further: deepen the analysis, recast it in a new genre, archive it with a DOI, and write a 500-word critical-reflection memo."
+---
+
+| | |
+|---|---|
+| **Weight** | 25% of the course grade |
+| **Due** | **Thursday, April 29, 2027, 11:59 pm** (finals period is April 26–30) |
+| **Book** | Ch 21 (Research Proposals, graduate option), Ch 22 (Archival Deposits), Ch 23 (The Limits of the Framework) |
+| **Folder** | `final-project/` in your portfolio repository |
+
+## The idea
+
+Each portfolio piece was built in three weeks. The final project asks what one
+of them becomes with more time, a different audience, and a commitment to
+outlast the semester. You choose **one** of your four pieces and do four things
+with it.
+
+## The four parts
+
+### 1. Deepen
+
+Take the analysis further in at least one of these ways:
+
+- **New data:** a second source, a longer time span, more released requests
+  from Boulder County's Public Records Archive, or records from a new CORA
+  request (see below).
+- **A second level of government:** carry a city finding to the county or
+  state, or a federal finding down to Boulder.
+- **A comparison with the non-US counter-case:** run the same method, or test
+  the same claim, against the module's counter-case.
+- **A fix for the gaps in your installed-base note:** build one of the elements
+  you said was missing.
+
+Your final README says which you chose and points to the new work.
+
+#### Optional: file a new CORA request
+
+A student who deepens Piece 2 (or another piece with a county or state angle)
+may file a CORA request for new records, **with the instructor's approval**.
+Colorado agencies typically have 3 working days to respond, extendable by up to
+7 more, so **file early** enough for the records to arrive before the deadline.
+The [guide to Boulder County's released CORA
+records](module-2/cora-boulder-county.qmd#filing-your-own-request-final-project-only)
+covers the county's rules, scoping, and a letter template.
+
+<!-- TODO: instructor decision pending. Decide the rules for optional
+final-project CORA requests: approval, latest filing date, and who pays fees
+(course design, Section 9). -->
+
+### 2. Recast
+
+Rewrite the piece in **one of the course's other genres**: any of the four
+except the one the piece was first written in. For example, turn the Piece 3 audit into an
+op-ed, or the Piece 2 records into a report. The genres are op-ed (Book Ch 7),
+testimony (Ch 11), report (Ch 15), and public comment (Ch 20).
+
+**Graduate students (INFO 5871)** may instead use the **research-proposal**
+genre (Book Ch 21): for example, a specific-aims page with a data management
+plan, proposing the study your piece suggests.
+
+The recast text must be written for a **named audience** that fits the new
+genre, and it must follow the length and form conventions taught for that
+genre. A recast is not a trimmed copy of the original: the audience, the ask,
+and the evidence you foreground should all change.
+
+### 3. Archive
+
+Deposit the final technical artifact and the recast text on **Zenodo**, or
+another repository that mints a **DOI** (Book Ch 22). **A DOI is required.** An
+Internet Archive item identifier does not meet the requirement. You may also
+mirror the deposit on the Internet Archive if you like, linking the two
+records, but the mirror is optional and does not replace the DOI.
+
+Your deposit includes:
+
+- the artifact's code, a README, and data you are allowed to redistribute (in
+  preservation-friendly formats such as CSV, plain text, and PDF/A where
+  possible);
+- the recast text;
+- metadata: title, your name as creator, a description, keywords, the date, the
+  license, and links back to your sources; and
+- a license. The course default is CC BY 4.0 for text and MIT for code.
+
+Before you publish:
+
+- **Do not deposit what you do not have the right to share.** Check each
+  source's license or terms. Released public records can contain personal
+  information about private individuals; remove it or leave those files out.
+- **Practice first.** Zenodo runs a sandbox at
+  [sandbox.zenodo.org](https://sandbox.zenodo.org) for test deposits. Use it
+  during the Week 16 workshop.
+- **Treat publishing as permanent.** A published Zenodo record and its DOI
+  cannot simply be deleted, which is the point. Check your files and metadata
+  twice.
+
+After you publish, **verify the DOI resolves** (open `https://doi.org/` plus
+your DOI in a private browser window) and record it in your final README and on
+Canvas.
+
+### 4. Reflect
+
+A **500-word critical-reflection memo** (`final-project/reflection-memo.md`)
+that answers four questions:
+
+1. **Whose interests does this work serve, and whom might it harm?**
+2. **Which affected communities were not consulted?**
+3. **Where does the framework fail for this case?** (pressures, values, the
+   installed base, the lineage you borrowed from; see Book Ch 23)
+4. **What would you do with more time?**
+
+**The reflection memo must be entirely your own.** No AI assistance of any
+kind on this memo. It is not part of the deposit unless you choose to include
+it.
+
+**A submission without the reflection memo or the deposit is incomplete.**
+
+## What goes in the folder
+
+```
+final-project/
+├── README.md               which piece; how you deepened it; the DOI; how to run
+├── artifact/               the deepened technical artifact
+├── recast-text.md          the new-genre text, naming its audience
+├── reflection-memo.md      500 words, entirely your own
+└── installed-base-note.md  updated for the final version, with AI-use disclosure
+```
+
+The updated installed-base note is where you disclose AI use for the artifact
+and the recast text, and record the deposit's DOI, license, and what you
+left out of it and why.
+
+## Milestones
+
+| When | What |
+|---|---|
+| By Tue Apr 20 | Choose your piece and how you will deepen it. Recommended: have a draft deposit ready to try in the sandbox. |
+| **Tue Apr 20** | The limits of the framework; archiving workshop: deposit to Zenodo (practice in the Zenodo sandbox) and mint a DOI (Book Ch 22, Ch 23; graduate students also Ch 21). |
+| **Thu Apr 22** | Book showcase and final studio. Bring your recast draft. |
+| Apr 23–28 | Finish the deepened artifact and recast text; publish the deposit; verify the DOI; write the reflection memo. |
+| **Thu Apr 29** | **Submit by 11:59 pm.** |
+
+## Submission checklist
+
+- [ ] `final-project/README.md` names the piece you chose, how you deepened it, and the deposit's DOI.
+- [ ] The deepened artifact runs from a fresh clone.
+- [ ] `recast-text.md` is in a different course genre (or, for INFO 5871, a research proposal), names its audience, and follows the genre's conventions.
+- [ ] The deposit is published on Zenodo (or another DOI-minting repository), public, licensed, and its DOI resolves.
+- [ ] The deposit contains nothing you lack the right to share and no personal information about private individuals.
+- [ ] `reflection-memo.md` is about 500 words, answers all four questions, and is entirely your own.
+- [ ] `installed-base-note.md` is updated and ends with an AI-use disclosure.
+- [ ] Everything is committed and pushed, and your Canvas submission links to `final-project/` at your final commit and gives the DOI.
+
+## Rubric
+
+**Rubric: to be decided.** A draft list of criteria, without points:
+
+- the deepened analysis: technical soundness and reproducibility;
+- the recast public text: argument, evidence, and genre fit for the new
+  audience;
+- the archival deposit: DOI, metadata, license, and provenance; and
+- the critical-reflection memo.
+
+<!-- TODO: instructor decision pending. Decide the final-project rubric and its
+point breakdown (course design, Section 9). -->
+
+A submission without the reflection memo or the deposit is incomplete.
+
+Late work loses one letter grade for each day after the deadline without an
+approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for the
+AI policy.

@@ -1,0 +1,89 @@
+---
+title: "Lab, Week 4: A responsible scraper, a city dataset, and the Public Records Archive"
+subtitle: "Thursday, January 28, 2027 · Module 1: Journalism / City · Book Ch 4, Ch 6, Ch 9"
+description: "Build a scraper that respects robots.txt, terms of service, and rate limits; ingest, clean, and document a city dataset; and preview Module 2 by browsing Boulder County's Public Records Archive and shortlisting released requests."
+---
+
+## Goal
+
+Two jobs today. First, collect the city data for Piece 1 the responsible way and
+document it. Second, preview Module 2: browse the **Public Records Archive** in
+Boulder County's Open Records Center, where the county posts records it has
+already released under CORA, and shortlist requests you might analyze for
+Piece 2. You do not file any requests.
+
+## Before the lab
+
+- Read Book Ch 4, "A responsible scraper, from scratch," and Ch 6, "The running
+  example: Boulder campaign finance."
+- Pick your city dataset: Boulder campaign finance, or a Denver open data table.
+  Find its license or terms of use.
+- Read the [guide to Boulder County's released CORA
+  records](../module-2/cora-boulder-county.qmd).
+
+## Part A: a responsible scraper and a city dataset (about 45 minutes)
+
+Work in `labs/week-04/`.
+
+1. **Check before you collect.** For your source, read `robots.txt` and the
+   terms of service. Write down what they allow, in `labs/week-04/provenance.yaml`.
+   If there is a download or an API, use it instead of scraping.
+2. **Build the scraper or downloader** from the Book Ch 4 tutorial: it sends a
+   `User-Agent` that identifies you, checks `robots.txt`, waits between
+   requests, retries transient errors, and fails loudly on permanent ones.
+3. **Save the raw file untouched** in `data/raw/`, with the retrieval date in
+   the provenance file.
+4. **Clean it in code** (Book Ch 6 tutorial): read everything as strings first;
+   parse dates to ISO 8601; strip currency symbols; normalize names; flag, do
+   not drop, malformed rows. Write the cleaned table to `data/clean/`.
+5. **Document it:** a `README.md` for the dataset with columns, units, known
+   problems, and license. Note anything the portal does not tell you (no
+   versioning, no changelog, undocumented codes). That gap is evidence for your
+   op-ed.
+
+<!-- TODO: verify with the book. Ch 6 says the book provides
+`boulder_campaign_finance_raw.csv` in its data folder, but the book repository
+does not yet contain one. Students should collect from the live portal; confirm
+the current portal location before the lab. -->
+
+## Part B: browse the Public Records Archive (about 30 minutes)
+
+1. **Open the Public Records Archive** in the [Boulder County Open Records
+   Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx).
+2. **Search and browse** for requests that concern a data system, a vendor, a
+   policy, or a program the county runs or buys. Use the
+   [guide's criteria](../module-2/cora-boulder-county.qmd#finding-and-choosing-released-requests):
+   a system you could testify about, released records you can turn into a
+   table, and some trace of process (an extension, a fee, a redaction).
+3. **Shortlist two or three requests.** For each, record what the archive shows:
+   the request identifier, office, dates requested and closed, outcome, any
+   exemptions cited, any fees, and the URL.
+4. **Note what the archive does not show.** A missing field is a finding.
+
+You do not file any CORA requests in this lab or in Module 2. You commit to
+your request(s) by the Week 6 lab.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- `labs/week-04/` with your scraper or downloader, `data/raw/`, `data/clean/`,
+  `provenance.yaml`, and the dataset `README.md`
+- `labs/week-04/records-shortlist.md`: your two or three candidate requests
+  from the Public Records Archive, with the metadata above and one sentence
+  each on why it might work for Piece 2
+
+Labs are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] `provenance.yaml` records the `robots.txt` and terms check, the source URL, and the retrieval date.
+- [ ] Your code identifies itself and rate-limits.
+- [ ] The raw file is unchanged; every cleaning step is in code.
+- [ ] Your shortlist names two or three released requests with their metadata and URLs.
+
+## Connects to
+
+[Piece 1](../piece-1-journalism-city.qmd) (this is your city data) and
+[Piece 2](../piece-2-law-county.qmd) (your shortlist of released records). Book
+contribution issues are due Friday, February 12.

@@ -1,0 +1,154 @@
+---
+title: "Lab: reproduce \"Machine Bias\""
+subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism at the city level"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Load ProPublica's COMPAS data at a pinned commit and apply its documented filters.
+2. Reproduce false positive and false negative rates by race.
+3. Document divergences from the published numbers in a short methods note.
+4. Say which of Flores, Bechtel, and Lowenkamp's criticisms your reproduction can and cannot address.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 10 | Framing: what "reproduce" means; FPR, FNR, and the impossibility result |
+| 10 | Setup: clone or download, pin the commit, load the CSV |
+| 10 | Apply ProPublica's filters |
+| 15 | Compute FPR and FNR by race |
+| 10 | Check divergence; write the methods note |
+| 10 | Discuss the Flores et al. rejoinder |
+| 5 | Commit and exit ticket |
+| 5 | Buffer for help queue |
+| **75** | |
+
+## Where we are
+
+- **Module:** M1, Journalism (Weeks 3–5)
+- **Level of government:** city (today's data come from a county court system; Piece 1 extends to city data)
+- **Pressure → value:** Enclosure → **Openness** (ProPublica published its data and notebook)
+- **Genre:** op-ed; today you build the "reproduce one published finding" half of Piece 1's technical artifact
+- **Piece 1 due:** **Fri Feb 5, 11:59 pm**
+
+## Lab goal
+
+Reproduce one headline statistic from *Machine Bias* and document every choice that could make your number differ.
+
+- A **false positive** here: labeled Medium or High risk, did **not** reoffend within two years.
+- A **false negative:** labeled Low risk, **did** reoffend within two years.
+- The output is a table plus a methods note, not a verdict on COMPAS.
+
+::: {.notes}
+Book Ch 5 tutorial is the source for every step today.
+Impossibility result (Chouldechova; cited in Ch 5): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it here; the rejoinder turns on it.
+:::
+
+## Setup and prerequisites {.smaller .scrollable}
+
+- Python with `pandas`; the course repository cloned; a new branch `week-03`.
+- Source: `propublica/compas-analysis`, file `compas-scores-two-years.csv`.
+- **Pin a commit hash** and record it; do not read from a moving branch for your final artifact.
+- **Checkpoint 0:** `df.shape` prints the row and column counts; compare with the Ch 5 tutorial.
+
+```python
+import pandas as pd
+URL = ("https://raw.githubusercontent.com/propublica/"
+       "compas-analysis/master/compas-scores-two-years.csv")
+df = pd.read_csv(URL)
+df.shape
+```
+
+::: {.notes}
+TODO: pick and announce the commit hash the class will pin to; replace `master` in the URL with that hash.
+:::
+
+## Lab steps {.smaller .scrollable}
+
+1. **Filter** as ProPublica did: screening within 30 days of arrest, valid recidivism flag, no ordinary-traffic charges, valid score text.
+2. **Checkpoint 1:** the filtered row count matches the count in ProPublica's notebook (Ch 5 gives it).
+3. **Binarize:** `high_risk = score_text in {"Medium", "High"}`.
+4. **Compute** FPR and FNR by race; keep `n` in the table.
+5. **Checkpoint 2:** compare your African-American and Caucasian rows with the article's figures.
+6. **Divergence:** list every reason your numbers could differ (library versions, file changes, binarization rule, missing values).
+7. **Methods note:** commit hash, filter, binarization rule, your exact numbers, in plain prose.
+
+## Code: filter and rates {.smaller .scrollable}
+
+```python
+mask = (
+    df["days_b_screening_arrest"].between(-30, 30)
+    & (df["is_recid"] != -1)
+    & (df["c_charge_degree"] != "O")
+    & (df["score_text"] != "N/A")
+)
+f = df[mask].copy()
+f["high_risk"] = f["score_text"].isin(["High", "Medium"]).astype(int)
+
+def rates(g):
+    neg, pos = g["two_year_recid"] == 0, g["two_year_recid"] == 1
+    return pd.Series({
+        "n": len(g),
+        "fpr": ((g["high_risk"] == 1) & neg).sum() / neg.sum(),
+        "fnr": ((g["high_risk"] == 0) & pos).sum() / pos.sum(),
+    })
+
+f.groupby("race").apply(rates)
+```
+
+::: {.notes}
+This is a compressed version of the Ch 5 code; students may use the book's version directly.
+Point out the `n` column: rates for small groups are noise.
+:::
+
+## The rejoinder: Flores, Bechtel, and Lowenkamp
+
+- Argue ProPublica conflated fairness criteria: **error-rate balance** (ProPublica) versus **predictive parity** (vendor).
+- Later work shows both cannot hold when base rates differ: you must *choose* which matters for the decision.
+- Which criticisms can your reproduction speak to? (binarization, filters)
+- Which need data ProPublica did not release?
+- The rejoinder exists **because the data were public**.
+
+::: {.notes}
+Pair discussion, 5 minutes, then share. Tie back to openness: publication enabled the dispute and the literature that followed.
+:::
+
+## Checkpoints
+
+- [ ] Filtered row count matches the notebook
+- [ ] FPR and FNR table by race with `n`
+- [ ] Your numbers are close to the article's; differences listed
+- [ ] Methods note (150–250 words) committed alongside the notebook
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-03/machine-bias.ipynb labs/week-03/methods-note.md
+git commit -m "lab 02: reproduce Machine Bias FPR/FNR; methods note"
+git push
+```
+
+- Push by end of day. This notebook can become the reproduction half of Piece 1.
+
+## Common pitfalls
+
+- Reading from `master` instead of a pinned commit; your result changes when the file does.
+- Forgetting the filter, then wondering why the row count is off.
+- Binarizing as "High" only; that is a different (defensible) rule, but say so.
+- `groupby().apply()` behavior differs across pandas versions; check group order and warnings.
+- Reporting rates without counts.
+- Treating a reproduction as an adjudication of the debate.
+
+## Exit ticket
+
+> In one sentence: what is the single biggest reason your FPR could differ from ProPublica's, and how did you check it?
+
+## Before next time (Tue Jan 26)
+
+- **Read:** Book Ch 6 (Openness).
+- **Read:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
+- Push your methods note today.
+- Piece 1: decide whether you will reproduce "Machine Bias" or the local data story; draft a one-line idea for your city-data extension.

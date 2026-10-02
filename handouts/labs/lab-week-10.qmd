@@ -1,0 +1,72 @@
+---
+title: "Lab, Week 10: Test the audit"
+subtitle: "Thursday, March 11, 2027 · Module 3: Assurance / State · Book Ch 13"
+description: "Add shape, range, and regression tests to the audit, catch a deliberate bug, run the tests in continuous integration, and write a post-incident review."
+---
+
+## Goal
+
+Make the audit fail loudly when something goes wrong. An audit that silently
+produces different numbers after a library update is not assurance. By the end
+of the lab your Piece 3 pipeline is tested, the tests run on every push, and
+you have practiced the engineering habit of reviewing an incident without blame.
+
+## Before the lab
+
+- Read Book Ch 13, "From the Ch 12 audit to a tested pipeline" through
+  "Continuous integration."
+- Have last week's audit running. Install `pytest` if you have not:
+  `pip install pytest`.
+
+## Steps (Book Ch 13 tutorial)
+
+Work in `labs/week-10/` (copy your Week 9 pipeline in, or work in `piece-3/`
+directly).
+
+1. **Make a fixture.** Build a small synthetic file with the same columns as
+   your evaluation set, as the tutorial describes, so that every intersectional
+   cell has both positive and negative labels. It can be committed and runs in
+   under a second with no network.
+2. **Shape tests** (`tests/test_shape.py`): the audit output has the groups and
+   columns you expect.
+3. **Range tests** (`tests/test_ranges.py`): rates are between 0 and 1; group
+   sizes are positive; nothing is `NaN` where it should not be.
+4. **A regression test** (`tests/test_regression.py`): the audit on the fixture
+   reproduces a saved snapshot of results.
+5. **Run `pytest`** and get everything passing.
+6. **Introduce a bug on purpose,** as the tutorial does (for example, flip a
+   label or drop a group). Confirm that a test catches it. If none does, write
+   the test that would have.
+7. **Add continuous integration.** Create a GitHub Actions workflow in your
+   portfolio repository's `.github/workflows/` folder that installs your
+   dependencies and runs `pytest` on every push. Push and watch it run on
+   GitHub's **Actions** tab. Get it green.
+8. **Write a post-incident review** of the deliberate bug in
+   `labs/week-10/post-incident-review.md`: what happened, how it was detected,
+   what the impact would have been, and what you changed. No blame, only
+   mechanisms.
+9. **Add a changelog entry** for the tests.
+
+## Deliverable
+
+Commit and push by the end of the day:
+
+- the fixture, the three test files, and the workflow file
+- `labs/week-10/post-incident-review.md`
+- an updated `CHANGELOG.md`
+
+A green check on your latest commit on GitHub is part of the deliverable. Labs
+are graded complete or incomplete.
+
+## Checkpoints
+
+- [ ] `pytest` passes locally.
+- [ ] Your deliberate bug made at least one test fail.
+- [ ] The Actions workflow ran on GitHub and passed.
+- [ ] The post-incident review names a mechanism, not a person.
+
+## Connects to
+
+[Piece 3](../piece-3-assurance-state.qmd). Spring break follows. After it, the
+report workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due Fri
+Mar 26.

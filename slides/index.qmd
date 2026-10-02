@@ -1,0 +1,91 @@
+---
+title: "Slides"
+subtitle: "Outline decks for all 28 class meetings"
+---
+
+Each class meeting has an outline deck (Quarto reveal.js). Tuesdays are ideas
+(lecture, cases, readings); Thursdays are labs mapped to a chapter of the
+companion textbook, and the last Thursday of each module is a studio for the
+portfolio piece. There is no class on Thu Feb 25 (Midsemester Reading Day) or
+during Week 11 (Spring Break, March 16 and 18).
+
+Press `S` in a deck for speaker notes, `F` for full screen, and `Esc` for the
+slide overview.
+
+## Opening: the contested public interest
+
+| Week | Date | Deck | Topic |
+|---|---|---|---|
+| 1 | Thu Jan 7 | [Deck](week-01/2027-01-07-thu.html) | What is "the public interest," and who gets to say? |
+| 2 | Tue Jan 12 | [Deck](week-02/2027-01-12-tue.html) | Public interest data infrastructuring |
+| 2 | Thu Jan 14 | [Deck](week-02/2027-01-14-thu.html) | Lab: first request, first pull request |
+
+## Module 1: Journalism at the city level (Piece 1 due Fri Feb 5)
+
+| Week | Date | Deck | Topic |
+|---|---|---|---|
+| 3 | Tue Jan 19 | [Deck](week-03/2027-01-19-tue.html) | Enclosure and the watchdog |
+| 3 | Thu Jan 21 | [Deck](week-03/2027-01-21-thu.html) | Lab: reproduce "Machine Bias" |
+| 4 | Tue Jan 26 | [Deck](week-04/2027-01-26-tue.html) | Openness: posting is not publishing |
+| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Lab: a responsible scraper, a city dataset, and the Public Records Archive |
+| 5 | Tue Feb 2 | [Deck](week-05/2027-02-02-tue.html) | The op-ed |
+| 5 | Thu Feb 4 | [Deck](week-05/2027-02-04-thu.html) | Studio: Piece 1 |
+
+## Module 2: Law at the county level (Piece 2 due Fri Feb 26)
+
+| Week | Date | Deck | Topic |
+|---|---|---|---|
+| 6 | Tue Feb 9 | [Deck](week-06/2027-02-09-tue.html) | Exemption: who must answer? |
+| 6 | Thu Feb 11 | [Deck](week-06/2027-02-11-thu.html) | Lab: the records tracker and the evidence ledger |
+| 7 | Tue Feb 16 | [Deck](week-07/2027-02-16-tue.html) | Oversight as remedy |
+| 7 | Thu Feb 18 | [Deck](week-07/2027-02-18-thu.html) | Lab: from released PDFs to a table |
+| 8 | Tue Feb 23 | [Deck](week-08/2027-02-23-tue.html) | Testimony, and studio for Piece 2 |
+| 8 | Thu Feb 25 | (no class) | Midsemester Reading Day |
+
+## Module 3: Assurance at the state level (Piece 3 due Fri Mar 26)
+
+| Week | Date | Deck | Topic |
+|---|---|---|---|
+| 9 | Tue Mar 2 | [Deck](week-09/2027-03-02-tue.html) | Accounting's public interest mandate, and audit-washing |
+| 9 | Thu Mar 4 | [Deck](week-09/2027-03-04-thu.html) | Lab: a disaggregated audit |
+| 10 | Tue Mar 9 | [Deck](week-10/2027-03-09-tue.html) | Engineering's duty to the public; procurement as governance |
+| 10 | Thu Mar 11 | [Deck](week-10/2027-03-11-thu.html) | Lab: test the audit |
+| 11 | Mar 16, 18 | (no class) | Spring Break |
+| 12 | Tue Mar 23 | [Deck](week-12/2027-03-23-tue.html) | The report |
+| 12 | Thu Mar 25 | [Deck](week-12/2027-03-25-thu.html) | Studio: Piece 3 |
+
+## Module 4: Planning at the federal level (Piece 4 due Fri Apr 16)
+
+| Week | Date | Deck | Topic |
+|---|---|---|---|
+| 13 | Tue Mar 30 | [Deck](week-13/2027-03-30-tue.html) | Erosion and the planner's conscience |
+| 13 | Thu Apr 1 | [Deck](week-13/2027-04-01-thu.html) | Lab: an erosion audit of a federal dataset |
+| 14 | Tue Apr 6 | [Deck](week-14/2027-04-06-tue.html) | Ownership, sovereignty, and refusal |
+| 14 | Thu Apr 8 | [Deck](week-14/2027-04-08-thu.html) | Lab: stewardship plan or refusal specification |
+| 15 | Tue Apr 13 | [Deck](week-15/2027-04-13-tue.html) | The public comment |
+| 15 | Thu Apr 15 | [Deck](week-15/2027-04-15-thu.html) | Studio: Piece 4 |
+
+## Closing (final project due Thu Apr 29)
+
+| Week | Date | Deck | Topic |
+|---|---|---|---|
+| 16 | Tue Apr 20 | [Deck](week-16/2027-04-20-tue.html) | The limits of the framework; archiving |
+| 16 | Thu Apr 22 | [Deck](week-16/2027-04-22-thu.html) | Book showcase and final studio |
+
+## Rendering the decks
+
+The decks are outlines for the instructor to flesh out. Speaker notes marked
+`TODO:` flag images to add, examples to choose, and facts to verify before
+class. Code blocks are illustrative and are not executed.
+
+From the repository root:
+
+```bash
+quarto render slides/                                  # all decks and this page
+quarto render slides/week-03/2027-01-21-thu.qmd        # one deck
+quarto preview slides/week-03/2027-01-21-thu.qmd       # live preview while editing
+```
+
+Rendered files go to `_site/slides/`. Deck format, theme, and footer come from
+each `slides/week-NN/_metadata.yml` and `slides/custom.scss`. Case slides use three styled
+blocks: `::: {.case-us}`, `::: {.case-nonus}`, and `::: {.case-local}`.

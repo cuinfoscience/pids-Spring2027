@@ -1,0 +1,146 @@
+---
+title: "Lab: an erosion audit of a federal dataset"
+subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Planning at the federal level"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Classify a list of URLs as ok, redirected, broken, or unreachable, and explain why "200" can lie.
+2. Recover broken links with the Wayback Machine and request captures of pages you cite.
+3. Write a seven-section datasheet for a federal dataset.
+4. Build a stakeholder map that records who was in the room and who was not.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; confirm everyone has a dataset and a URL list |
+| 15 | Step 1: link-rot audit |
+| 15 | Step 2: Wayback recovery and capture-at-citation |
+| 15 | Step 3: the datasheet |
+| 15 | Step 4: the stakeholder map and "who was missing" |
+| 5 | Commit your work |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M4, Planning (Weeks 13–15)
+- **Level of government:** **Federal**
+- **Pressure → value:** **Erosion** → Ownership
+- **Genre:** public comment (Week 15)
+- **Piece 4 due:** **Fri Apr 16**; today builds the "erosion audit (link rot, Wayback recovery, datasheet)"
+
+## Setup and prerequisites
+
+- `requests`, `pandas`; branch `week-13`; folder `erosion-audit/`.
+- `urls.txt`: 20–30 URLs about your federal dataset.
+- A `User-Agent` naming you and the course.
+- **Checkpoint 0:** `urls.txt` loads into a list.
+- **Book PR due tomorrow (Fri Apr 2).**
+
+## Step 1: link-rot audit (Book Ch 16) {.smaller .scrollable}
+
+1. Use `classify_url()` to fetch each URL (timeout, redirects allowed) and record status, final URL, and category.
+2. Categories: `ok`, `redirect_same_host`, `redirect_offsite`, `client_error`, `server_error`, `timeout`, `dns_fail`.
+3. Tabulate by category; open a sample of "ok" rows **by eye** (soft 404s, block pages, empty JavaScript shells).
+4. **Checkpoint 1:** `linkrot.csv` and a category count.
+
+```python
+def audit(urls):
+    return pd.DataFrame([classify_url(u) for u in urls])
+
+report = audit(urls)
+report.groupby("category").size()
+```
+
+::: {.notes}
+`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing.
+Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
+:::
+
+## Step 2: Wayback recovery {.smaller .scrollable}
+
+1. For broken or off-site rows, query the Availability API for the closest capture.
+2. Record `wayback_url`, `captured_at`, and `status`; verify a sample of captures by eye (an archived 404 is still a 404).
+3. For pages you will cite in Piece 4 that are still live, request a capture (Save Page Now) and record it.
+4. **Checkpoint 2:** `recovered.csv` with a capture for each broken URL that has one, and a count of those that do not.
+
+```python
+def find_capture(url, timestamp=None):
+    params = {"url": url, **({"timestamp": timestamp} if timestamp else {})}
+    r = requests.get("http://archive.org/wayback/available",
+                     params=params, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    snap = r.json().get("archived_snapshots", {}).get("closest")
+    return snap if snap and snap.get("available") else None
+```
+
+::: {.notes}
+TODO: confirm the Availability API endpoint and Save Page Now behavior (rate limits, login requirement) the week of class.
+:::
+
+## Step 3: the datasheet (Gebru et al. 2021; Book Ch 16) {.smaller .scrollable}
+
+Fill the seven sections for your federal dataset:
+
+1. **Motivation**: who made it, for what, funded by whom
+2. **Composition**: what an instance is, how many, labels, known imbalances
+3. **Collection process**: source, period, mechanism, consent, review
+4. **Preprocessing**: what was done between raw and released; is raw available?
+5. **Uses**: prior uses; inappropriate uses
+6. **Distribution**: license, channel, restrictions, expected lifetime
+7. **Maintenance**: maintainer, errata channel, versioning, next review
+
+- **Checkpoint 3:** `datasheet.md` with every section filled or explicitly marked "unknown, because…".
+
+::: {.notes}
+Blank maintenance fields are a finding: no named maintainer means no plan for erosion.
+:::
+
+## Step 4: stakeholder map (Book Ch 17) {.smaller .scrollable}
+
+1. In `stakeholders.yaml`, list producers, funders, mandates, downstream users, the people described, and volunteer mirrors.
+2. For each: `interests`, `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
+3. Write `missing.md`: whose perspectives are absent from decisions about this dataset, and why.
+4. **Checkpoint 4:** at least eight stakeholders and a "who was missing" paragraph.
+
+```yaml
+stakeholders:
+  - id: program_office
+    name: TODO agency program office
+    role: producer
+    interests: [maintain series, meet statutory mandate]
+    power: {formal: high, informal: medium}
+    access: {in_the_room: yes, documents_produced: [documentation, notices]}
+```
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add erosion-audit/
+git commit -m "lab 08: link-rot audit, Wayback recovery, datasheet, stakeholders"
+git push
+```
+
+## Common pitfalls
+
+- Trusting status codes; always check a sample by eye.
+- Hammering a server with no delay; you are auditing a public resource, not stress-testing it.
+- Treating a Wayback capture as complete; images, scripts, and linked files may have been captured at other times or not at all.
+- Datasheets that copy agency marketing text instead of answering the questions.
+- Stakeholder maps that only list agencies.
+
+## Exit ticket
+
+> Paste your link-rot category counts and the one stakeholder you think was most clearly missing from the room.
+
+## Before next time (Tue Apr 6)
+
+- **Read:** Book Ch 18 (Ownership) and Ch 19 (Critical Data Studies, Data Justice, and Refusal).
+- **Read (framing):** D'Ignazio and Klein (2020), *Data Feminism*, selections.
+- **Read (critical):** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
+- **Supplementary:** Taylor (2017), "What is data justice?"; Garcia et al. (2022), "No!"
+- **Book pull request due Fri Apr 2.**

@@ -1,0 +1,171 @@
+---
+title: "Testimony, and studio for Piece 2"
+subtitle: "Week 8 · Tue February 23, 2027 · Module 2: Law at the county level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Explain why the **written** statement is the testimony and the **oral** statement is the advertisement for it.
+2. Structure a timed oral statement (3 or 5 minutes) and a written addendum for the record.
+3. Prepare three-sentence answers to the five common question types.
+4. Deliver your Piece 2 oral statement once, on time, and get structured feedback.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; Piece 2 check-in: your released records |
+| 10 | Written vs. oral testimony |
+| 10 | The timed statement and the written addendum |
+| 5 | Anticipating questions |
+| 5 | Cases: Haugen (US); civil society and the EU AI Act (non-US) |
+| 10 | Discussion: Haugen transcript and the critique of whistleblower spectacle |
+| 5 | County case: a Board of County Commissioners public hearing |
+| 5 | Studio: Piece 2 checklist and rubric |
+| 15 | Studio: practice delivery in triads |
+| 5 | Exit ticket and logistics |
+| **75** | |
+
+## Where we are
+
+- **Module:** M2, Law (Weeks 6–8), final session
+- **Level of government:** **County**: Boulder County Board of County Commissioners
+- **Pressure → value:** Exemption → **Oversight (remedy)**
+- **Genre:** **Testimony**: about 1,000 words written, plus a recorded 3–5 minute oral statement
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm** · No class Thu Feb 25 (Midsemester Reading Day)
+
+## Written vs. oral testimony
+
+- The **written statement** becomes the permanent record: what staff file, what researchers find, what journalists quote, what lawyers attach.
+- The **oral statement** may not be kept. Treat it as the reason the body reads the written one.
+- The clock starts when the chair says "you may begin."
+- Question to pose: **What belongs only in writing (tables, citations, methods) and what only works aloud (a person, a place, a number)?**
+
+::: {.notes}
+Source: Book Ch 11, "What testimony is and is not" and Missing Manual.
+:::
+
+## The timed statement {.smaller .scrollable}
+
+| 5-minute version | 3-minute version (adapt) |
+|---|---|
+| 0:00–0:30 who you are; the item; your position | 0:00–0:20 |
+| 0:30–1:30 a concrete case or finding (person, place, number) | 0:20–1:00 |
+| 1:30–3:00 the core argument, two or three beats | 1:00–2:00 |
+| 3:00–4:00 what the proposal does well and should fix | 2:00–2:30 |
+| 4:00–4:45 the ask, in one sentence, maybe twice | 2:30–2:50 |
+| 4:45–5:00 thank the chair; stop | 2:50–3:00 |
+
+**Written addendum:** identification · summary of the problem · your finding (with data and code links) · analysis · response to likely objections · the ask · contact and availability.
+
+::: {.notes}
+Five-minute structure from Book Ch 11. The three-minute adaptation is a suggestion; tell students to match the body's actual time limit.
+:::
+
+## Anticipating questions
+
+Answer in **three sentences**: direct response · evidence or reasoning · link back to the ask.
+
+- "Who funded this?" Disclose; then why the finding stands.
+- "Isn't this overreaching?" Acknowledge; point to scope or carve-out.
+- "Are you the right expert?" Name the limit and what you do bring.
+- "Isn't this already handled?" Name the specific gap.
+- "Will this work?" Name a comparable jurisdiction; concede open questions.
+
+If you do not know: say so and offer to follow up in writing.
+
+::: {.notes}
+Source: Book Ch 11, "Anticipating Q&A." Some county public-comment formats do not include questions; prepare anyway.
+:::
+
+## US case: Frances Haugen's 2021 Senate testimony
+
+::: {.case-us}
+- A former employee testifying with internal documents about a platform's own research.
+- Watch for: the opening, how evidence is introduced, and how the ask is framed.
+- Prompt: **What made this testimony credible to senators? What did it rely on that you will not have?**
+:::
+
+::: {.notes}
+TODO: pick a 60–90 second clip and the matching transcript passage; verify the hearing date and committee.
+:::
+
+## Non-US case: civil society and the EU AI Act
+
+::: {.case-nonus}
+- Civil society organizations submitted written positions and joint statements during the negotiations.
+- Coalition submissions trade sharp individual voice for institutional weight.
+- Prompt: **When is a coalition statement stronger than individual testimony at the county level?**
+:::
+
+::: {.notes}
+TODO: select one civil society submission or joint statement (organization, date, link) to show; verify before class.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** Haugen (2021), Senate testimony transcript
+**Critical:** a reading on the limits of whistleblower spectacle (TODO: assign)
+
+1. Testimony is a performance in a public forum. When does the performance help the record, and when does it replace it?
+2. Who is never invited to testify about the systems that affect them? How could your testimony make room for them rather than speak for them?
+3. Your evidence is records the county released to someone else's request. What is the equivalent of a whistleblower's "inside knowledge" in your piece?
+
+::: {.notes}
+TODO: choose the critical reading (open item in course-design.md section 9).
+:::
+
+## County case: a Board of County Commissioners public hearing
+
+::: {.case-local}
+- Your audience: the Boulder County Board of County Commissioners at a public hearing.
+- Know before you write: how to sign up, time limit per speaker, whether written comments are accepted, and how they enter the record.
+- Your ask must be something the Board can do.
+:::
+
+::: {.notes}
+TODO: verify the Board's current public hearing and public comment procedures (sign-up, time limits, written submissions, remote participation) and show the official page.
+:::
+
+## Studio: Piece 2 checklist
+
+1. **Technical artifact**: tracker entries for the released request(s) you chose from Boulder County's Public Records Archive; an extraction notebook that turns the released records into a table; an exemptions and remedy ledger.
+2. **Public text**: written testimony (~1,000 words) and a timed oral statement (recorded, 3–5 minutes) for a Board of County Commissioners hearing.
+3. **Installed-base note** (~300 words): pressure met; elements built and missing; provenance, license, AI-use disclosure.
+4. **Graduate methods memo** (INFO 5871, 750–1,000 words; at least five scholarly sources).
+
+**Rubric:** technical 30 · public text 30 · installed-base note 20 · critical framing 20.
+
+::: {.notes}
+If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) can fill in the rest.
+:::
+
+## Studio: practice delivery in triads
+
+**Roles rotate every 5 minutes:** speaker · timer · commissioner.
+
+1. Speaker delivers the oral statement (stop at the time limit, even mid-sentence).
+2. Commissioner asks **one** question from the five types.
+3. Speaker answers in three sentences.
+4. Timer and commissioner give feedback: Was the ask clear? Which sentence would you cut? What number stuck?
+
+**Help queue:** open during practice for questions on extraction notebooks and ledgers; continues in office hours before Friday.
+
+::: {.notes}
+TODO: confirm office hours or an online help channel for the reading day (Thu Feb 25).
+:::
+
+## Exit ticket
+
+> Write your ask in one sentence, and the time your statement ran in practice.
+
+## Before next time (Tue Mar 2)
+
+- **No class Thu Feb 25** (Midsemester Reading Day): finish Piece 2.
+- **Submit Piece 2** by **Fri Feb 26, 11:59 pm** (include the recording of your oral statement).
+- **Read:** Book Ch 12 (Accounting and Auditing).
+- **Read (framing):** Raji et al. (2020), "Closing the AI accountability gap."
+- **Read (critical):** Goodman and Trehu (2023), "AI audit-washing and accountability."
+- **Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005).

@@ -1,0 +1,151 @@
+---
+title: "Openness: posting is not publishing"
+subtitle: "Week 4 · Tue January 26, 2027 · Module 1: Journalism at the city level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Distinguish **formal openness** from **durable legibility**, with a city example.
+2. Choose a license for a civic dataset and defend the choice as a governance decision.
+3. List what makes a city dataset reusable (provenance, documentation, license, citation, hosting commitment).
+4. Compare a city data portal with city meeting records as sources for Piece 1.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Exit-ticket themes; Piece 1 check-in |
+| 15 | Posting is not publishing: formal openness vs. durable legibility |
+| 10 | Licensing as governance |
+| 10 | What makes a city dataset reusable: README and datasheet |
+| 10 | Cases: ProPublica's release (US); collaborative openness (non-US); Boulder records (local) |
+| 15 | Discussion: Keegan (2026), "Openness" and Case 1 |
+| 5 | Preview Thursday: Boulder County's Public Records Archive |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M1, Journalism (Weeks 3–5)
+- **Level of government:** **City** (Boulder; Denver)
+- **Pressure → value:** Enclosure → **Openness** (today: the value, defined operationally)
+- **Genre:** op-ed (workshop next Tuesday)
+- **Piece 1 due:** **Fri Feb 5, 11:59 pm**
+
+## Posting is not publishing
+
+- **Formal openness:** what a compliance officer can certify (the file is at a URL, the license permits reuse, the API returns 200).
+- **Durable legibility:** what a non-expert can do six months later (load it, understand the columns, cite it, compare it with last year's).
+- The **data dump**: a technically open file no outsider can use. Formal openness without legibility reproduces exemption under another name.
+- A publication = document + record about it + citable handle + institutional commitment that the handle resolves.
+
+::: {.notes}
+Source: Book Ch 6, "Posting is not publishing." FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 6 adds legibility to publics.
+TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
+:::
+
+## Licensing as governance
+
+| License | What it says | Use when |
+|---|---|---|
+| **CC BY 4.0** | Reuse anything; give attribution | Most civic data where credit trails matter |
+| **CC0** | Waive copyright, as close to public domain as possible | Public work that should have no friction |
+| **PDDL** | Public domain dedication for databases | Jurisdictions where databases have separate rights |
+| **CC BY-NC** | Non-commercial only | Avoid: blocks local newsrooms that sell their work |
+
+- Question to pose: **Who does a non-commercial clause actually stop?**
+
+::: {.notes}
+Source: Book Ch 6, "Licensing as a governance choice."
+Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
+:::
+
+## What makes a city dataset reusable
+
+**README (for users), six sections:**
+what this is · provenance · what was done to it · column documentation · license · canonical citation
+
+**Datasheet (for auditors and future maintainers), seven sections:**
+motivation · composition · collection process · preprocessing · uses · distribution · maintenance
+
+- Piece 1 requires a **provenance file**; Thursday you write one.
+
+::: {.notes}
+Sources: Book Ch 6 (README and datasheet); Gebru et al. (2021) for datasheets (Week 13 supplementary).
+:::
+
+## US case: ProPublica publishes the data
+
+::: {.case-us}
+- *Machine Bias* ran with its dataset and notebook on GitHub.
+- That release made the Flores et al. rejoinder, and a large follow-on literature, possible.
+- Openness here served the field's ability to **argue with** ProPublica, not only ProPublica's credibility.
+- Prompt: **What would have been lost if the analysis had stayed internal?**
+:::
+
+::: {.notes}
+Callback to Thursday's lab. Book Ch 5 "In the Public Interest" callout makes this argument.
+:::
+
+## Non-US counter-case: openness among collaborators
+
+::: {.case-nonus}
+- Cross-border investigations (Forbidden Stories, the Pegasus Project) share sensitive material among partner newsrooms, not with the public.
+- Openness is **tiered**: wide inside a governed consortium, narrow outside it, with publication as a coordinated act.
+- Prompt: **Is controlled sharing a failure of openness, or a more honest version of it?**
+:::
+
+::: {.notes}
+This sets up tiered access (Book Ch 18) in Module 4.
+TODO: if time allows, add one documented example of how the consortium governed access (cite source).
+:::
+
+## Local case: city portals vs. city meeting records
+
+::: {.case-local}
+- **Portal data** (for example, Boulder campaign finance; Denver open data tables): structured, licensed, but often unversioned and undocumented.
+- **Meeting records** (agendas, minutes, packets): where decisions are explained, but scattered across PDFs, hard to link, and hard to search.
+- Keegan (2026), Case 1, *mining municipal archives*: what would it take to make meeting records linkable and interpretable?
+- Prompt: **For your Piece 1 extension, which source fits your question, and what will you have to document?**
+:::
+
+::: {.notes}
+TODO: show one Boulder City Council packet and one portal dataset side by side (verify current URLs).
+:::
+
+## Discussion: the readings
+
+**Framing:** Keegan (2026), "Openness" · **Case:** Keegan (2026), Case 1, "Mining municipal archives"
+
+1. Keegan treats openness as linkability plus interpretability plus continuity. Which of the three is weakest in Boulder's or Denver's records?
+2. Case 1 is speculative. What would a public interest version of "mining municipal archives" need so that it did not become surveillance of residents who speak at council meetings?
+3. Bring back Zong and Matias (2024): is there anything in city records that should **not** be made more linkable?
+
+::: {.notes}
+No separate critical reading this session; prompt 3 supplies the critical turn.
+:::
+
+## Preview: Thursday we browse released county records
+
+- Module 2 (law, county level) works with records **Boulder County has already released** under the Colorado Open Records Act (CORA).
+- They are posted in the **Public Records Archive** of the county's Open Records Center. We **do not file new requests** in Module 2.
+- Thursday you browse the archive and shortlist two or three released requests; for Piece 2 you choose one or more.
+- The archive's metadata (office, dates, outcome, exemptions cited, fees) is data too.
+- Come with one idea: *what county record would show how a data-driven decision is made?*
+
+::: {.notes}
+TODO: before Thursday, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9).
+:::
+
+## Exit ticket
+
+> Name the city dataset you will extend for Piece 1 and the license it carries (or "no license stated").
+
+## Before next time (Thu Jan 28, lab)
+
+- Re-read the Book Ch 4 tutorial ("A responsible scraper, from scratch") and the Ch 6 tutorial (Boulder campaign finance).
+- Read the handout on Boulder County's released CORA records (full Book Ch 9 in Week 6).
+- Bring one idea for a county record you would want to find in the Public Records Archive.
+- Bring a laptop with `pandas` and `requests`; identify the city dataset you will use.

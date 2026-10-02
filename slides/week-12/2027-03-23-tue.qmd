@@ -1,0 +1,137 @@
+---
+title: "The report"
+subtitle: "Week 12 · Tue March 23, 2027 · Module 3: Assurance at the state level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Distinguish reports that **inform** from reports that **mobilize**, from their recommendations alone.
+2. Write an executive summary that stands alone as the argument.
+3. Write a recommendation that names an actor, a remedy, and a trade-off.
+4. Name the Colorado state body your Piece 3 addresses and what it can do.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Welcome back; Piece 3 status; book PR due Fri Apr 2 |
+| 10 | Reports that inform vs. reports that mobilize |
+| 10 | The executive summary is the report |
+| 10 | Methods transparency as a credibility move |
+| 10 | The translation gap: actor, remedy, trade-off |
+| 10 | Cases: a US report and a non-US report |
+| 5 | State case: naming your institutional audience |
+| 10 | Discussion: *Data Journalism Handbook* and "report and forget" |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M3, Assurance (Weeks 9–10, 12), final week
+- **Level of government:** **State**: a named Colorado legislative committee, state agency, or state task force
+- **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
+- **Genre:** **Report** section: executive summary, methods, findings, recommendations (~2,000 words)
+- **Piece 3 due:** **Fri Mar 26, 11:59 pm** (studio Thursday)
+
+## Inform or mobilize?
+
+- An **informing** report surveys a field and orients the reader.
+- A **mobilizing** report builds to a demand: a rule, a line item, a disclosure.
+- Tell them apart by the recommendations: "policymakers should consider a range of approaches" vs. a named body, a named action, a deadline.
+- If your recommendations could be pasted into a different report unchanged, the report will not cause anything to happen.
+- Question to pose: **Which kind is your Piece 3, and is that a choice?**
+
+::: {.notes}
+Source: Book Ch 15.
+:::
+
+## The executive summary is the report
+
+- Most readers read the title, the executive summary, and the recommendations; some read figure captions; few read methods.
+- The executive summary is the **argument compressed** to about a page and a half, with evidence pointers inline and the recommendations included.
+- Headings are the second skeleton: "Findings" is weak; "Three ways the model's error rates differ across groups" is strong.
+- Test: give a colleague only the summary, headings, and captions. Can they say what you found, what you want, and who should do it?
+
+## Methods transparency
+
+- How you got the data: when, from where, with what parameters.
+- A public repository with the code behind every figure (your audit pipeline with CI).
+- A datasheet-style note for each dataset.
+- **What the analysis cannot support.** This line separates reports people cite from reports people weaponize.
+
+::: {.notes}
+Connect to Week 9 workpapers and Week 10 tests: they are the methods appendix.
+:::
+
+## The translation gap
+
+1. **Name the actor:** not "someone should regulate this" but the body, its authority, its calendar.
+2. **Name the remedy:** a specific disclosure, records release, audit provision, or contract clause; something that could be pasted into a draft rule or bill.
+3. **Name the trade-off:** the strongest objection, taken seriously, and why the recommendation still stands.
+
+::: {.notes}
+Source: Book Ch 15, "The translation gap."
+:::
+
+## US case: an AI Now Institute or Data & Society report
+
+::: {.case-us}
+- Read the executive summary and recommendations only.
+- Classify: inform or mobilize? Who is the named actor? Is there a trade-off?
+- Prompt: **What would you have to read in the body to trust the recommendations?**
+:::
+
+::: {.notes}
+TODO: choose the specific report (title, year, link) and excerpt the executive summary.
+:::
+
+## Non-US case: Access Now, Derechos Digitales, or Paradigm Initiative
+
+::: {.case-nonus}
+- Book Ch 15: Access Now's #KeepItOn reporting as mobilizing; Derechos Digitales as regional advocacy and legal input; Paradigm Initiative's *Londa* as country baselines for African civil society.
+- Different political economy: less foundation money, more distributed authorship, tighter ties to litigation and legislation.
+- Prompt: **Which features would travel to a Colorado state audience, and which would not?**
+:::
+
+::: {.notes}
+TODO: choose one report and excerpt its summary and recommendations; verify title, year, and link.
+:::
+
+## State case: naming your institutional audience
+
+::: {.case-local}
+- Options: a Colorado legislative committee, a state agency, or a state task force.
+- For your choice: what is its authority, what is on its calendar, who on staff would read your report?
+- Tie the ask to the Colorado AI Act (SB 24-205) or state procurement only after verifying current provisions.
+:::
+
+::: {.notes}
+TODO: provide a short verified list of candidate bodies (committees of reference, relevant agencies, any AI-related task force) and their public pages.
+TODO: re-check the Colorado AI Act's status before students cite it.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections
+**Critical:** a reading on the "report and forget" cycle (TODO: assign)
+
+1. The Handbook treats data stories as public goods. What does a report owe its readers that a news story does not?
+2. Why do so many reports get read once and forgotten? What in your installed-base note could prevent that for yours?
+3. Should a mobilizing report ever hide its uncertainty? Where is the line?
+
+::: {.notes}
+TODO: choose the "report and forget" reading (open item in course-design.md section 9).
+:::
+
+## Exit ticket
+
+> Write your Piece 3's first recommendation in one sentence: actor, action, and deadline.
+
+## Before next time (Thu Mar 25, studio)
+
+- Bring a **full draft** of the report section (executive summary, methods, findings, recommendations).
+- Bring your audit repository with **green CI**.
+- Draft the installed-base note; INFO 5871: bring the methods memo draft.
+- Book pull request due **Fri Apr 2**.

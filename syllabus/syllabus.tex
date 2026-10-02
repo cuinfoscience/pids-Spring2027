@@ -1,0 +1,432 @@
+\documentclass[11pt]{memoir}
+
+% based on kieran healy's memoir modifications
+\usepackage{mako-mem}
+\chapterstyle{article-2}
+\pagestyle{mako-mem}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fbb}
+
+\usepackage[letterpaper,left=1.125in,right=1.125in,top=1.25in,bottom=1.25in]{geometry}
+
+% packages i use in essentially every document
+\usepackage[table,dvipsnames]{xcolor}
+\usepackage{multirow, makecell}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+% Setup list environments
+\usepackage{enumitem}
+
+\setlist[description]{
+  topsep=0pt,
+  before=\vspace{0pt},
+  after=\vspace{0pt},
+  itemsep=2pt,
+  labelsep=0pt
+}
+
+\setlist[itemize]{
+    noitemsep,
+    leftmargin=1em,
+    topsep=0pt
+}
+
+% Set paragraph indents and spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.5\baselineskip}
+
+% adjust section title formatting
+\setsecindent{0pt}
+\setsubsecindent{0pt}
+\setsubsubsecindent{0pt}
+\setbeforesecskip{8pt plus 2pt minus 2pt}
+\setbeforesubsecskip{8pt plus 2pt minus 2pt}
+\setbeforesubsubsecskip{8pt plus 2pt minus 2pt}
+\setaftersecskip{1pt}
+\setaftersubsecskip{1pt}
+\setaftersubsubsecskip{1pt}
+
+% define colors from http://www.colorado.edu/brand/visual-identity/typography-color
+\definecolor{CUGold}{RGB}{207,184,124}
+\definecolor{CUDarkGray}{RGB}{86,90,92}
+\definecolor{CULightGray}{RGB}{162,164,163}
+
+% customize URLs
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=Blue,
+    citecolor=Black,
+    filecolor=Blue,
+    urlcolor=Blue,
+    unicode=true,
+    breaklinks=true}
+
+% Course/Instructor metadata -- alter as needed
+\def\coursename{Public Interest Data Science}
+\def\courselisting{INFO 4871 / INFO 5871}
+\def\classroom{TBD}
+\def\canvasurl{https://canvas.colorado.edu/}
+\def\siteurl{https://cuinfoscience.github.io/pids-Spring2027/}
+\def\repourl{https://github.com/cuinfoscience/pids-Spring2027}
+\def\bookurl{https://github.com/cuinfoscience/Public-Interest-Data-Science-Book}
+\def\meetingdays{Tuesdays and Thursdays}
+\def\starttime{12:30 pm}
+\def\endtime{1:45 pm}
+\def\meetingtimes{\starttime~-- \endtime}
+\def\semester{Spring 2027}
+
+\def\instructorfirstname{Brian}
+\def\instructorlastname{Keegan}
+\def\instructorfullname{\instructorfirstname~\instructorlastname, Ph.D.}
+\def\instructortitle{Associate Professor, Information Science}
+\def\instructoroffice{\href{https://www.colorado.edu/map/?id=336\#!m/193981}{INFO} 129}
+\def\instructoremail{brian.keegan@colorado.edu}
+\def\instructorwebsite{http://www.brianckeegan.com}
+\def\instructorofficehours{TBD}
+
+% schedule helpers
+\newcommand{\meeting}[2]{\textcolor{CUDarkGray}{\textbf{#1}}~\textit{#2}\\}
+\newcommand{\due}[1]{\textcolor{BrickRed}{\textbf{#1}}}
+
+\begin{document}
+
+\title{
+    \textbf{\huge{\coursename}}\\
+    \vspace{5pt} \normalsize{\courselisting}; \semester
+}
+
+\author{
+    \meetingdays; \meetingtimes\\
+    Classroom: \classroom
+}
+
+\date{
+    \normalsize{
+        \href{\instructorwebsite}{\textbf{\instructorfullname}}\\
+        \instructortitle\\
+        E-mail: \href{mailto:\instructoremail}{\instructoremail}\\
+        Office: \instructoroffice\\
+        Office hours: \instructorofficehours
+    }
+}
+
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%%%%
+%% Acknowledgements %%
+%%%%%%%%%%%%%%%%%%%%%%
+% This syllabus template was made in LaTeX by Brian Keegan and is distributed as Free Software under the GNU GPL v3. It was built using style templates created by Aaron Shaw, Benjamin Mako Hill, and Kieran Healy.
+
+\section{Course Description}
+
+Data-driven systems increasingly govern housing, labor, policing, public health, elections, and the environment, yet access to the data and infrastructures needed to scrutinize these systems is narrowing. This course asks how democratic societies can observe, audit, and hold accountable the data-intensive systems that now mediate public life, and what data scientists can do about it.
+
+The course is built on the framework of \textit{public interest data infrastructuring}. Three \textit{pressures} narrow the public's capacity to see and govern: \textit{enclosure} (who can observe?), \textit{exemption} (who must answer?), and \textit{erosion} (what can be remembered?). Three \textit{values} push back: \textit{openness}, \textit{oversight}, and \textit{ownership}. Those values last only when they are built into an \textit{installed base} of identifiers, records, access tiers, retention rules, and pathways to remedy.
+
+We learn this work from the professions that already solved versions of the problem. The course has four three-week modules, each built on one professional lineage: \textbf{journalism}, \textbf{law}, \textbf{assurance} (accounting and engineering), and \textbf{planning}. Each module works at one level of government, climbing from the \textbf{city} to the \textbf{county} to the \textbf{state} to the \textbf{federal} government. Each module ends with a \textbf{portfolio piece}: a technical artifact plus a public text in the genre the lineage uses to reach the public (an op-ed, testimony, a report, and a public comment). The final project takes one piece deeper, recasts it in a new genre, and archives it with a persistent identifier.
+
+We treat ``the public interest'' as a contested and partial project, not a settled field. Every module pairs a framing reading with a critical reading, and a US case with a non-US counter-case.
+
+\subsection{Learning objectives}
+By the end of the course, you will be able to:
+\begin{itemize}[itemsep=0em]
+    \item \textbf{Diagnose} a data-governance problem in terms of enclosure, exemption, and erosion, and identify which elements of the installed base (linkability, interpretability, continuity, safe scrutiny, authority, remedy) are missing.
+    \item \textbf{Borrow} the methods of a public interest profession (journalism, law, accounting, engineering, planning) and name the limits of that borrowing.
+    \item \textbf{Execute} the technical work of public interest data science: reproducing a published analysis, scraping responsibly, requesting and extracting public records, running and testing a disaggregated audit, auditing link rot, documenting a dataset, and designing tiered access or a refusal specification.
+    \item \textbf{Write} for non-academic audiences in four genres: op-ed, testimony, report, and public comment.
+    \item \textbf{Work across levels of government}, matching evidence, genre, and the ask to the city, county, state, or federal body that can act on it.
+    \item \textbf{Critique} your own interventions: whose interests they serve, whom they could harm, which communities were not consulted, and where the framework itself fails.
+    \item \textit{(INFO 5871 only)} \textbf{Situate} each piece in the research literature and defend its methodological choices against that literature.
+\end{itemize}
+
+\subsection{Course Design}
+Class meets twice a week on \meetingdays~from \starttime~to \endtime. \textbf{Tuesdays are for ideas}: lecture, case discussion, and the week's paired readings. \textbf{Thursdays are for labs}: hands-on work that follows a tutorial in the course textbook, or a genre workshop. The last Thursday of each module is a \textbf{studio} for the portfolio piece. Table~\ref{tab:course_outline} shows the structure.
+
+Each module uses three kinds of case: a national \textit{anchor} case that teaches the method on well-documented public data, a non-US \textit{counter-case} that tests the framework somewhere else, and a \textit{local} case at the module's level of government, which your portfolio piece uses. Each module brings a new case, so you build range across the term; the final project lets you go deep on one.
+
+\subsection{Prerequisites}
+Prior coursework in data science, statistics, or an information or media studies methods course. Comfort with Python and pandas is expected. We use git, GitHub, Jupyter, Quarto, and SQLite throughout. If you have questions about these prerequisites, please \href{mailto:\instructoremail}{email the instructor}.
+
+\subsection{Course Website and Materials}
+The course website hosts the schedule, slides, and handouts; Canvas hosts submissions and grades:
+\vspace{-8pt}
+    \begin{center}
+    \large{\href{\siteurl}{\siteurl}}\\
+    \large{\href{\canvasurl}{\canvasurl}}
+    \end{center}
+\vspace{-8pt}
+The required textbook is the free, open-source companion book \textit{Public Interest Data Science} (\href{\bookurl}{\bookurl}), which we read and revise together. Its parts follow the course modules. Other required readings are on Canvas.
+
+This syllabus is a work in progress and will be revised infrequently after the semester begins. Revised requirements will be posted as announcements and as an updated schedule on Canvas and the course website. The instructor reserves the right to change the schedule, evaluation criteria, and policies through announcements in class and on Canvas. If the syllabus and Canvas disagree, follow Canvas. \href{mailto:\instructoremail}{Email the instructor} with any questions.
+
+\subsection{Computing}
+Lectures include hands-on exercises, and you are expected to participate with your own laptop. If you cannot bring a laptop to class, email the instructor as early as possible so we can arrange an alternative. We use \href{http://jupyter.org/}{Jupyter notebooks} in Python 3.11 or above, \href{https://git-scm.com/}{git} and \href{https://github.com/}{GitHub} for version control and peer review, \href{https://quarto.org/}{Quarto} for documents and for the textbook, and \href{https://www.sqlite.org/}{SQLite} for lightweight databases. Libraries include \texttt{requests}, \texttt{beautifulsoup4}, \texttt{pandas}, \texttt{pdfplumber}, \texttt{scikit-learn}, \texttt{fairlearn}, \texttt{folktables}, \texttt{pytest}, and the \texttt{internetarchive} client. You will keep your portfolio in your own GitHub repository and submit links through Canvas.
+
+\subsection{Evaluation}
+You are evaluated through three components. There is no midterm and no final exam.
+
+\begin{center}
+\begin{tabular}{lrl}
+\toprule
+\textbf{Component} & \textbf{Weight} & \textbf{Due} \\
+\midrule
+Participation (including book contributions) & 15\% & Throughout \\
+Piece 1: Journalism / City / Op-ed & 15\% & Fri, Feb 5 \\
+Piece 2: Law / County / Testimony & 15\% & Fri, Feb 26 \\
+Piece 3: Assurance / State / Report & 15\% & Fri, Mar 26 \\
+Piece 4: Planning / Federal / Public comment & 15\% & Fri, Apr 16 \\
+Final project & 25\% & Thu, Apr 29 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All deadlines are 11:59 p.m.\ Mountain Time.
+
+\begin{description}[itemsep=2pt,labelsep=0pt,leftmargin=1em]
+
+\item[Participation]~(15\%). Attendance is required because the course depends on cumulative, hands-on practice in labs, case discussions, and writing workshops. Participation includes substantive discussion, Thursday lab work committed to your repository (graded complete or incomplete), and \textbf{required contributions to the course textbook}: (1) open an issue that proposes one chapter-scale revision by \textbf{Fri, Feb 12}; (2) open the pull request by \textbf{Fri, Apr 2}; (3) have it merged by \textbf{Thu, Apr 22} and present it at the book showcase; and (4) give substantive reviews on at least three classmates' pull requests during the term. A chapter-scale revision adds or rewrites a section with narrative, a runnable tutorial, verified references, and curated resources, following the book's contribution guide. Typo fixes are welcome but do not meet the requirement. If you will miss class, notify the instructor by e-mail so we can make a plan.
+
+\item[Portfolio Pieces]~(4 $\times$ 15\% = 60\%). Each module ends in one piece. Every piece has four parts: (1) a \textbf{technical artifact}, a reproducible notebook or small repository that a classmate can clone and run; (2) a \textbf{public text} in the module's genre, written for a named audience at the module's level of government; (3) an \textbf{installed-base note} of about 300 words that names the pressure you met, the installed-base elements your work built or still lacks, and your provenance, license, and AI-use disclosure; and (4) for INFO 5871 students only, a \textbf{graduate methods memo} of 750--1,000 words that situates the piece in at least five scholarly sources and defends one methodological choice. Pieces are scored out of 100: technical soundness and reproducibility (30), the public text's argument, evidence, and genre fit (30), the installed-base note (20), and critical framing of the pressure, value, lineage, and counter-case (20; graduate memos are assessed here).
+\begin{itemize}
+    \item \textbf{Piece 1 (Journalism / City).} Reproduce one published finding and extend it with responsibly collected city data and a provenance file; write a 750-word op-ed for a named local outlet, with a pitch.
+    \item \textbf{Piece 2 (Law / County).} Choose records that Boulder County has already released under the Colorado Open Records Act (CORA), from the Public Records Archive of its Open Records Center; turn them into a table; build an exemptions and remedy ledger; write testimony of about 1,000 words and record a 3--5 minute oral statement for a Board of County Commissioners hearing.
+    \item \textbf{Piece 3 (Assurance / State).} Run a disaggregated audit with a manifest, thresholds, changelog, and tests in continuous integration; write a report section of about 2,000 words (executive summary, methods, findings, recommendations) for a named Colorado state body.
+    \item \textbf{Piece 4 (Planning / Federal).} Audit the erosion of a federal dataset (link rot, Wayback recovery, datasheet) and write a stewardship plan or a refusal specification; write a substantive public comment on a live federal rulemaking, ready to submit on regulations.gov.
+\end{itemize}
+
+\item[Final Project]~(25\%). Choose one of your four pieces and take it further. \textbf{Deepen} the analysis (new data, a second level of government, a comparison with the counter-case, or a fix for the gaps in your installed-base note); \textbf{recast} it in a different genre from the one you used (INFO 5871 students may write a research proposal); \textbf{archive} the final artifact and text on Zenodo (or another repository that mints a DOI) with a DOI; and \textbf{reflect} in a 500-word critical-reflection memo on whose interests the work serves and might harm, which affected communities were not consulted, where the framework fails for your case, and what you would do with more time or different resources. A submission without the reflection memo or the DOI deposit is incomplete. With the instructor's approval, you may also file a new CORA request for your final project; file early, because agencies typically have 3 working days to respond and can extend by up to 7 more. Due \textbf{Thu, Apr 29}.
+
+\end{description}
+
+In the absence of an approved excuse, late portfolio pieces and final projects lose one letter grade for each day after the deadline. Ask early if you need an extension.
+
+\section{Course Policies}
+
+\subsection{In-Class Confidentiality}
+The success of this class depends on students feeling comfortable sharing questions, ideas, concerns, and confusions about assignments, work-in-progress, and their personal experiences. Students may read, comment, and run classmates' writing, code, and other class-related content for use within this class. However, students may not use, run, copy, perform, display, distribute, modify, translate, or create derivative works of another student's work outside of this class without that student's expressed written consent or formal license. Students may not create any audio, video, or other records of lectures without the instructor's permission nor may students share comments made in class attributable to another person's identity without permission.
+
+Textbook contributions are different: pull requests to the \textit{Public Interest Data Science} book are made to a \textit{public} open-source repository under an open license, and accepted contributions are visible to anyone. Public texts you choose to submit to outlets, hearings, or rulemakings are also public. If you prefer to contribute under a pseudonym or have concerns about public attribution, email the instructor and we will work out an alternative.
+
+\subsection{Generative AI Tools}
+This course includes critical engagement with generative AI systems as objects of study. You may use generative AI tools (ChatGPT, Claude, Gemini, Copilot, \textit{etc.}) for exploratory purposes, such as brainstorming, understanding unfamiliar library documentation, or getting unstuck on syntax, with the following expectations: (1) you must disclose any AI use in the piece or deliverable where it occurred, including which tool was used and for what purpose (the installed-base note is the place for this); (2) you may not use AI to produce the primary analytical, argumentative, or critical-reflection content submitted for credit; (3) technical artifacts must include code you wrote and can explain; and (4) the critical-reflection memo accompanying the final project must be entirely your own work. The course emphasizes hands-on practice, judgment calls in data documentation and accountability design, and honest self-assessment. Undisclosed AI use in submitted work will be considered academic misconduct and reported for investigation. The instructor reserves the right to conduct a code review with you on any submitted work. Please contact the instructor to discuss questions or edge cases.
+
+\subsection{Classroom Behavior}
+Students and faculty are responsible for maintaining an appropriate learning environment in all instructional settings, whether in person, remote, or online. Failure to adhere to such behavioral standards may be subject to discipline. Professional courtesy and sensitivity are especially important with respect to individuals and topics dealing with race, color, national origin, sex, pregnancy, age, disability, creed, religion, sexual orientation, gender identity, gender expression, veteran status, marital status, political affiliation, or political philosophy. For more information, see the policies on \href{http://www.colorado.edu/policies/student-classroom-and-course-related-behavior}{class behavior}, the \href{http://www.colorado.edu/osc/\#student_code}{Student Code of Conduct}, and the \href{https://www.colorado.edu/oiec/}{Office of Institutional Equity and Compliance}.
+
+\subsection{Mental Health and Wellness}
+The University of Colorado Boulder is committed to supporting students' mental health and overall well-being. If personal, academic, or emotional challenges are affecting your well-being or success, \href{https://www.colorado.edu/counseling/}{Counseling and Psychiatric Services} (CAPS) is here to help. CAPS offers counseling, referrals, psychiatric care, crisis support, and much more. Visit CAPS in the C4C, or call (303) 492-2277, 24/7.
+
+\subsection{Accommodations for Disabilities}
+If you qualify for accommodations because of a disability, please submit your accommodation letter from Disability Services to your faculty member in a timely manner so that your needs can be addressed. Disability Services determines accommodations based on documented disabilities in the academic environment. Information on requesting accommodations is located on the \href{https://www.colorado.edu/disabilityservices/students}{Disability Services website}. Contact Disability Services at 303-492-8671 or \href{mailto:dsinfo@colorado.edu}{dsinfo@colorado.edu} for further assistance. If you have a temporary medical condition, see \href{http://www.colorado.edu/disabilityservices/students/temporary-medical-conditions}{Temporary Medical Conditions} on the Disability Services website.
+
+If you have a temporary illness, injury, or required medical isolation for which you require adjustment, please contact the instructor as soon as possible to develop an accommodation plan. You are not required to state the nature of the illness nor do you need to share a doctor's note.
+
+\subsection{Student Names and Pronouns}
+CU Boulder recognizes that students' legal information does not always align with how they identify. If you wish to have a name other than your legal name appear on your instructors' class rosters and in Canvas, or if you wish to choose pronouns to appear on your instructors' class rosters and in Canvas, visit the \href{https://www.colorado.edu/registrar/students/records/info/preferred}{Registrar's website} for instructions on how to change your personal information in university systems.
+
+\subsection{Honor Code}
+All students enrolled in a University of Colorado Boulder course are responsible for knowing and adhering to the \href{http://www.colorado.edu/policies/academic-integrity-policy}{Honor Code}. Violations of the Honor Code may include but are not limited to: plagiarism (including use of paper writing services or technology [such as essay bots]), cheating, fabrication, lying, bribery, threat, unauthorized access to academic materials, clicker fraud, submitting the same or similar work in more than one course without permission from all course instructors involved, and aiding academic dishonesty. Understanding the course's syllabus is a vital part of adhering to the Honor Code. All incidents of academic misconduct will be reported to Student Conduct \& Conflict Resolution (\href{mailto:studentconduct@colorado.edu}{studentconduct@colorado.edu}; 303-492-5550). Students found responsible for violating the Honor Code will be assigned resolution outcomes from Student Conduct \& Conflict Resolution and will be subject to academic sanctions from the faculty member. Visit the \href{https://www.colorado.edu/sccr/students/honor-code-and-student-code-conduct}{Honor Code} website for more information on the academic integrity policy.
+
+\subsection{Harassment and Discrimination}
+CU Boulder is committed to fostering a productive and welcoming learning, working, and living environment. University policy prohibits \href{https://www.colorado.edu/oiec/policies/protected-class-nondiscrimination-policy/protected-class-definitions}{protected class} discrimination and harassment, sexual misconduct (harassment, exploitation, and assault), intimate partner abuse (dating or domestic violence), stalking, and related retaliation by or against members of our community on- or off-campus. Denial of an approved accommodation for disability, religious observance, or pregnancy or pregnancy related medical conditions may be discriminatory.
+
+The \href{https://www.colorado.edu/oiec/}{Office of Institutional Equity and Compliance} (OIEC) addresses these concerns, and individuals who have been subjected to misconduct can contact OIEC at 303-492-2127 or email \href{mailto:OIEC@colorado.edu}{OIEC@colorado.edu}. Information about university policies, \href{https://www.colorado.edu/oiec/reporting-resolutions/making-report}{OIEC reporting options}, and \href{https://www.colorado.edu/oiec/support-resources}{OIEC support resources} including confidential services can be found on the \href{https://www.colorado.edu/oiec/}{OIEC website}.
+
+Faculty and graduate instructors are required to inform OIEC when someone discloses misconduct regardless of when or where it occurred. This is to ensure that those impacted receive outreach from OIEC about resolution options and support resources. To learn more about reporting and support options for a variety of concerns, visit the \href{https://www.colorado.edu/dontignoreit/}{Don't Ignore It} page.
+
+\subsection{Religious Observance}
+Instructional faculty members must make every reasonable effort to accommodate all students who have conflicts with scheduled exams, assignment deadlines or required attendance due to a religious observance. Whenever possible, students must notify the instructional faculty member at least two weeks in advance of the expected exam, assignment deadline, or attendance conflict to request an accommodation for religious observance. If the start date of the course is less than two weeks before the date of requested accommodation, students must notify the instructional faculty member on the start date of the course. See the \href{https://www.colorado.edu/compliance/student-academic-accommodations-religious-observances-policy}{Student Academic Accommodations for Religious Observances Policy} for more information. If you need to miss class for a religious observance, please \href{mailto:\instructoremail}{email the instructor} as soon as possible to make the appropriate accommodations.
+
+\subsection{CMCI Diversity, Equity, and Inclusion}
+CMCI strives to be a community whose excellence depends on diversity, equity, and inclusion. We aim to understand and challenge systems of privilege and disadvantage in higher education, such as those based on class, race, ethnicity, gender, sexuality, and dis/ability. We seek to reach across social and political divides and to make space for voices historically underrepresented in higher education and marginalized in society. In other words, diversity is not just a future reality for which we try to prepare students. It is a priority we want to put into practice here, now, and together, in order to foster places of learning where all members can thrive. Please contact the CMCI diversity team (\href{mailto:lisa.flores@colorado.edu}{email Lisa Flores} or visit the \href{https://www.colorado.edu/cmci/about-college/diversity-equity-and-inclusion/our-team}{CMCI Diversity, Inclusion, and Equity Staff} page) if you need support or other resources but don't know where to turn, if any aspect of your educational experience with CMCI does not reflect the commitment expressed here, if you want to share a positive instance of this commitment in action, or if you have any questions, concerns, or ideas related to diversity.
+
+\section{Acknowledgements}
+This syllabus was typeset in \LaTeX~with the \href{http://www.tug.dk/FontCatalogue/fbb/}{fbb/Bembo} font and is derived from the \texttt{memoir} styles adapted by \href{https://github.com/kjhealy/latex-custom-kjh}{Kieran Healy} and \href{http://projects.mako.cc/source/?p=latex_mako;a=summary}{Benjamin `Mako' Hill}. The course design is maintained in the course repository (\href{\repourl}{\repourl}) at \texttt{docs/course-design.md}.
+
+%%%%%%%%%%%%%%%%%%%%%%
+%%% COURSE OUTLINE %%%
+%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\section{Course Outline}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+\textbf{Module} & \textbf{Weeks} & \textbf{Lineage} & \textbf{Level} & \textbf{Pressure $\rightarrow$ value} & \textbf{Genre} \\
+\midrule
+\textit{Opening} & 1--2 & All five & --- & All six, introduced & --- \\
+\textbf{M1} & 3--5 & Journalism & City & Enclosure $\rightarrow$ openness & Op-ed \\
+\textbf{M2} & 6--8 & Law & County & Exemption $\rightarrow$ oversight (remedy) & Testimony \\
+\textbf{M3} & 9--10,~12 & Assurance: accounting \& engineering & State & Audit-washing $\rightarrow$ oversight (verification) & Report \\
+\textbf{M4} & 13--15 & Planning, civic tech, refusal & Federal & Erosion $\rightarrow$ ownership & Public comment \\
+\textit{Closing} & 16 & --- & --- & Limits of the framework & Archival deposit \\
+\bottomrule
+\end{tabularx}
+\caption{Course outline. Week 11 is spring break. No class on Thursday, February 25 (Midsemester Reading Day).}
+\label{tab:course_outline}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lll}
+\toprule
+\textbf{Date} & \textbf{Deadline} & \textbf{Where} \\
+\midrule
+Fri, Feb 5 & Piece 1 (Journalism / City / Op-ed) & Canvas + portfolio repo \\
+Fri, Feb 12 & Book contribution: proposal issue & Textbook repository \\
+Fri, Feb 26 & Piece 2 (Law / County / Testimony) & Canvas + portfolio repo \\
+Fri, Mar 26 & Piece 3 (Assurance / State / Report) & Canvas + portfolio repo \\
+Fri, Apr 2 & Book contribution: pull request opened & Textbook repository \\
+Fri, Apr 16 & Piece 4 (Planning / Federal / Public comment) & Canvas + portfolio repo \\
+Thu, Apr 22 & Book contribution: merged and presented & In class \\
+Thu, Apr 29 & Final project (with deposit and reflection memo) & Canvas + Zenodo (DOI) \\
+\bottomrule
+\end{tabular}
+\caption{Deadlines. All are due at 11:59 p.m.\ Mountain Time unless presented in class.}
+\end{table}
+
+\clearpage
+\section{Course Schedule}
+
+The schedule will evolve during the semester; consult the course website and Canvas for the current version. ``Ch'' refers to chapters of the course textbook. Each module names a US anchor case, a non-US counter-case, and a local case at the module's level of government.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Opening: The Contested Public Interest (Weeks 1--2)}
+
+\subsection*{Week 1}
+\meeting{Thu, Jan 7}{What is ``the public interest,'' and who gets to say?}
+Course overview; the portfolio and final project; the term's emancipatory and exclusionary histories. \textbf{Cases:} Robert Moses and urban renewal (US); Aadhaar (India). \textbf{Read:} Ch 1; Washington \& Cheung (2024), ``Towards defining the public interest in technology'' (framing); Stapleton et al.\ (2022), ``Who has an interest in `public interest technology'?'' (critical). \textbf{Before Week 2:} complete the setup handout.
+
+\subsection*{Week 2}
+\meeting{Tue, Jan 12}{Public interest data infrastructuring}
+Three pressures, three values, the installed base, and five lineages. \textbf{Read:} Ch 2; Keegan (2026), ``Public interest data infrastructuring,'' introduction through the framework (framing); Plantin, Lagoze, Edwards \& Sandvig (2016), ``Infrastructure studies meet platform studies'' (supplementary).
+
+\meeting{Thu, Jan 14}{Lab: first request, first pull request}
+Public interest technology and data for good, briefly (GetCalFresh, US; Ushahidi, Kenya). Git, GitHub, and Quarto; the Wikimedia pageviews API; a minimum viable installed base; an introduction pull request. \textbf{Read:} Ch 3; McGuinness \& Schank (2021), \textit{Power to the Public}, selections (framing); Aula \& Bowles (2023), ``Stepping back from data and AI for good'' (critical); Gray \& Suri (2019), \textit{Ghost Work}, introduction (supplementary).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Module 1: Journalism at the City Level (Weeks 3--5)}
+\textit{Enclosure $\rightarrow$ openness.} \textbf{Anchor:} ProPublica, ``Machine Bias'' (US). \textbf{Counter-cases:} the Pegasus Project and Forbidden Stories' cross-border collaborations; EU Digital Services Act Article 40 researcher access. \textbf{Enclosure case:} Reddit's API pricing and the end of Pushshift (US). \textbf{City case:} City of Boulder and City and County of Denver open data and council records.
+
+\subsection*{Week 3}
+\meeting{Tue, Jan 19}{Enclosure and the watchdog}
+Who can observe? API shutdowns, paywalls, retired datasets, and when \textit{not} collecting is legitimate. Journalism's watchdog role, verification, and provenance. \textbf{Read:} Ch 4, Ch 5; Bruns (2019), ``After the APIcalypse'' (framing); Zong \& Matias (2024), ``Data refusal from below'' (critical).
+
+\meeting{Thu, Jan 21}{Lab: reproduce ``Machine Bias''}
+Reproduce the false positive and false negative rates from ProPublica's COMPAS data, then apply the rejoinder. \textbf{Read:} Angwin et al.\ (2016), ``Machine Bias'' and methods note (framing); Flores, Bechtel \& Lowenkamp (2016), ``False positives, false negatives, and false analyses'' (critical).
+
+\subsection*{Week 4}
+\meeting{Tue, Jan 26}{Openness: posting is not publishing}
+Licensing as governance; what makes a city dataset reusable; city data portals versus city meeting records. \textbf{Read:} Ch 6; Keegan (2026), ``Openness'' and Case 1, ``Mining municipal archives.''
+
+\meeting{Thu, Jan 28}{Lab: a responsible scraper and a city dataset}
+\texttt{robots.txt}, terms of service, and rate limiting; ingest, clean, and document a city dataset. Preview Module 2: browse Boulder County's Public Records Archive and shortlist released requests.
+
+\subsection*{Week 5}
+\meeting{Tue, Feb 2}{The op-ed}
+Hook, nut graf, argument, and ask; pitching; local outlets; who gets published where. \textbf{Cases:} op-eds by Emily Bender, Meredith Broussard, or Deborah Raji (US); an op-ed from \textit{The Continent} or \textit{Rest of World} (non-US). \textbf{Read:} Ch 7; The OpEd Project handbook, selections (framing); Tressie McMillan Cottom, \textit{Thick}, selections (critical).
+
+\meeting{Thu, Feb 4}{Studio: Piece 1}
+\due{Piece 1 due Fri, Feb 5.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Module 2: Law at the County Level (Weeks 6--8)}
+\textit{Exemption $\rightarrow$ oversight as rights, duties, and remedy.} \textbf{Anchors:} \textit{Sandvig v.\ Barr} and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system). \textbf{Counter-case:} \textit{NJCM v.\ the Netherlands} (SyRI). \textbf{County case:} records that Boulder County has already released under CORA, from the Public Records Archive of its Open Records Center. You will not file new requests in this module; the archive's request and response metadata (dates, offices, outcomes, exemptions cited, fees) is data too. Board of County Commissioners agendas, minutes, and packets and county budget documents can supplement it.
+
+\subsection*{Week 6}
+\meeting{Tue, Feb 9}{Exemption: who must answer?}
+Legal carve-outs, trade secrecy, terms of service as regulation, and the CFAA's chilling effect; public interest lawyering and its two tiers. \textbf{Read:} Ch 8, Ch 9; Pasquale (2016), \textit{The Black Box Society}, selections (framing); Eubanks (2018), \textit{Automating Inequality}, introduction and Allegheny chapter (critical); Albiston (2017), ``Public interest law organizations and the two-tier system of access to justice'' (supplementary).
+
+\meeting{Thu, Feb 11}{Lab: the records tracker and the evidence ledger}
+A records tracker in SQLite built from the county's Public Records Archive; an evidence ledger for a deployed system. \textbf{Read:} Warren et al.\ (2025), ``RequestAtlas'' (supplementary). \due{Book contribution proposal issue due Fri, Feb 12.}
+
+\subsection*{Week 7}
+\meeting{Tue, Feb 16}{Oversight as remedy}
+Routine auditability versus episodic audits; escalation pathways; discovery; the state as adversary. \textbf{Read:} Ch 10; Nielsen \& Albiston (2006), ``The organization of public interest practice'' (critical); SyRI judgment, selections; Amnesty International (2021), ``Xenophobic Machines'' (supplementary).
+
+\meeting{Thu, Feb 18}{Lab: from released PDFs to a table}
+Extract tables and text from released county records; log the CORA exemptions cited; draft a remedy and escalation ledger.
+
+\subsection*{Week 8}
+\meeting{Tue, Feb 23}{Testimony, and studio for Piece 2}
+Written and oral testimony; the timed statement and the written addendum; anticipating questions; the format of a county commissioners' hearing. Practice delivery in small groups. \textbf{Cases:} Frances Haugen's 2021 Senate testimony (US); civil society submissions during the EU AI Act negotiations (non-US). \textbf{Read:} Ch 11; Haugen (2021), Senate Commerce Committee testimony (framing); a reading on the limits of whistleblower testimony (critical).
+
+\meeting{Thu, Feb 25}{No class: Midsemester Reading Day}
+\due{Piece 2 due Fri, Feb 26.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Module 3: Assurance at the State Level (Weeks 9--10, 12)}
+\textit{Exemption through audit-washing $\rightarrow$ oversight through independent verification, testing, and incident learning.} \textbf{Anchors:} NYC Local Law 144 bias audits (US); a disaggregated audit of a model trained on Colorado data from the American Community Survey. \textbf{Counter-cases:} the EU AI Act's conformity assessments; Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK). \textbf{State case:} the Colorado AI Act (SB 24-205) and state procurement of automated decision systems.
+
+\subsection*{Week 9}
+\meeting{Tue, Mar 2}{Accounting's public interest mandate, and audit-washing}
+Independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater. \textbf{Read:} Ch 12; Raji et al.\ (2020), ``Closing the AI accountability gap'' (framing); Goodman \& Trehu (2023), ``AI audit-washing and accountability'' (critical); Buolamwini \& Gebru (2018), ``Gender Shades''; Baker (2005), ``What is the meaning of `the public interest'?'' (supplementary).
+
+\meeting{Thu, Mar 4}{Lab: a disaggregated audit}
+\texttt{fairlearn} on a Colorado \texttt{folktables} task; metrics by intersectional group; an audit manifest, thresholds, and a changelog.
+
+\subsection*{Week 10}
+\meeting{Tue, Mar 9}{Engineering's duty to the public; procurement as governance}
+Safety codes, normalization of deviance, and incident review; worker observatories as counter-records; GovTech, civic tech, and procurement clauses. \textbf{Read:} Ch 13, Ch 14; Petroski (1992), \textit{To Engineer Is Human}, selections, or Vaughan (1996) on normalization of deviance (framing); Miceli, Posada \& Yang (2022), ``Studying up machine learning data'' (critical); Bharosa (2022), ``The rise of GovTech''; Taylor (2021), ``Public actors without public values''; Keegan (2026), Case 2 (supplementary).
+
+\meeting{Thu, Mar 11}{Lab: test the audit}
+Shape, range, and regression tests; a deliberate bug; continuous integration; a post-incident review.
+
+\subsection*{Week 11}
+\meeting{Mar 16 and 18}{Spring Break: no class}
+
+\subsection*{Week 12}
+\meeting{Tue, Mar 23}{The report}
+Executive summaries, methods transparency, and recommendations; reports that inform versus reports that mobilize; naming a state audience. \textbf{Cases:} an AI Now Institute or Data \& Society report (US); an Access Now, Derechos Digitales, or Paradigm Initiative report (non-US). \textbf{Read:} Ch 15; Gray \& Bounegru, eds., \textit{The Data Journalism Handbook}, selections (framing); a reading on the ``report and forget'' cycle (critical).
+
+\meeting{Thu, Mar 25}{Studio: Piece 3}
+\due{Piece 3 due Fri, Mar 26.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Module 4: Planning at the Federal Level (Weeks 13--15)}
+\textit{Erosion $\rightarrow$ ownership: stewardship, collective governance, sovereignty, and refusal.} \textbf{Anchors:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors); federal research infrastructure in Boulder (NOAA, NIST, NCAR). \textbf{Counter-cases:} M\={a}ori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles. \textbf{Refusal case:} the Stop LAPD Spying Coalition's ``Algorithmic Ecology.'' \textbf{Federal case:} a federal dataset at risk and a live federal rulemaking on regulations.gov.
+
+\subsection*{Week 13}
+\meeting{Tue, Mar 30}{Erosion and the planner's conscience}
+Link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room. \textbf{Read:} Ch 16, Ch 17; Davidoff (1965), ``Advocacy and pluralism in planning'' (framing); Denton et al.\ (2021), ``On the genealogy of machine learning datasets'' (critical); Gebru et al.\ (2021), ``Datasheets for datasets''; Gaffney \& Matias (2018), ``Caveat emptor''; Keegan (2026), Case 3 (supplementary). \due{Book contribution pull request due Fri, Apr 2.}
+
+\meeting{Thu, Apr 1}{Lab: an erosion audit of a federal dataset}
+A link-rot audit; recovery with the Wayback Machine; a datasheet; a stakeholder map.
+
+\subsection*{Week 14}
+\meeting{Tue, Apr 6}{Ownership, sovereignty, and refusal}
+Data trusts and stewardship obligations; Indigenous data sovereignty as a foundational challenge to the installed base; refusal as design; data justice. \textbf{Read:} Ch 18, Ch 19; D'Ignazio \& Klein (2020), \textit{Data Feminism}, selections (framing); Carroll et al.\ (2020), ``The CARE Principles for Indigenous Data Governance'' (critical); Taylor (2017), ``What is data justice?''; Garcia et al.\ (2022), ``No!'' (supplementary).
+
+\meeting{Thu, Apr 8}{Lab: stewardship plan or refusal specification}
+A category audit of a classification schema; a refusal specification; tiered access with a threat model; retention, custody, and wind-down.
+
+\subsection*{Week 15}
+\meeting{Tue, Apr 13}{The public comment}
+Notice-and-comment rulemaking; the substantive comment standard; the regulations.gov API; reading a proposed rule for its questions. \textbf{Read:} Ch 20; a guide to effective public comment (framing); a reading on mass comment campaigns and who is heard (critical).
+
+\meeting{Thu, Apr 15}{Studio: Piece 4}
+\due{Piece 4 due Fri, Apr 16.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Closing (Week 16 and Finals)}
+
+\subsection*{Week 16}
+\meeting{Tue, Apr 20}{The limits of the framework; archiving}
+Realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat. Workshop: deposit to the Zenodo sandbox and mint a DOI. \textbf{Read:} Ch 22, Ch 23; Keegan (2026), ``Anticipating critiques'' and ``Discussion'' (framing); one critical reading the class selects in Week 15. INFO 5871: Ch 21.
+
+\meeting{Thu, Apr 22}{Book showcase and final studio}
+Present your merged chapter-scale contribution: what you changed, why, and what the book still gets wrong. \due{Book contribution merged and presented.}
+
+\subsection*{Finals}
+\due{Final project due Thu, Apr 29, 11:59 p.m.} One piece, deepened, recast in a new genre, archived with a persistent identifier, and accompanied by the 500-word critical-reflection memo.
+
+\end{document}

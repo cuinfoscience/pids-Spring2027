@@ -1,0 +1,130 @@
+---
+title: "Oversight as remedy"
+subtitle: "Week 7 · Tue February 16, 2027 · Module 2: Law at the county level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
+2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
+3. Explain discovery as a linkability mechanism, and its costs.
+4. Analyze a case where the state itself is the adversary (SyRI) against a US county redesign (AFST).
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Released-records check-in: what did your request(s) yield? |
+| 15 | Routine auditability vs. episodic audits |
+| 10 | Remedy and escalation pathways |
+| 10 | Discovery; the state as adversary; records laws turned against the public |
+| 10 | Cases: SyRI (Netherlands); AFST redesigns (US) |
+| 5 | County case: who in Boulder County can act? |
+| 15 | Discussion: Nielsen and Albiston (2006); SyRI judgment; Amnesty (2021) |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M2, Law (Weeks 6–8)
+- **Level of government:** **County** (Boulder County)
+- **Pressure → value:** Exemption → **Oversight (remedy)**
+- **Genre:** testimony (workshop next Tuesday)
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
+
+## Routine auditability vs. episodic audits
+
+- **Routine auditability** is built in: parseable logs, archived model versions, metrics recomputed and published on a schedule; the next auditor needs no one's permission.
+- **Episodic audits** are events: a commissioned report, a paper, a records request. Powerful, but bounded by the moment and by the audited party's cooperation.
+- Much recent legislation produces **episodic audits pretending to be routine** (Book Ch 10 on NYC Local Law 144; we return to it in Module 3).
+- Question to pose: **Is a CORA request routine or episodic? What would make records access routine?**
+
+::: {.notes}
+Source: Book Ch 10, "Routine auditability versus episodic audits."
+:::
+
+## Remedy and escalation
+
+- Oversight depends on two elements the audit cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
+- Remedy types (Book Ch 10): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
+- An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
+- Without it: "an archive of grievances, not a correction mechanism."
+- Prompt: **For your county system, who would be notified, and what could they actually do?**
+
+::: {.notes}
+Thursday's lab builds a remedy and escalation log from the county's responses to the released requests students chose from the Public Records Archive.
+:::
+
+## Discovery, and the state as adversary
+
+- **Discovery** in litigation compels production that no records request would dislodge, under oath; but material is often under a protective order (usable in the case, not releasable).
+- When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 8 Missing Manual).
+- Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 9).
+- Prompt: **Should our trackers or extracted tables, built from records released to other people, ever be withheld? From whom?**
+
+::: {.notes}
+TODO: if you cite a specific instance of records laws being used for immigration enforcement, add a verified source.
+:::
+
+## Non-US case: SyRI and the Dutch childcare-benefits scandal
+
+::: {.case-nonus}
+- SyRI: struck down under Article 8 ECHR; remedy was shutdown.
+- Amnesty International (2021), "Xenophobic Machines": a tax-authority risk-classification model, nationality as a risk factor, aggressive clawbacks that harmed many families.
+- Families could not learn why they were flagged, so they could not contest individual decisions; the pattern surfaced only through journalism and parliamentary inquiry.
+- Prompt: **What would routine auditability have changed, and when?**
+:::
+
+::: {.notes}
+TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 8 references before stating them.
+:::
+
+## US case: Allegheny Family Screening Tool redesigns
+
+::: {.case-us}
+- The tool has been revised multiple times since its introduction (Book Ch 8 ledger).
+- Redesign is a form of remedy, but a structural one, decided by the deployer.
+- For a family already flagged and investigated, individual remedy is nearly absent (Book Ch 2).
+- Prompt: **Who gets to decide that a redesign is enough? Who should?**
+:::
+
+::: {.notes}
+TODO: summarize one documented redesign (what changed, when, and who reported it), with a citation. Do not describe redesign details from memory.
+:::
+
+## County case: who in Boulder County can act?
+
+::: {.case-local}
+- Map the authority for the system your released request(s) concern: department, county attorney, Board of County Commissioners, state oversight, courts.
+- What remedy exists today for a resident harmed by it?
+- Your testimony (Piece 2) will ask a body that can act to do one specific thing.
+:::
+
+::: {.notes}
+TODO: confirm the Board of County Commissioners' public hearing and public comment procedures for the Week 8 deck.
+:::
+
+## Discussion: the readings
+
+**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice"
+**Supplementary:** SyRI judgment, selections · Amnesty International (2021), "Xenophobic Machines"
+
+1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
+2. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
+3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Draw it.
+
+::: {.notes}
+Prompt 3 as a quick sketch exercise in small groups (students who chose related requests together); collect sketches as input for testimony.
+:::
+
+## Exit ticket
+
+> Name one specific remedy your Piece 2 testimony could ask for, and the county body that could grant it.
+
+## Before next time (Thu Feb 18, lab)
+
+- Bring the released records (PDFs, spreadsheets, emails) you downloaded from the Public Records Archive, plus any supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
+- Install PDF tools per the lab notes (`pdfplumber`; optional `tesseract` and `poppler` for scanned pages).
+- Re-read Book Ch 9, "Analyzing a small corpus of released records."
