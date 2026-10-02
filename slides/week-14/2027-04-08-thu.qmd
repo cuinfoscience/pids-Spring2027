@@ -1,0 +1,153 @@
+---
+title: "Lab: stewardship plan or refusal specification"
+subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Planning at the federal level"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Run a **category audit** on a classification schema and treat missingness as a finding.
+2. Write **either** a stewardship plan (tiered access, a threat model, and retention, migration, custody, and wind-down) **or** a refusal specification (what not to collect, what to collect differently, who decides).
+3. Defend your design to a classmate playing a skeptical agency reviewer.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; confirm each student's path |
+| 15 | Step 1: category audit (everyone) |
+| 30 | Step 2: Path A (stewardship) or Path B (refusal) |
+| 10 | Step 3: skeptical-reviewer swap |
+| 5 | Commit your work |
+| 5 | Exit ticket |
+| 5 | Buffer for help queue |
+| **75** | |
+
+## Where we are
+
+- **Module:** M4, Planning (Weeks 13–15)
+- **Level of government:** **Federal**
+- **Pressure → value:** Erosion → **Ownership**
+- **Genre:** public comment (Tuesday)
+- **Piece 4 due:** **Fri Apr 16**; today builds the "stewardship plan or refusal specification"
+
+## Setup and prerequisites
+
+- Your `erosion-audit/` repository from Week 13; branch `lab-09`.
+- Your federal dataset (or a documented sample) with its categorical fields identified.
+- **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
+
+::: {.notes}
+If a student's federal dataset has few categorical fields, let them audit a related federal classification schema (for example, a code list the dataset uses) instead.
+TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
+:::
+
+## Step 1: category audit (Book Ch 19) {.smaller .scrollable}
+
+1. Inventory every categorical field: value counts and percentages, **including missing and "not collected."**
+2. For each field, a provenance note: who defined the categories, when, for what administrative need, what changed.
+3. Cross-tabulate missingness against a grouping variable (site, region, year) where available.
+4. **Checkpoint 1:** `category_audit.csv` and one paragraph per field.
+
+```python
+def audit_field(s):
+    counts = s.value_counts(dropna=False).to_frame("n")
+    counts["pct"] = (counts["n"] / len(s) * 100).round(2)
+    counts["field"] = s.name
+    return counts.reset_index(names="value")
+
+audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
+```
+
+::: {.notes}
+Book Ch 19 uses Denver HMIS as its example; students apply the method to their federal dataset.
+Missing values can be a signal of distrust or refusal, not just poor quality.
+:::
+
+## Step 2, Path A: stewardship plan {.smaller .scrollable}
+
+1. **Tiers** (Book Ch 18): public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
+2. `access_policy.yaml`: audience, contents, authentication, logging, review, revocation for each tier.
+3. `threat_model.md`: assets, actors and motivations, attack paths, current mitigations, **gaps**.
+4. `preservation_plan.md` (Book Ch 22): **retention, migration, custody, wind-down**, and access/refusal conditions.
+5. **Checkpoint 2A:** all four files committed.
+
+```yaml
+tiers:
+  public:     {audience: anyone, contents: "aggregates, k >= TODO", logging: request-level}
+  researcher: {audience: [TODO], contents: "rows, no direct identifiers"}
+  restricted: {audience: case-by-case, approval: two stewards + one community member}
+```
+
+::: {.notes}
+Book Ch 18 builds tiers over the Boulder campaign finance file; Ch 22 supplies the preservation plan's four questions. Students adapt both to their federal dataset.
+The threat model's "Gaps" section is where honest installed-base notes come from.
+:::
+
+## Step 2, Path B: refusal specification {.smaller .scrollable}
+
+1. YAML front matter with four sections (Book Ch 19):
+   - `would_not_collect` (field + rationale)
+   - `collect_differently` (current vs. proposed)
+   - `collect_under_community_governance`
+   - `decision_process`: who decides, by what process, appeals
+2. Markdown body explaining each choice with evidence from your category audit.
+3. Name the **governance body** and why it has authority (refer to CARE: authority to control).
+4. **Checkpoint 2B:** `refusal_spec.md` with all four sections, including a decision process.
+
+```yaml
+would_not_collect:
+  - field: TODO
+    rationale: |
+      TODO: harm enabled by collection; who could subpoena or link it.
+decision_process:
+  who_decides: TODO
+  by_what_process: TODO
+  appeals: TODO
+```
+
+::: {.notes}
+Book Ch 19 uses Denver HMIS for its refusal specification; the structure transfers.
+Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
+:::
+
+## Step 3: skeptical-reviewer swap
+
+- Swap with someone on the **other** path.
+- Reviewer plays an agency official: "Why can't we just collect it?" / "Who pays for the steward?" / "What if the community board never meets?"
+- Author answers in three sentences each (testimony habit from Week 8).
+- Record the hardest question in your `CHANGELOG.md` or README.
+
+::: {.notes}
+Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa.
+:::
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add erosion-audit/
+git commit -m "lab 09: category audit; stewardship plan (or refusal spec)"
+git push
+```
+
+## Common pitfalls
+
+- A category audit that reports counts but no provenance.
+- Treating "Data not collected" as noise to drop.
+- Tiers defined without a minimum cell size for aggregates.
+- A threat model with no gaps listed (every real one has gaps).
+- A refusal spec with no decision process or appeals: a wish list.
+- Speaking *for* a community in a governance section without saying how its authority is established.
+
+## Exit ticket
+
+> Paste the single most important line of your access policy or refusal specification, and the question your reviewer pushed hardest on.
+
+## Before next time (Tue Apr 13)
+
+- **Read:** Book Ch 20 (Public Comments).
+- **Read (framing):** a guide to effective public comment (TODO: instructor to assign).
+- **Read (critical):** a reading on mass comment campaigns and who is heard (TODO: instructor to assign).
+- Request a free regulations.gov API key (via api.data.gov) if you will use the API.
+- Come ready to **vote on the critical reading** for Week 16.

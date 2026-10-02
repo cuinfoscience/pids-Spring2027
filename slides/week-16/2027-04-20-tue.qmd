@@ -1,0 +1,141 @@
+---
+title: "The limits of the framework; archiving"
+subtitle: "Week 16 · Tue April 20, 2027 · Closing"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. State the realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring, and apply one to your own work.
+2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, the state as partner and threat.
+3. Deposit a test record to the Zenodo sandbox (or an Internet Archive item) with complete metadata.
+4. Plan the real deposit and persistent identifier for your final project.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Final project overview |
+| 20 | Five critiques (Keegan 2026, "Anticipating critiques") |
+| 5 | Four blind spots of this course |
+| 10 | Discussion: Keegan (2026) and the class-chosen critical reading |
+| 30 | Workshop: deposit to Zenodo or the Internet Archive; mint a DOI |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** Closing (Week 16)
+- **Level of government:** all four, looking back
+- **Pressure → value:** the limits of the framework itself
+- **Genre:** **archival deposit** (plus a recast genre for the final project)
+- **Due:** book PR merged and showcase **Thu Apr 22**; **final project Thu Apr 29, 11:59 pm**
+
+## Final project, in one slide
+
+Choose one of your four pieces and:
+
+- **Deepen** it: new data, a second level of government, a comparison with the non-US counter-case, or a fix for the gaps in your installed-base note.
+- **Recast** it in a genre other than the course's four (INFO 5871 may use the research proposal, Book Ch 21).
+- **Archive** the final artifact and text on Zenodo or the Internet Archive with a persistent identifier.
+- **Reflect** in a 500-word memo: whose interests it serves and might harm; who was not consulted; where the framework fails for this case; what you would do with more time.
+
+A submission without the reflection memo or the deposit is incomplete.
+
+## Five critiques {.smaller .scrollable}
+
+| Critique | The objection (Keegan 2026) | The paper's response: a design constraint |
+|---|---|---|
+| **Realist** | "The open data era is over and never coming back." | Accept the description, reject the fatalism: redundant repositories, retention, persistent identifiers, mandatory provenance, tiered access, and escalation pathways that make noncooperation enforceable |
+| **Critical** | "How is this different from existing reformist projects?" | A testable design stance: if a project cannot name its identifiers, provenance, retention, access tiers, and escalation pathways, it is another pilot. Critique is an internal guardrail on *whose* installed base |
+| **Libertarian** | "Oversight will kill innovation." | Oversight as minimal, standardized accountability affordances (provenance, logging, versioning, audit interfaces) that lower friction and let firms compete on robustness, not secrecy |
+| **Positivist** | "Data science should not be political." | Infrastructuring strengthens verification: documented assumptions, reproducible outputs, retention to detect drift; value disputes go to structured review |
+| **Pessimist** | "These systems are too complex to oversee." | "Auditable complexity": change logs, lineage, retention, role-based access, and routinized incident response; otherwise "too complex to oversee" becomes a self-fulfilling exemption |
+
+::: {.notes}
+Quotations and responses follow Keegan (2026), "Anticipating critiques." The paper's framing: critiques are treated "as design constraints on the installed base," each naming a failure mode (missing identifiers, absent provenance, weak retention, unsafe access, ineffective escalation).
+Run as a jigsaw: five groups, one critique each, 8 minutes to prepare, 2 minutes each to report: the critique, the strongest example from our cases, the best response.
+:::
+
+## Four blind spots of this course
+
+- **US-centrism:** the framework was built in US institutions; every non-US counter-case tested whether it travels.
+- **Records over refusal:** we mostly treated more and better records as the remedy (Week 14 pressed on this).
+- **Thin treatment of labor:** data work, moderation, and maintenance labor (Gray and Suri; Miceli et al.; worker observatories).
+- **The state as partner and threat:** CORA, audits, and comments assume a state that answers; SyRI and records-law misuse show a state that harms.
+- Prompt: **Which blind spot most affects the piece you are taking forward?**
+
+::: {.notes}
+Students should address at least one of these in the reflection memo.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** Keegan (2026), "Anticipating critiques" and "Discussion"
+**Critical:** the reading the class chose in Week 15 (TODO: insert title)
+**INFO 5871:** Book Ch 21
+
+1. Which of the five critiques does the class-chosen reading make most forcefully? Does Keegan's response hold?
+2. Across the four modules, where did the framework help you see something you would otherwise have missed? Where did it get in the way?
+3. If you rewrote one chapter of the book after this term, which critique would shape the rewrite?
+
+::: {.notes}
+Prompt 3 connects to Thursday's book showcase.
+:::
+
+## Workshop: preservation formats first
+
+- Tabular: CSV (UTF-8) primary; Parquet companion. Not Excel.
+- Documents: Markdown or plain text (plus PDF for the public text). Not Word alone.
+- Images: PNG or TIFF.
+- Code: plain `.py` files, with notebooks exported to HTML alongside.
+- Include: README, datasheet, LICENSE, preservation plan, and your reflection memo.
+- **Checkpoint 1:** a `deposit/` folder with converted files and a checksum list.
+
+::: {.notes}
+Source: Book Ch 22, "Preservation-appropriate formats."
+:::
+
+## Workshop: Zenodo sandbox (practice first) {.smaller .scrollable}
+
+1. Create a personal access token on the **sandbox** with deposit scopes; store it in an environment variable.
+2. Create an empty deposition; upload files to its bucket.
+3. Attach metadata: title, upload type, description, creators with affiliation, keywords, license, related identifiers (your repository; your source data).
+4. Publish on the sandbox; check the test DOI and the record page.
+5. **Checkpoint 2:** a sandbox record URL.
+
+```python
+ZENODO = "https://sandbox.zenodo.org/api"   # switch to zenodo.org for the real deposit
+PARAMS = {"access_token": os.environ["ZENODO_SANDBOX_TOKEN"]}
+dep = requests.post(f"{ZENODO}/deposit/depositions",
+                    params=PARAMS, json={}).json()
+# upload files to dep["links"]["bucket"], PUT metadata, then POST .../actions/publish
+```
+
+::: {.notes}
+Book Ch 22 has the full four-step script. Sandbox DOIs are not real; publishing on the real Zenodo mints a DOI and makes the record's files immutable, so students should only publish there when the final project is ready.
+TODO: confirm current Zenodo token scopes and sandbox behavior the week of class.
+:::
+
+## Workshop: Internet Archive alternative
+
+- `pip install internetarchive`; run `ia configure` once.
+- Choose a permanent, descriptive identifier; upload with Dublin Core metadata.
+- **Verify:** fetch the item back and compare server checksums to yours; an HTTP 200 does not guarantee non-empty files.
+- The Internet Archive gives a stable item URL; Zenodo mints a DOI. Using both, with `related_identifiers` linking them, is a federated pair.
+
+::: {.notes}
+Book Ch 22: the client can report success on uploads that produced zero-byte files; always verify.
+TODO: decide whether the course requires a DOI specifically or accepts an Internet Archive identifier alone for the final project (the design says "Zenodo or the Internet Archive with a persistent identifier").
+:::
+
+## Exit ticket
+
+> Paste your sandbox record URL (or Internet Archive test item), and name the critique you will address in your reflection memo.
+
+## Before next time (Thu Apr 22)
+
+- **Book showcase:** your chapter-scale pull request must be **merged by Thu Apr 22**. Prepare a short presentation: what you changed, why, and what the book still gets wrong (TODO: time limit per student).
+- Bring your final-project plan (deepen, recast, archive, reflect) for the final studio.
+- **Final project due Thu Apr 29, 11:59 pm.**

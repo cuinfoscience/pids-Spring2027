@@ -1,0 +1,99 @@
+---
+title: "Studio: Piece 4"
+subtitle: "Week 15 · Thu April 15, 2027 · Module 4: Planning at the federal level"
+---
+
+## Today's goals
+
+By the end of studio you have:
+
+1. Checked Piece 4 against the four-part checklist and the rubric.
+2. Run the "agency staffer" test on your comment with a classmate.
+3. Had a classmate run your erosion audit from the README.
+4. A revision plan, and a plan to submit (or not) to regulations.gov.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; studio norms |
+| 10 | Piece 4 checklist and rubric reminder |
+| 25 | Peer review: the comment, then the artifact |
+| 25 | Work time with the help queue |
+| 5 | Submission logistics; book PR merge deadline |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M4, Planning, final session
+- **Level of government:** **Federal**
+- **Pressure → value:** Erosion → Ownership
+- **Genre:** **Public comment**, ready to submit on regulations.gov
+- **Piece 4 due:** **Fri Apr 16, 11:59 pm**
+
+## Piece 4 checklist
+
+1. **Technical artifact**: erosion audit of a federal dataset (link rot, Wayback recovery, datasheet) **plus** either a stewardship plan **or** a refusal specification.
+2. **Public text**: a substantive public comment on a live federal rulemaking, ready to submit on regulations.gov.
+3. **Installed-base note** (~300 words): pressure met; elements built and missing; provenance, license, AI-use disclosure.
+4. **Graduate methods memo** (INFO 5871, 750–1,000 words; at least five scholarly sources).
+
+## Rubric reminder (100 points)
+
+| Criterion | Points |
+|---|---:|
+| Technical soundness and reproducibility | 30 |
+| Public text: argument, evidence, and genre fit for the named audience | 30 |
+| Installed-base note: provenance, documentation, honest gaps | 20 |
+| Critical framing: pressure, value, lineage, and the counter-case | 20 |
+
+- Counter-cases for M4: Te Mana Raraunga, CARE, OCAP; refusal case: the Algorithmic Ecology.
+- INFO 5871 memos are scored inside "critical framing."
+
+## Peer-review protocol {.smaller .scrollable}
+
+**Round 1, the agency-staffer test (12 min):** the reviewer is an agency staffer drafting the final rule.
+
+1. Which NPRM questions or sections does the comment address? Are they cited?
+2. What evidence does it offer that the agency did not already have?
+3. Could you draft revised rule text from the proposed changes without guessing?
+4. Does it read as substantive or as a form letter?
+
+**Round 2, the artifact (13 min):** reviewer runs the link-rot audit on a five-URL subset from the README, opens two Wayback captures, reads the datasheet's maintenance section, and reads the stewardship plan or refusal spec's decision process. Note anything that breaks or any section left blank without explanation.
+
+## Help queue
+
+- Add your name and a one-line problem to the queue.
+- Categories: **docket** (finding sections, questions, citations), **evidence** (audit results as exhibits), **plan/spec** (tiers, threat model, decision process), **note**.
+- Peers who have solved the same problem are encouraged to help.
+
+::: {.notes}
+TODO: set up the help-queue doc.
+Remind students that submitting to regulations.gov is their own choice; the assignment requires a comment that is *ready* to submit. Comments are public records.
+:::
+
+## Submission logistics
+
+- Submit by **Fri Apr 16, 11:59 pm**.
+- Repository at a tagged commit; comment as PDF and plain text; installed-base note (and methods memo): TODO submission location.
+- If you submit to regulations.gov, include the tracking number in your note.
+- **Book PR must be merged by Thu Apr 22**; you present it at the showcase.
+
+::: {.notes}
+TODO: confirm submission mechanism and naming convention.
+:::
+
+## Exit ticket
+
+> List your three revisions in priority order, and say whether you plan to submit the comment to the agency.
+
+## Before next time (Tue Apr 20)
+
+- **Submit Piece 4** by Fri Apr 16, 11:59 pm.
+- **Read:** Book Ch 22 (Archival Deposits) and Ch 23 (The Limits of the Framework).
+- **Read (framing):** Keegan (2026), "Anticipating critiques" and "Discussion."
+- **Read (critical):** the reading the class chose on Tuesday.
+- **INFO 5871:** Book Ch 21 (Research Proposals).
+- Create accounts on **Zenodo** (and the Zenodo sandbox) and the **Internet Archive** before Tuesday's archiving workshop.
+- Decide which piece you will take forward for the final project.

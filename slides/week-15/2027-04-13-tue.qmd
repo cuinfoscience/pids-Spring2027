@@ -1,0 +1,141 @@
+---
+title: "The public comment"
+subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning at the federal level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Explain notice-and-comment rulemaking and where a public comment enters the record.
+2. Distinguish a **substantive** comment from a form letter, and say why agencies must engage the first.
+3. Find a docket and its documents with the regulations.gov API.
+4. Extract an NPRM's explicit questions and choose two or three your evidence can answer.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Piece 4 status check |
+| 10 | Notice-and-comment rulemaking |
+| 10 | The substantive comment standard; the shape of a comment |
+| 10 | Demo: the regulations.gov API |
+| 10 | Federal case: reading our NPRM for its questions |
+| 5 | Non-US comparison: consultation outside the US |
+| 5 | Vote: the class's critical reading for Week 16 |
+| 15 | Discussion: effective comment vs. mass comment campaigns |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M4, Planning (Weeks 13–15), final week
+- **Level of government:** **Federal**
+- **Pressure → value:** Erosion → **Ownership**
+- **Genre:** **Public comment**: substantive, on a live federal rulemaking, ready to submit on regulations.gov
+- **Piece 4 due:** **Fri Apr 16, 11:59 pm** (studio Thursday)
+
+## Notice-and-comment rulemaking
+
+- An agency publishes a proposed rule (NPRM) with its legal authority, analysis, proposed text, and usually **numbered questions** for the public.
+- A comment period opens; anyone can submit; the comments become part of the administrative record.
+- The agency issues a final rule and must respond to significant comments.
+- State and local equivalents exist (for example, Colorado rulemaking via the *Colorado Register*; written comment to city councils) (Book Ch 20).
+- Question to pose: **Why do data scientists rarely use this genre?**
+
+::: {.notes}
+TODO: verify the statutory basis (Administrative Procedure Act section) and the "respond to significant comments" standard wording from a cited source.
+:::
+
+## The substantive comment
+
+- **Substantive:** responds to specific provisions by section, offers evidence the agency does not have, and proposes specific changes.
+- **Form letter:** identical text from a campaign; counted as sentiment, not as argument.
+- Courts reviewing a rule look for whether the agency engaged substantive comments (Book Ch 20).
+- **Shape:** header (name, affiliation, docket number, NPRM title, Federal Register citation) · introduction (standing, sections addressed, position) · body organized by NPRM question or section · conclusion with numbered proposed changes · exhibits.
+- Best paragraph: names the question, cites the section, proposes redlined text.
+
+## Demo: the regulations.gov API {.smaller .scrollable}
+
+```python
+# Verify endpoint and authentication at https://open.gsa.gov/api/regulationsgov/
+BASE = "https://api.regulations.gov/v4"
+HEADERS = {"X-Api-Key": os.environ["REGULATIONS_GOV_API_KEY"]}
+
+params = {"filter[searchTerm]": "TODO topic",
+          "filter[documentType]": "Proposed Rule",
+          "sort": "-postedDate", "page[size]": 25}
+r = requests.get(f"{BASE}/documents", headers=HEADERS, params=params, timeout=30)
+r.raise_for_status()
+for d in r.json()["data"][:5]:
+    a = d["attributes"]
+    print(a["docketId"], a["title"][:60], a.get("commentEndDate"))
+```
+
+- Responses follow JSON:API: fields live under `attributes`.
+
+::: {.notes}
+Book Ch 20 warns the API has changed several times; TODO: test this call the week of class.
+Never put the API key in code or commit it; environment variable only.
+:::
+
+## Federal case: our live rulemaking
+
+::: {.case-local}
+- The class's live federal rulemaking: **TODO** (docket ID, agency, title, comment deadline).
+- Link it to the federal dataset you audited: what does the rule change about how the data is collected, kept, or published?
+- Extract the NPRM's explicit questions; pick **two or three** your erosion audit and stewardship/refusal work can answer with evidence.
+- Prompt: **Which question can only you answer, given what you built?**
+:::
+
+::: {.notes}
+TODO: pick the live federal rulemaking(s) in early April 2027 (open item in course-design.md section 9); confirm the comment period is open through at least Apr 16.
+Book Ch 20 includes a question-extraction routine for the Federal Register HTML; adjust selectors per document.
+:::
+
+## Non-US comparison: consultation outside the US
+
+::: {.case-nonus}
+- Many governments run public consultations, but the legal weight of a comment differs.
+- Compare one non-US consultation with US notice-and-comment: who can comment, must the government respond, can courts review the response?
+- Prompt: **Does a legal duty to respond make comments more powerful, or just more numerous?**
+:::
+
+::: {.notes}
+TODO: choose one non-US consultation example (country, body, link) and verify its rules before class. A Māori or First Nations consultation context would connect to last week's sovereignty case.
+:::
+
+## Vote: Week 16 critical reading
+
+- Week 16's framing reading is Keegan (2026), "Anticipating critiques" and "Discussion."
+- The class chooses **one critical reading** to pair with it.
+- Candidates: TODO (instructor offers three to four options).
+- Vote now; the winner is posted tonight.
+
+::: {.notes}
+TODO: prepare the candidate list. Choose readings that press on US-centrism, records over refusal, labor, or the state as partner and threat.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** a guide to effective public comment (TODO: assign)
+**Critical:** a reading on mass comment campaigns and who is heard (TODO: assign)
+
+1. If one substantive comment can outweigh a thousand form letters, who is advantaged by the substantive standard?
+2. What would a coalition comment add to your individual comment, and what would it cost?
+3. Your comment speaks for the public interest on a federal dataset. Whose interest, specifically? Who did your stakeholder map say was missing?
+
+::: {.notes}
+TODO: choose both readings (open item in course-design.md section 9).
+:::
+
+## Exit ticket
+
+> Paste the NPRM question number you will answer first, and one sentence of evidence you will use.
+
+## Before next time (Thu Apr 15, studio)
+
+- Bring a **full draft** of your public comment (header, introduction, responses by question, proposed changes, exhibits list).
+- Bring your erosion audit and stewardship plan or refusal specification, runnable from the README.
+- Draft the installed-base note; INFO 5871: bring the methods memo draft.
+- Your **book pull request** should be in review: respond to reviewers, and review at least one classmate's PR this week if you have not reached three.

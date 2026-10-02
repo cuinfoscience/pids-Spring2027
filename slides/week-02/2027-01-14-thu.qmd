@@ -1,0 +1,178 @@
+---
+title: "Lab: first request, first pull request"
+subtitle: "Week 2 · Thu January 14, 2027 · Opening: the contested public interest"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Clone a repository, commit, push, and open a pull request on GitHub.
+2. Render a Quarto document locally.
+3. Fetch Wikimedia pageviews with a named `User-Agent`, a timeout, and `raise_for_status()` (Book Ch 1).
+4. Add identifiers and a provenance file to a small civic dataset: a minimum viable installed base (Book Ch 2).
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 10 | Public interest technology, briefly: GetCalFresh (US) and Ushahidi (Kenya) |
+| 15 | Setup check: git, GitHub, Quarto, Python environment |
+| 15 | Lab part A: Wikimedia pageviews API (Ch 1 tutorial) |
+| 20 | Lab part B: a minimum viable installed base (Ch 2 tutorial) |
+| 10 | Introduction pull request to the course repository |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** Opening (Weeks 1–2); this is the "setup and first pull request" deliverable
+- **Level of government:** a fictional small city's procurement log (Ch 2 tutorial)
+- **Pressure → value:** preview of openness (linkability, interpretability)
+- **Genre:** none yet; the pull request is your first public contribution
+- **Due next:** lab committed by end of day; book-contribution issue **Fri Feb 12**; Piece 1 **Fri Feb 5**
+
+## US case: GetCalFresh
+
+::: {.case-us}
+- Code for America (2014) rebuilt the CalFresh (California SNAP) application as a short online flow.
+- Per Book Ch 3, the service later moved to a state-operated platform: a civic-tech pilot became a line item in a state agency budget.
+- Prompt: **Is "working yourself out of a job" the right goal for public interest technology?**
+:::
+
+::: {.notes}
+Keep to 5 minutes; the readings carry the argument.
+TODO: verify the transition year and any usage figures against Book Ch 3 references before putting numbers on the slide.
+Link to McGuinness and Schank (2021): delivery-focused public interest technology.
+:::
+
+## Non-US case: Ushahidi (Kenya)
+
+::: {.case-nonus}
+- Launched in Nairobi in 2008 to crowdsource reports of post-election violence.
+- Deployed in many countries since; open source; funded through a hybrid of grants, fees, and partnerships (Book Ch 3).
+- Visible maintenance problem: keeping a 2008-era platform secure and current.
+- Prompt: **Aula and Bowles (2023) ask us to step back from "data for good." What would stepping back mean for Ushahidi?**
+:::
+
+::: {.notes}
+TODO: verify deployment counts against the Ushahidi source cited in Book Ch 3 before stating a number.
+Bridge to Gray and Suri (2019): whose invisible labor (translation, moderation, verification) keeps a crowdsourcing platform running?
+:::
+
+## Setup and prerequisites
+
+- Python 3.11+, `git`, a GitHub account, Quarto, and `pip install pandas requests matplotlib jupyter`.
+- Your course repository cloned locally (see the setup handout).
+- Book data folder available for the Ch 2 procurement file (`data/smallcity_procurement.csv`).
+- Checkpoint 0: `python3 --version`, `git --version`, `quarto --version` all print a version.
+
+::: {.notes}
+TODO: confirm how students get their course repository (GitHub Classroom, template repository, or fork) and match the setup handout.
+TODO: confirm where the Ch 2 dataset lives in the book repository and paste the link here.
+Have TAs or early finishers circulate to fix PATH and authentication problems first; nothing else works until git does.
+:::
+
+## Lab steps: git, GitHub, Quarto {.smaller .scrollable}
+
+1. `git clone` your course repository; `cd` into it.
+2. Create a branch: `git switch -c lab-01`.
+3. Create `labs/lab-01.qmd` with a title and one paragraph; run `quarto render labs/lab-01.qmd`.
+4. `git add`, `git commit -m "lab 01: first render"`, `git push -u origin lab-01`.
+5. **Checkpoint 1:** your commit is visible on GitHub.
+
+```bash
+git switch -c lab-01
+quarto render labs/lab-01.qmd
+git add labs/lab-01.qmd
+git commit -m "lab 01: first render"
+git push -u origin lab-01
+```
+
+::: {.notes}
+TODO: confirm the folder layout (`labs/`) against the setup handout and the course repository template.
+Common GitHub auth issue: HTTPS password prompts. Point students to the setup handout's authentication section (SSH key or credential manager).
+:::
+
+## Lab steps: Wikimedia pageviews (Book Ch 1) {.smaller .scrollable}
+
+1. Set a `User-Agent` that names you and the course; use a timeout; call `raise_for_status()`.
+2. Fetch monthly pageviews for "Public interest" on English Wikipedia.
+3. Write `fetch_pageviews()` and repeat for Spanish ("Interés_público") and Hindi editions.
+4. Concatenate, plot, save `ch01_pageviews.png`.
+5. **Checkpoint 2:** a three-line plot. Write two sentences on what the data can and cannot tell you.
+
+```python
+HEADERS = {"User-Agent": "PIDS-Spring2027 (you@colorado.edu)"}
+url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
+       "en.wikipedia/all-access/user/Public_interest/monthly/"
+       "2020010100/2024123100")
+r = requests.get(url, headers=HEADERS, timeout=30)
+r.raise_for_status()
+items = r.json()["items"]
+```
+
+::: {.notes}
+Missing Manual point from Ch 1: keep the `Response` object around; calling `.json()` on an error page hides the status code.
+Discussion hook: the three articles are not translations of one concept; publics have different calendars.
+:::
+
+## Lab steps: a minimum viable installed base (Book Ch 2) {.smaller .scrollable}
+
+1. Load `data/smallcity_procurement.csv`; count blank `record_id` values.
+2. **Linkability:** mint UUIDs for blank IDs; add a `content_hash` column.
+3. **Interpretability:** write `data/provenance.yaml` documenting the undocumented currency conversion.
+4. **Continuity:** write `data/retention.yaml` naming a responsible office.
+5. **Safe scrutiny / authority / remedy:** read the tiered SQLite views and `escalation.yaml` in Ch 2; sketch one route of your own.
+6. **Checkpoint 3:** `smallcity_procurement_v2.csv` plus two YAML files committed.
+
+```python
+missing = df["record_id"].isna()
+df.loc[missing, "record_id"] = [str(uuid.uuid4()) for _ in range(missing.sum())]
+df["content_hash"] = df.apply(content_hash, axis=1)
+```
+
+::: {.notes}
+If time is short, make steps 4–5 homework; steps 1–3 are the core.
+Missing Manual point from Ch 2: a UUID is not an identifier unless some office commits to carrying it forward.
+:::
+
+## Your first pull request
+
+1. Push your `lab-01` branch and open a pull request in **your** course repository (self-review is fine).
+2. Then open an **introduction pull request** to the class course repository: a short file introducing yourself and one public data system you care about.
+3. Follow the template in the setup handout; keep personal details to what you are comfortable making public.
+4. **Checkpoint 4:** your introduction PR link pasted into the exit ticket.
+
+::: {.notes}
+TODO: confirm the introduction-PR convention (file path, template, whether students fork the course repository) with the setup handout before class.
+Model the review: approve one PR live on screen and leave a substantive comment, previewing the three-review book requirement.
+:::
+
+## Commit your work
+
+- Commit and push all lab files by **end of day** (labs are graded complete/incomplete).
+- Include `ch01_pageviews.png`, the v2 CSV, and the YAML files.
+- Write a one-line commit message that says what changed and why.
+
+## Common pitfalls
+
+- No `User-Agent` header: requests arrive as `python-requests/...` and may be blocked.
+- Calling `.json()` before checking the status code.
+- Non-ASCII article titles: URL-encode them or copy them exactly from Wikipedia.
+- Editing the raw CSV in a spreadsheet program (silent type coercion). Treat raw data as immutable.
+- Committing secrets or large data files. Add them to `.gitignore`.
+- Pushing to `main` instead of a branch; then the PR has nothing to compare.
+
+## Exit ticket
+
+> Paste the link to your introduction pull request, and name one thing about git or GitHub that is still confusing.
+
+## Before next time (Tue Jan 19)
+
+- **Read:** Book Ch 4 (Enclosure) and Ch 5 (Journalism).
+- **Read (framing):** Bruns (2019), "After the APIcalypse."
+- **Read (critical):** Zong and Matias (2024), "Data refusal from below."
+- **Supplementary:** Keegan (2026), "Journalism."
+- Finish and push anything left from today's lab.
+- Start thinking about your **book-contribution issue** (due Fri Feb 12): which chapter would you improve?

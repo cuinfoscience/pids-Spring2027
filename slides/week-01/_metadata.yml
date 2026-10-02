@@ -1,6 +1,6 @@
 format:
   revealjs:
-    theme: [default, ../slides/custom.scss]
+    theme: [default, ../custom.scss]
     slide-number: true
     preview-links: auto
     chalkboard: false

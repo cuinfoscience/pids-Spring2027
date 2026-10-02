@@ -1,0 +1,143 @@
+---
+title: "Accounting's public interest mandate, and audit-washing"
+subtitle: "Week 9 · Tue March 2, 2027 · Module 3: Assurance at the state level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a revocable credential.
+2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails.
+3. Apply Raji et al.'s (2020) five audit stages to an algorithmic system.
+4. Recognize **audit-washing** in a published "bias audit."
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Module 3 launch; Piece 2 debrief |
+| 15 | Accounting's public interest mandate |
+| 10 | Enron and Arthur Andersen: when the auditor is captured |
+| 10 | From financial to algorithmic audit: Raji et al. (2020) |
+| 10 | US anchor: NYC Local Law 144 and audit-washing |
+| 10 | Non-US and state cases: EU AI Act conformity assessment; Colorado AI Act |
+| 10 | Discussion: Raji et al. (2020) and Goodman and Trehu (2023) |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M3, Assurance: accounting and engineering (Weeks 9–10, 12)
+- **Level of government:** **State** (Colorado)
+- **Pressure → value:** **Exemption through audit-washing → Oversight through independent verification**
+- **Genre:** **Report** section for a named Colorado state body (~2,000 words)
+- **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Audit before spring break; write the report after it.
+
+## Accounting's public interest mandate
+
+- **Independence:** the auditor is not the party being audited and does not depend on it.
+- **Standards:** what counts as sufficient evidence is defined in advance, by someone else.
+- **Disclosure:** the opinion and its basis are published to people who did not pay for it.
+- **Workpapers:** dated, attributable records a reviewer can reconstruct a year later.
+- **A credential that can be revoked.**
+- Baker (2005): the profession invokes "the public interest" while serving paying clients. Public-interested audit protects *all those affected*, not the entity signing the check.
+
+::: {.notes}
+Source: Book Ch 12 "In the Public Interest" callout (Baker 2005).
+:::
+
+## Enron and Arthur Andersen
+
+- An auditor that also sold consulting to the client it audited.
+- Independence eroded by revenue, not by a single bad decision.
+- The collapse led to new rules separating audit from consulting and creating independent oversight of auditors.
+- Question to pose: **Which algorithmic auditors today also sell compliance services to the firms they audit?**
+
+::: {.notes}
+TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified.
+TODO: add one image (for example, a newspaper front page) with source.
+:::
+
+## From financial audit to algorithmic audit {.smaller .scrollable}
+
+Raji et al. (2020): an **internal** audit framework borrowed from accounting, aerospace, and medicine.
+
+| Stage | Output |
+|---|---|
+| Scoping | What is audited, against what standard, and why |
+| Mapping | Stakeholders, systems, and data flows |
+| Artifact collection | Documentation, models, datasets |
+| Testing | Disaggregated evaluation and stress tests |
+| Reflection | Findings, risk, remediation, and a record |
+
+- Durable, dated workpapers are the point: a reasonable outsider can reconstruct what was examined, found, and decided.
+
+::: {.notes}
+Stage names per Book Ch 12. Thursday's lab produces a manifest, thresholds file, and changelog: the workpapers.
+:::
+
+## US anchor: NYC Local Law 144 bias audits
+
+::: {.case-us}
+- Requires employers using automated employment decision tools to commission a "bias audit" and publish a summary (Book Ch 12).
+- What it leaves open: who is an adequate auditor, how data are collected, and what happens when an audit finds a problem.
+- Published audits range from serious workpapers to one-page attestations.
+- **Audit-washing** (Goodman and Trehu 2023): the form of oversight without its substance.
+- Prompt: **What three things would a published audit need to show before you trusted it?**
+:::
+
+::: {.notes}
+TODO: verify the effective date and any compliance-rate figures before stating numbers (Book Ch 10 and 12 cite estimates; check primary sources).
+TODO: show one real published LL144 audit summary (anonymize the employer if appropriate).
+:::
+
+## Non-US counter-case: EU AI Act conformity assessment
+
+::: {.case-nonus}
+- High-risk systems require conformity assessment: internal assessment with technical documentation, or a third-party notified body, depending on category (Book Ch 12).
+- Borrows from EU product-safety practice (technical files, notified bodies, CE marking).
+- Risk: the same vendors selling thin attestations now sell conformity packages.
+- Prompt: **Does a third-party assessor fix the independence problem, or relocate it?**
+:::
+
+::: {.notes}
+TODO: verify the current application timeline for high-risk obligations as of March 2027.
+:::
+
+## State case: the Colorado AI Act (SB 24-205)
+
+::: {.case-local}
+- Colorado's law on high-risk AI systems used in consequential decisions, with obligations for developers and deployers.
+- Has been amended since passage; its effective date and current status must be checked before we rely on any provision.
+- Piece 3 audience: a **Colorado legislative committee, a state agency, or a state task force**.
+- Prompt: **Which provisions require an audit or impact assessment, and who would read it?**
+:::
+
+::: {.notes}
+TODO: re-check SB 24-205's effective date, amendments, and rulemaking status before class (course-design.md section 9). Replace this slide's general description with verified specifics and citations.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** Raji et al. (2020), "Closing the AI accountability gap"
+**Critical:** Goodman and Trehu (2023), "AI audit-washing and accountability"
+**Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005)
+
+1. Raji et al. design an *internal* audit. Goodman and Trehu worry about audits that credential anything. Can an internal audit ever be public-interested?
+2. "Gender Shades" was an external audit by researchers with no commercial tie to the vendors. What made it hard to dismiss?
+3. Your Piece 3 audit will be external and unpaid. What gives it authority with a state body?
+
+::: {.notes}
+Pairs on prompt 1, then whole class.
+:::
+
+## Exit ticket
+
+> Name one feature of financial auditing you will build into your Piece 3 audit, and how.
+
+## Before next time (Thu Mar 4, lab)
+
+- Skim the Book Ch 12 tutorial (manifest, thresholds, changelog) and the `fairlearn` audit steps it builds on.
+- Install `folktables`, `fairlearn`, `scikit-learn`, `pandas`, `pyyaml`; test that `import folktables` works.
+- Download may take time on campus Wi-Fi: try fetching the Colorado ACS data before class.

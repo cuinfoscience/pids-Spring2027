@@ -475,6 +475,10 @@ Choose one of your four pieces and take it further:
 
 A submission without the reflection memo or the deposit is incomplete.
 
+**Rubric for the final project (100 points, proposed):** deepened analysis (30),
+recast public text and genre fit (30), deposit with complete metadata and a
+persistent identifier (20), critical-reflection memo (20).
+
 ## Late work
 
 Without an approved excuse, late portfolio pieces and the final project lose
@@ -554,3 +558,6 @@ its anchor, counter-, and local cases, and its portfolio piece.
       15.
 - [ ] Choose the local data story for Piece 1.
 - [ ] Set the classroom location and office hours.
+- [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created) and how the Piece 2 recording is uploaded.
+- [ ] Decide whether an Internet Archive item identifier (no DOI) meets the final project's persistent-identifier requirement.
+- [ ] Boulder County Policy 5.04 section G lets the county treat related requests from one group as a single request for fees; word the class's coordinated CORA requests with this in mind and tell the County Attorney's Office in advance.

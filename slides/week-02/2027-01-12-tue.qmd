@@ -1,0 +1,132 @@
+---
+title: "Public interest data infrastructuring"
+subtitle: "Week 2 · Tue January 12, 2027 · Opening: the contested public interest"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Define **enclosure, exemption, and erosion** and give one example of each.
+2. Define **openness, oversight, and ownership** and say which pressure each pushes back against.
+3. Name the six **installed-base** elements and diagnose which are missing in a short scenario.
+4. Map the professional lineages (journalism, law, accounting and engineering, planning) onto the four modules.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Exit-ticket themes from Thursday |
+| 15 | Three pressures: enclosure, exemption, erosion |
+| 10 | Three values: openness, oversight, ownership |
+| 15 | The installed base: six elements |
+| 10 | Lineages and the ladder of government |
+| 15 | Discussion: Keegan (2026) and Plantin et al. (2016) |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** Opening (Weeks 1–2)
+- **Level of government:** none yet; today we set up the ladder city → county → state → federal
+- **Pressure → value:** all three pressures and all three values, introduced today
+- **Genre:** none yet
+- **Due next:** setup handout done before Thursday; first pull request in Thursday's lab; book-contribution issue by **Fri Feb 12**
+
+## Three pressures
+
+- **Enclosure: who can observe?** Access to data about public life is withdrawn, priced, or gated (API shutdowns, paywalls, retired datasets).
+- **Exemption: who must answer?** Systems that act on the public are carved out of disclosure and accountability (trade secrecy, procurement terms, statutory carve-outs, sheer fragmentation).
+- **Erosion: what can be remembered?** Evidence dissolves through link rot, deprecation, and reorganization; *project time* outlasts nobody.
+- Each pressure narrows the public's capacity to observe and govern data-intensive systems.
+- Question to pose: **Which pressure have you personally run into?**
+
+::: {.notes}
+Book Ch 2 frames the three pressures; Book Ch 4, 8, and 16 take each up in depth.
+TODO: add one image per pressure (for example: an API pricing announcement, a heavily redacted records release, a 404 page on a government site). Use images you can source and license.
+:::
+
+## Three values
+
+- **Openness** pushes back on enclosure: not "the file is downloadable" but *durable legibility* (linkable, interpretable, citable).
+- **Oversight** pushes back on exemption: safe scrutiny plus an authority that can act, and a remedy for people harmed.
+- **Ownership** pushes back on erosion: stewardship over time, collective governance, sovereignty, and the option to refuse.
+- Values become durable only when built into an **installed base**.
+
+::: {.notes}
+Stress that each value is defined operationally in this course. "Openness" as a slogan is not enough; we will ask what artifacts and commitments make it real.
+:::
+
+## The installed base: six elements {.smaller .scrollable}
+
+| Element | Question it answers |
+|---|---|
+| **Linkability** | Can a record be referenced and joined across time and systems? |
+| **Interpretability** | Can an outsider tell what the categories, units, and transformations mean? |
+| **Continuity** | Will the evidence survive the next vendor, budget, or administration? |
+| **Safe scrutiny** | Can people examine the system without legal or institutional retaliation? |
+| **Authority** | Is a named person or office responsible for acting on findings? |
+| **Remedy** | Can affected people contest, correct, and be made whole? |
+
+- Later elements presuppose earlier ones: no remedy over records that cannot be linked.
+
+::: {.notes}
+Source: Book Ch 2, following Keegan (2026) and Star and Ruhleder (1994) on the installed base.
+Mapping to values (Book Ch 2): openness ~ linkability, interpretability, part of continuity; oversight ~ safe scrutiny, authority; ownership ~ remedy and stewardship of continuity.
+:::
+
+## Diagnose it: a five-star open data portal
+
+A city publishes dozens of datasets nightly on a vendor-hosted portal.
+
+- Linkability and interpretability: strong within each dataset.
+- Continuity: the vendor contract is rebid every few years; URLs change with the vendor.
+- Safe scrutiny: untested. Authority: spread across departments. Remedy: none.
+- Prompt: **Which elements would you fix first, and who would have to agree?**
+
+::: {.notes}
+This scenario is adapted from Book Ch 2 ("What goes wrong when an element is missing"). Run it as a 3-minute pair exercise.
+Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
+:::
+
+## Lineages and the ladder
+
+| Lineage | What it already solved | Module and level |
+|---|---|---|
+| Journalism | Verification, provenance, publishing under threat | M1 · City |
+| Law | Rights, duties, discovery, remedy | M2 · County |
+| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · State |
+| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Federal |
+
+- Each module: pressure → lineage → value → genre.
+- Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
+
+::: {.notes}
+The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance.
+:::
+
+## Discussion: framing and supplementary readings
+
+**Framing:** Keegan (2026), introduction through "Public interest data infrastructuring"
+**Supplementary:** Plantin et al. (2016), "Infrastructure studies meet platform studies"
+
+1. Keegan argues that values become durable only in an installed base. What is lost if we treat "public interest" as a property of a dashboard or model instead?
+2. Plantin et al. contrast infrastructures and platforms. Is a city open data portal an infrastructure or a platform? Why does the answer matter for continuity?
+3. Which of the six elements is hardest to build with code alone? Which can only be built by institutions?
+
+::: {.notes}
+No critical reading is assigned for today; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16.
+:::
+
+## Exit ticket
+
+> Pick one data system you use (a campus portal, a city app, a transit feed). Which **one** installed-base element is weakest, and how do you know?
+
+## Before next time (Thu Jan 14, lab)
+
+- **Finish the setup handout.** Bring your laptop charged, with Python 3.11+, git, a GitHub account, and Quarto installed.
+- **Read:** Book Ch 3 (Public Interest Technology and Data for Good).
+- **Read (framing):** McGuinness and Schank (2021), *Power to the Public*, selections.
+- **Read (critical):** Aula and Bowles (2023), "Stepping back from data and AI for good."
+- **Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction.
+- Skim the Book Ch 1 and Ch 2 tutorials; we run them on Thursday.

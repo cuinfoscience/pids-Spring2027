@@ -1,0 +1,157 @@
+---
+title: "Lab: a disaggregated audit"
+subtitle: "Week 9 · Thu March 4, 2027 · Module 3: Assurance at the state level"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Load a Colorado ACS income task with `folktables` and document every recoding choice.
+2. Compute metrics by intersectional group with `fairlearn.MetricFrame`, with counts.
+3. Report demographic parity and equalized odds differences and explain why they disagree.
+4. Wrap the audit in workpapers: a manifest, a thresholds file, and a changelog.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; what makes this an audit and not a notebook |
+| 10 | Setup: download Colorado ACS data; define the task |
+| 10 | Recode race and sex; train a baseline model |
+| 15 | `MetricFrame` by (race, sex) with counts |
+| 5 | Parity summaries |
+| 20 | Workpapers: manifest, thresholds, changelog, Makefile |
+| 5 | Commit your work |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Level of government:** **State** (Colorado data; a Colorado state audience)
+- **Pressure → value:** Exemption (audit-washing) → **Oversight (independent verification)**
+- **Genre:** report (Week 12)
+- **Piece 3 due:** **Fri Mar 26**; today builds the "disaggregated audit with manifest, thresholds, changelog"
+
+## Lab goal
+
+Produce a disaggregated audit **a second auditor could rerun and get the same table**, with every decision written down before the numbers come out.
+
+::: {.notes}
+The `fairlearn` audit lives in Book Ch 12 (folktables `ACSIncome`, `states=["CO"]`), followed by the manifest, thresholds, and changelog.
+:::
+
+## Setup and prerequisites {.smaller .scrollable}
+
+- `pip install folktables fairlearn scikit-learn pandas pyyaml`; branch `lab-06`; folder `audit-pipeline/`.
+- **Checkpoint 0:** `features.shape` and `label.mean()` printed.
+
+```python
+from folktables import ACSDataSource, ACSIncome
+
+src = ACSDataSource(survey_year="2022", horizon="1-Year", survey="person")
+co = src.get_data(states=["CO"], download=True)
+features, label, group = ACSIncome.df_to_pandas(co)
+features.shape, label.mean()
+```
+
+::: {.notes}
+TODO: confirm the ACS survey year the class will pin (the book example uses 2022) and record it in the manifest.
+The task: predict income above $50,000 from demographic and employment features. Deliberately banal, so the audit is the point.
+:::
+
+## Lab steps: recode and model {.smaller .scrollable}
+
+1. Map `SEX` to labels; map `RAC1P` codes to display labels; decide how to treat Hispanic origin and **write the decision down**.
+2. Split train/test (30% holdout, fixed `random_state`, stratified on the label).
+3. Fit a scaled logistic regression; predict on the test set.
+4. **Checkpoint 1:** test-set accuracy printed; recoding decisions in `DECISIONS.md`.
+
+```python
+X_tr, X_te, y_tr, y_te, r_tr, r_te, s_tr, s_te = train_test_split(
+    features, label, race, sex,
+    test_size=0.3, random_state=42, stratify=label)
+model = Pipeline([("scaler", StandardScaler()),
+                  ("lr", LogisticRegression(max_iter=1000))]).fit(X_tr, y_tr)
+y_pred = model.predict(X_te)
+```
+
+::: {.notes}
+A simple model is a feature, not a bug: if the audit only works on your model, it is commentary, not an audit.
+:::
+
+## Lab steps: disaggregate {.smaller .scrollable}
+
+5. Build a `MetricFrame` with accuracy, precision, recall, selection rate, FPR, FNR, **and count**.
+6. Set a **minimum cell size** (document it); suppress metrics below it but report that the cell exists.
+7. Compute demographic parity difference and equalized odds difference.
+8. **Checkpoint 2:** `mf.by_group` table with counts; a sentence on each parity summary.
+
+```python
+metrics = {"selection_rate": selection_rate, "fpr": false_positive_rate,
+           "fnr": false_negative_rate, "accuracy": accuracy_score,
+           "count": lambda y_t, y_p: len(y_t)}
+sensitive = pd.DataFrame({"race": r_te, "sex": s_te})
+mf = MetricFrame(metrics=metrics, y_true=y_te, y_pred=y_pred,
+                 sensitive_features=sensitive)
+mf.by_group
+```
+
+## Lab steps: workpapers {.smaller .scrollable}
+
+9. `manifest.yaml`: audit name, `run_id`, date, analyst; dataset source, year, retrieval date, hash; model and hyperparameters; protected attributes; metrics.
+10. `thresholds.yaml`: `warn` and `fail` levels for each summary metric, with the rationale and who set them.
+11. `CHANGELOG.md`: first entry for run `001`: inputs, findings (which metrics warn or fail), decisions.
+12. `Makefile` with `verify` and `audit` targets.
+13. **Checkpoint 3:** `make audit` (or `python audit.py`) writes a dated report to `reports/`.
+
+```yaml
+# thresholds.yaml
+demographic_parity_difference: {warn: 0.05, fail: 0.10}
+equalized_odds_difference:     {warn: 0.05, fail: 0.10}
+notes: "Illustrative values from Book Ch 12; justify your own."
+```
+
+::: {.notes}
+Book Ch 12's manifest example audits COMPAS; adapt its fields to the folktables task.
+Thresholds are a policy choice; Piece 3 must say who would set them in a real Colorado context.
+:::
+
+## Checkpoints
+
+- [ ] Recoding decisions documented
+- [ ] `by_group` table with counts and a small-cell rule
+- [ ] Parity summaries with a plain-language reading
+- [ ] Manifest, thresholds, changelog, Makefile committed
+- [ ] A dated report in `reports/`
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add audit-pipeline/
+git commit -m "lab 06: Colorado ACS disaggregated audit, run 001 workpapers"
+git push
+```
+
+- Do **not** commit the raw ACS download if it is large; record its source, year, and hash in the manifest instead.
+
+## Common pitfalls
+
+- Reporting metrics for cells with a handful of people; always show `count`.
+- Recoding race silently; the choice changes the audit.
+- Thresholds chosen after seeing the numbers.
+- Forgetting `random_state`; a rerun gives a different table.
+- Treating demographic parity and equalized odds as interchangeable; they can disagree, and that is information.
+- Large data files committed to git.
+
+## Exit ticket
+
+> Paste one row of your `by_group` table (with count) and one sentence a state legislator could understand about it.
+
+## Before next time (Tue Mar 9)
+
+- **Read:** Book Ch 13 (Engineering) and Ch 14 (GovTech and Civic Tech).
+- **Read (framing):** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996) on normalization of deviance.
+- **Read (critical):** Miceli, Posada, and Yang (2022), "Studying up machine learning data."
+- **Supplementary:** Bharosa (2022), "The rise of GovTech"; Taylor (2021), "Public actors without public values"; Keegan (2026), Case 2.

@@ -1,0 +1,147 @@
+---
+title: "Lab: a responsible scraper, a city dataset, and our CORA requests"
+subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism at the city level"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Check `robots.txt` and terms of service before collecting, and record what you read.
+2. Fetch data with a polite function: named `User-Agent`, rate limit, retries, loud failures (Book Ch 4).
+3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 6).
+4. **File the class's coordinated CORA requests to Boulder County** and log each one.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; why CORA requests go out today |
+| 15 | Part A: `robots.txt`, terms of service, `polite_get()` (Ch 4) |
+| 20 | Part B: ingest, clean, and document a city dataset (Ch 6) |
+| 25 | Part C: draft, review, and file the coordinated CORA requests |
+| 5 | Commit your work |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M1, Journalism (Weeks 3–5), with a hand-off to M2
+- **Level of government:** **City** for the dataset; **County** for the CORA requests
+- **Pressure → value:** Enclosure → **Openness**; CORA previews Exemption → Oversight
+- **Genre:** op-ed (Piece 1); today builds the "city data you scraped or downloaded responsibly, with provenance" half
+- **Piece 1 due:** **Fri Feb 5, 11:59 pm** · **Piece 2 due:** Fri Feb 26
+
+## Setup and prerequisites
+
+- Python with `pandas`, `requests`; a branch `lab-03`.
+- Your chosen city dataset: Boulder campaign finance (book file `boulder_campaign_finance_raw.csv`) or a Denver open data table.
+- The CORA request menu and letter template (posted before class).
+- **Checkpoint 0:** you can load the raw city file with `dtype=str`.
+
+::: {.notes}
+TODO: post the CORA request menu and letter template (from Book Ch 9 "Drafting the letter") to the course site before class; link any CORA handout the handouts folder provides.
+TODO: confirm where the book's raw campaign finance file lives and link it.
+:::
+
+## Part A: read before you scrape (Book Ch 4) {.smaller .scrollable}
+
+1. Fetch and parse `robots.txt` for your target site; test `can_fetch()` for your paths.
+2. Read the site's terms of service; note which clauses you rely on and any you depart from, and why.
+3. Use `polite_get()`: named `User-Agent` with contact email, `min_interval` sleep, retries with backoff on 429/5xx, raise on other 4xx.
+4. **Checkpoint 1:** a `provenance.md` stub recording the URL, retrieval date, robots result, and ToS notes.
+
+```python
+from urllib.robotparser import RobotFileParser
+rp = RobotFileParser()
+rp.set_url("https://example.gov/robots.txt")  # your target site
+rp.read()
+rp.can_fetch("PIDS-Spring2027 (you@colorado.edu)", "/path/you/want")
+```
+
+::: {.notes}
+`polite_get()` is in Book Ch 4; students can copy it into a `scraper.py` module and reuse it all term.
+*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 4). We return to this in Module 2.
+:::
+
+## Part B: ingest, clean, document (Book Ch 6) {.smaller .scrollable}
+
+1. Read everything as strings first (`dtype=str`, `keep_default_na=False`).
+2. Snake-case column names; parse dates with `errors="coerce"` and **count** the failures.
+3. Clean currency into a new column; keep `amount_raw`.
+4. Normalize names into `contributor_clean`; keep `contributor`.
+5. Save CSV **and** Parquet.
+6. **Checkpoint 2:** README with the six sections (what, provenance, what was done, columns, license, citation).
+
+```python
+df["amount_raw"] = df["amount"]
+df["amount"] = (df["amount"].str.replace(r"[\$,]", "", regex=True)
+                .replace("", pd.NA).astype("Float64"))
+df["date"] = pd.to_datetime(df["date"], format="%m/%d/%Y", errors="coerce")
+df["date"].isna().sum()   # report this number in your README
+```
+
+::: {.notes}
+Three habits from Ch 6: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline.
+Datasette publishing (Ch 6) is optional extension work, not required today.
+:::
+
+## Part C: our coordinated CORA requests
+
+- **Why coordinated:** about six to eight requests for the whole class, so no single county office is flooded.
+- **Why today:** responses must come back in time for Module 2 labs (Feb 11, Feb 18) and Piece 2 (Feb 26).
+- **Who analyzes what:** each student is assigned to one request and analyzes the records it returns.
+- **Fallback:** if a response is late, costly, or withheld, you use Boulder County's public records (Board of County Commissioners agendas, minutes, packets; budget documents). The withholding itself becomes evidence for Piece 2.
+
+::: {.notes}
+TODO: confirm the current Boulder County CORA submission portal or email, fee schedule, and statutory response times; coordinate the class's requests with the county records office before class (course-design.md section 9).
+TODO: decide who is the named requester on each request (instructor or a student lead) and how follow-ups and fee notices are handled.
+:::
+
+## Part C steps: draft and file {.smaller .scrollable}
+
+1. Form request groups (one group per request; TODO: group size depends on enrollment).
+2. Pick a request from the menu; narrow it to a date range and enumerated record categories.
+3. Draft the letter using the Ch 9 structure: statutory citation, enumerated categories, fee paragraph with a contact-me-first cap, request to cite withholding grounds and release segregable portions.
+4. **Instructor review** of every letter before it goes out.
+5. Submit through the county's channel; save the confirmation (email, ticket number).
+6. Log it in the class tracker: agency, date submitted, description, requester, confirmation, status `open`.
+7. **Checkpoint 3:** every group's request is filed and logged.
+
+::: {.notes}
+TODO: finalize the 6–8 request topics in advance (for example, contracts, data-sharing agreements, or policies for specific county data systems); verify each is a county (not city) record.
+TODO: set the fee cap stated in letters.
+The class tracker can be a shared CSV today; in Week 6 we move it into the SQLite tracker from Book Ch 9.
+:::
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/lab-03/ data/README.md data/provenance.md
+git commit -m "lab 03: polite scraper, cleaned city dataset, README"
+git push
+```
+
+- Push by end of day. Do **not** commit secrets, tokens, or personal data you did not need.
+- Your CORA group also commits its final letter text (without personal contact details) to the class tracker.
+
+## Common pitfalls
+
+- Treating `robots.txt` as law or as noise. It is a signal; write down your reasoning.
+- No sleep between requests; retrying 4xx errors that will never succeed.
+- Editing the raw file in a spreadsheet program; overwriting `amount` without keeping `amount_raw`.
+- Dropping rows with bad dates instead of flagging them.
+- CORA letters that are too broad ("all records about AI") invite denial; enumerate categories and dates.
+- Forgetting to save the submission confirmation.
+
+## Exit ticket
+
+> Paste your CORA request's tracker row (agency, date, one-line description) and the URL or file path of your cleaned city dataset.
+
+## Before next time (Tue Feb 2)
+
+- **Read:** Book Ch 7 (Op-Eds).
+- **Read (framing):** The OpEd Project handbook, selections.
+- **Read (critical):** Tressie McMillan Cottom, *Thick*, selections.
+- Read one recent op-ed in Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun; bring the link.
+- Piece 1: finish the reproduction and the city-data extension so Tuesday you can draft the argument.

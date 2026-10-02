@@ -1,0 +1,138 @@
+---
+title: "Engineering's duty to the public; procurement as governance"
+subtitle: "Week 10 · Tue March 9, 2027 · Module 3: Assurance at the state level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. State the engineer's duty to hold public safety paramount and what it implies for data pipelines.
+2. Explain **normalization of deviance** and how incident review reverses it.
+3. Describe worker observatories as **counter-records** to employer data.
+4. Read a procurement document for the clauses that decide linkability, auditability, and continuity.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Audit check-in from Thursday |
+| 10 | The engineer's duty to the public |
+| 10 | Normalization of deviance; high-reliability organizations |
+| 5 | Incident review as a public genre |
+| 10 | Non-US case: worker observatories (Worker Info Exchange, UK) |
+| 5 | Non-US case: Canada's Algorithmic Impact Assessment |
+| 10 | State case: procurement as governance; five clauses |
+| 15 | Discussion: Petroski or Vaughan; Miceli, Posada, and Yang |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Level of government:** **State** (Colorado; state procurement of automated decision systems)
+- **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
+- **Genre:** report (after spring break)
+- **Piece 3 due:** **Fri Mar 26**; your audit must have tests running in CI (Thursday's lab)
+
+## The engineer's duty to the public
+
+- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client (Book Ch 13).
+- The duty survives the contract: signing off on an unsafe design is a breach toward the people who use it.
+- Data work inherits a weaker version: you cannot stamp a dataset, but a client's deadline does not overrule the public's exposure to a broken number.
+- Question to pose: **What is the data-science equivalent of refusing to sign the drawings?**
+
+::: {.notes}
+TODO: quote the exact canon from the current NSPE Code of Ethics with a citation.
+:::
+
+## US case: normalization of deviance
+
+::: {.case-us}
+- Vaughan (1996) on the *Challenger* launch decision: anomalies outside the design spec became "acceptable" flight by flight.
+- Each decision was defensible; the drift was collective. By launch eve, objectors had to prove danger.
+- Pipeline version: a nightly job fails, someone reruns it, a retry loop hides a schema change for months, a public dashboard is wrong.
+- High-reliability organizations: preoccupation with failure, reluctance to simplify, deference to expertise (Weick and Sutcliffe).
+- Prompt: **Where in your audit pipeline could deviance normalize?**
+:::
+
+::: {.notes}
+TODO: add one image related to the Challenger investigation with source and license.
+Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 13).
+:::
+
+## Incident review as a public genre
+
+Five sections (Book Ch 13):
+
+1. **Summary**: what broke, when detected, who was affected, what was done.
+2. **Timeline** in UTC.
+3. **Impact**, quantified: which published numbers were wrong, for how long.
+4. **Contributing factors**, plural; blameless is not vague.
+5. **What we are changing**: specific, assigned, dated.
+
+- Publishing the review is the habit. Thursday you write one for a bug you introduce on purpose.
+
+## Non-US case: worker observatories
+
+::: {.case-nonus}
+- Worker Info Exchange (UK) helps workers obtain and pool the data platforms hold about them.
+- A **counter-record**: evidence produced by the people a system measures, not by its operator.
+- Keegan (2026), Case 2, *supporting worker observatories*: what installed base would make such records durable and usable as evidence?
+- Miceli, Posada, and Yang (2022): "studying up" the data work and the power relations behind ML datasets.
+- Prompt: **Who audits the auditors' data? What would a Colorado worker observatory need?**
+:::
+
+::: {.notes}
+TODO: verify Worker Info Exchange's current activities and one concrete example (with source) before class.
+:::
+
+## Non-US case: Canada's Directive on Automated Decision-Making
+
+::: {.case-nonus}
+- A federal directive requiring an **Algorithmic Impact Assessment** before deploying automated decision systems, with requirements scaled to the assessed impact level.
+- An example of assurance designed in before procurement rather than after harm.
+- Prompt: **Compare it to NYC LL144: which is routine, which is episodic?**
+:::
+
+::: {.notes}
+TODO: verify the current version of the Directive and the AIA tool (impact levels, publication requirements) and show one published AIA.
+:::
+
+## State case: procurement is where the governance is
+
+::: {.case-local}
+- Most government technology arrives through contracts. The RFP declares what data the system must produce, what it must expose, and what happens at termination.
+- Five clauses worth writing (Book Ch 14): **data export**, **interoperability** (persistent identifiers), **auditability** (immutable logs, third-party inspection), **source code ownership**, **vendor transition**.
+- Colorado state procurement of automated decision systems: what do current solicitations require?
+- Prompt: **Which missing clause would most weaken an audit like yours?**
+:::
+
+::: {.notes}
+TODO: find one current or recent Colorado state solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL.
+GovTech vs. civic tech framing: Bharosa (2022), Taylor (2021) supplementary.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996)
+**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data"
+**Supplementary:** Bharosa (2022); Taylor (2021); Keegan (2026), Case 2
+
+1. Petroski argues engineers learn from failure. Who learns when a public data system fails, and who pays for the lesson?
+2. Miceli et al. ask us to study up. In your audit, who produced the data, and who is invisible in it?
+3. Is a procurement clause a better oversight tool than an audit? What does each need from the other?
+
+::: {.notes}
+TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.
+:::
+
+## Exit ticket
+
+> Name one test you will add to your audit pipeline on Thursday, and the failure it would catch.
+
+## Before next time (Thu Mar 11, lab)
+
+- Skim the Book Ch 13 tutorial (shape, range, and regression tests; deliberate bug; CI; post-incident review).
+- Install `pytest`; make sure your audit repository from Thursday is pushed to GitHub (Actions must be able to see it).
+- Bring your audit pipeline with run `001` complete.

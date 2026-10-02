@@ -1,0 +1,150 @@
+---
+title: "Ownership, sovereignty, and refusal"
+subtitle: "Week 14 · Tue April 6, 2027 · Module 4: Planning at the federal level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Distinguish ownership as **private control** from ownership as **stewardship**, and say what a data trust is.
+2. Explain why Indigenous data sovereignty is a *foundational* challenge to the installed base, not an add-on.
+3. Describe refusal as a design practice, using the Algorithmic Ecology.
+4. Decide whether your Piece 4 artifact is a **stewardship plan** or a **refusal specification**.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Erosion-audit check-in |
+| 10 | Two senses of ownership; data trusts |
+| 10 | Stewardship obligations: retention, migration, custody, wind-down |
+| 15 | Non-US case: Te Mana Raraunga, CARE, OCAP |
+| 10 | US refusal case: Stop LAPD Spying Coalition, "Algorithmic Ecology" |
+| 5 | Data justice |
+| 15 | Discussion: *Data Feminism* and the CARE Principles |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M4, Planning (Weeks 13–15)
+- **Level of government:** **Federal**
+- **Pressure → value:** Erosion → **Ownership** (stewardship, collective governance, sovereignty, refusal)
+- **Genre:** public comment (next week)
+- **Piece 4 due:** **Fri Apr 16**: erosion audit **plus** a stewardship plan **or** a refusal specification
+
+## Two senses of ownership
+
+- **Private control:** title, exclusion, sale.
+- **Stewardship:** responsibility over time for evidence others depend on, including the authority to decide use and non-use.
+- **Data trusts:** an independent steward holds data rights on behalf of a group, with fiduciary-style duties.
+- Legal title is not practical control (Book Ch 14, 18): a vendor that holds the database controls it, whoever "owns" it.
+- Question to pose: **Who owns your federal dataset in each sense?**
+
+::: {.notes}
+Source: Book Ch 18, "Two senses of the word" and "Data trusts, briefly."
+TODO: add one real data-trust example with a source, or omit.
+:::
+
+## Stewardship obligations
+
+| Obligation | Question |
+|---|---|
+| **Retention** | How long, under what conditions withdrawn? |
+| **Migration** | What happens when the format ages? Who migrates, how often reviewed? |
+| **Custody** | Who is responsible when you leave? Name a successor or institution. |
+| **Wind-down** | How does the project end without destroying the evidence? |
+| **Access** | Open, tiered, or refused? Who decides, and how is it reviewed? |
+
+- "My GitHub account" is not a custody plan (Book Ch 16, 22).
+
+## Non-US case: Indigenous data sovereignty
+
+::: {.case-nonus}
+- **Te Mana Raraunga** (Aotearoa New Zealand): Māori authority over Māori data.
+- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics: people- and purpose-oriented, complementing the data-oriented FAIR principles.
+- **OCAP** (First Nations in Canada): **O**wnership, **C**ontrol, **A**ccess, **P**ossession.
+- Why foundational: the installed base assumes the state or the institution is the record-keeper. Sovereignty asks *whose authority* makes a record legitimate at all.
+- Prompt: **What would CARE require of the federal dataset you audited?**
+:::
+
+::: {.notes}
+TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly.
+TODO: add one concrete Te Mana Raraunga example with a source.
+:::
+
+## US refusal case: the "Algorithmic Ecology"
+
+::: {.case-us}
+- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 19).
+- Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
+- Organizing preceded and accompanied the end of programs it targeted.
+- Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
+- Prompt: **What is the difference between refusing a dataset and failing to build one?**
+:::
+
+::: {.notes}
+TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 19 references before stating them.
+:::
+
+## Federal case: who stewards your federal dataset?
+
+::: {.case-local}
+- Return to the federal dataset you audited last Thursday.
+- Who is its steward today in practice: a program office, a contractor, a volunteer mirror, nobody?
+- Who is described by it, and did they have any say in what it records or how long it is kept?
+- What would the dataset's wind-down look like if its program were cut?
+- Prompt: **Steward it, or refuse part of it? What would CARE say?**
+:::
+
+::: {.notes}
+Use two or three student examples from the Week 13 exit tickets.
+The answer feeds directly into Piece 4's choice between a stewardship plan and a refusal specification.
+:::
+
+## Refusal as design
+
+A refusal specification answers (Book Ch 19):
+
+1. What would you **not collect**, and why?
+2. What would you **collect differently**?
+3. What would you collect **only under community governance**?
+4. **Who decides** when the spec changes, by what process, with what **appeals**?
+
+- A refusal spec without the decision process is a wish list, not a governance document.
+- Pair it with a **category audit**: what the categories collapse, and what missingness tells you.
+
+## Data justice
+
+- Taylor (2017): data justice asks for whom data systems work, and adds visibility, engagement, and non-discrimination as concerns alongside privacy.
+- Garcia et al. (2022), "No!": refusal as a feminist data-ethics practice.
+- Openness, oversight, and ownership can conflict: a dataset can be open, interpretable, and linkable and still violate CARE.
+
+::: {.notes}
+TODO: confirm Taylor's three pillars from the text before presenting them as such.
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections
+**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance"
+**Supplementary:** Taylor (2017); Garcia et al. (2022)
+
+1. *Data Feminism* asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
+2. This course has treated records as the remedy for enclosure, exemption, and erosion. When are records the harm?
+3. For Piece 4: is your federal dataset one to steward or one to refuse (in part)? Defend the choice in one sentence.
+
+::: {.notes}
+Prompt 2 anticipates the Week 16 critique "records over refusal."
+:::
+
+## Exit ticket
+
+> Stewardship plan or refusal specification? State your choice and your one-sentence reason.
+
+## Before next time (Thu Apr 8, lab)
+
+- Skim the Book Ch 19 tutorial (category audit and refusal specification) and the Ch 18 tutorial (tiered access, access policy, threat model).
+- Bring your federal dataset (or a documented sample) and its datasheet.
+- If you choose stewardship: skim Book Ch 22, "A preservation plan."

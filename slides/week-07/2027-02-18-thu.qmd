@@ -1,0 +1,164 @@
+---
+title: "Lab: from released PDFs to a table"
+subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law at the county level"
+---
+
+## Today's goals
+
+By the end of lab you can:
+
+1. Inventory released records with file hashes and page counts.
+2. Extract text and tables from born-digital PDFs, and OCR scanned pages.
+3. Log which CORA exemptions were cited, where, and how often.
+4. Draft a remedy and escalation log for Piece 2.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Goals; status of each group's release |
+| 10 | Step 1: inventory and hash the release |
+| 20 | Step 2: extract text and tables (text layer first, OCR second) |
+| 15 | Step 3: the exemptions log |
+| 15 | Step 4: the remedy and escalation log |
+| 5 | Commit your work |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M2, Law (Weeks 6–8)
+- **Level of government:** **County** (Boulder County releases, or the fallback corpus)
+- **Pressure → value:** Exemption → **Oversight (remedy)**
+- **Genre:** testimony; today you build the "extraction notebook" and "exemptions and remedy ledger" in Piece 2's technical artifact
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
+
+## Lab goal
+
+Turn what the county released (or withheld) into **tables you can cite**: one for the records' content, one for the exemptions, one for the remedy path.
+
+## Setup and prerequisites
+
+- `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`.
+- Folder `releases/` with your group's files (do not rename originals).
+- Your `cora_tracker.sqlite` from Week 6.
+- **Checkpoint 0:** `releases/` listed with file sizes.
+
+::: {.notes}
+TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
+These steps follow the book's Ch 10 tutorial (an exemptions and remedy ledger in pandas and SQLite) and the Ch 9 PDF-to-table tutorial on Boulder County Resolution 2025-058.
+:::
+
+## Step 1: inventory and hash {.smaller .scrollable}
+
+1. For every file: name, SHA-256, size, page count, born-digital or scanned.
+2. Insert each into the tracker's `documents` table, linked to the response.
+3. **Checkpoint 1:** an inventory table whose hashes match the tracker.
+
+```python
+import hashlib, pdfplumber
+from pathlib import Path
+
+def sha256_of(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 16), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+rows = []
+for pdf in sorted(Path("releases").glob("*.pdf")):
+    with pdfplumber.open(pdf) as doc:
+        text = "".join((p.extract_text() or "") for p in doc.pages)
+        rows.append({"file": pdf.name, "sha256": sha256_of(pdf),
+                     "pages": len(doc.pages), "has_text": len(text) > 100})
+```
+
+## Step 2: extract text and tables {.smaller .scrollable}
+
+1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table as CSV with file and page number.
+2. Scanned pages: `pdftoppm -r 300` then `tesseract` (Book Ch 9 `ocr_pdf()`); keep the OCR text next to the PDF.
+3. Spot-check five extracted values against the PDF by eye; record the check.
+4. **Checkpoint 2:** a tidy table (one row per record or line item) with `source_file` and `page` columns.
+
+```python
+tables = []
+with pdfplumber.open("releases/example.pdf") as doc:
+    for i, page in enumerate(doc.pages, start=1):
+        for t in page.extract_tables():
+            df = pd.DataFrame(t[1:], columns=t[0])
+            df["source_file"], df["page"] = "example.pdf", i
+            tables.append(df)
+```
+
+::: {.notes}
+Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs.
+:::
+
+## Step 3: the exemptions log {.smaller .scrollable}
+
+1. Search response letters and redaction labels for statutory citations (for example, `24-72-204`) and exemption phrases.
+2. One row per withholding: `request_id`, `document`, `page`, `citation`, `quoted_reason`, `redaction_type` (full, partial, page withheld).
+3. Count by citation and by document type.
+4. **Checkpoint 3:** a frequency table of exemptions cited, plus a list of withholdings with **no** stated basis.
+
+```python
+import re
+CITE = re.compile(r"24-72-\d{3}(?:\(\d+\))*(?:\([a-zA-Z]+\))*")
+# texts: {filename: extracted or OCR text} from Step 2
+log = [{"document": f, "citation": m.group(0)}
+       for f, text in texts.items() for m in CITE.finditer(text)]
+pd.DataFrame(log).value_counts("citation")
+```
+
+::: {.notes}
+TODO: verify the statutory sections most likely to be cited and their meanings before class; have a short reference table ready. Do not interpret exemptions from memory on the slide.
+:::
+
+## Step 4: the remedy and escalation log {.smaller .scrollable}
+
+For each finding or withholding, write a row:
+
+| Field | Example question |
+|---|---|
+| `trigger` | What did you find, or what was withheld? |
+| `authority` | Which office or body can act on it? |
+| `remedy_available` | Appeal, narrower request, public comment, hearing, none? |
+| `deadline` | Is there a statutory or procedural clock? |
+| `next_step` | What will you do, and by when? |
+
+- **Checkpoint 4:** at least three rows; at least one points to the Board of County Commissioners hearing you will address in Piece 2.
+
+::: {.notes}
+Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV.
+TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
+:::
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/lab-05/ data/extracted/ exemptions_log.csv escalation_log.yaml
+git commit -m "lab 05: extracted county records; exemptions and remedy logs"
+git push
+```
+
+- Do not commit records containing personal information; commit hashes and extracted, non-personal fields instead.
+
+## Common pitfalls
+
+- Trusting `extract_text()` on a scanned page (it returns nothing); check `has_text` first.
+- Merged header cells and multi-line rows breaking `extract_tables()`; fix by hand and document the fix.
+- OCR errors in numbers (0/O, 1/l); always spot-check.
+- Losing the page number, and with it the citation.
+- Treating "no records found" as nothing; log it as a response.
+
+## Exit ticket
+
+> Paste your exemptions frequency table (or "nothing released yet") and one sentence on what the pattern suggests.
+
+## Before next time (Tue Feb 23)
+
+- **Read:** Book Ch 11 (Testimony).
+- **Read (framing):** Haugen (2021), Senate testimony transcript.
+- **Read (critical):** a reading on the limits of whistleblower spectacle (TODO: instructor to assign).
+- **Bring a draft** of your written testimony (about 1,000 words) and a timed outline of your 3–5 minute oral statement. Tuesday includes a studio and practice.

@@ -1,0 +1,157 @@
+---
+title: "Enclosure and the watchdog"
+subtitle: "Week 3 · Tue January 19, 2027 · Module 1: Journalism at the city level"
+---
+
+## Today's goals
+
+By the end of class you can:
+
+1. Explain enclosure as a shift in *who can observe*, using the Reddit/Pushshift timeline.
+2. Contrast a US platform-access story with the EU Digital Services Act's Article 40 researcher-access regime.
+3. Name four verification standards journalism uses (sourcing, corroboration, right of reply, publication with documentation).
+4. Argue when *not* collecting data is legitimate.
+
+## Agenda (75 min) {.smaller .scrollable}
+
+| Min | Block |
+|---:|---|
+| 5 | Module 1 launch: what Piece 1 asks of you |
+| 15 | Enclosure: the APIcalypse and the asymmetry of observation |
+| 10 | Case pair: Reddit and Pushshift (US); DSA Article 40 (EU) |
+| 15 | Journalism's watchdog role; Pegasus Project and Forbidden Stories |
+| 5 | City case: Boulder and Denver records |
+| 20 | Discussion: Bruns (2019) and Zong and Matias (2024) |
+| 5 | Exit ticket |
+| **75** | |
+
+## Where we are
+
+- **Module:** M1, Journalism (Weeks 3–5)
+- **Level of government:** **City** (City of Boulder; City and County of Denver)
+- **Pressure → value:** **Enclosure → Openness**
+- **Genre:** **Op-ed** (750 words, for a named local outlet, plus a one-paragraph pitch)
+- **Piece 1 due:** **Fri Feb 5, 11:59 pm**: reproduce one published finding and extend it with city data you collected responsibly
+
+## Enclosure: who can observe?
+
+- Enclosure (historical): shared commons fenced off, often in the language of improvement.
+- Today: observation itself is enclosed. Research APIs shut down, priced out, or replaced by partnerships under NDA.
+- **APIcalypse** (Bruns 2019): platforms that welcomed researchers while growing withdraw access once extracting value.
+- The asymmetry: platforms observe users in detail and share with firms and governments; journalists and researchers are shut out.
+- Responses: diversify your sources, plan for access to be withdrawn, archive what you rely on, and know when to refuse.
+
+::: {.notes}
+Book Ch 4 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll.
+TODO: add a screenshot of a platform API pricing or shutdown announcement (sourced, dated).
+:::
+
+## US case: Reddit API pricing and the end of Pushshift
+
+::: {.case-us}
+- Pushshift archived Reddit from 2015 and served it to researchers for free.
+- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (Book Ch 4 timeline).
+- Loss of *new* and *old* data at once: the archive lost the credential it needed to keep serving what it had collected.
+- The same year, Reddit licensed data for model training to a large firm.
+- Prompt: **Is this a business decision or an openness failure? Who decides which description sticks?**
+:::
+
+::: {.notes}
+TODO: verify month-level dates and the licensing deal against Book Ch 4 references before class.
+Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing.
+:::
+
+## Non-US case: EU Digital Services Act, Article 40
+
+::: {.case-nonus}
+- A legal route for vetted researchers to request data from very large online platforms for research on systemic risks.
+- Turns researcher access from goodwill into a regulated obligation, with vetting and conditions.
+- Questions it raises: who counts as a "vetted researcher"? Who is left out (journalists, community groups, researchers outside the EU)?
+- Prompt: **Does a legal right of access fix enclosure, or reallocate it to credentialed insiders?**
+:::
+
+::: {.notes}
+TODO: verify the current implementation status of Article 40 (delegated act, data access portal) as of January 2027 and update this slide.
+TODO: if possible, show one sentence of the article's text on screen with citation.
+:::
+
+## The watchdog, operationalized
+
+Four standards journalism uses that academic data work often lacks (Book Ch 5):
+
+- **Sourcing:** every claim traces to a document, dataset, or named person.
+- **Corroboration:** claims that matter rest on more than one independent piece of evidence.
+- **Right of reply:** the subject sees the findings before publication and can respond.
+- **Publication with documentation:** the story travels with its evidence or its inference chain.
+
+Provenance is the floor, not a virtue.
+
+::: {.notes}
+Ask: which of these does peer review provide? (Book Ch 5 argues: mostly none.)
+We will use right of reply as a model for audits in Module 3.
+:::
+
+## Non-US counter-case: Pegasus Project and Forbidden Stories
+
+::: {.case-nonus}
+- Forbidden Stories exists to continue the work of journalists who have been killed or jailed by sharing their material across member newsrooms.
+- The Pegasus Project was a cross-border collaboration investigating the use of commercial spyware against journalists, activists, and others.
+- Cross-border method: shared secure platforms, coordinated fact-checking and legal review, embargoed joint publication.
+- Prompt: **What governance makes a collaboration survive legal threats and leaks? What would a class project need?**
+:::
+
+::: {.notes}
+TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified.
+Book Ch 5 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models.
+:::
+
+## Local case: Boulder and Denver records
+
+::: {.case-local}
+- City of Boulder and City and County of Denver open data portals; council agendas, minutes, and packets.
+- Keegan (2026), Case 1: *mining municipal archives*. Meeting records are public but often hard to search, link, or analyze.
+- Your Piece 1 extension uses city data you scrape or download responsibly, with a provenance file.
+- Prompt: **What city decision would you want to observe that the portal does not show you?**
+:::
+
+::: {.notes}
+TODO: show the current Boulder and Denver open data portal home pages and the council records search pages (verify URLs before class).
+TODO: choose the local data story for Piece 1 (open item in course-design.md section 9) and announce it here or Thursday.
+:::
+
+## When is *not* collecting legitimate?
+
+- Platforms refuse researchers; researchers and communities can refuse too.
+- Zong and Matias (2024): **data refusal from below**: data subjects withholding or resisting collection is a legitimate counter-move in an asymmetric information environment.
+- `robots.txt` disallow, terms of service, and community norms are signals to weigh, not just obstacles.
+- Prompt: **Name a dataset you could collect but should not. What is the test?**
+
+::: {.notes}
+Forward reference: Book Ch 19 (refusal as design) in Module 4.
+Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them?
+:::
+
+## Discussion: framing and critical readings
+
+**Framing:** Bruns (2019), "After the APIcalypse"
+**Critical:** Zong and Matias (2024), "Data refusal from below"
+**Supplementary:** Keegan (2026), "Journalism"
+
+1. Bruns describes researchers losing access. Zong and Matias describe people refusing access. Are these the same pressure seen from two sides, or opposites?
+2. If the DSA gives vetted researchers access, should journalists get the same? Who vets them?
+3. Which journalism standard (sourcing, corroboration, right of reply, documentation) would most improve a data science paper you have read?
+
+::: {.notes}
+Small groups of 3–4 for 10 minutes, one prompt each; 10 minutes report-out.
+:::
+
+## Exit ticket
+
+> Name one city dataset or record (Boulder or Denver) you might use for Piece 1, and one reason it might be hard to observe.
+
+## Before next time (Thu Jan 21, lab)
+
+- **Read (framing):** Angwin et al. (2016), "Machine Bias," and the ProPublica methods note.
+- **Read (critical):** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses."
+- Skim the Book Ch 5 tutorial ("Reproducing *Machine Bias*").
+- Bring a laptop with `pandas` installed; confirm you can reach GitHub.
