@@ -1,6 +1,6 @@
 ---
 title: "Enclosure and the watchdog"
-subtitle: "Week 3 · Tue January 19, 2027 · Module 1: Journalism at the city level"
+subtitle: "Week 3 · Tue January 19, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
@@ -20,7 +20,7 @@ By the end of class you can:
 | 15 | Enclosure: the APIcalypse and the asymmetry of observation |
 | 10 | Case pair: Reddit and Pushshift (US); DSA Article 40 (EU) |
 | 15 | Journalism's watchdog role; Pegasus Project and Forbidden Stories |
-| 5 | City case: Boulder and Denver records |
+| 5 | Local case: Boulder and Denver records |
 | 20 | Discussion: Bruns (2019) and Zong and Matias (2024) |
 | 5 | Exit ticket |
 | **75** | |
@@ -28,10 +28,10 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5)
-- **Level of government:** **City** (City of Boulder; City and County of Denver)
+- **Local case:** City of Boulder and City and County of Denver open data and council records
 - **Pressure → value:** **Enclosure → Openness**
 - **Genre:** **Op-ed** (750 words, for a named local outlet, plus a one-paragraph pitch)
-- **Piece 1 due:** **Fri Feb 5, 11:59 pm**: reproduce one published finding and extend it with city data you collected responsibly
+- **Piece 1 due:** **Fri Feb 5, 11:59 pm**: reproduce one published finding and extend it with responsibly collected open data and a provenance file
 
 ## Enclosure: who can observe?
 
@@ -42,7 +42,7 @@ By the end of class you can:
 - Responses: diversify your sources, plan for access to be withdrawn, archive what you rely on, and know when to refuse.
 
 ::: {.notes}
-Book Ch 3 (enclosure) lists retrievals from ten years ago to try today; use two of them as a quick poll.
+Book Ch 3 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll.
 TODO: add a screenshot of a platform API pricing or shutdown announcement (sourced, dated).
 :::
 
@@ -50,14 +50,14 @@ TODO: add a screenshot of a platform API pricing or shutdown announcement (sourc
 
 ::: {.case-us}
 - Pushshift archived Reddit from 2015 and served it to researchers for free.
-- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (see the timeline in Book Ch 3, enclosure).
+- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (Book Ch 3 timeline).
 - Loss of *new* and *old* data at once: the archive lost the credential it needed to keep serving what it had collected.
 - The same year, Reddit licensed data for model training to a large firm.
 - Prompt: **Is this a business decision or an openness failure? Who decides which description sticks?**
 :::
 
 ::: {.notes}
-TODO: verify month-level dates and the licensing deal against Book Ch 3 (enclosure) references before class.
+TODO: verify month-level dates and the licensing deal against Book Ch 3 references before class.
 Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing.
 :::
 
@@ -88,7 +88,7 @@ Provenance is the floor, not a virtue.
 
 ::: {.notes}
 Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.)
-We will use right of reply as a model for audits in Module 4.
+We will use right of reply as a model for audits in Module 3.
 :::
 
 ## Non-US counter-case: Pegasus Project and Forbidden Stories
@@ -110,8 +110,8 @@ Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related m
 ::: {.case-local}
 - City of Boulder and City and County of Denver open data portals; council agendas, minutes, and packets.
 - Keegan (2026), Case 1: *mining municipal archives*. Meeting records are public but often hard to search, link, or analyze.
-- Your Piece 1 extension uses city data you scrape or download responsibly, with a provenance file.
-- Prompt: **What city decision would you want to observe that the portal does not show you?**
+- Your Piece 1 extension uses open data you collect responsibly (scraped or downloaded), with a provenance file.
+- Prompt: **What local decision would you want to observe that the portal does not show you?**
 :::
 
 ::: {.notes}
@@ -127,7 +127,7 @@ TODO: choose the local data story for Piece 1 (open item in course-design.md sec
 - Prompt: **Name a dataset you could collect but should not. What is the test?**
 
 ::: {.notes}
-Forward reference: refusal as design (Book Ch 13, critical data studies, data justice, and refusal) in Module 2, Week 7.
+Forward reference: Book Ch 13 (refusal as design) in Module 4.
 Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them?
 :::
 
@@ -135,7 +135,6 @@ Keep this tension live: enclosure is bad when it shuts out the public, refusal c
 
 **Framing:** Bruns (2019), "After the APIcalypse"
 **Critical:** Zong and Matias (2024), "Data refusal from below"
-**Supplementary:** Keegan (2026), "Journalism"
 
 1. Bruns describes researchers losing access. Zong and Matias describe people refusing access. Are these the same pressure seen from two sides, or opposites?
 2. If the DSA gives vetted researchers access, should journalists get the same? Who vets them?
@@ -147,11 +146,11 @@ Small groups of 3–4 for 10 minutes, one prompt each; 10 minutes report-out.
 
 ## Exit ticket
 
-> Name one city dataset or record (Boulder or Denver) you might use for Piece 1, and one reason it might be hard to observe.
+> Name one local dataset or record (for example, from Boulder or Denver) you might use for Piece 1, and one reason it might be hard to observe.
 
 ## Before next time (Thu Jan 21, lab)
 
 - **Read (framing):** Angwin et al. (2016), "Machine Bias," and the ProPublica methods note.
 - **Read (critical):** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses."
-- Skim the Book Ch 6 (Journalism) tutorial that reproduces *Machine Bias*.
+- Skim the Book Ch 6 (journalism) tutorial on reproducing *Machine Bias*.
 - Bring a laptop with `pandas` installed; confirm you can reach GitHub.

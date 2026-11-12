@@ -1,0 +1,125 @@
+---
+title: "Piece 3: Assurance"
+subtitle: "Disaggregated audit plus a 2,000-word report section. Due Fri Mar 26, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 3: a disaggregated audit with a manifest and thresholds, and a report section of about 2,000 words with an executive summary, methods, findings, and recommendations."
+---
+
+| | |
+|---|---|
+| **Module** | 3: Assurance, meaning accounting and engineering (Weeks 9, 10, and 12) |
+| **Pressure → value** | Exemption through audit-washing → oversight through independent verification, testing, and incident learning |
+| **Genre** | Report section (about 2,000 words) |
+| **Weight** | 15% of the course grade |
+| **Due** | **Friday, March 26, 2027, 11:59 pm** |
+
+Spring break (March 15–19) falls in the middle of this module on purpose: you
+do the audit before the break and write the report after it.
+
+## The question
+
+"We had it audited" can be accountability, or it can be theater. Accounting
+learned this the hard way: independence, standards, workpapers, and disclosure
+exist because audits without them failed the public. Engineering adds a second
+discipline: tests that run every time, incidents that get reviewed, and a duty
+to the public that outranks the client. An algorithmic audit that cannot be
+rerun, has no stated thresholds, and records no changes is audit-washing.
+
+In this piece you work like an auditor. You run a **disaggregated audit** of a
+model trained on Colorado data, wrap it in the **scaffolding that makes it
+verifiable** (a manifest and thresholds), and **report** what you found to a
+named body that could act on it.
+
+## Cases
+
+- **Anchors:** NYC Local Law 144 bias audits (US); a disaggregated audit of a
+  model trained on Colorado American Community Survey data, via `folktables`.
+- **Counter-cases:** the EU AI Act's conformity assessments; Canada's
+  Directive on Automated Decision-Making; worker observatories such as Worker
+  Info Exchange (UK) (Keegan 2026, Case 2).
+- **Local case:** the Colorado AI Act and Colorado's procurement of automated
+  decision systems. The Colorado AI Act (SB 24-205) was repealed and reenacted
+  as SB 26-189, signed May 14, 2026 and effective January 1, 2027: a narrower
+  disclosure law for automated decision-making technology.
+
+Check the law's current status on the Colorado General Assembly's site before
+you cite it, and cite the version you checked, with the date.
+
+## What you submit
+
+A piece is a **technical artifact** plus a **public text**. Both go in
+`piece-3/` in your portfolio repository.
+
+### Technical artifact
+
+A small, self-contained audit pipeline (Book Ch 8, accounting and auditing)
+with:
+
+1. **A disaggregated audit** using `fairlearn` and `scikit-learn` on a Colorado
+   `folktables` task: performance and error metrics by group, including at least
+   one intersectional breakdown, with group sizes reported so small cells are
+   visible.
+2. **A manifest** (`manifest.yaml`) recording the data source and vintage, the
+   task, the model, the random seed, and the library versions.
+3. **Thresholds** (`thresholds.yaml`) stating, before you look at results, what
+   disparity would count as a finding, and why.
+
+The Week 10 lab adds a changelog, tests, and continuous integration to the
+audit (Book Ch 10, engineering). Keep them if you built them; they are not
+required parts of the piece.
+
+You may substitute another Colorado dataset or system for the `folktables`
+task if you clear it with the instructor by the Week 10 lab.
+
+### Public text: report section
+
+A **report section of about 2,000 words** for a **named body that can act**
+on your findings: for example, a legislative committee, an agency, a task
+force, or an oversight board. Name the body and say why it is the right one.
+The section has four parts (Book Ch 15, reports):
+
+1. **Executive summary.** One page or less. Many readers will read nothing
+   else, so it carries the findings and recommendations on its own.
+2. **Methods.** What you audited, how, and what you could not test. Link to
+   the artifact.
+3. **Findings.** What the audit shows, with figures or tables a non-specialist
+   can read, and what it does not show.
+4. **Recommendations.** Specific actions the named body can take, tied to
+   findings.
+
+### README and AI-use disclosure
+
+`piece-3/README.md` says what to install, what to run, and what the reader
+will see, and ends with your AI-use disclosure (see the [portfolio
+guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+
+## Milestones
+
+| When | In class | Book | What you should have done by the end of it |
+|---|---|---|---|
+| Tue Mar 2 | Accounting's public interest mandate, and audit-washing | Ch 8 | Read Raji et al. (2020) and Goodman and Trehu (2023). Picked the body you might address. |
+| **Thu Mar 4** | [Lab: a disaggregated audit](labs/lab-week-09.qmd) | Ch 8 tutorial | Audit runs; metrics by group and one intersectional breakdown; manifest and thresholds committed. |
+| Tue Mar 9 | Engineering's duty to the public; procurement as governance | Ch 10, Ch 12 | Read Miceli, Posada, and Yang (2022). Noted what a procurement clause could require of a vendor's audit. |
+| **Thu Mar 11** | [Lab: test the audit](labs/lab-week-10.qmd) | Ch 10 tutorial | Audit tested; deliberate bug caught; post-incident review written. |
+| Mar 15–19 | Spring break | | Rest. If you work, outline the report. |
+| Tue Mar 23 | The report | Ch 15 | Outline with executive summary drafted; body named. |
+| **Thu Mar 25** | Studio: Piece 3 | | Full draft of the report section; artifact runs from a fresh clone. |
+| **Fri Mar 26** | | | **Submit by 11:59 pm.** |
+
+## Submission checklist
+
+- [ ] `piece-3/README.md` says what to install, what to run, and what you will see, and ends with an AI-use disclosure.
+- [ ] The audit reports metrics by group, at least one intersectional breakdown, and group sizes.
+- [ ] `manifest.yaml` and `thresholds.yaml` are committed, and the thresholds were set before you looked at results (your commit history shows when).
+- [ ] The artifact runs from a fresh clone.
+- [ ] `public-text.md` holds about 2,000 words with executive summary, methods, findings, and recommendations, addressed to a named body that can act.
+- [ ] Every recommendation ties to a finding and is something the named body can do.
+- [ ] Any claim about the Colorado AI Act cites the version you checked, with the date.
+- [ ] Everything is committed and pushed, and your Canvas submission links to `piece-3/` at your final commit.
+
+## Rubric
+
+Rubric: to be decided.
+
+Late work loses one letter grade for each day after the deadline without an
+approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
+submission mechanics and the AI policy.

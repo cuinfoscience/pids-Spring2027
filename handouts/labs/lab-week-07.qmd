@@ -1,116 +1,81 @@
 ---
-title: "Lab, Week 7: Stewardship plan or refusal specification"
-subtitle: "Thursday, February 18, 2027 · Module 2: Planning / County · Book Ch 5 (ownership), Ch 9, Ch 13"
-description: "Audit a county classification schema, then write either a stewardship plan (tiered access with a threat model; retention, migration, custody, wind-down) or a refusal specification for a county dataset or records series."
+title: "Lab, Week 7: From released PDFs to a table"
+subtitle: "Thursday, February 18, 2027 · Module 2: Law · Book Ch 4, Ch 7"
+description: "Extract tables and text from records Boulder County released through its Public Records Archive, log the CORA exemptions cited, and draft a remedy and escalation ledger."
 ---
 
 ## Goal
 
-Decide what your county dataset or records series needs: someone to keep it
-well, or a decision that parts of it should not be kept, linked, or released at
-all. Then write that decision down precisely enough that someone else could
-carry it out. This is the last part of Piece 2's technical artifact.
+Turn records the county released through its Public Records Archive into a
+table you can analyze, and turn the county's redactions and withholdings into
+evidence. By the end of the lab you have Piece 2's extraction notebook, plus an
+exemptions log and a first draft of a remedy and escalation ledger you can
+draw on in your testimony.
 
 ## Before the lab
 
-- Read the tiered-access and stewardship tutorial in Book Ch 5 (ownership),
-  including its threat model, and the category audit and refusal
-  specification tutorials in Book Ch 13. Both chapters' examples use other
-  data; you apply the same steps to your county records.
-- Read Carroll et al. (2020), the CARE Principles.
-- Bring last week's link-rot audit, datasheet, and tracker.
+- Read the Book Ch 7 (law) tutorial on going from a county PDF to a table,
+  and Book Ch 4 (exemption and oversight) on remedy and escalation.
+- Put the released records you chose (and any supplementary county records)
+  in `labs/week-07/data/raw/`. Do not edit them.
+- Install the PDF library the tutorial uses: `pip install pdfplumber`.
 
 ## Steps
 
-Work in `labs/week-07/`.
+### 1. Extract (Book Ch 7 tutorial)
 
-### 1. Everyone: a short stakeholder map (Book Ch 9 tutorial)
+1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can
+   confirm they have the same documents.
+2. **Try the text layer first.** Born-digital PDFs have one; open them with
+   `pdfplumber` and extract text and tables.
+3. **Only if a file is a scan,** use OCR as the tutorial describes, and note in
+   your table which rows came from OCR.
+4. **Build one table** in which every row records its source file and page.
+   Parse dates and amounts in code.
+5. **Spot-check ten rows** against the PDFs by hand, and record the result.
 
-Write `labs/week-07/stakeholders.yaml` in the structure of the Book Ch 9
-tutorial on stakeholders: who produces these records, who uses them, who is
-described by them, who funds them, who decides their future, and **who was
-missing from the room**. For each, note their interest in whether the records
-survive. Keep it short; it is an input to step 3.
+### 2. Log the exemptions
 
-### 2. Everyone: a category audit (Book Ch 13 tutorial)
+Make `exemptions.csv` with one row per redaction or withholding: document,
+page (if any), the ground cited **verbatim**, and the kind of record. Then count:
+which grounds are cited most, for which kinds of records? Use your tracker to
+compare across the archived requests you logged. If a request was closed
+without records, log that as a row too, with dates.
 
-Audit a county classification schema in `labs/week-07/category-audit.ipynb`:
-the categories your records or dataset use (for example, land use or zoning
-codes, application types, or the outcome and office categories in the Public
-Records Archive).
+### 3. Draft the remedy and escalation ledger (Book Ch 4)
 
-1. List each categorical field and its categories.
-2. For each, ask: who defined it, whom does it describe, who is merged into
-   "other" or left out, and what does the category make easy or hard to see?
-3. Count how many records fall into residual or unknown categories, by field.
-4. Note where the people described had any say in the categories (CARE's
-   "authority to control").
+For each gap (each thing withheld, redacted, or never answered), record:
 
-### 3. Choose your path
+- what you could not learn;
+- the remedy or escalation path that exists (a new request to the custodian,
+  review by a court, a question to the Board of County Commissioners in public
+  comment, a request to another office);
+- **who holds it** (a named office or body); and
+- what it would cost in time and money.
 
-Use the audit, your stakeholder map, and the CARE Principles to decide.
-Write the decision and one paragraph of reasons in `labs/week-07/README.md`.
-
-### 4a. If you choose a stewardship plan
-
-Follow the tutorial in Book Ch 5 (ownership).
-
-Write `labs/week-07/stewardship-plan.md` and supporting files:
-
-- **Tiered access:** who may see what, at what level of detail, as in the
-  tutorial's views and `access_policy.yaml`.
-- **A threat model:** assets, actors and motivations, attack paths, current
-  mitigations, and gaps.
-- **Retention:** what is kept, for how long, and why.
-- **Migration:** what happens when formats, platforms, or hosts change.
-- **Custody:** who holds the records and who holds them accountable.
-- **Wind-down:** what happens when the steward can no longer continue.
-
-### 4b. If you choose a refusal specification (Book Ch 13 tutorial)
-
-Write `labs/week-07/refusal-spec.md` in the tutorial's structure:
-
-- **What is refused:** which fields, linkages, releases, or uses.
-- **For whom and by whom:** whose interests the refusal protects, and who
-  decided.
-- **Why:** grounded in your category audit and stakeholder map.
-- **Enforcement:** how the refusal is implemented and checked.
-- **Revisiting:** when and by whom the refusal is reconsidered.
-
-Compare your specification with the Stop LAPD Spying Coalition's "Algorithmic
-Ecology" in a short paragraph.
-
-### 5. Pick your planning matter
-
-Choose the live Boulder County planning or land use matter you will comment on
-for Piece 2 from the instructor's list (or clear another live matter with the
-instructor today). Record the body (Planning Commission or Board of County
-Commissioners), the matter's docket number or plan name, the document you will
-comment on, and the hearing date or comment deadline in your README.
+You document these paths; you do not pursue them.
 
 ## Deliverable
 
 Commit and push by the end of the day:
 
-- `labs/week-07/stakeholders.yaml`
-- `labs/week-07/category-audit.ipynb`
-- `labs/week-07/README.md` with your decision, reasons, and chosen planning matter
-- `stewardship-plan.md` with its supporting files, **or** `refusal-spec.md`
+- `labs/week-07/extract.ipynb`, the output table in `data/clean/`, and a file of
+  hashes
+- `labs/week-07/exemptions.csv`
+- `labs/week-07/remedy-ledger.csv` (or `.yaml`)
 
-Labs are graded complete or incomplete.
+Do not commit personal information about private individuals that appears in
+released records. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] The stakeholder map names at least one party missing from the room.
-- [ ] The category audit counts residual or unknown categories.
-- [ ] Your decision is justified with your own audit and map, not only in general terms.
-- [ ] The plan or specification is concrete enough for someone else to carry out.
-- [ ] Your planning matter and its deadline are recorded.
+- [ ] Every row of your table traces to a file and page.
+- [ ] Your ten-row spot check is recorded.
+- [ ] Every redaction or withholding is in `exemptions.csv` with the verbatim ground.
+- [ ] Every gap in the remedy ledger names who holds the next step.
 
 ## Connects to
 
-[Piece 2](../piece-2-planning-county.qmd). Next Tuesday covers the public
-comment and is the studio for Piece 2: read the staff report or draft plan for
-your matter and list the decisions it leaves open before class. Thursday,
-February 25 is the Midsemester Reading Day (no class); Piece 2 is due Friday,
-February 26.
+[Piece 2](../piece-2-law.qmd). Next Tuesday is the testimony workshop and
+studio: bring a one-paragraph draft of what you will ask the hearing body to
+do.

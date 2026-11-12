@@ -1,104 +1,93 @@
 ---
 title: "Studio: Piece 3"
-subtitle: "Week 12 · Thu March 25, 2027 · Module 3: Law at the state level"
+subtitle: "Week 12 · Thu March 25, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
 
 By the end of studio you have:
 
-1. Checked Piece 3 against the four-part checklist and the rubric.
-2. Run the "committee staff" test on your written testimony with a classmate.
-3. Had a classmate run your extraction notebook and check your exemptions ledger against the statute.
-4. A revision plan, and a plan for recording your oral statement, for the next 36 hours.
+1. Checked Piece 3 against the checklist.
+2. Run the three-layer skeleton test on your report with a classmate.
+3. Had a classmate clone your audit and run it.
+4. A revision plan for the next 36 hours.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 | 5 | Goals; studio norms |
-| 10 | Piece 3 checklist and rubric reminder |
-| 25 | Peer review: the committee-staff test, then the artifact |
-| 25 | Work time with the help queue (record your statement if ready) |
-| 5 | Submission logistics; book PR reminder |
+| 10 | Piece 3 checklist |
+| 25 | Peer review: report skeleton test, then artifact run |
+| 25 | Work time with the help queue |
+| 5 | Submission logistics |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M3, Law, final session
-- **Level of government:** **State**: a named Colorado General Assembly committee
-- **Pressure → value:** Exemption → Oversight (remedy)
-- **Genre:** **Testimony**: about 1,000 words written, plus a recorded 3–5 minute oral statement, on a named bill or issue
+- **Module:** M3, Assurance, final session
+- **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
+- **Genre:** **Report** section (~2,000 words) for a named body that can act
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**
 
-## Piece 3 checklist {.smaller .scrollable}
+## Piece 3 checklist
 
-1. **Technical artifact**: an **evidence ledger** for a deployed system; an **extraction notebook** that turns state documents or released records into a table; an **exemptions and remedy ledger** mapped to the sections of state law that authorize each exemption.
-2. **Public text**: written testimony (about 1,000 words) and a timed oral statement (recorded, 3–5 minutes) for a **Colorado General Assembly committee** hearing on a named bill or issue.
-3. **Installed-base note** (~300 words): which pressure you met; which installed-base elements you built and which are still missing; provenance, license, AI-use disclosure.
-4. **Graduate methods memo** (INFO 5871 only, 750–1,000 words): at least five scholarly sources; defend one methodological choice against the literature.
+Piece 3 is a **technical artifact** plus a **public text**:
 
-## Rubric reminder (100 points)
+1. **Technical artifact**: a disaggregated audit with a **manifest** and **thresholds**.
+2. **Public text**: a report section of about 2,000 words for a named body that can act, with an **executive summary, methods, findings, and recommendations**.
+3. **README**: how to run the audit, and a disclosure of any AI use (which tool, for what purpose).
 
-| Criterion | Points |
-|---|---:|
-| Technical soundness and reproducibility | 30 |
-| Public text: argument, evidence, and genre fit for the named audience | 30 |
-| Installed-base note: provenance, documentation, honest gaps | 20 |
-| Critical framing: pressure, value, lineage, and the counter-case | 20 |
-
-- Counter-case for M3: SyRI (*NJCM v. the Netherlands*).
-- INFO 5871 memos are scored inside "critical framing," with higher expectations in that row.
+::: {.notes}
+Tests, CI, and a changelog from the Week 9 and 10 labs strengthen the audit but are not piece requirements.
+Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the report.
+:::
 
 ## Peer-review protocol {.smaller .scrollable}
 
-**Round 1, the committee-staff test (12 min):** the reviewer is committee staff writing a summary for members.
+**Round 1, the skeleton test (12 min):** give your reviewer **only** the executive summary, the headings, and the figure captions. Reviewer answers:
 
-1. What bill or issue is this about, and what exactly is the ask?
-2. What is the strongest piece of evidence, and can you trace it to a row in the ledgers?
-3. What question would a member ask, and does the written testimony answer it?
-4. Does the oral statement (live run or recording) fit the time limit?
+1. What did the audit find?
+2. What does the author want done, by whom, by when?
+3. What is the strongest objection, and does the report answer it?
 
-**Round 2, the artifact (13 min):** reviewer clones the repository and runs the extraction notebook from the README; spot-checks three extracted rows against the source page; checks that each exemption maps to a section of state law with a citation and a retrieval date; notes any ledger gap without a follow-up.
+Then the author shows the full draft: where was the missing answer hiding?
+
+**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs the audit as the README says, and reads the manifest and thresholds. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count.
 
 ::: {.notes}
-Author listens and takes notes; no defending during review. One warm and one cool comment minimum each round.
+The skeleton test comes from Book Ch 15 (the report).
 :::
 
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **ledger** (sources, gaps), **extraction** (PDFs, OCR, tables), **statute** (sections, remedies, citations), **testimony** (ask, timing, recording), **note** (installed-base elements).
-- Instructor works in order; peers who have solved the same problem are encouraged to help.
+- Categories: **runs?** (environment, paths), **audit** (metrics, small cells, recoding), **report** (summary, recommendations, audience), **README** (provenance, AI-use disclosure).
+- Instructor works in order; peers who have solved the same issue are encouraged to help.
 
 ::: {.notes}
-TODO: set up the help-queue doc.
-TODO: have a short, verified reference table of the CORA sections students cite most often, with official links.
+TODO: set up the help-queue doc. Have a known-good `requirements.txt` ready to share.
 :::
 
 ## Submission logistics
 
 - Submit by **Fri Mar 26, 11:59 pm**.
-- Repository at a tagged commit; written testimony as PDF and plain text; recording of the oral statement: TODO upload mechanism.
-- Name the committee and the bill or issue at the top of the written testimony.
-- Testifying for real is your choice; the assignment requires testimony that is *ready* to deliver.
-- **Book pull request due Fri Apr 2.**
+- Audit repository at a tagged commit.
+- Report section: submit through Canvas, with everything also in your portfolio repository.
 
 ::: {.notes}
-TODO: decide how the Piece 3 recording is uploaded (open item in course-design.md section 9) and confirm the submission mechanism and naming convention.
-TODO: the rule on asking before testifying for real is still to be decided (course-design.md section 9).
+TODO: confirm the file-naming convention.
 :::
 
 ## Exit ticket
 
-> List the three revisions you will make before submitting, in priority order, and the time your oral statement ran.
+> List the three revisions you will make before submitting, in priority order.
 
 ## Before next time (Tue Mar 30)
 
-- **Submit Piece 3** by Fri Mar 26, 11:59 pm (include the recording of your oral statement).
-- **Read:** Book Ch 8 (Accounting and Auditing).
-- **Read (framing):** Raji et al. (2020), "Closing the AI accountability gap."
-- **Read (critical):** Goodman and Trehu (2023), "AI audit-washing and accountability."
-- **Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005).
-- Open your **book pull request** by **Fri Apr 2**.
+- **Submit Piece 3** by Fri Mar 26, 11:59 pm.
+- **Read:** Book Ch 5 (Erosion) and Ch 9 (Planning).
+- **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
+- **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
+- **Supplementary:** Gebru et al. (2021), "Datasheets for datasets"; Gaffney and Matias (2018), "Caveat emptor"; Keegan (2026), Case 3.

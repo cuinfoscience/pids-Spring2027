@@ -14,10 +14,9 @@ these steps without help.
 
 - Finish the [setup handout](../common/setup.qmd). Bring any error you could
   not fix, with its full text.
-- Read Book Ch 2 (the installed base), especially its six elements and its
-  tutorial on a minimum viable installed base, and skim the Ch 1 tutorial on
-  the Wikimedia pageviews API. Read Book Ch 11 (public interest technology and
-  data for good).
+- Read Book Ch 2 (the installed base) and Ch 11 (public interest technology
+  and data for good), and skim the Ch 1 (introduction) tutorial on the
+  Wikimedia pageviews API.
 
 ## Steps
 
@@ -42,7 +41,8 @@ In `labs/week-02/pageviews.ipynb`:
 
 ### 3. A minimum viable installed base (Book Ch 2 tutorial)
 
-Work through the Ch 2 tutorial on the book's small-city procurement log. In
+Work through the Ch 2 tutorial on the fictional small-city procurement log,
+which the tutorial has you generate yourself. In
 `labs/week-02/installed-base/`, produce:
 
 - a cleaned table in which every row has a stable identifier (**linkability**);
@@ -53,10 +53,6 @@ Work through the Ch 2 tutorial on the book's small-city procurement log. In
 - a short description of who may see what (**safe scrutiny** and **authority**);
   and
 - `escalation.yaml` (**remedy**).
-
-<!-- TODO: verify with the book. Ch 2 says the book provides the procurement
-log, but the book repository does not yet contain a data folder. Post the
-file's location before the lab. -->
 
 ### 4. Your first pull request (course repository)
 
@@ -95,5 +91,6 @@ graded complete or incomplete.
 ## Looking ahead
 
 Next week's lab reproduces "Machine Bias." Read Book Ch 3 (enclosure) and
-Ch 6 before Tuesday. Start thinking about the chapter-scale book revision you will propose
-by February 12 (see [Book contributions](../common/book-contributions.qmd)).
+Ch 6 (journalism) before Tuesday. Start noting where the book fails you: that
+is where your contributions to it begin (see [Book
+contributions](../common/book-contributions.qmd)).

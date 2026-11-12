@@ -10,25 +10,26 @@ University of Colorado Boulder, Spring 2027.
 
 ## Design at a glance
 
-Four three-week modules. Each borrows one public interest lineage, works at one
-level of government (city → county → state → nation), and ends in one portfolio
-piece: a technical artifact plus a public text in the lineage's genre. The final
-project deepens one piece, recasts it in a new genre, and archives it with a DOI.
+Four three-week modules. Each borrows one public interest lineage and ends in
+one portfolio piece: a technical artifact plus a public text in the lineage's
+genre. The final project deepens one piece and recasts it in a new genre.
 
-| Module | Weeks | Lineage | Level | Pressure → value | Genre |
-|---|---|---|---|---|---|
-| Opening | 1–2 | All five | — | All six, introduced | — |
-| M1 | 3–5 | Journalism | City | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Planning, civic tech, refusal | County | Erosion → ownership | Public comment |
-| M3 | 9–10, 12 | Law | State | Exemption → oversight | Testimony |
-| M4 | 13–15 | Assurance (accounting + engineering) | Nation | Audit-washing → oversight | Report |
-| Closing | 16 | — | — | Limits of the framework | Archival deposit |
+| Module | Weeks | Lineage | Pressure → value | Genre |
+|---|---|---|---|---|
+| Opening | 1–2 | All five | All six, introduced | |
+| M1 | 3–5 | Journalism | Enclosure → openness | Op-ed |
+| M2 | 6–8 | Law | Exemption → oversight | Testimony |
+| M3 | 9–10, 12 | Assurance (accounting + engineering) | Audit-washing → oversight | Report |
+| M4 | 13–15 | Planning | Erosion → ownership | Public comment |
+| Closing | 16 | | Limits of the framework | |
 
-Grading: participation including a required textbook contribution (15%), four
-pieces (4 × 15%), final project (25%).
+Grading: participation including required contributions to the course
+textbook (15%; INFO 5871 students also submit a major revision of a textbook
+chapter), four pieces (4 × 15%), final project (25%).
 
-**[`docs/course-design.md`](docs/course-design.md) is the single source of
-truth.** Change it first, then update the syllabus, slides, handouts, and book.
+**[`syllabus/syllabus.tex`](syllabus/syllabus.tex) is canonical.** Change it
+first, then [`docs/course-design.md`](docs/course-design.md) (the expanded
+design), then the slides, handouts, and site pages.
 
 ## Layout
 

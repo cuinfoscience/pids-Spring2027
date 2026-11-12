@@ -1,142 +1,144 @@
 ---
-title: "Exemption: who must answer?"
-subtitle: "Week 9 · Tue March 2, 2027 · Module 3: Law at the state level"
+title: "Accounting's public interest mandate, and audit-washing"
+subtitle: "Week 9 · Tue March 2, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Distinguish **legal exemption** from **practical exemption**, with one example of each.
-2. Explain how the CFAA chilled audit research and what *Sandvig v. Barr* changed (and did not).
-3. Describe public interest lawyering's two-tier structure and where data scientists fit.
-4. Compare the Allegheny Family Screening Tool (US) and SyRI (Netherlands) as exemption cases.
+1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a revocable credential.
+2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails.
+3. Apply Raji et al.'s (2020) five audit stages to an algorithmic system.
+4. Recognize **audit-washing** in a published "bias audit."
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Module 3 launch: what Piece 3 asks; Piece 2 debrief |
-| 15 | Exemption: legal carve-outs, trade secrecy, terms of service, fragmentation |
-| 10 | The lineage: public interest lawyering and its two tiers |
-| 10 | US anchor: the CFAA and *Sandvig v. Barr* |
-| 10 | Cases: Allegheny Family Screening Tool (a US county system); SyRI (Netherlands) |
-| 5 | State case: Colorado law as the rule maker |
-| 15 | Discussion: Pasquale (2016) and Eubanks (2018) |
+| 5 | Module 3 launch; Piece 2 debrief |
+| 15 | Accounting's public interest mandate |
+| 10 | Enron and Arthur Andersen: when the auditor is captured |
+| 10 | From financial to algorithmic audit: Raji et al. (2020) |
+| 10 | US anchor: NYC Local Law 144 and audit-washing |
+| 10 | Non-US and local cases: EU AI Act conformity assessment; Colorado AI Act |
+| 10 | Discussion: Raji et al. (2020) and Goodman and Trehu (2023) |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M3, Law (Weeks 9–10, 12)
-- **Level of government:** **State** (Colorado law as the rule maker)
-- **Pressure → value:** **Exemption → Oversight** (as rights, duties, and remedy)
-- **Genre:** **Testimony**: about 1,000 words written, plus a recorded 3–5 minute oral statement for a Colorado General Assembly committee hearing on a named bill or issue
-- **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Build your ledgers before spring break; prepare testimony after it, while the legislature is in session.
+- **Module:** M3, Assurance: accounting and engineering (Weeks 9–10, 12)
+- **Local case:** the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems
+- **Pressure → value:** **Exemption through audit-washing → Oversight through independent verification**
+- **Genre:** **Report** section (~2,000 words) for a named body that can act
+- **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Audit before spring break; write the report after it.
 
-## Exemption: who must answer?
+## Accounting's public interest mandate
 
-- Enclosure asked *who can observe?* Exemption asks *who must answer?*
-- **Legal exemption:** trade secrets traveling into procurement files; records-law exemptions; terms of service as private regulation; the CFAA.
-- **Practical exemption:** the law may require disclosure, but the route is slow, fragmented, and expensive. Fragmentation is the weapon.
-- The **black box society** (Pasquale 2016): scoring systems sealed off from the people they sort, now inside the state.
-- Question to pose: **When the agency runs a vendor's system it cannot inspect, who is answerable?**
-
-::: {.notes}
-Source: Book Ch 4 (exemption), on legal and practical exemption.
-TODO: add an image of a heavily redacted public record (sourced) to make practical exemption concrete.
-:::
-
-## The lineage: public interest lawyering
-
-- A *stance*, not a specialty: representing interests the market will not pay to represent; cases as instruments for changing rules (cause lawyering).
-- **Two tiers** (Albiston and Nielsen): a small set of well-funded organizations working on appellate strategy and legislation; a large tier of legal aid and clinics absorbing front-line demand.
-- Data science has the same shape: a few policy-tier organizations; many journalists, clinicians, organizers, and municipal IT staff doing front-line work.
-- Our tools in this module aim at the **second tier**.
+- **Independence:** the auditor is not the party being audited and does not depend on it.
+- **Standards:** what counts as sufficient evidence is defined in advance, by someone else.
+- **Disclosure:** the opinion and its basis are published to people who did not pay for it.
+- **Workpapers:** dated, attributable records a reviewer can reconstruct a year later.
+- **A credential that can be revoked.**
+- Baker (2005): the profession invokes "the public interest" while serving paying clients. Public-interested audit protects *all those affected*, not the entity signing the check.
 
 ::: {.notes}
-Source: Book Ch 7. Albiston (2017) is supplementary today; Nielsen and Albiston (2006) is the critical reading next Tuesday.
+Source: Book Ch 8 (accounting) and Baker (2005).
 :::
 
-## US anchor: the CFAA and *Sandvig v. Barr*
+## Enron and Arthur Andersen
+
+- An auditor that also sold consulting to the client it audited.
+- Independence eroded by revenue, not by a single bad decision.
+- The collapse led to new rules separating audit from consulting and creating independent oversight of auditors.
+- Question to pose: **Which algorithmic auditors today also sell compliance services to the firms they audit?**
+
+::: {.notes}
+TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified.
+TODO: add one image (for example, a newspaper front page) with source.
+:::
+
+## From financial audit to algorithmic audit {.smaller .scrollable}
+
+Raji et al. (2020): an **internal** audit framework borrowed from accounting, aerospace, and medicine.
+
+| Stage | Output |
+|---|---|
+| Scoping | What is audited, against what standard, and why |
+| Mapping | Stakeholders, systems, and data flows |
+| Artifact collection | Documentation, models, datasets |
+| Testing | Disaggregated evaluation and stress tests |
+| Reflection | Findings, risk, remediation, and a record |
+
+- Durable, dated workpapers are the point: a reasonable outsider can reconstruct what was examined, found, and decided.
+
+::: {.notes}
+Stage names per Book Ch 8. Thursday's lab produces a manifest, thresholds file, and changelog: the workpapers.
+:::
+
+## US anchor: NYC Local Law 144 bias audits
 
 ::: {.case-us}
-- The CFAA criminalizes "unauthorized access." Broad readings made terms-of-service violations (for example, test accounts for audits) a felony risk.
-- *Sandvig v. Barr*: researchers auditing housing and employment platforms sought a ruling that their research was not a crime; the court narrowed the statute (Book Ch 7).
-- The chilling effect worked without prosecutions: IRBs, counsel, and students avoided the method.
-- What remains: civil suits, bans, state computer-crime laws.
-- Prompt: **What other research methods are chilled today without anyone being charged?**
+- Requires employers using automated employment decision tools to commission a "bias audit" and publish a summary (Book Ch 8).
+- What it leaves open: who is an adequate auditor, how data are collected, and what happens when an audit finds a problem.
+- Published audits range from serious workpapers to one-page attestations.
+- **Audit-washing** (Goodman and Trehu 2023): the form of oversight without its substance.
+- Prompt: **What three things would a published audit need to show before you trusted it?**
 :::
 
 ::: {.notes}
-TODO: verify the ruling's year and holding, and the relationship to *Van Buren v. United States* (2021), against primary sources before presenting.
+TODO: verify the effective date and any compliance-rate figures before stating numbers (Book Ch 4 and 8 cite estimates; check primary sources).
+TODO: show one real published LL144 audit summary (anonymize the employer if appropriate).
 :::
 
-## US county case: Allegheny Family Screening Tool
-
-::: {.case-us}
-- A risk score shown to child-welfare hotline screeners in Allegheny County, Pennsylvania.
-- Unusually documented for a public-sector model, and still incomplete in ways that are not random (Book Ch 4, exemption).
-- Eubanks (2018): a predictive instrument that extends surveillance into poor families under the name of decision support.
-- Prompt: **Which installed-base element is weakest: authority or remedy?**
-:::
-
-::: {.notes}
-Thursday's evidence ledger uses AFST as the worked example.
-TODO: verify deployment date and any statistics (referral volume) against Book Ch 4 (exemption) references before stating numbers.
-:::
-
-## Non-US counter-case: SyRI (*NJCM v. the Netherlands*)
+## Non-US counter-case: EU AI Act conformity assessment
 
 ::: {.case-nonus}
-- A Dutch cross-agency system that scored households for fraud risk.
-- A civil-society coalition challenged it under Article 8 of the European Convention on Human Rights; the District Court of The Hague ruled against the state.
-- The ruling turned on opacity and breadth, not model accuracy. The remedy was **shutdown**, not disclosure.
-- Here the state is the adversary: the deployer, the data holder, and the party refusing disclosure are one.
-- Prompt: **Is there a US forum where a system-level challenge like this could be brought?**
+- High-risk systems require conformity assessment: internal assessment with technical documentation, or a third-party notified body, depending on category (Book Ch 8).
+- Borrows from EU product-safety practice (technical files, notified bodies, CE marking).
+- Risk: the same vendors selling thin attestations now sell conformity packages.
+- Prompt: **Does a third-party assessor fix the independence problem, or relocate it?**
 :::
 
 ::: {.notes}
-TODO: verify the judgment date and holding; consider showing one paragraph of the judgment (SyRI judgment selections are supplementary next week).
+TODO: verify the current application timeline for high-risk obligations as of March 2027.
 :::
 
-## State case: Colorado law as the rule maker
+## Local case: the Colorado AI Act (SB 26-189)
 
 ::: {.case-local}
-- **CORA as a statute:** the county records you tracked in Module 2 were released, redacted, or withheld under state law. Each exemption the county cited should point back to a law that authorizes it, usually a section of CORA or another state statute.
-- **Exemptions and remedies:** the statute that lets an agency withhold also says what a requester can do about it.
-- **The Colorado AI Act:** SB 24-205 (2024) was repealed and reenacted as SB 26-189 (signed May 14, 2026; effective January 1, 2027), which drops impact assessments for disclosure duties on automated decision-making technology. Exemption, negotiated in the open.
-- **The Colorado General Assembly** (regular session January to May) is the audience for Piece 3 testimony.
-- Prompt: **Which exemption in your Module 2 tracker would you most want the legislature to revisit?**
+- SB 24-205 (2024) set obligations for developers and deployers of high-risk AI systems used in consequential decisions.
+- In 2026 it was repealed and reenacted as **SB 26-189** (signed May 14, 2026; effective January 1, 2027): a narrower **disclosure law** for automated decision-making technology.
+- Piece 3 audience: a **named body that can act** on your findings.
+- Prompt: **What does a disclosure law require, and what would an independent audit add that disclosure cannot?**
 :::
 
 ::: {.notes}
-Ask two or three students to read out an exemption the county cited in their tracker, exactly as written.
-County timing (Policy 5.04, as checked October 2026): typically 3 working days, extendable to 10. Thursday's lab maps each cited exemption to the section of state law that authorizes it.
-TODO: re-check CORA's current text and the Colorado AI Act's effective date, amendments, and status before class (course-design.md section 9). Do not describe specific provisions until verified.
+TODO: verify SB 26-189's specific disclosure provisions, who enforces them, and any rulemaking status before class; replace this slide's general description with verified specifics and citations.
+Use the history as a case: an audit-and-assessment law narrowed to disclosure before it took effect.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** Pasquale (2016), *The Black Box Society*, selections
-**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter
-**Supplementary:** Albiston (2017)
+**Framing:** Raji et al. (2020), "Closing the AI accountability gap"
+**Critical:** Goodman and Trehu (2023), "AI audit-washing and accountability"
+**Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005)
 
-1. Pasquale's remedy is largely transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
-2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
-3. Which tier of public interest practice could act on what your Module 2 records show at the state level, and what would it need from you?
+1. Raji et al. design an *internal* audit. Goodman and Trehu worry about audits that credential anything. Can an internal audit ever be public-interested?
+2. "Gender Shades" was an external audit by researchers with no commercial tie to the vendors. What made it hard to dismiss?
+3. Your Piece 3 audit will be external and unpaid. What gives it authority with the body you address?
 
 ::: {.notes}
-Pairs for prompt 1 (5 min), whole class for 2 and 3.
+Pairs on prompt 1, then whole class.
 :::
 
 ## Exit ticket
 
-> In one sentence: which exemption did the county cite in your released request(s), and is the exemption you see legal, practical, or both? How can you tell?
+> Name one feature of financial auditing you will build into your Piece 3 audit, and how.
 
 ## Before next time (Thu Mar 4, lab)
 
-- **Supplementary:** Warren et al. (2025), "RequestAtlas."
-- Skim the evidence ledger in Book Ch 4 (exemption) and the CORA material in Book Ch 7 (Law).
-- Bring your Module 2 records tracker (`cora_tracker.sqlite`) with every exemption recorded exactly as the county wrote it.
-- Find the current text of CORA (Colorado Revised Statutes, Title 24, Article 72, Part 2) from an official source and bring the link.
+- Skim the Book Ch 8 tutorial (manifest, thresholds, changelog) and the `fairlearn` audit steps it builds on.
+- Install `folktables`, `fairlearn`, `scikit-learn`, `pandas`, `pyyaml`; test that `import folktables` works.
+- Download may take time on campus Wi-Fi: try fetching the Colorado ACS data before class.

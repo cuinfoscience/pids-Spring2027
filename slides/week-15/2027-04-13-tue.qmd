@@ -1,116 +1,108 @@
 ---
-title: "The report"
-subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Assurance at the national level"
+title: "The public comment"
+subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Distinguish reports that **inform** from reports that **mobilize**, from their recommendations alone.
-2. Write an executive summary that stands alone as the argument.
-3. Write a recommendation that names an actor, a remedy, and a trade-off.
-4. Name the federal body your Piece 4 addresses and what it can do.
+1. Explain notice-and-comment rulemaking and where a public comment enters the record.
+2. Distinguish a **substantive** comment from a form letter, and say why agencies must engage the first.
+3. Find a docket and its documents with the regulations.gov API.
+4. Extract an NPRM's explicit questions and choose two or three your evidence can answer.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Piece 4 status; book PRs in review |
-| 10 | Reports that inform vs. reports that mobilize |
-| 10 | The executive summary is the report |
-| 5 | Methods transparency as a credibility move |
-| 10 | The translation gap: actor, remedy, trade-off |
-| 10 | Cases: a US report and a non-US report |
-| 5 | National case: naming your federal audience |
+| 5 | Piece 4 status check |
+| 10 | Notice-and-comment rulemaking |
+| 10 | The substantive comment standard; the shape of a comment |
+| 10 | Demo: the regulations.gov API |
+| 10 | Policy case: reading our NPRM for its questions |
+| 5 | Non-US comparison: consultation outside the US |
 | 5 | Vote: the class's critical reading for Week 16 |
-| 10 | Discussion: *Data Journalism Handbook* and "report and forget" |
+| 15 | Discussion: effective comment vs. mass comment campaigns |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Assurance (Weeks 13–15), final week
-- **Level of government:** **Nation**: a named federal body (the GAO, an inspector general, a congressional committee, NIST)
-- **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
-- **Genre:** **Report** section: executive summary, methods, findings, recommendations (~2,000 words)
+- **Module:** M4, Planning (Weeks 13–15), final week
+- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
+- **Pressure → value:** Erosion → **Ownership**
+- **Genre:** **Public comment**: substantive, on a live federal rulemaking, ready to submit on regulations.gov
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm** (studio Thursday)
 
-## Inform or mobilize?
+## Notice-and-comment rulemaking
 
-- An **informing** report surveys a field and orients the reader.
-- A **mobilizing** report builds to a demand: a rule, a line item, a disclosure.
-- Tell them apart by the recommendations: "policymakers should consider a range of approaches" vs. a named body, a named action, a deadline.
-- If your recommendations could be pasted into a different report unchanged, the report will not cause anything to happen.
-- Question to pose: **Which kind is your Piece 4, and is that a choice?**
-
-::: {.notes}
-Source: Book Ch 15.
-:::
-
-## The executive summary is the report
-
-- Most readers read the title, the executive summary, and the recommendations; some read figure captions; few read methods.
-- The executive summary is the **argument compressed** to about a page and a half, with evidence pointers inline and the recommendations included.
-- Headings are the second skeleton: "Findings" is weak; "Three ways the model's error rates differ across groups" is strong.
-- Test: give a colleague only the summary, headings, and captions. Can they say what you found, what you want, and who should do it?
-
-## Methods transparency
-
-- How you got the data: when, from where, with what parameters.
-- A public repository with the code behind every figure (your audit pipeline with CI).
-- A datasheet-style note for each dataset.
-- **What the analysis cannot support.** This line separates reports people cite from reports people weaponize.
+- An agency publishes a proposed rule (NPRM) with its legal authority, analysis, proposed text, and usually **numbered questions** for the public.
+- A comment period opens; anyone can submit; the comments become part of the administrative record.
+- The agency issues a final rule and must respond to significant comments.
+- Other venues have equivalents (for example, Colorado rulemaking via the *Colorado Register*; written comment to a city council) (Book Ch 18).
+- Question to pose: **Why do data scientists rarely use this genre?**
 
 ::: {.notes}
-Connect to Week 13 workpapers and Week 14 tests: they are the methods appendix.
+TODO: verify the statutory basis (Administrative Procedure Act section) and the "respond to significant comments" standard wording from a cited source.
 :::
 
-## The translation gap
+## The substantive comment
 
-1. **Name the actor:** not "someone should regulate this" but the body, its authority, its calendar.
-2. **Name the remedy:** a specific disclosure, records release, audit provision, or contract clause; something that could be pasted into a draft rule or bill.
-3. **Name the trade-off:** the strongest objection, taken seriously, and why the recommendation still stands.
+- **Substantive:** responds to specific provisions by section, offers evidence the agency does not have, and proposes specific changes.
+- **Form letter:** identical text from a campaign; counted as sentiment, not as argument.
+- Courts reviewing a rule look for whether the agency engaged substantive comments (Book Ch 18).
+- **Shape:** header (name, affiliation, docket number, NPRM title, Federal Register citation) · introduction (standing, sections addressed, position) · body organized by NPRM question or section · conclusion with numbered proposed changes · exhibits.
+- Best paragraph: names the question, cites the section, proposes redlined text.
+
+## Demo: the regulations.gov API {.smaller .scrollable}
+
+```python
+# Verify endpoint and authentication at https://open.gsa.gov/api/regulationsgov/
+BASE = "https://api.regulations.gov/v4"
+HEADERS = {"X-Api-Key": os.environ["REGULATIONS_GOV_API_KEY"]}
+
+params = {"filter[searchTerm]": "TODO topic",
+          "filter[documentType]": "Proposed Rule",
+          "sort": "-postedDate", "page[size]": 25}
+r = requests.get(f"{BASE}/documents", headers=HEADERS, params=params, timeout=30)
+r.raise_for_status()
+for d in r.json()["data"][:5]:
+    a = d["attributes"]
+    print(a["docketId"], a["title"][:60], a.get("commentEndDate"))
+```
+
+- Responses follow JSON:API: fields live under `attributes`.
 
 ::: {.notes}
-Source: Book Ch 15 (Reports), on the translation gap.
+Book Ch 18 warns the API has changed several times; TODO: test this call the week of class.
+Never put the API key in code or commit it; environment variable only.
 :::
 
-## US case: an AI Now Institute or Data & Society report, or a GAO report
-
-::: {.case-us}
-- Read the executive summary and recommendations only.
-- Classify: inform or mobilize? Who is the named actor? Is there a trade-off?
-- Prompt: **What would you have to read in the body to trust the recommendations?**
-:::
-
-::: {.notes}
-TODO: choose the specific report (title, year, link) and excerpt the executive summary.
-:::
-
-## Non-US case: Access Now, Derechos Digitales, or Paradigm Initiative
-
-::: {.case-nonus}
-- Book Ch 15: Access Now's #KeepItOn reporting as mobilizing; Derechos Digitales as regional advocacy and legal input; Paradigm Initiative's *Londa* as country baselines for African civil society.
-- Different political economy: less foundation money, more distributed authorship, tighter ties to litigation and legislation.
-- Prompt: **Which features would travel to a US federal audience, and which would not?**
-:::
-
-::: {.notes}
-TODO: choose one report and excerpt its summary and recommendations; verify title, year, and link.
-:::
-
-## National case: naming your federal audience
+## Policy case: our live rulemaking
 
 ::: {.case-local}
-- Options: the **Government Accountability Office**, an agency **inspector general**, a **congressional committee**, or **NIST**.
-- For your choice: what is its authority, what is on its calendar, who on staff would read your report?
-- Tie the ask to the federal system you studied, agency AI use-case inventories, or federal procurement, only after verifying current guidance.
-- NYC Local Law 144 (city) and the Colorado AI Act (state) are comparisons, not your audience.
+- The class's live federal rulemaking: **TODO** (docket ID, agency, title, comment deadline).
+- Link it to the federal dataset you audited: what does the rule change about how the data is collected, kept, or published?
+- Extract the NPRM's explicit questions; pick **two or three** your erosion audit and stewardship/refusal work can answer with evidence.
+- Prompt: **Which question can only you answer, given what you built?**
 :::
 
 ::: {.notes}
-TODO: provide a short verified list of candidate federal bodies (open item in course-design.md section 9) with their public pages and how each accepts outside input.
+TODO: pick the live federal rulemaking(s) in early April 2027 (open item in course-design.md section 9); confirm the comment period is open through at least Apr 16.
+Book Ch 18 includes a question-extraction routine for the Federal Register HTML; adjust selectors per document.
+:::
+
+## Non-US comparison: consultation outside the US
+
+::: {.case-nonus}
+- Many governments run public consultations, but the legal weight of a comment differs.
+- Compare one non-US consultation with US notice-and-comment: who can comment, must the government respond, can courts review the response?
+- Prompt: **Does a legal duty to respond make comments more powerful, or just more numerous?**
+:::
+
+::: {.notes}
+TODO: choose one non-US consultation example (country, body, link) and verify its rules before class. A Māori or First Nations consultation context would connect to last week's sovereignty case.
 :::
 
 ## Vote: Week 16 critical reading
@@ -124,27 +116,25 @@ TODO: provide a short verified list of candidate federal bodies (open item in co
 TODO: prepare the candidate list. Choose readings that press on US-centrism, records over refusal, labor, or the state as partner and threat.
 :::
 
-
 ## Discussion: framing and critical readings
 
-**Framing:** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections
-**Critical:** a reading on the "report and forget" cycle (TODO: assign)
+**Framing:** a guide to effective public comment (TODO: assign)
+**Critical:** a reading on mass comment campaigns and who is heard (TODO: assign)
 
-1. The Handbook treats data stories as public goods. What does a report owe its readers that a news story does not?
-2. Why do so many reports get read once and forgotten? What in your installed-base note could prevent that for yours?
-3. Should a mobilizing report ever hide its uncertainty? Where is the line?
+1. If one substantive comment can outweigh a thousand form letters, who is advantaged by the substantive standard?
+2. What would a coalition comment add to your individual comment, and what would it cost?
+3. Your comment speaks for the public interest on a federal dataset. Whose interest, specifically? Who did your stakeholder map say was missing?
 
 ::: {.notes}
-TODO: choose the "report and forget" reading (open item in course-design.md section 9).
+TODO: choose both readings (open item in course-design.md section 9).
 :::
 
 ## Exit ticket
 
-> Write your Piece 4's first recommendation in one sentence: actor, action, and deadline.
+> Paste the NPRM question number you will answer first, and one sentence of evidence you will use.
 
 ## Before next time (Thu Apr 15, studio)
 
-- Bring a **full draft** of the report section (executive summary, methods, findings, recommendations) for your named federal body.
-- Bring your audit repository with **green CI**.
-- Draft the installed-base note; INFO 5871: bring the methods memo draft.
-- Your **book pull request** should be in review: respond to reviewers; it must be merged by **Thu Apr 22**.
+- Bring a **full draft** of your public comment (header, introduction, responses by question, proposed changes, exhibits list).
+- Bring your erosion audit and stewardship plan or refusal specification, runnable from the README.
+- Draft the README, including a disclosure of any AI use.

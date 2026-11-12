@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. State two competing definitions of "the public interest" and name who benefits from each.
 2. Use one US case (Robert Moses) and one non-US case (Aadhaar) to show how "the public interest" can include and exclude.
-3. Describe the course architecture: four modules, four levels of government, four genres, one final project.
+3. Describe the course architecture: four modules, four professional lineages, four genres, one final project.
 4. Name the three things you must do before Tuesday (setup handout, Book Ch 2, Keegan (2026) introduction).
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -19,7 +19,7 @@ By the end of class you can:
 | 10 | Welcome, names, and why you are here |
 | 15 | Mini-lecture: "the public interest" as a contested term |
 | 20 | Case pair: Robert Moses (US) and Aadhaar (India) |
-| 15 | Course architecture: modules, ladder, portfolio, final project |
+| 15 | Course architecture: modules, lineages, portfolio, final project |
 | 10 | Logistics: setup handout, book contributions, policies |
 | 5 | Exit ticket |
 | **75** | |
@@ -27,16 +27,15 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** Opening (Weeks 1–2): the contested public interest
-- **Level of government:** none yet; we preview the ladder city → county → state → nation
 - **Pressure → value:** all six introduced next week (enclosure, exemption, erosion → openness, oversight, ownership)
-- **Genre:** none yet; four genres ahead (op-ed, public comment, testimony, report)
+- **Genre:** none yet; four genres ahead (op-ed, testimony, report, public comment)
 - **Due next:** setup handout before Tue Jan 12; first pull request in the Thu Jan 14 lab; Piece 1 due Fri Feb 5
 
 ## Why this course exists
 
 - Public institutions increasingly act through data systems that the public cannot easily observe or govern.
 - Data science training mostly prepares people to build those systems, not to scrutinize them.
-- This course borrows from professions that already serve a public: **journalism, planning, law, assurance (accounting and engineering)**.
+- This course borrows from professions that already serve a public: **journalism, law, assurance (accounting and engineering), planning**.
 - Each borrowing comes with limits; naming them is part of the work.
 
 ::: {.notes}
@@ -63,14 +62,14 @@ TODO: verify that the three-way typology matches how Washington and Cheung (2024
 ::: {.case-us}
 - Highways, bridges, parks, and housing built in the name of the public.
 - Neighborhoods cleared, and the costs fell on people with the least say in the decision.
-- The planning profession later reformed itself partly in response (we return to this in Module 2, advocacy planning).
+- The planning profession later reformed itself partly in response (we return to this in Module 4, advocacy planning).
 - Prompt: **Which public was served? Which public paid?**
 :::
 
 ::: {.notes}
 TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license.
 TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified.
-Connect forward: Week 6 Davidoff (1965) reading, at the start of Module 2 (planning at the county level).
+Connect forward: Week 13 Davidoff (1965) reading.
 :::
 
 ## Non-US case: Aadhaar (India)
@@ -103,49 +102,50 @@ Students may not have done the reading on day one; give a 2-minute summary of ea
 
 ## Course architecture {.smaller .scrollable}
 
-| Module | Weeks | Lineage | Level | Genre |
+| Module | Weeks | Lineage | Pressure → value | Genre |
 |---|---|---|---|---|
-| M1 | 3–5 | Journalism | City | Op-ed |
-| M2 | 6–8 | Planning | County | Public comment |
-| M3 | 9–10, 12 | Law | State | Testimony |
-| M4 | 13–15 | Assurance | Nation | Report |
-| Closing | 16 | Limits of the framework | n/a | Archival deposit |
+| M1 | 3–5 | Journalism | Enclosure → openness | Op-ed |
+| M2 | 6–8 | Law | Exemption → oversight (remedy) | Testimony |
+| M3 | 9–10, 12 | Assurance | Audit-washing → oversight (verification) | Report |
+| M4 | 13–15 | Planning | Erosion → ownership | Public comment |
+| Closing | 16 | Limits of the framework | n/a | n/a |
 
 - **Tuesday = ideas** (lecture, cases, readings). **Thursday = lab** (book tutorial or genre workshop). Last Thursday of each module = **studio**.
-- Each module: a national anchor case, a non-US counter-case, and a local case at that module's level of government.
+- Each module: a national anchor case, a non-US counter-case, and a local case that your portfolio piece uses.
 
 ::: {.notes}
-Emphasize the ladder: the same skills, applied to a body that can actually act on them.
-Note: Module 3 straddles spring break on purpose: students build their ledgers before the break and prepare testimony after it, while the Colorado General Assembly is in session.
+Emphasize range: each module brings a new case, so students build range across the term; the final project lets them go deep on one.
+Note: Module 3 straddles spring break on purpose (audit before, report after).
 :::
 
 ## The portfolio and the final project
 
-Every piece has four parts:
+Each piece is a **technical artifact** plus a **public text** in the module's genre:
 
-1. **Technical artifact** a classmate can clone and run
-2. **Public text** in the module's genre, for a named audience
-3. **Installed-base note** (~300 words): provenance, license, AI-use disclosure, honest gaps
-4. **Graduate methods memo** (INFO 5871 only, 750–1,000 words)
+1. **Journalism:** reproduce and extend a published finding with open data and a provenance file; 750-word op-ed, with a pitch.
+2. **Law:** records from an open records request, turned into a table; about 1,000 words of testimony for a public hearing.
+3. **Assurance:** a disaggregated audit with a manifest and thresholds; a report section of about 2,000 words.
+4. **Planning:** an erosion evaluation of a federal dataset and a stewardship plan or refusal specification; a public comment ready for regulations.gov.
 
-**Final project (25%):** deepen one piece, recast it in a new genre, archive it on Zenodo (or another repository that mints a DOI) with a DOI, and write a 500-word reflection memo. Due **Thu Apr 29, 11:59 pm**.
+**Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre. Due **Thu Apr 29, 11:59 pm**.
 
 ::: {.notes}
 Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam.
 Late work: one letter grade per day without an approved excuse. Ask early.
+AI use: disclose it in the piece's README (tool and purpose).
+Final project: optionally, with instructor approval, file a new CORA request (agencies typically have 3 working days to respond, extendable by up to 7). Rubric: to be decided.
 :::
 
 ## Book contributions (part of participation)
 
-- The companion textbook is open; you will improve it.
-- **Fri Feb 12:** open an issue proposing one *chapter-scale* revision.
-- **Fri Apr 2:** open the pull request.
-- **Thu Apr 22:** merged, and presented at the book showcase.
-- During the term: substantive reviews on **at least three** classmates' pull requests.
-- Typo fixes do not count toward the requirement.
+- The companion textbook is open; we read it and revise it together.
+- Participation includes **required contributions to the course textbook**.
+- **INFO 5871:** graduate students also submit a **major revision of a chapter** of the textbook.
+- In Week 16 you present your contributions at the **book showcase**.
 
 ::: {.notes}
 TODO: show the book's repository and its contribution conventions (the book's `claude.md`) on screen.
+TODO: confirm how contributions will be tracked before class.
 :::
 
 ## Logistics

@@ -1,169 +1,178 @@
 ---
-title: "Lab: from state documents to a table"
-subtitle: "Week 10 · Thu March 11, 2027 · Module 3: Law at the state level"
+title: "Lab: test the audit"
+subtitle: "Week 10 · Thu March 11, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
 
 By the end of lab you can:
 
-1. Inventory state documents (bill text, fiscal notes, agency reports) or released records, with file hashes and page counts.
-2. Extract text and tables from born-digital PDFs, and OCR scanned pages.
-3. Build an exemptions and remedy ledger: which exemptions were cited, the section of state law behind each, and what remedy the law offers.
-4. Draft a remedy and escalation log for Piece 3.
+1. Write shape, range, and regression tests for your audit pipeline against a small committed fixture.
+2. Introduce a bug on purpose and watch a test catch it.
+3. Run the tests in continuous integration on every push.
+4. Write a short post-incident review.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; what each document set contains |
-| 10 | Step 1: inventory and hash the documents |
-| 20 | Step 2: extract text and tables (text layer first, OCR second) |
-| 15 | Step 3: the exemptions and remedy ledger |
-| 15 | Step 4: the remedy and escalation log |
-| 5 | Commit your work |
-| 5 | Exit ticket |
+| 5 | Goals; why tests are how you earn the right to publish a number |
+| 10 | Build the fixture |
+| 15 | Shape and range tests |
+| 10 | Regression test against a snapshot |
+| 10 | Introduce a bug; watch it fail; fix it |
+| 10 | Continuous integration with GitHub Actions |
+| 10 | Post-incident review |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M3, Law (Weeks 9–10, 12)
-- **Level of government:** **State** (state documents, plus the county records released in Module 2 under state law)
-- **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony; today you build the "extraction notebook" and "exemptions and remedy ledger" in Piece 3's technical artifact
-- **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Spring break is next week; testimony comes after it.
+- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
+- **Genre:** report (Week 12)
+- **Piece 3 due:** **Fri Mar 26**; tests and CI make your audit more trustworthy, but they are lab practice, not a piece requirement
 
-## Lab goal
+## Setup and prerequisites {.smaller .scrollable}
 
-Turn state documents and what the county released (or withheld) under state law into **tables you can cite**: one for the documents' content, one for the exemptions and the law behind them, one for the remedy path.
+- Your `audit-pipeline/` from Week 9, pushed to GitHub; `pytest` installed; branch `week-10`.
+- Refactor so `audit.py` exposes `load_input(path)` and `run_audit(df)`; tests import them.
+- **Checkpoint 0:** `pytest` runs (even with zero tests).
 
-## Setup and prerequisites
-
-- `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`.
-- Branch `week-10`; folder `labs/week-10/docs/` with the state documents or released records you will extract (do not rename originals).
-- Your `cora_tracker.sqlite` from Week 6 and `exemptions_map.csv` from Week 9.
-- **Checkpoint 0:** `docs/` listed with file sizes and the source URL and retrieval date of each file.
-
-::: {.notes}
-TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
-These steps follow the book's Ch 4 (oversight) tutorial (an exemptions and remedy ledger in pandas and SQLite) and the Ch 7 PDF-to-table tutorial on Boulder County Resolution 2025-058.
-:::
-
-## Step 1: inventory and hash {.smaller .scrollable}
-
-1. For every file: name, SHA-256, size, page count, born-digital or scanned.
-2. Released records: insert each into the tracker's `documents` table, linked to the response. State documents: record each in a `sources` table with its URL and retrieval date.
-3. **Checkpoint 1:** an inventory table whose hashes match the tracker.
-
-```python
-import hashlib, pdfplumber
-from pathlib import Path
-
-def sha256_of(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 16), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
-rows = []
-for pdf in sorted(Path("docs").glob("*.pdf")):
-    with pdfplumber.open(pdf) as doc:
-        text = "".join((p.extract_text() or "") for p in doc.pages)
-        rows.append({"file": pdf.name, "sha256": sha256_of(pdf),
-                     "pages": len(doc.pages), "has_text": len(text) > 100})
 ```
-
-## Step 2: extract text and tables {.smaller .scrollable}
-
-1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table as CSV with file and page number.
-2. Scanned pages: `pdftoppm -r 300` then `tesseract` (Book Ch 7 `ocr_pdf()`); keep the OCR text next to the PDF.
-3. Spot-check five extracted values against the PDF by eye; record the check.
-4. **Checkpoint 2:** a tidy table (one row per record or line item) with `source_file` and `page` columns.
-
-```python
-tables = []
-with pdfplumber.open("docs/example.pdf") as doc:
-    for i, page in enumerate(doc.pages, start=1):
-        for t in page.extract_tables():
-            df = pd.DataFrame(t[1:], columns=t[0])
-            df["source_file"], df["page"] = "example.pdf", i
-            tables.append(df)
+audit-pipeline/
+├── audit.py  manifest.yaml  thresholds.yaml  CHANGELOG.md  Makefile
+├── tests/
+│   ├── fixtures/tiny_acs.csv  fixtures/expected_metrics.json
+│   ├── test_shape.py  test_ranges.py  test_regression.py
+└── .github/workflows/ci.yml
 ```
 
 ::: {.notes}
-Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs.
+Book Ch 10 builds on a COMPAS fixture; we adapt it to the Colorado ACS audit.
 :::
 
-## Step 3: the exemptions and remedy ledger {.smaller .scrollable}
+## Step 1: the fixture
 
-1. Released records: search response letters and redaction labels for statutory citations (for example, `24-72-204`) and exemption phrases.
-2. One row per withholding: `request_id`, `document`, `page`, `citation`, `quoted_reason`, `redaction_type` (full, partial, page withheld).
-3. Join to your Week 9 `exemptions_map.csv` so each row carries the section of state law that authorizes it; add `remedy_in_law` (what the statute lets a requester do) with a citation.
-4. State documents: add a row for each provision of a bill or report that creates, narrows, or widens an exemption or a remedy.
-5. **Checkpoint 3:** a frequency table of exemptions cited by section, plus a list of withholdings with **no** stated basis.
+1. Sample about 50 rows from your audit input (or build synthetic rows with the same columns and types).
+2. Commit it as `tests/fixtures/tiny_acs.csv`; it must run in under a second, offline.
+3. **Checkpoint 1:** `load_input("tests/fixtures/tiny_acs.csv")` returns a DataFrame with your expected columns.
+
+::: {.notes}
+ACS PUMS microdata are public, but prefer synthetic rows if students are unsure; say so in the fixture's README.
+:::
+
+## Step 2: shape and range tests {.smaller .scrollable}
 
 ```python
-import re
-CITE = re.compile(r"24-72-\d{3}(?:\(\d+\))*(?:\([a-zA-Z]+\))*")
-# texts: {filename: extracted or OCR text} from Step 2
-log = [{"document": f, "citation": m.group(0)}
-       for f, text in texts.items() for m in CITE.finditer(text)]
-pd.DataFrame(log).value_counts("citation")
+# tests/test_ranges.py
+import pytest
+from audit import load_input
+
+@pytest.fixture
+def df():
+    return load_input("tests/fixtures/tiny_acs.csv")
+
+def test_columns_present(df):
+    assert {"AGEP", "SEX", "RAC1P", "WKHP"} <= set(df.columns)
+
+@pytest.mark.parametrize("col,low,high", [("AGEP", 0, 120), ("SEX", 1, 2)])
+def test_bounds(df, col, low, high):
+    assert df[col].between(low, high).all(), f"{col} out of range"
 ```
 
-::: {.notes}
-TODO: verify the statutory sections most likely to be cited, their meanings, and CORA's remedy provisions from the official text before class; have a short reference table ready. Do not interpret exemptions or remedies from memory on the slide.
-:::
-
-## Step 4: the remedy and escalation log {.smaller .scrollable}
-
-For each finding or withholding, write a row:
-
-| Field | Example question |
-|---|---|
-| `trigger` | What did you find, or what was withheld? |
-| `authority` | Which office or body can act on it (agency, Attorney General, a General Assembly committee, a court)? |
-| `remedy_available` | Court review, a narrower request, a bill or amendment, testimony, none? |
-| `deadline` | Is there a statutory or procedural clock? |
-| `next_step` | What will you do, and by when? |
-
-- **Checkpoint 4:** at least three rows; at least one points to the Colorado General Assembly committee you will address in Piece 3.
+- Test **ranges and distributions**, not exact row counts; data move.
+- **Checkpoint 2:** at least three shape tests and three parametrized range tests pass.
 
 ::: {.notes}
-Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV.
-TODO: verify CORA's appeal and enforcement routes, and the Colorado AI Act's enforcement provisions, before suggesting them as remedies.
+TODO: set bounds from the ACS PUMS data dictionary for the variables students use; the values above are placeholders.
+Practical point (Ch 10): reach for `parametrize` early.
 :::
+
+## Step 3: regression test on a snapshot {.smaller .scrollable}
+
+1. Run the audit on the fixture; save metrics by group to `expected_metrics.json`.
+2. Test that a rerun matches within a small tolerance.
+3. **Checkpoint 3:** `pytest -v` green.
+
+```python
+def test_audit_matches_snapshot():
+    results = run_audit(load_input(FIXTURE))
+    expected = json.loads(SNAPSHOT.read_text())
+    for group, metrics in expected.items():
+        for name, value in metrics.items():
+            assert abs(results[group][name] - value) < 1e-6
+```
+
+## Step 4: break it on purpose
+
+1. `git switch -c demo/recode-bug`.
+2. Introduce a plausible bug, for example swap two codes in your `SEX` or `RAC1P` mapping.
+3. Commit with an honest message: `demo: introduce recoding bug`.
+4. Run `pytest`; read the failure; fix; commit again.
+5. **Checkpoint 4:** two commits (bug, fix) and a failing-then-passing test run.
+
+::: {.notes}
+Book Ch 10 uses a cents-to-dollars bug; a recoding bug is closer to how audits actually go wrong.
+:::
+
+## Step 5: continuous integration {.smaller .scrollable}
+
+```yaml
+# .github/workflows/ci.yml
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt pytest
+      - run: pytest -v
+```
+
+- Push the bug branch and open a PR: CI should go **red**. Push the fix: **green**.
+- **Checkpoint 5:** a link to a green CI run.
+
+::: {.notes}
+TODO: check the current major versions of the checkout and setup-python actions before class.
+Students need a `requirements.txt`; pin versions you used in Week 9.
+:::
+
+## Step 6: post-incident review
+
+Write `reviews/2027-03-11-recode-bug.md` (one page):
+
+1. Summary · 2. Timeline (UTC) · 3. Impact · 4. Contributing factors · 5. What we are changing (assigned, dated)
+
+- Add a `CHANGELOG.md` entry referencing the review.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-10/ data/extracted/ exemptions_ledger.csv escalation_log.yaml
-git commit -m "lab 07: state documents to a table; exemptions and remedy ledger"
+git add tests/ .github/ reviews/ CHANGELOG.md requirements.txt
+git commit -m "lab 07: tests, CI, post-incident review"
 git push
 ```
 
-- Do not commit records containing personal information; commit hashes and extracted, non-personal fields instead.
-
 ## Common pitfalls
 
-- Trusting `extract_text()` on a scanned page (it returns nothing); check `has_text` first.
-- Merged header cells and multi-line rows breaking `extract_tables()`; fix by hand and document the fix.
-- OCR errors in numbers (0/O, 1/l); always spot-check.
-- Losing the page number, and with it the citation.
-- Treating "no records found" as nothing; log it as a response.
-- Using an unofficial copy of a bill or statute; cite the official version and its date.
+- Tests that need the network or the full dataset; CI fails or takes forever.
+- Exact-equality assertions on moving data.
+- Forgetting `requirements.txt`; CI cannot install your dependencies.
+- Fixing the bug and the snapshot in one commit, so the test never shows it worked.
+- A blameful review ("Alex broke it") instead of contributing factors.
 
 ## Exit ticket
 
-> Paste your exemptions frequency table by section (or "no exemptions cited") and one sentence on what the pattern suggests for state law.
+> Paste the link to your red CI run and your green CI run.
 
 ## Before next time (Tue Mar 23, after spring break)
 
 - **No class Mar 16 and 18** (spring break).
-- **Read:** Book Ch 17 (Testimony).
-- **Read (framing):** Haugen (2021), Senate testimony transcript.
-- **Read (critical):** a reading on the limits of whistleblower spectacle (TODO: instructor to assign).
-- Choose your Piece 3 audience: a **named** Colorado General Assembly committee and the bill or issue before it.
-- **Bring a draft** of your written testimony (about 1,000 words) and a timed outline of your 3–5 minute oral statement. Tuesday includes practice in small groups.
-- Book pull request due **Fri Apr 2**: use the break to draft it.
+- **Read:** Book Ch 15 (Reports).
+- **Read (framing):** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections.
+- **Read (critical):** a reading on the "report and forget" cycle (TODO: instructor to assign).
+- Choose your Piece 3 audience: a **named** body that can act on your findings.

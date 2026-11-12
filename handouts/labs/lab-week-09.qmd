@@ -1,106 +1,71 @@
 ---
-title: "Lab, Week 9: The evidence ledger and the statute"
-subtitle: "Thursday, March 4, 2027 · Module 3: Law / State · Book Ch 4 (exemption), Ch 7"
-description: "Build an evidence ledger for a deployed system, and map the CORA exemptions cited in the Boulder County records you logged in Module 2 to the sections of state law that authorize them."
+title: "Lab, Week 9: A disaggregated audit"
+subtitle: "Thursday, March 4, 2027 · Module 3: Assurance · Book Ch 8"
+description: "Run a disaggregated, intersectional audit of a model trained on Colorado ACS data with fairlearn and scikit-learn, and wrap it in a manifest, thresholds, and a changelog."
 ---
 
 ## Goal
 
-Start a ledger of what you know (and cannot learn) about a deployed system, and
-connect the county's redactions and withholdings from Module 2 to the state law
-behind them. In Module 2 you logged what Boulder County released and the
-grounds it cited. Today you ask where those grounds come from: which sections
-of Colorado law let the county say no. Both feed Piece 3.
+Run an audit that refuses the single accuracy number, and make it verifiable:
+an outsider should be able to see what you audited, what you would have counted
+as a finding before you looked, and every change you made. This is the core of
+Piece 3's technical artifact.
 
 ## Before the lab
 
-- Read the evidence ledger tutorial in Book Ch 4 (exemption), and the
-  discussion of FOIA and CORA in Book Ch 7 (law).
-- Bring your Module 2 records tracker (from the [Week 6
-  lab](lab-week-06.qmd)), with the grounds the county cited, verbatim.
-- **Choose a deployed system** for your evidence ledger: a data or automated
-  decision system that a Colorado state or local agency uses. If you have a
-  candidate bill or issue for your testimony, choose a system it touches.
-- Find the current official text of the Colorado Open Records Act, C.R.S.
-  24-72-200.1 et seq., and note where you found it and the date.
-- Optional: Warren et al. (2025), "RequestAtlas."
+- Read Book Ch 8 (accounting and auditing), including its tutorial.
+- Install the audit libraries in your course environment:
 
-<!-- TODO: verify before the term. Post a link to the current official text of
-the Colorado Revised Statutes (CORA, and the CCJRA for criminal justice
-records) for students to cite. -->
+  ```bash
+  pip install folktables fairlearn scikit-learn joblib
+  ```
 
-## Steps
+- Run the tutorial's first cell at home, because it **downloads ACS data** for
+  Colorado. Do not leave the download for the classroom network.
 
-Work in `labs/week-09/`.
+## Steps (Book Ch 8 tutorial)
 
-### 1. The evidence ledger
+Work in `labs/week-09/`, structured as the tutorial structures it.
 
-Follow the tutorial in Book Ch 4 (exemption).
-
-In `labs/week-09/evidence-ledger.ipynb`, build a ledger for the deployed system
-you chose:
-
-1. Find every public document you can about it: bill text and fiscal notes,
-   agency reports, contracts already posted, county or state meeting packets,
-   news coverage, and released records from the county's Public Records
-   Archive.
-2. For each, record `source`, `date`, `type`, `what_it_tells_us`, and
-   `what_it_doesnt`.
-3. Treat silences as entries. If no document states something you need, add a
-   row that says so, with the date you looked.
-4. Mark which gaps the released records fill, and which they do not.
-
-### 2. Map the exemptions to the statute
-
-Make `labs/week-09/exemptions-to-statute.csv` with one row for each ground the
-county cited in the requests you logged in Module 2 (and any others you add
-from the archive):
-
-1. **The ground as cited, verbatim,** with the request identifier and the
-   document and page it applied to.
-2. **The statute and section the county named,** if it named one.
-3. **The section of state law you matched it to,** from the statute text you
-   found, with a short quotation of the operative language. If the county
-   named no section and you cannot tell which one applies, write "unclear" and
-   say why. Do not guess.
-4. **What the section says the custodian may or must do,** in your own words,
-   from the text: whether it reads as a choice or a requirement, and whether it
-   allows releasing the non-exempt parts of a record.
-5. **Which statute it falls under:** CORA, the Colorado Criminal Justice
-   Records Act (CCJRA), or another law.
-
-Then count: which sections of state law are behind most of the county's
-withholdings and redactions, and for which kinds of records?
-
-### 3. Connect the two
-
-In a Markdown cell or `labs/week-09/README.md`, write one paragraph: which
-gaps in your evidence ledger trace back to a section of state law, and which
-trace back to something else (a contract, a practice, a record that does not
-exist)? That paragraph is the seed of the argument your testimony makes.
+1. **Load the task.** Use `folktables` to load the `ACSIncome` task for
+   Colorado (`states=["CO"]`), with the survey year the tutorial uses. Split
+   into training and evaluation sets with a fixed random seed.
+2. **Train a simple model** with `scikit-learn`, as in the tutorial. The model is
+   deliberately ordinary; the audit is the point.
+3. **Write `thresholds.yaml` now, before you look at group results.** State
+   which metric gaps would count as a finding (for example, a difference in
+   false positive rates between groups larger than a value you choose), and give
+   a one-line reason for each. Commit it.
+4. **Disaggregate.** Use `fairlearn`'s `MetricFrame` to compute, by group:
+   `n`, selection rate, accuracy, false positive rate, and false negative rate.
+   Do it by race, by sex, and by **race and sex together** (intersectional).
+   Keep the `n` column: it tells your reader which numbers mean anything.
+5. **Compare to thresholds.** Write the result as pass, fail, or "too few cases
+   to say" for each group and metric.
+6. **Write `manifest.yaml`:** data source and vintage, task, model and
+   parameters, random seed, library versions, date.
+7. **Start `CHANGELOG.md`** with a dated entry for this run. Every later change
+   to data, code, or thresholds gets a new entry.
 
 ## Deliverable
 
 Commit and push by the end of the day:
 
-- `labs/week-09/evidence-ledger.ipynb` and the ledger exported to CSV
-- `labs/week-09/exemptions-to-statute.csv`, with the statute source and the
-  date you checked it
-- `labs/week-09/README.md`: the system you chose, your candidate bill or issue,
-  and the paragraph from step 3
+- `labs/week-09/audit.py` (or a notebook) that reruns the whole audit
+- `labs/week-09/thresholds.yaml`, `manifest.yaml`, and `CHANGELOG.md`
+- the by-group results as CSV
 
-Do not commit personal information about private individuals that appears in
-released records. Labs are graded complete or incomplete.
+Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Your ledger has at least five rows, including at least one documented silence.
-- [ ] Every ground from your Module 2 tracker has a row, with the verbatim text.
-- [ ] Every row names a section of state law or says "unclear" with a reason.
-- [ ] You recorded where you found the statute text and when.
+- [ ] `git log` shows `thresholds.yaml` committed before the results file.
+- [ ] Results include an intersectional breakdown with group sizes.
+- [ ] Rerunning the audit from a fresh clone produces the same numbers.
+- [ ] The manifest records library versions and the seed.
 
 ## Connects to
 
-[Piece 3](../piece-3-law-state.qmd). Next week you turn state documents or
-released records into a table and build the exemptions and remedy ledger on
-top of this mapping.
+[Piece 3](../piece-3-assurance.qmd). Next week you test this pipeline and
+run the tests in continuous integration. Begin noting which body that can act
+should receive your report.

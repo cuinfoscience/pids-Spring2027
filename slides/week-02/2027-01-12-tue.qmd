@@ -10,8 +10,7 @@ By the end of class you can:
 1. Define **enclosure, exemption, and erosion** and give one example of each.
 2. Define **openness, oversight, and ownership** and say which pressure each pushes back against.
 3. Name the six **installed-base** elements and diagnose which are missing in a short scenario.
-4. Place the installed base among its predecessors and parallels: the politics of artifacts, data, and infrastructure, and sociotechnical imaginaries.
-5. Map the professional lineages (journalism, planning, law, accounting and engineering) onto the four modules.
+4. Map the professional lineages (journalism, law, accounting and engineering, planning) onto the four modules.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -20,9 +19,8 @@ By the end of class you can:
 | 5 | Exit-ticket themes from Thursday |
 | 15 | Three pressures: enclosure, exemption, erosion |
 | 10 | Three values: openness, oversight, ownership |
-| 10 | The installed base: six elements |
-| 5 | Predecessors and parallels: artifacts, infrastructure, imaginaries |
-| 10 | Lineages and the ladder of government |
+| 15 | The installed base: six elements |
+| 10 | Lineages and the four modules |
 | 15 | Discussion: Keegan (2026) and Plantin et al. (2016) |
 | 5 | Exit ticket |
 | **75** | |
@@ -30,10 +28,9 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** Opening (Weeks 1–2)
-- **Level of government:** none yet; today we set up the ladder city → county → state → nation
 - **Pressure → value:** all three pressures and all three values, introduced today
 - **Genre:** none yet
-- **Due next:** setup handout done before Thursday; first pull request in Thursday's lab; book-contribution issue by **Fri Feb 12**
+- **Due next:** setup handout done before Thursday; first pull request in Thursday's lab; Piece 1 due **Fri Feb 5**
 
 ## Three pressures
 
@@ -44,7 +41,7 @@ By the end of class you can:
 - Question to pose: **Which pressure have you personally run into?**
 
 ::: {.notes}
-Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth, each pairing a pressure with the value that answers it (enclosure and openness, exemption and oversight, erosion and ownership).
+Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth.
 TODO: add one image per pressure (for example: an API pricing announcement, a heavily redacted records release, a 404 page on a government site). Use images you can source and license.
 :::
 
@@ -87,40 +84,24 @@ A city publishes dozens of datasets nightly on a vendor-hosted portal.
 - Prompt: **Which elements would you fix first, and who would have to agree?**
 
 ::: {.notes}
-This scenario is adapted from Book Ch 2 (the installed base), from its discussion of what goes wrong when an element is missing. Run it as a 3-minute pair exercise.
-Contrast case from the same chapter: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 3 (law at the state level).
+This scenario is adapted from Book Ch 2 (the installed base). Run it as a 3-minute pair exercise.
+Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
 :::
 
-## Predecessors and parallels {.smaller}
+## Lineages and modules
 
-The installed base is not a new idea; it joins older arguments that technical systems carry politics.
-
-- **The politics of artifacts:** Winner, "Do artifacts have politics?": designs can settle questions of power before anyone votes on them.
-- **The politics of infrastructure and data:** Star's work on infrastructure (with Ruhleder; with Bowker on classification): infrastructure is relational, learned as part of membership, built on an installed base, and becomes visible on breakdown. Categories are choices about who and what counts.
-- **Sociotechnical imaginaries:** Jasanoff and Kim: collectively held visions of desirable futures that shape which systems get built, and in whose name.
-- What the course adds: a **design stance**. Name the elements (identifiers, records, access tiers, retention rules, escalation pathways) a public needs, and build them.
-- Prompt: **Whose imaginary does a city open data portal enact?**
-
-::: {.notes}
-Book Ch 2 (the installed base) covers these predecessors; keep this to 5 minutes.
-TODO: verify each citation before class (author, year, title, venue): Winner, "Do artifacts have politics?" (likely 1980, *Daedalus*); Star and Ruhleder on the ecology of infrastructure (1994 conference paper, 1996 journal version); Star, "The ethnography of infrastructure" (likely 1999); Bowker and Star, *Sorting Things Out* (likely 1999); Jasanoff and Kim, *Dreamscapes of Modernity* (likely 2015) or their earlier article on sociotechnical imaginaries. Match the forms Book Ch 2 cites.
-TODO: decide whether to add an image (for example, a low overpass of the kind Winner discusses) with source and license; Winner's own example has been contested, so present it as a debated case.
-:::
-
-## Lineages and the ladder
-
-| Lineage | What it already solved | Module and level |
+| Lineage | What it already solved | Module and genre |
 |---|---|---|
-| Journalism | Verification, provenance, publishing under threat | M1 · City |
-| Planning | Long horizons, stakeholders, who is missing from the room | M2 · County |
-| Law | Rights, duties, discovery, remedy | M3 · State |
-| Accounting + engineering (assurance) | Independent verification, testing, incident review | M4 · Nation |
+| Journalism | Verification, provenance, publishing under threat | M1 · Op-ed |
+| Law | Rights, duties, discovery, remedy | M2 · Testimony |
+| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · Report |
+| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Public comment |
 
 - Each module: pressure → lineage → value → genre.
-- Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *sustaining archives in the Anthropocene* (M2), *supporting worker observatories* (M4).
+- Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
 
 ::: {.notes}
-The course design names "five lineages" (journalism, planning, law, accounting, engineering); accounting and engineering are taught together as assurance.
+The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance.
 :::
 
 ## Discussion: framing and supplementary readings
@@ -143,7 +124,7 @@ No critical reading is assigned for today; play devil's advocate. Ask: is "infra
 ## Before next time (Thu Jan 14, lab)
 
 - **Finish the setup handout.** Bring your laptop charged, with Python 3.11+, git, a GitHub account, and Quarto installed.
-- **Read:** Book Ch 11 (Public Interest Technology and Data for Good).
+- **Read:** Book Ch 11 (public interest technology and data for good).
 - **Read (framing):** McGuinness and Schank (2021), *Power to the Public*, selections.
 - **Read (critical):** Aula and Bowles (2023), "Stepping back from data and AI for good."
 - **Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction.

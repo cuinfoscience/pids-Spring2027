@@ -1,13 +1,13 @@
 ---
 title: "Studio: Piece 1"
-subtitle: "Week 5 · Thu February 4, 2027 · Module 1: Journalism at the city level"
+subtitle: "Week 5 · Thu February 4, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
 
 By the end of studio you have:
 
-1. Checked your Piece 1 against the four-part checklist and the rubric.
+1. Checked your Piece 1 against the checklist.
 2. Given and received structured peer review on the op-ed and the technical artifact.
 3. Had a classmate clone and run your artifact (or a list of what broke).
 4. A specific revision plan for the next 36 hours.
@@ -17,7 +17,7 @@ By the end of studio you have:
 | Min | Block |
 |---:|---|
 | 5 | Goals; studio norms |
-| 10 | Piece checklist and rubric reminder |
+| 10 | Piece 1 checklist |
 | 25 | Peer review: two rounds (op-ed, then artifact) |
 | 25 | Work time with the help queue |
 | 5 | Submission logistics |
@@ -27,32 +27,23 @@ By the end of studio you have:
 ## Where we are
 
 - **Module:** M1, Journalism, final session
-- **Level of government:** **City**
 - **Pressure → value:** Enclosure → Openness
 - **Genre:** **Op-ed** (750 words) plus a one-paragraph pitch
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
 
 ## Piece 1 checklist {.smaller .scrollable}
 
-1. **Technical artifact**: reproduces one published finding ("Machine Bias" or the local data story) **and** extends it with city data you scraped or downloaded responsibly; includes a **provenance file**; a classmate can clone and run it.
-2. **Public text**: 750-word op-ed for a **named local outlet**, plus a one-paragraph pitch.
-3. **Installed-base note** (~300 words): which pressure you met; which installed-base elements you built and which are still missing; provenance, license, AI-use disclosure.
-4. **Graduate methods memo** (INFO 5871 only, 750–1,000 words): at least five scholarly sources; defend one methodological choice against the literature.
+Piece 1 is a **technical artifact** plus a **public text**:
 
-## Rubric reminder (100 points)
+1. **Technical artifact**: reproduces one published finding **and** extends it with responsibly collected open data; includes a **provenance file**; a classmate can clone and run it.
+2. **Public text**: a 750-word op-ed for a **named local outlet**, with a pitch.
+3. **README**: how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 
-| Criterion | Points |
-|---|---:|
-| Technical soundness and reproducibility | 30 |
-| Public text: argument, evidence, and genre fit for the named audience | 30 |
-| Installed-base note: provenance, documentation, honest gaps | 20 |
-| Critical framing: pressure, value, lineage, and the counter-case | 20 |
-
-- INFO 5871 methods memos are scored inside "critical framing," with higher expectations in that row.
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-"Counter-case" for M1: Pegasus Project / Forbidden Stories, or DSA Article 40. Remind students the critical-framing row expects them to engage one.
+The syllabus's piece description is the checklist; nothing beyond it is required.
+Counter-cases for M1 (Pegasus Project / Forbidden Stories, DSA Article 40) are good material for the op-ed's argument but are not a requirement.
 :::
 
 ## Peer-review protocol
@@ -65,7 +56,7 @@ By the end of studio you have:
 4. Does the call to action name an actor and a decision?
 5. Would the named outlet's readers care? Why?
 
-**Round 2, artifact (13 min):** swap repository links. Reviewer clones and runs from the README alone; notes the first thing that breaks, whether the provenance file answers *where, when, how, under what terms*, and one honest gap the note should mention.
+**Round 2, artifact (13 min):** swap repository links. Reviewer clones and runs from the README alone; notes the first thing that breaks, whether the provenance file answers *where, when, how, under what terms*, and one honest gap the README should mention.
 
 ::: {.notes}
 Author listens and takes notes; no defending during review. One warm and one cool comment minimum each round.
@@ -75,7 +66,7 @@ Rotate pairs so nobody reviews the same person twice in the term if possible.
 ## Help queue
 
 - Write your name and a one-line problem on the queue (board or shared doc).
-- Categories: **runs?** (environment, paths), **data** (cleaning, provenance), **argument** (nut graf, call to action), **note** (installed-base elements).
+- Categories: **runs?** (environment, paths), **data** (cleaning, provenance), **argument** (nut graf, call to action), **README** (provenance, AI-use disclosure).
 - Instructor works the queue in order; classmates who have solved the same problem are encouraged to help.
 
 ::: {.notes}
@@ -87,11 +78,11 @@ Common fixes to have ready: absolute file paths in notebooks, missing `requireme
 
 - Submit by **Fri Feb 5, 11:59 pm**.
 - Technical artifact: repository link at a tagged commit or release.
-- Op-ed, pitch, installed-base note (and methods memo): TODO submission location.
+- Op-ed and pitch: submit through Canvas, with everything also in your portfolio repository.
 - Name your outlet at the top of the op-ed.
 
 ::: {.notes}
-TODO: confirm the submission mechanism (Canvas, GitHub release, or both) and file-naming convention.
+TODO: confirm the file-naming convention and whether to tag a release.
 :::
 
 ## Exit ticket
@@ -101,8 +92,8 @@ TODO: confirm the submission mechanism (Canvas, GitHub release, or both) and fil
 ## Before next time (Tue Feb 9)
 
 - **Submit Piece 1** by Fri Feb 5, 11:59 pm.
-- **Read:** Book Ch 5 (erosion) and Ch 9 (Planning).
-- **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
-- **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
-- **Supplementary:** Gebru et al. (2021), "Datasheets for datasets"; Gaffney and Matias (2018), "Caveat emptor"; Keegan (2026), Case 3.
+- **Read:** Book Ch 4 (Exemption) and Ch 7 (Law).
+- **Read (framing):** Pasquale (2016), *The Black Box Society*, selections.
+- **Read (critical):** Eubanks (2018), *Automating Inequality*, introduction and the Allegheny chapter.
+- **Supplementary:** Albiston (2017).
 - Revisit your Week 4 shortlist from Boulder County's Public Records Archive and narrow it toward the request(s) you will use for Piece 2.

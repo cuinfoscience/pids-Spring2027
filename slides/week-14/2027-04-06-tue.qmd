@@ -1,139 +1,150 @@
 ---
-title: "Engineering's duty to the public; procurement as governance"
-subtitle: "Week 14 · Tue April 6, 2027 · Module 4: Assurance at the national level"
+title: "Ownership, sovereignty, and refusal"
+subtitle: "Week 14 · Tue April 6, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. State the engineer's duty to hold public safety paramount and what it implies for data pipelines.
-2. Explain **normalization of deviance** and how incident review reverses it.
-3. Describe worker observatories as **counter-records** to employer data.
-4. Read a federal procurement document for the clauses that decide linkability, auditability, and continuity.
+1. Distinguish ownership as **private control** from ownership as **stewardship**, and say what a data trust is.
+2. Explain why Indigenous data sovereignty is a *foundational* challenge to the installed base, not an add-on.
+3. Describe refusal as a design practice, using the Algorithmic Ecology.
+4. Decide whether your Piece 4 artifact is a **stewardship plan** or a **refusal specification**.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Audit check-in from Thursday |
-| 10 | The engineer's duty to the public |
-| 10 | Normalization of deviance; high-reliability organizations |
-| 5 | Incident review as a public genre |
-| 10 | Non-US case: worker observatories (Worker Info Exchange, UK) |
-| 5 | Non-US case: Canada's Algorithmic Impact Assessment |
-| 10 | National case: federal procurement as governance; five clauses |
-| 15 | Discussion: Petroski or Vaughan; Miceli, Posada, and Yang |
+| 5 | Erosion-audit check-in |
+| 10 | Two senses of ownership; data trusts |
+| 10 | Stewardship obligations: retention, migration, custody, wind-down |
+| 15 | Non-US case: Te Mana Raraunga, CARE, OCAP |
+| 10 | US refusal case: Stop LAPD Spying Coalition, "Algorithmic Ecology" |
+| 5 | Data justice |
+| 15 | Discussion: *Data Feminism* and the CARE Principles |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Assurance (Weeks 13–15)
-- **Level of government:** **Nation** (federal procurement of AI and automated decision systems)
-- **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
-- **Genre:** report (next Tuesday)
-- **Piece 4 due:** **Fri Apr 16**; your audit must have tests running in CI (Thursday's lab)
+- **Module:** M4, Planning (Weeks 13–15)
+- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
+- **Pressure → value:** Erosion → **Ownership** (stewardship, collective governance, sovereignty, refusal)
+- **Genre:** public comment (next week)
+- **Piece 4 due:** **Fri Apr 16**: an evaluation of a federal dataset's erosion **plus** a stewardship plan **or** a refusal specification
 
-## The engineer's duty to the public
+## Two senses of ownership
 
-- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client (Book Ch 10).
-- The duty survives the contract: signing off on an unsafe design is a breach toward the people who use it.
-- Data work inherits a weaker version: you cannot stamp a dataset, but a client's deadline does not overrule the public's exposure to a broken number.
-- Question to pose: **What is the data-science equivalent of refusing to sign the drawings?**
+- **Private control:** title, exclusion, sale.
+- **Stewardship:** responsibility over time for evidence others depend on, including the authority to decide use and non-use.
+- **Data trusts:** an independent steward holds data rights on behalf of a group, with fiduciary-style duties.
+- Legal title is not practical control (Book Ch 12, 5): a vendor that holds the database controls it, whoever "owns" it.
+- Question to pose: **Who owns your federal dataset in each sense?**
 
 ::: {.notes}
-TODO: quote the exact canon from the current NSPE Code of Ethics with a citation.
+Source: Book Ch 5 (ownership).
+TODO: add one real data-trust example with a source, or omit.
 :::
 
-## US case: normalization of deviance
+## Stewardship obligations
+
+| Obligation | Question |
+|---|---|
+| **Retention** | How long, under what conditions withdrawn? |
+| **Migration** | What happens when the format ages? Who migrates, how often reviewed? |
+| **Custody** | Who is responsible when you leave? Name a successor or institution. |
+| **Wind-down** | How does the project end without destroying the evidence? |
+| **Access** | Open, tiered, or refused? Who decides, and how is it reviewed? |
+
+- "My GitHub account" is not a custody plan (Book Ch 5, 19).
+
+## Non-US case: Indigenous data sovereignty
+
+::: {.case-nonus}
+- **Te Mana Raraunga** (Aotearoa New Zealand): Māori authority over Māori data.
+- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics: people- and purpose-oriented, complementing the data-oriented FAIR principles.
+- **OCAP** (First Nations in Canada): **O**wnership, **C**ontrol, **A**ccess, **P**ossession.
+- Why foundational: the installed base assumes the state or the institution is the record-keeper. Sovereignty asks *whose authority* makes a record legitimate at all.
+- Prompt: **What would CARE require of the federal dataset you audited?**
+:::
+
+::: {.notes}
+TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly.
+TODO: add one concrete Te Mana Raraunga example with a source.
+:::
+
+## US refusal case: the "Algorithmic Ecology"
 
 ::: {.case-us}
-- Vaughan (1996) on the *Challenger* launch decision: anomalies outside the design spec became "acceptable" flight by flight.
-- Each decision was defensible; the drift was collective. By launch eve, objectors had to prove danger.
-- Pipeline version: a nightly job fails, someone reruns it, a retry loop hides a schema change for months, a public dashboard is wrong.
-- High-reliability organizations: preoccupation with failure, reluctance to simplify, deference to expertise (Weick and Sutcliffe).
-- Prompt: **Where in your audit pipeline could deviance normalize?**
+- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 13).
+- Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
+- Organizing preceded and accompanied the end of programs it targeted.
+- Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
+- Prompt: **What is the difference between refusing a dataset and failing to build one?**
 :::
 
 ::: {.notes}
-TODO: add one image related to the Challenger investigation with source and license.
-Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 10).
+TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 13 references before stating them.
 :::
 
-## Incident review as a public genre
-
-Five sections (Book Ch 10):
-
-1. **Summary**: what broke, when detected, who was affected, what was done.
-2. **Timeline** in UTC.
-3. **Impact**, quantified: which published numbers were wrong, for how long.
-4. **Contributing factors**, plural; blameless is not vague.
-5. **What we are changing**: specific, assigned, dated.
-
-- Publishing the review is the habit. Thursday you write one for a bug you introduce on purpose.
-
-## Non-US case: worker observatories
-
-::: {.case-nonus}
-- Worker Info Exchange (UK) helps workers obtain and pool the data platforms hold about them.
-- A **counter-record**: evidence produced by the people a system measures, not by its operator.
-- Keegan (2026), Case 2, *supporting worker observatories*: what installed base would make such records durable and usable as evidence?
-- Miceli, Posada, and Yang (2022): "studying up" the data work and the power relations behind ML datasets.
-- Prompt: **Who audits the auditors' data? What would a US worker observatory need to be usable as evidence by a federal body?**
-:::
-
-::: {.notes}
-TODO: verify Worker Info Exchange's current activities and one concrete example (with source) before class.
-:::
-
-## Non-US case: Canada's Directive on Automated Decision-Making
-
-::: {.case-nonus}
-- A federal directive requiring an **Algorithmic Impact Assessment** before deploying automated decision systems, with requirements scaled to the assessed impact level.
-- An example of assurance designed in before procurement rather than after harm.
-- Prompt: **Compare it to NYC LL144: which is routine, which is episodic?**
-:::
-
-::: {.notes}
-TODO: verify the current version of the Directive and the AIA tool (impact levels, publication requirements) and show one published AIA.
-:::
-
-## National case: federal procurement is where the governance is
+## Policy case: who stewards your federal dataset?
 
 ::: {.case-local}
-- Most government technology arrives through contracts. The solicitation declares what data the system must produce, what it must expose, and what happens at termination.
-- Five clauses worth writing (Book Ch 12): **data export**, **interoperability** (persistent identifiers), **auditability** (immutable logs, third-party inspection), **source code ownership**, **vendor transition**.
-- Federal procurement of AI: what do current federal solicitations and acquisition guidance require of vendors?
-- Prompt: **Which missing clause would most weaken an audit like yours, and which federal body could insist on it?**
+- Return to the federal dataset you audited last Thursday.
+- Who is its steward today in practice: a program office, a contractor, a volunteer mirror, nobody?
+- Who is described by it, and did they have any say in what it records or how long it is kept?
+- What would the dataset's wind-down look like if its program were cut?
+- Prompt: **Steward it, or refuse part of it? What would CARE say?**
 :::
 
 ::: {.notes}
-TODO: find one current or recent federal solicitation involving an AI or automated decision system and show what it does and does not require. Verify the portal URL and the current federal guidance on acquiring AI (it changes between administrations).
-Comparison: Module 3's Colorado AI Act puts duties on deployers by statute; procurement puts them in the contract.
-GovTech vs. civic tech framing: Bharosa (2022), Taylor (2021) supplementary.
+Use two or three student examples from the Week 13 exit tickets.
+The answer feeds directly into Piece 4's choice between a stewardship plan and a refusal specification.
+:::
+
+## Refusal as design
+
+A refusal specification answers (Book Ch 13):
+
+1. What would you **not collect**, and why?
+2. What would you **collect differently**?
+3. What would you collect **only under community governance**?
+4. **Who decides** when the spec changes, by what process, with what **appeals**?
+
+- A refusal spec without the decision process is a wish list, not a governance document.
+- Pair it with a **category audit**: what the categories collapse, and what missingness tells you.
+
+## Data justice
+
+- Taylor (2017): data justice asks for whom data systems work, and adds visibility, engagement, and non-discrimination as concerns alongside privacy.
+- Garcia et al. (2022), "No!": refusal as a feminist data-ethics practice.
+- Openness, oversight, and ownership can conflict: a dataset can be open, interpretable, and linkable and still violate CARE.
+
+::: {.notes}
+TODO: confirm Taylor's three pillars from the text before presenting them as such.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996)
-**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data"
-**Supplementary:** Bharosa (2022); Taylor (2021); Keegan (2026), Case 2
+**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections
+**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance"
+**Supplementary:** Taylor (2017); Garcia et al. (2022)
 
-1. Petroski argues engineers learn from failure. Who learns when a public data system fails, and who pays for the lesson?
-2. Miceli et al. ask us to study up. In your audit, who produced the data, and who is invisible in it?
-3. Is a procurement clause a better oversight tool than an audit? What does each need from the other?
+1. *Data Feminism* asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
+2. This course has treated records as the remedy for enclosure, exemption, and erosion. When are records the harm?
+3. For Piece 4: is your federal dataset one to steward or one to refuse (in part)? Defend the choice in one sentence.
 
 ::: {.notes}
-TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.
+Prompt 2 anticipates the Week 16 critique "records over refusal."
 :::
 
 ## Exit ticket
 
-> Name one test you will add to your audit pipeline on Thursday, and the failure it would catch.
+> Stewardship plan or refusal specification? State your choice and your one-sentence reason.
 
 ## Before next time (Thu Apr 8, lab)
 
-- Skim the Book Ch 10 tutorial (shape, range, and regression tests; deliberate bug; CI; post-incident review).
-- Install `pytest`; make sure your audit repository from Thursday is pushed to GitHub (Actions must be able to see it).
-- Bring your audit pipeline with run `001` complete.
+- Skim the Book Ch 13 (data justice and refusal) tutorial on category audits and refusal specifications, and the Ch 5 (ownership) tutorial on tiered access, access policies, and threat models.
+- Bring your federal dataset (or a documented sample) and its datasheet.
+- If you choose stewardship: skim the preservation plan tutorial in Book Ch 19 (archiving).

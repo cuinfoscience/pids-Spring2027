@@ -1,135 +1,138 @@
 ---
-title: "Oversight as remedy"
-subtitle: "Week 10 · Tue March 9, 2027 · Module 3: Law at the state level"
+title: "Engineering's duty to the public; procurement as governance"
+subtitle: "Week 10 · Tue March 9, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
-2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
-3. Explain discovery as a linkability mechanism, and its costs.
-4. Analyze a case where the state itself is the adversary (SyRI) against a US county redesign (AFST).
-5. Say how the Colorado AI Act assigns enforcement, and what that leaves to a harmed resident.
+1. State the engineer's duty to hold public safety paramount and what it implies for data pipelines.
+2. Explain **normalization of deviance** and how incident review reverses it.
+3. Describe worker observatories as **counter-records** to employer data.
+4. Read a procurement document for the clauses that decide linkability, auditability, and continuity.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Ledger check-in: what did your exemption map show? |
-| 15 | Routine auditability vs. episodic audits |
-| 10 | Remedy and escalation pathways |
-| 10 | Discovery; the state as adversary; records laws turned against the public |
-| 10 | Cases: SyRI (Netherlands); AFST redesigns (US) |
-| 5 | State case: how the Colorado AI Act assigns enforcement |
-| 15 | Discussion: Nielsen and Albiston (2006); SyRI judgment; Amnesty (2021) |
+| 5 | Audit check-in from Thursday |
+| 10 | The engineer's duty to the public |
+| 10 | Normalization of deviance; high-reliability organizations |
+| 5 | Incident review as a public genre |
+| 10 | Non-US case: worker observatories (Worker Info Exchange, UK) |
+| 5 | Non-US case: Canada's Algorithmic Impact Assessment |
+| 10 | Local case: procurement as governance; five clauses |
+| 15 | Discussion: Petroski or Vaughan; Miceli, Posada, and Yang |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M3, Law (Weeks 9–10, 12)
-- **Level of government:** **State** (CORA's remedies; the Colorado AI Act's enforcement)
-- **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony (Week 12, after spring break)
-- **Piece 3 due:** **Fri Mar 26, 11:59 pm**
+- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Local case:** the Colorado AI Act (now SB 26-189) and Colorado's procurement of automated decision systems
+- **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
+- **Genre:** report (after spring break)
+- **Piece 3 due:** **Fri Mar 26**
 
-## Routine auditability vs. episodic audits
+## The engineer's duty to the public
 
-- **Routine auditability** is built in: parseable logs, archived model versions, metrics recomputed and published on a schedule; the next auditor needs no one's permission.
-- **Episodic audits** are events: a commissioned report, a paper, a records request. Powerful, but bounded by the moment and by the audited party's cooperation.
-- Much recent legislation produces **episodic audits pretending to be routine** (Book Ch 4, oversight, on NYC Local Law 144; we return to it in Module 4 as a city comparison).
-- Question to pose: **Is a CORA request routine or episodic? What would make records access routine?**
-
-::: {.notes}
-Source: Book Ch 4 (oversight), on routine auditability and episodic audits.
-:::
-
-## Remedy and escalation
-
-- Oversight depends on two elements the audit cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
-- Remedy types (Book Ch 4, oversight): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
-- An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
-- Without it: "an archive of grievances, not a correction mechanism."
-- Prompt: **For the system in your evidence ledger, who would be notified, and what could they actually do?**
+- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client (Book Ch 10).
+- The duty survives the contract: signing off on an unsafe design is a breach toward the people who use it.
+- Data work inherits a weaker version: you cannot stamp a dataset, but a client's deadline does not overrule the public's exposure to a broken number.
+- Question to pose: **What is the data-science equivalent of refusing to sign the drawings?**
 
 ::: {.notes}
-Thursday's lab builds an exemptions and remedy ledger from state documents and from the county's responses to the released requests students chose in Module 2.
+TODO: quote the exact canon from the current NSPE Code of Ethics with a citation.
 :::
 
-## Discovery, and the state as adversary
-
-- **Discovery** in litigation compels production that no records request would dislodge, under oath; but material is often under a protective order (usable in the case, not releasable).
-- When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 4, exemption).
-- Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 7).
-- Prompt: **Should our trackers or extracted tables, built from records released to other people, ever be withheld? From whom?**
-
-::: {.notes}
-TODO: if you cite a specific instance of records laws being used for immigration enforcement, add a verified source.
-:::
-
-## Non-US case: SyRI and the Dutch childcare-benefits scandal
-
-::: {.case-nonus}
-- SyRI: struck down under Article 8 ECHR; remedy was shutdown.
-- Amnesty International (2021), "Xenophobic Machines": a tax-authority risk-classification model, nationality as a risk factor, aggressive clawbacks that harmed many families.
-- Families could not learn why they were flagged, so they could not contest individual decisions; the pattern surfaced only through journalism and parliamentary inquiry.
-- Prompt: **What would routine auditability have changed, and when?**
-:::
-
-::: {.notes}
-TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 4 (exemption) references before stating them.
-:::
-
-## US case: Allegheny Family Screening Tool redesigns
+## US case: normalization of deviance
 
 ::: {.case-us}
-- The tool has been revised multiple times since its introduction (the AFST ledger in Book Ch 4, exemption).
-- Redesign is a form of remedy, but a structural one, decided by the deployer.
-- For a family already flagged and investigated, individual remedy is nearly absent (Book Ch 2).
-- Prompt: **Who gets to decide that a redesign is enough? Who should?**
+- Vaughan (1996) on the *Challenger* launch decision: anomalies outside the design spec became "acceptable" flight by flight.
+- Each decision was defensible; the drift was collective. By launch eve, objectors had to prove danger.
+- Pipeline version: a nightly job fails, someone reruns it, a retry loop hides a schema change for months, a public dashboard is wrong.
+- High-reliability organizations: preoccupation with failure, reluctance to simplify, deference to expertise (Weick and Sutcliffe).
+- Prompt: **Where in your audit pipeline could deviance normalize?**
 :::
 
 ::: {.notes}
-TODO: summarize one documented redesign (what changed, when, and who reported it), with a citation. Do not describe redesign details from memory.
+TODO: add one image related to the Challenger investigation with source and license.
+Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 10).
 :::
 
-## State case: who in Colorado can act?
+## Incident review as a public genre
+
+Five sections (Book Ch 10):
+
+1. **Summary**: what broke, when detected, who was affected, what was done.
+2. **Timeline** in UTC.
+3. **Impact**, quantified: which published numbers were wrong, for how long.
+4. **Contributing factors**, plural; blameless is not vague.
+5. **What we are changing**: specific, assigned, dated.
+
+- Publishing the review is the habit. Thursday you write one for a bug you introduce on purpose.
+
+## Non-US case: worker observatories
+
+::: {.case-nonus}
+- Worker Info Exchange (UK) helps workers obtain and pool the data platforms hold about them.
+- A **counter-record**: evidence produced by the people a system measures, not by its operator.
+- Keegan (2026), Case 2, *supporting worker observatories*: what installed base would make such records durable and usable as evidence?
+- Miceli, Posada, and Yang (2022): "studying up" the data work and the power relations behind ML datasets.
+- Prompt: **Who audits the auditors' data? What would a Colorado worker observatory need?**
+:::
+
+::: {.notes}
+TODO: verify Worker Info Exchange's current activities and one concrete example (with source) before class.
+:::
+
+## Non-US case: Canada's Directive on Automated Decision-Making
+
+::: {.case-nonus}
+- A federal directive requiring an **Algorithmic Impact Assessment** before deploying automated decision systems, with requirements scaled to the assessed impact level.
+- An example of assurance designed in before procurement rather than after harm.
+- Prompt: **Compare it to NYC LL144: which is routine, which is episodic?**
+:::
+
+::: {.notes}
+TODO: verify the current version of the Directive and the AIA tool (impact levels, publication requirements) and show one published AIA.
+:::
+
+## Local case: procurement is where the governance is
 
 ::: {.case-local}
-- **The Colorado AI Act (SB 26-189, replacing SB 24-205):** who enforces it, with what powers, and can a harmed resident go to court?
-- **CORA:** what can a requester do when a record is withheld, and who pays for the fight?
-- Map the authority for the system in your evidence ledger: the deploying agency, the Attorney General, a General Assembly committee, the courts.
-- Your testimony (Piece 3) will ask a General Assembly committee to do one specific thing.
+- Most government technology arrives through contracts. The RFP declares what data the system must produce, what it must expose, and what happens at termination.
+- Five clauses worth writing (Book Ch 12): **data export**, **interoperability** (persistent identifiers), **auditability** (immutable logs, third-party inspection), **source code ownership**, **vendor transition**.
+- Colorado's procurement of automated decision systems: what do current solicitations require?
+- Prompt: **Which missing clause would most weaken an audit like yours?**
 :::
 
 ::: {.notes}
-TODO: verify the enforcement provisions from the current statute before class. As passed in 2024, the Act gave enforcement to the Attorney General and did not create a private right of action; confirm whether amendments changed this and when the Act takes effect (course-design.md section 9).
-TODO: verify CORA's remedy provisions (court review, costs and fees) from the official text before describing them.
-TODO: confirm how Colorado General Assembly committees take public testimony (sign-up, time limits, remote and written testimony) for the Week 12 deck.
+TODO: find one current or recent Colorado solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL.
+GovTech vs. civic tech framing: Bharosa (2022), Taylor (2021) supplementary.
 :::
 
-## Discussion: the readings
+## Discussion: framing and critical readings
 
-**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice"
-**Supplementary:** SyRI judgment, selections · Amnesty International (2021), "Xenophobic Machines"
+**Framing:** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996)
+**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data"
+**Supplementary:** Bharosa (2022); Taylor (2021); Keegan (2026), Case 2
 
-1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
-2. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
-3. If a Colorado resident were harmed by the system in your evidence ledger, what is their path today? Draw it.
+1. Petroski argues engineers learn from failure. Who learns when a public data system fails, and who pays for the lesson?
+2. Miceli et al. ask us to study up. In your audit, who produced the data, and who is invisible in it?
+3. Is a procurement clause a better oversight tool than an audit? What does each need from the other?
 
 ::: {.notes}
-Prompt 3 as a quick sketch exercise in small groups (students with related systems together); collect sketches as input for testimony.
+TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.
 :::
 
 ## Exit ticket
 
-> Name one specific remedy your Piece 3 testimony could ask a General Assembly committee for, and the bill or issue it attaches to.
+> Name one test you will add to your audit pipeline on Thursday, and the failure it would catch.
 
 ## Before next time (Thu Mar 11, lab)
 
-- Bring the state documents you will extract (bill text, fiscal notes, agency reports), or the released records you downloaded from the Public Records Archive in Module 2.
-- Bring your `exemptions_map.csv` from the Week 9 lab.
-- Install PDF tools per the lab notes (`pdfplumber`; optional `tesseract` and `poppler` for scanned pages).
-- Re-read the part of Book Ch 7 (Law) on analyzing a small corpus of released records.
+- Skim the Book Ch 10 tutorial (shape, range, and regression tests; deliberate bug; CI; post-incident review).
+- Install `pytest`; make sure your audit repository from Thursday is pushed to GitHub (Actions must be able to see it).
+- Bring your audit pipeline with run `001` complete.

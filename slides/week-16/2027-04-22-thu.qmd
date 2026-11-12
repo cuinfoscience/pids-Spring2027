@@ -7,17 +7,17 @@ subtitle: "Week 16 · Thu April 22, 2027 · Closing"
 
 By the end of class you have:
 
-1. Presented your merged book pull request: what you changed, why, and what the book still gets wrong.
+1. Presented your contributions to the textbook (INFO 5871: your chapter revision): what you changed, why, and what the book still gets wrong.
 2. Heard what your classmates changed and recorded one idea for your own final project.
-3. Checked your final-project plan against the four requirements.
-4. A deposit plan and a submission plan for Thu Apr 29.
+3. Checked your final-project plan against the requirements: deepen one piece and recast it in a new genre.
+4. A concrete plan for finishing the final project.
 
 ## Agenda (75 min)
 
 | Min | Block |
 |---:|---|
 | 5 | Goals; showcase format |
-| 45 | Book showcase: merged pull requests |
+| 45 | Book showcase: your contributions to the textbook |
 | 5 | Final project checklist |
 | 15 | Final studio: peer review of plans and help queue |
 | 5 | Exit ticket and course close |
@@ -26,30 +26,30 @@ By the end of class you have:
 ## Where we are
 
 - **Module:** Closing (Week 16), last class
-- **Level of government:** all four (city, county, state, nation)
 - **Pressure → value:** the framework, and its limits
-- **Genre:** your book chapter section (today); your recast genre and archival deposit (final project)
-- **Final project due:** **Thu Apr 29, 11:59 pm**
+- **Genre:** your contributions to the textbook (today); your recast genre (final project)
+- **Final project:** one piece, deepened and recast in a new genre
 
 ## Book showcase format
 
 Each presenter, in order:
 
-1. **What changed:** the section, the tutorial, the references you verified (show the merged PR).
+1. **What changed:** the sections, tutorials, cases, or references you contributed (show the pull request or the rendered page).
 2. **Why:** the gap you found, and the evidence that it was a gap.
 3. **What the book still gets wrong:** one honest limitation, ideally tied to a critique from Tuesday.
 
+- **INFO 5871:** present your major revision of a chapter.
 - Audience: write one question or idea per presenter in the shared notes doc.
 - TODO: time per presenter = 45 minutes ÷ enrollment (set the timer accordingly).
 
 ::: {.notes}
 TODO: set the presentation order and time limit once enrollment is known; if enrollment is large, run parallel sessions or a gallery walk.
-TODO: confirm every student's PR is merged by the morning of class; have a plan for anyone whose PR is still in review.
+TODO: confirm how each student will show their contributions (pull request links or rendered chapter pages).
 :::
 
 ## Showcase: what to listen for
 
-- A **chapter-scale** revision: narrative, a runnable tutorial, verified references, curated resources.
+- What kind of contribution: narrative, a runnable tutorial, verified references, a case, curated resources?
 - Which part of the book got stronger: a lineage, a case, a tutorial, a non-US counter-case?
 - Patterns across presentations: what did many of you independently find missing?
 
@@ -59,16 +59,15 @@ Collect patterns on the board; they are input for the next edition of the course
 
 ## Final project checklist {.smaller .scrollable}
 
-- [ ] **Deepen** one piece: new data, a second level of government, a non-US comparison, or a fix for the gaps in your installed-base note.
-- [ ] **Recast** it in a different one of the course's four genres (INFO 5871 may use the research proposal, Book Ch 16).
-- [ ] **Archive** the final artifact and text on Zenodo, or another repository that mints a **DOI**; verify the DOI resolves. An Internet Archive item identifier does not meet the requirement (a mirror there is optional).
-- [ ] **Optional:** if you filed a new CORA request (with the instructor's approval), log its records and dates.
-- [ ] **Reflect** in a 500-word memo: whose interests it serves and might harm; which communities were not consulted; where the framework fails for this case; what you would do with more time.
-- A submission without the reflection memo or the deposit is **incomplete**.
+- [ ] **Choose** one of your four pieces.
+- [ ] **Deepen** the analysis: new data, a second jurisdiction, a comparison with the counter-case, or a fix for gaps you found.
+- [ ] **Recast** it in a different genre from the one you used.
+- [ ] **Optional:** a new CORA request, only with the instructor's approval (agencies typically have 3 working days to respond and can extend by up to 7).
+- [ ] **README:** how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 - **Rubric:** to be decided.
 
 ::: {.notes}
-TODO: the final-project rubric is still to be decided (course-design.md section 9); post it once decided.
+TODO: the final-project rubric is still to be decided; post it once decided.
 :::
 
 ## Final studio: peer review of plans
@@ -77,10 +76,10 @@ TODO: the final-project rubric is still to be decided (course-design.md section 
 
 1. Author states the piece, the deepening, and the new genre in three sentences.
 2. Reviewer asks: Who is the audience for the new genre? What can they do with it?
-3. Reviewer asks: What will the deposit contain, under which license, and where will its DOI come from?
-4. Reviewer names one question the reflection memo must answer honestly.
+3. Reviewer asks: What new data or comparison will the deepening use, and is it feasible?
+4. Reviewer names one critique from Tuesday the project should answer honestly.
 
-**Help queue** runs in parallel: deposit problems, genre choice, scope.
+**Help queue** runs in parallel: data, genre choice, scope.
 
 ## Exit ticket
 
@@ -90,9 +89,8 @@ TODO: the final-project rubric is still to be decided (course-design.md section 
 Thank the class; remind them of course evaluations (TODO: dates and link).
 :::
 
-## Before the deadline (Thu Apr 29, 11:59 pm)
+## After today
 
-- **Final project** due: deepened artifact, recast text, archival deposit with a DOI, 500-word reflection memo.
-- Verify your DOI resolves in a logged-out browser before you submit.
-- Keep reviewing: if you have not completed **three** substantive reviews of classmates' book PRs, finish them now.
-- TODO: submission location and late-work reminder (one letter grade per day without an approved excuse).
+- **Final project:** your deepened artifact and recast text, with a README.
+- Submit through Canvas, with everything also in your portfolio repository.
+- Questions about scope or an optional CORA request: email the instructor early.

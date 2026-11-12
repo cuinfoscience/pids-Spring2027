@@ -1,6 +1,6 @@
 ---
 title: "Lab: reproduce \"Machine Bias\""
-subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism at the city level"
+subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
@@ -29,7 +29,7 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5)
-- **Level of government:** city (today's data come from a county court system; Piece 1 extends to city data)
+- **Data:** today's come from a county court system; Piece 1 extends a finding with open data you collect (for example, Boulder or Denver)
 - **Pressure → value:** Enclosure → **Openness** (ProPublica published its data and notebook)
 - **Genre:** op-ed; today you build the "reproduce one published finding" half of Piece 1's technical artifact
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
@@ -151,4 +151,4 @@ git push
 - **Read:** Book Ch 3 (openness).
 - **Read:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
 - Push your methods note today.
-- Piece 1: decide whether you will reproduce "Machine Bias" or the local data story; draft a one-line idea for your city-data extension.
+- Piece 1: decide whether you will reproduce "Machine Bias" or the local data story; draft a one-line idea for your open-data extension.

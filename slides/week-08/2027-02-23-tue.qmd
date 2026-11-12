@@ -1,164 +1,171 @@
 ---
-title: "The public comment, and studio for Piece 2"
-subtitle: "Week 8 · Tue February 23, 2027 · Module 2: Planning at the county level"
+title: "Testimony, and studio for Piece 2"
+subtitle: "Week 8 · Tue February 23, 2027 · Module 2: Law"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Explain how residents comment on Boulder County plans and land use matters, and where a comment enters the record.
-2. Distinguish a **substantive** comment from a form letter, and say why the difference matters to the body deciding.
-3. Read a staff report or draft plan for the decisions it leaves open, and choose two or three your evidence can speak to.
-4. Check Piece 2 against its checklist and rubric, and get structured peer review on the comment and the artifact.
+1. Explain why the **written** statement is the testimony and the **oral** statement is the advertisement for it.
+2. Structure a timed oral statement (3 or 5 minutes) and a written addendum for the record.
+3. Prepare three-sentence answers to the five common question types.
+4. Practice delivering your Piece 2 testimony once, on time, and get structured feedback.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; Piece 2 check-in: your county matter and your audit |
-| 10 | How residents comment on county plans and land use matters |
-| 10 | The substantive comment standard; the shape of a comment |
-| 10 | Reading a staff report or draft plan for the decisions it leaves open |
-| 5 | Cases: a Boulder County docket or plan update (US); a consultation outside the US |
-| 10 | Discussion: effective comment vs. mass comment campaigns; who is heard |
-| 5 | Studio: Piece 2 checklist and rubric |
-| 15 | Studio: peer review and help queue |
+| 5 | Goals; Piece 2 check-in: your released records |
+| 10 | Written vs. oral testimony |
+| 10 | The timed statement and the written addendum |
+| 5 | Anticipating questions |
+| 5 | Cases: Haugen (US); civil society and the EU AI Act (non-US) |
+| 10 | Discussion: Haugen transcript and the limits of whistleblower testimony |
+| 5 | Local case: the format of a public hearing |
+| 5 | Studio: Piece 2 checklist |
+| 15 | Studio: practice delivery in triads |
 | 5 | Exit ticket and logistics |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M2, Planning (Weeks 6–8), final session
-- **Level of government:** **County**: the Boulder County Planning Commission or Board of County Commissioners
-- **Pressure → value:** Erosion → **Ownership**
-- **Genre:** **Public comment**: substantive, about 1,000–1,500 words, on a live Boulder County planning or land use matter
+- **Module:** M2, Law (Weeks 6–8), final session
+- **Local case:** records Boulder County has already released under CORA (Public Records Archive)
+- **Pressure → value:** Exemption → **Oversight (remedy)**
+- **Genre:** **Testimony**: about 1,000 words for a public hearing
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm** · No class Thu Feb 25 (Midsemester Reading Day)
 
-## How residents comment on county plans and land use
+## Written vs. oral testimony
 
-- County plans and land use applications move through staff review, a **staff report** or draft plan, and public hearings before the **Planning Commission** and the **Board of County Commissioners**.
-- Residents can speak at a hearing or submit written comment; written comment is what stays in the record.
-- Federal agencies use notice-and-comment rulemaking, and Colorado agencies have a state process; the county's process is less formal and closer to home (Book Ch 18).
-- Question to pose: **Why do data scientists rarely use this genre, at any level of government?**
-
-::: {.notes}
-TODO: verify Boulder County's current procedures for public comment on planning and land use matters: how written comments are submitted for a docket item, deadlines relative to a hearing, whether comments are attached to the staff report or the hearing record, speaking time limits, and remote participation. Show the official pages.
-TODO: confirm which matters go to the Planning Commission, which to the Board of County Commissioners, and which to both.
-:::
-
-## The substantive comment
-
-- **Substantive:** responds to specific provisions or criteria by section, offers evidence the body does not have, and proposes specific changes (plan language, conditions of approval, records commitments).
-- **Form letter:** identical text from a campaign; counted as sentiment, not as argument.
-- **Shape:** header (name, affiliation, docket number or plan title, body addressed, hearing date) · introduction (standing, items addressed, position) · body organized by the staff report's criteria or the plan's sections · conclusion with numbered proposed changes · exhibits.
-- Best paragraph: names the provision, cites the section, proposes replacement text.
-- Your exhibits: the erosion audit, tracker entries, and stewardship plan or refusal specification.
+- The **written statement** becomes the permanent record: what staff file, what researchers find, what journalists quote, what lawyers attach.
+- The **oral statement** may not be kept. Treat it as the reason the body reads the written one.
+- The clock starts when the chair says "you may begin."
+- Question to pose: **What belongs only in writing (tables, citations, methods) and what only works aloud (a person, a place, a number)?**
 
 ::: {.notes}
-Source: Book Ch 18 (Public Comments).
+Source: Book Ch 17 (testimony).
 :::
 
-## Reading a staff report or draft plan
+## The timed statement {.smaller .scrollable}
 
-1. List the **decisions it leaves open**: criteria to be weighed, conditions not yet set, alternatives, future studies.
-2. List the **records it relies on**: maps, studies, datasets, prior approvals. Run Week 6's `classify_url()` on its links: do they still resolve?
-3. Note **who is described** and who is not; compare with a stakeholder sketch.
-4. Pick **two or three** open decisions your evidence can answer.
+| 5-minute version | 3-minute version (adapt) |
+|---|---|
+| 0:00–0:30 who you are; the item; your position | 0:00–0:20 |
+| 0:30–1:30 a concrete case or finding (person, place, number) | 0:20–1:00 |
+| 1:30–3:00 the core argument, two or three beats | 1:00–2:00 |
+| 3:00–4:00 what the proposal does well and should fix | 2:00–2:30 |
+| 4:00–4:45 the ask, in one sentence, maybe twice | 2:30–2:50 |
+| 4:45–5:00 thank the chair; stop | 2:50–3:00 |
 
-- Prompt: **Which open decision can only you speak to, given what you built?**
+**Written addendum:** identification · summary of the problem · your finding (with data and code links) · analysis · response to likely objections · the ask · contact and availability.
 
 ::: {.notes}
-TODO: pick the live Boulder County planning or land use matters open for comment in February 2027, with backups (open item in course-design.md section 9). Confirm the comment window stays open through at least Fri Feb 26, or that students can submit before the hearing.
+Five-minute structure from Book Ch 17. The three-minute adaptation is a suggestion; tell students to match the body's actual time limit.
 :::
 
-## Cases: a county docket and a consultation abroad
+## Anticipating questions
 
-::: {.case-local}
-- **Boulder County (US):** a land use docket or plan update open for comment. Read its staff report or draft together and mark the open decisions.
+Answer in **three sentences**: direct response · evidence or reasoning · link back to the ask.
+
+- "Who funded this?" Disclose; then why the finding stands.
+- "Isn't this overreaching?" Acknowledge; point to scope or carve-out.
+- "Are you the right expert?" Name the limit and what you do bring.
+- "Isn't this already handled?" Name the specific gap.
+- "Will this work?" Name a comparable jurisdiction; concede open questions.
+
+If you do not know: say so and offer to follow up in writing.
+
+::: {.notes}
+Source: Book Ch 17 (testimony). Some public-comment formats do not include questions; prepare anyway.
 :::
+
+## US case: Frances Haugen's 2021 Senate testimony
+
+::: {.case-us}
+- A former employee testifying with internal documents about a platform's own research.
+- Watch for: the opening, how evidence is introduced, and how the ask is framed.
+- Prompt: **What made this testimony credible to senators? What did it rely on that you will not have?**
+:::
+
+::: {.notes}
+TODO: pick a 60–90 second clip and the matching transcript passage; verify the hearing date and committee.
+:::
+
+## Non-US case: civil society and the EU AI Act
 
 ::: {.case-nonus}
-- **Outside the US:** a public consultation, for example in New Zealand or the EU. Who can comment, must the government respond, and can anyone review the response?
-- Prompt: **Does a duty to respond make comments more powerful, or just more numerous?**
+- Civil society organizations submitted written positions and joint statements during the negotiations.
+- Coalition submissions trade sharp individual voice for institutional weight.
+- Prompt: **When is a coalition statement stronger than individual testimony at a local hearing?**
 :::
 
 ::: {.notes}
-TODO: choose the Boulder County docket or plan update (docket number, title, hearing date, link) and one non-US consultation (country, body, link); verify their rules before class. A Māori or First Nations consultation context would connect to last week's sovereignty case.
+TODO: select one civil society submission or joint statement (organization, date, link) to show; verify before class.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** a guide to effective public comment (TODO: assign)
-**Critical:** a reading on mass comment campaigns and who is heard (TODO: assign)
+**Framing:** Haugen (2021), Senate testimony transcript
+**Critical:** a reading on the limits of whistleblower testimony (TODO: assign)
 
-1. If one substantive comment can outweigh many form letters, who is advantaged by the substantive standard?
-2. What would a coalition comment add to your individual comment, and what would it cost?
-3. Your comment speaks for the public interest on a county matter. Whose interest, specifically? Who was missing from the room?
+1. Testimony is a performance in a public forum. When does the performance help the record, and when does it replace it?
+2. Who is never invited to testify about the systems that affect them? How could your testimony make room for them rather than speak for them?
+3. Your evidence is records the county released to someone else's request. What is the equivalent of a whistleblower's "inside knowledge" in your piece?
 
 ::: {.notes}
-TODO: choose both readings (open item in course-design.md section 9).
+TODO: choose the critical reading (open item in course-design.md section 9).
 :::
 
-## Studio: Piece 2 checklist {.smaller .scrollable}
+## Local case: the format of a public hearing
 
-1. **Technical artifact**: erosion audit of Boulder County records or datasets (link rot, Wayback recovery, datasheet) with tracker entries for the released request(s) you chose from the county's Public Records Archive, **plus** either a stewardship plan **or** a refusal specification.
-2. **Public text**: a substantive public comment (about 1,000–1,500 words) on a live Boulder County planning or land use matter, addressed to the **Planning Commission** or the **Board of County Commissioners**.
-3. **Installed-base note** (~300 words): which pressure you met; which installed-base elements you built and which are still missing; provenance, license, AI-use disclosure.
-4. **Graduate methods memo** (INFO 5871 only, 750–1,000 words): at least five scholarly sources; defend one methodological choice against the literature.
-
-## Rubric reminder (100 points)
-
-| Criterion | Points |
-|---|---:|
-| Technical soundness and reproducibility | 30 |
-| Public text: argument, evidence, and genre fit for the named audience | 30 |
-| Installed-base note: provenance, documentation, honest gaps | 20 |
-| Critical framing: pressure, value, lineage, and the counter-case | 20 |
-
-- Counter-cases for M2: Te Mana Raraunga, CARE, OCAP; refusal case: the Algorithmic Ecology.
-- INFO 5871 methods memos are scored inside "critical framing," with higher expectations in that row.
-
-## Studio: peer review and help queue {.smaller .scrollable}
-
-**Round 1, the planner test (8 min):** the reviewer is county planning staff writing the recommendation.
-
-1. Which provisions or criteria does the comment address? Are they cited?
-2. What evidence does it offer that staff did not already have?
-3. Could you write plan language or a condition from the proposed changes without guessing?
-4. Does it read as substantive or as a form letter?
-
-**Round 2, the artifact (7 min):** reviewer runs the link-rot audit on a five-URL subset from the README, opens two Wayback captures, queries the tracker, and reads the datasheet's maintenance section and the plan's or spec's decision process. Note anything that breaks or any section left blank without explanation.
-
-**Help queue:** categories **docket** (provisions, criteria, citations), **evidence** (audit results as exhibits), **plan/spec** (tiers, threat model, decision process), **note**.
-
-::: {.notes}
-TODO: set up the help-queue doc; confirm office hours or an online help channel for the reading day (Thu Feb 25).
-If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; the county's planning documents and agendas can fill in the rest.
+::: {.case-local}
+- Your audience: a public body that holds a hearing and can act on your finding (for example, the Boulder County Board of County Commissioners).
+- Know before you write: how to sign up, time limit per speaker, whether written comments are accepted, and how they enter the record.
+- Your ask must be something that body can do.
 :::
 
-## Submission logistics
+::: {.notes}
+TODO: verify one example body's current public hearing and public comment procedures (sign-up, time limits, written submissions, remote participation) and show the official page.
+:::
 
-- Submit by **Fri Feb 26, 11:59 pm**.
-- Repository at a tagged commit; comment as PDF and plain text; installed-base note (and methods memo): TODO submission location.
-- Name the body (Planning Commission or Board of County Commissioners) and the docket or plan at the top of the comment.
-- Submitting the comment to the county is your choice; the assignment requires a comment that is *ready* to submit. Comments are public records.
+## Studio: Piece 2 checklist
+
+Piece 2 is a **technical artifact** plus a **public text**:
+
+1. **Technical artifact**: records you chose from an open records request (Boulder County's Public Records Archive is the suggested source), turned into a table.
+2. **Public text**: testimony of about 1,000 words for a public hearing.
+3. **README**: how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 
 ::: {.notes}
-TODO: confirm submission mechanism and naming convention.
-TODO: the rule on asking before submitting a comment for real is still to be decided (course-design.md section 9).
+Trackers, exemptions logs, and remedy ledgers from the labs can strengthen the piece but are not requirements.
+If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) can fill in the rest.
+:::
+
+## Studio: practice delivery in triads
+
+**Roles rotate every 5 minutes:** speaker · timer · panel member.
+
+1. Speaker delivers a timed oral version of the testimony (practice only; stop at the time limit, even mid-sentence).
+2. Panel member asks **one** question from the five types.
+3. Speaker answers in three sentences.
+4. Timer and panel member give feedback: Was the ask clear? Which sentence would you cut? What number stuck?
+
+**Help queue:** open during practice for questions on turning released records into a table; continues in office hours before Friday.
+
+::: {.notes}
+TODO: confirm office hours or an online help channel for the reading day (Thu Feb 25).
 :::
 
 ## Exit ticket
 
-> Paste the provision or open decision you will answer first, and one sentence of evidence from your audit or tracker.
+> Write your ask in one sentence, and the time your statement ran in practice.
 
 ## Before next time (Tue Mar 2)
 
 - **No class Thu Feb 25** (Midsemester Reading Day): finish Piece 2.
 - **Submit Piece 2** by **Fri Feb 26, 11:59 pm**.
-- **Read:** Book Ch 4 (exemption) and Ch 7 (Law).
-- **Read (framing):** Pasquale (2016), *The Black Box Society*, selections.
-- **Read (critical):** Eubanks (2018), *Automating Inequality*, introduction and the Allegheny chapter.
-- **Supplementary:** Albiston (2017).
-- Keep your records tracker: Module 3 reuses it to map the exemptions the county cited to state law.
+- **Read:** Book Ch 8 (Accounting and Auditing).
+- **Read (framing):** Raji et al. (2020), "Closing the AI accountability gap."
+- **Read (critical):** Goodman and Trehu (2023), "AI audit-washing and accountability."
+- **Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005).

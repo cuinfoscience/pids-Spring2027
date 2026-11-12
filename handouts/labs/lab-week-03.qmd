@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 3: Reproduce \"Machine Bias\""
-subtitle: "Thursday, January 21, 2027 · Module 1: Journalism / City · Book Ch 6"
+subtitle: "Thursday, January 21, 2027 · Module 1: Journalism · Book Ch 6"
 description: "Reproduce ProPublica's false positive and false negative rates from the COMPAS data, document divergences, and read the Flores, Bechtel, and Lowenkamp rejoinder."
 ---
 
@@ -16,8 +16,7 @@ finding.
 - Read Angwin et al. (2016), "Machine Bias," and its methods note.
 - Read Flores, Bechtel, and Lowenkamp (2016), "False positives, false
   negatives, and false analyses."
-- Skim the running example in Book Ch 6 (journalism), which reproduces
-  "Machine Bias."
+- Skim the Book Ch 6 (journalism) tutorial that reproduces *Machine Bias*.
 
 ## Steps (Book Ch 6 tutorial)
 
@@ -62,6 +61,6 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 1](../piece-1-journalism-city.qmd): decide by next Tuesday whether
+[Piece 1](../piece-1-journalism.qmd): decide by next Tuesday whether
 "Machine Bias" or the posted local data story is the finding you will
-reproduce. Next week's lab collects the city data you will use to extend it.
+reproduce. Next week's lab collects the open data you will use to extend it.
