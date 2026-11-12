@@ -1,39 +1,30 @@
 ---
-title: "Erosion and the planner's conscience"
-subtitle: "Week 6 · Tue February 9, 2027 · Module 2: Planning at the county level"
+title: "Exemption: who must answer?"
+subtitle: "Week 6 · Tue February 9, 2027 · Module 2: Law at the county level"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Explain erosion as the slow loss of evidence: link rot, dataset deprecation, retention schedules, and **project time** vs. **infrastructure time**.
-2. Describe the volunteer preservation response to federal dataset removals, and what it tells a county about its own records.
-3. Apply Davidoff's advocacy planning to a data decision: whose interests, which room, who is missing.
-4. Choose the Boulder County planning pages, documents, and released request(s) you will audit on Thursday.
+1. Distinguish **legal exemption** from **practical exemption**, with one example of each.
+2. Explain how the CFAA chilled audit research and what *Sandvig v. Barr* changed (and did not).
+3. Describe public interest lawyering's two-tier structure and where data scientists fit.
+4. Compare the Allegheny Family Screening Tool (US) and SyRI (Netherlands) as exemption cases.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Module 2 launch: what Piece 2 asks; **book-contribution issue due Fri Feb 12** |
-| 15 | Erosion: link rot, deprecation, retention schedules, project time vs. infrastructure time |
-| 10 | US anchor: federal dataset removals and volunteer preservation |
-| 10 | The planner's conscience: advocacy planning |
-| 5 | US anchor: Central 70 and who was missing from the room |
-| 5 | County case: Boulder County as planner and record keeper |
-| 5 | Non-US preview: Māori data sovereignty |
-| 15 | Discussion: Davidoff (1965) and Denton et al. (2021) |
+| 5 | Announcements: **book-contribution issue due Fri Feb 12**; your released request(s) |
+| 15 | Exemption: legal carve-outs, trade secrecy, terms of service, fragmentation |
+| 10 | The lineage: public interest lawyering and its two tiers |
+| 10 | US anchor: the CFAA and *Sandvig v. Barr* |
+| 10 | Cases: Allegheny Family Screening Tool (US county); SyRI (Netherlands) |
+| 5 | County case: Boulder County's released CORA records |
+| 15 | Discussion: Pasquale (2016) and Eubanks (2018) |
 | 5 | Exit ticket |
 | **75** | |
-
-## Where we are
-
-- **Module:** M2, Planning (+ civic tech, refusal) (Weeks 6–8)
-- **Level of government:** **County** (Boulder County as a planner and a record keeper)
-- **Pressure → value:** **Erosion → Ownership** (stewardship, collective governance, sovereignty, refusal)
-- **Genre:** **Public comment** (about 1,000–1,500 words) on a live Boulder County planning or land use matter, addressed to the Planning Commission or the Board of County Commissioners
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
 ## Announcement: book-contribution issue due **Fri Feb 12**
 
@@ -44,108 +35,118 @@ By the end of class you can:
 
 ::: {.notes}
 TODO: show the book's issue template (if one exists) and one example of a well-scoped issue.
-Suggest students propose revisions tied to a case they will work on (for example, county records and erosion for Book Ch 5, or county planning for Book Ch 9).
+Suggest students propose revisions tied to a case they will work on (for example, working with Boulder County's released CORA records for Ch 9 or Ch 10).
 :::
 
-## Erosion: what can be remembered?
+## Where we are
 
-- A public record that cannot be found is not a public record; a footnote whose link returns 404 is a claim without a witness.
-- Erosion is rarely dramatic: reorganized websites, migrated document systems, defunded dashboards, withdrawn datasets.
-- **Retention schedules** decide, in advance and mostly out of view, which records a government keeps and for how long.
-- **Project time vs. infrastructure time** (Karasti and Blomberg): projects end; infrastructures are supposed not to. When the public record lives inside projects, it ends with them.
-- Silent loss: Gaffney and Matias (2018) on gaps in a widely used Reddit corpus.
-- Question to pose: **Whose job description includes keeping this county record findable in ten years?**
+- **Module:** M2, Law (Weeks 6–8)
+- **Level of government:** **County** (Boulder County)
+- **Pressure → value:** **Exemption → Oversight** (as rights, duties, and remedy)
+- **Genre:** **Testimony**: about 1,000 words written, plus a recorded 3–5 minute oral statement for a Boulder County Board of County Commissioners hearing
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
+
+## Exemption: who must answer?
+
+- Enclosure asked *who can observe?* Exemption asks *who must answer?*
+- **Legal exemption:** trade secrets traveling into procurement files; records-law exemptions; terms of service as private regulation; the CFAA.
+- **Practical exemption:** the law may require disclosure, but the route is slow, fragmented, and expensive. Fragmentation is the weapon.
+- The **black box society** (Pasquale 2016): scoring systems sealed off from the people they sort, now inside the state.
+- Question to pose: **When the agency runs a vendor's system it cannot inspect, who is answerable?**
 
 ::: {.notes}
-Source: Book Ch 5 (erosion).
-TODO: show one concrete before/after of a Boulder County planning page or document (Wayback capture vs. today), verified the morning of class.
-TODO: find the retention schedule that applies to Boulder County planning and land use records (county policy or a state schedule) and cite it; do not state retention periods from memory.
+Source: Book Ch 8, "Two kinds of exemption."
+TODO: add an image of a heavily redacted public record (sourced) to make practical exemption concrete.
 :::
 
-## US anchor: federal dataset removals and volunteer preservation
+## The lineage: public interest lawyering
+
+- A *stance*, not a specialty: representing interests the market will not pay to represent; cases as instruments for changing rules (cause lawyering).
+- **Two tiers** (Albiston and Nielsen): a small set of well-funded organizations working on appellate strategy and legislation; a large tier of legal aid and clinics absorbing front-line demand.
+- Data science has the same shape: a few policy-tier organizations; many journalists, clinicians, organizers, and municipal IT staff doing front-line work.
+- Our tools in this module aim at the **second tier**.
+
+::: {.notes}
+Source: Book Ch 9. Albiston (2017) is supplementary today; Nielsen and Albiston (2006) is the critical reading next Tuesday.
+:::
+
+## US anchor: the CFAA and *Sandvig v. Barr*
 
 ::: {.case-us}
-- Federal environmental and public health data have been removed, reorganized, or left to decay across administrations.
-- Volunteers responded: **EDGI**, **DataRefuge**, and successors archived pages and datasets and monitored changes.
-- Volunteer preservation is vital and fragile: it runs on project time.
-- Prompt: **If federal data needed volunteers, who would notice when a county's records disappear?**
+- The CFAA criminalizes "unauthorized access." Broad readings made terms-of-service violations (for example, test accounts for audits) a felony risk.
+- *Sandvig v. Barr*: researchers auditing housing and employment platforms sought a ruling that their research was not a crime; the court narrowed the statute (Book Ch 9).
+- The chilling effect worked without prosecutions: IRBs, counsel, and students avoided the method.
+- What remains: civil suits, bans, state computer-crime laws.
+- Prompt: **What other research methods are chilled today without anyone being charged?**
 :::
 
 ::: {.notes}
-TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors.
-Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today. The point for Module 2: the same erosion happens at the county level with far less attention.
+TODO: verify the ruling's year and holding, and the relationship to *Van Buren v. United States* (2021), against primary sources before presenting.
 :::
 
-## The planner's conscience
-
-- Robert Moses (Week 1) computed the public interest as an expert and imposed it.
-- **Davidoff (1965):** there is no single neutral public interest; there are many publics with conflicting interests. Planners should make conflicts legible and advocate for under-served communities.
-- Arnstein's ladder of participation: from manipulation to citizen control (Book Ch 9).
-- For data work: a choropleth, a category, a stakeholder list are each a **theory** of whose interests count. Name it and defend it.
-
-::: {.notes}
-Callback to Week 1's Moses case closes the loop on "who gets to say."
-:::
-
-## US anchor: Central 70 and who was missing from the room
+## US county case: Allegheny Family Screening Tool
 
 ::: {.case-us}
-- Colorado's Central 70 project rebuilt a stretch of I-70 through north Denver neighborhoods after a long environmental review.
-- An environmental review is a planning record: it decides which effects count, on whom, and over what area.
-- A **stakeholder map** records who each party is, what it wants, its formal and informal power, and whether it was in the room (Book Ch 9).
-- **Geographic imagination:** every map argues about what counts as "the area."
-- Prompt: **Whose comments shaped the record, and whose never entered it?**
+- A risk score shown to child-welfare hotline screeners in Allegheny County, Pennsylvania.
+- Unusually documented for a public-sector model, and still incomplete in ways that are not random (Book Ch 8).
+- Eubanks (2018): a predictive instrument that extends surveillance into poor families under the name of decision support.
+- Prompt: **Which installed-base element is weakest: authority or remedy?**
 :::
 
 ::: {.notes}
-TODO: verify the project's agencies, the neighborhoods affected, the review documents (draft and final environmental impact statements, record of decision), their dates, and any litigation, with sources, before stating specifics.
-Suggest students sketch a stakeholder map (Book Ch 9) for their county matter before Week 8; it feeds the public comment.
+Thursday's evidence ledger uses AFST as the worked example.
+TODO: verify deployment date and any statistics (referral volume) against Book Ch 8 references before stating numbers.
 :::
 
-## County case: Boulder County as planner and record keeper
-
-::: {.case-local}
-- **What it keeps:** planning documents, land use dockets, Board of County Commissioners and Planning Commission agendas, minutes, and packets, budget documents.
-- **What it releases:** the **Public Records Archive** in the county's Open Records Center, where requests someone else filed and the county answered are posted. No new CORA requests in Module 2.
-- **How residents take part:** hearings and public comment on plans and land use matters.
-- Keegan (2026), Cases 1 and 3: *mining municipal archives* and *sustaining archives in the Anthropocene*.
-- Prompt: **Which county record would residents miss first if it eroded?**
-:::
-
-::: {.notes}
-TODO: show the county's current planning and land use pages and the Public Records Archive (verify URLs before class).
-Ask two or three students to show a request from their Week 4 shortlist and say what county record it points to.
-:::
-
-## Non-US preview: Māori data sovereignty
+## Non-US counter-case: SyRI (*NJCM v. the Netherlands*)
 
 ::: {.case-nonus}
-- Te Mana Raraunga (the Māori Data Sovereignty Network) asserts Māori authority over data about Māori people, lands, and resources.
-- A foundational challenge: not "keep more records" but "who has authority over whether records exist and how they are kept."
-- Full treatment next Tuesday, with the CARE Principles and First Nations OCAP principles.
+- A Dutch cross-agency system that scored households for fraud risk.
+- A civil-society coalition challenged it under Article 8 of the European Convention on Human Rights; the District Court of The Hague ruled against the state.
+- The ruling turned on opacity and breadth, not model accuracy. The remedy was **shutdown**, not disclosure.
+- Here the state is the adversary: the deployer, the data holder, and the party refusing disclosure are one.
+- Prompt: **Is there a US forum where a system-level challenge like this could be brought?**
+:::
+
+::: {.notes}
+TODO: verify the judgment date and holding; consider showing one paragraph of the judgment (SyRI judgment selections are supplementary next week).
+:::
+
+## County case: Boulder County's released CORA records
+
+::: {.case-local}
+- We work with requests **someone else filed and the county already answered**, from the **Public Records Archive** in Boulder County's Open Records Center. No new requests in Module 2.
+- The archive's metadata is data: office, dates requested and closed, outcome, redactions, exemptions cited, fees.
+- Each outcome is evidence: delay, cost, redaction, and withholding are forms of practical exemption.
+- Supplement with Board of County Commissioners agendas, minutes, packets, and budget documents.
+:::
+
+::: {.notes}
+Ask two or three students to show a request from their Week 4 shortlist and what the archive says about it.
+County Policy 5.04 (as checked October 2026): the county is typically required to respond within 3 working days, extendable to 10 under extenuating circumstances. TODO: re-check against the county's current CORA page and Book Ch 9 before class.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** Davidoff (1965), "Advocacy and pluralism in planning"
-**Critical:** Denton et al. (2021), "On the genealogy of machine learning datasets"
-**Supplementary:** Gebru et al. (2021); Gaffney and Matias (2018); Keegan (2026), Case 3
+**Framing:** Pasquale (2016), *The Black Box Society*, selections
+**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter
+**Supplementary:** Albiston (2017)
 
-1. Davidoff wants planners to advocate for under-served publics. What would an *advocate records steward* at the county do differently from a neutral one?
-2. Denton et al. reconstruct how a dataset was made after the fact. What would have to be written down at creation time so that genealogy was not archaeology?
-3. Is preserving a record always good? When might erosion be a form of justice?
+1. Pasquale's remedy is largely transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
+2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
+3. Which tier of public interest practice could act on what your released records show, and what would it need from you?
 
 ::: {.notes}
-Prompt 3 sets up next week's refusal material.
+Pairs for prompt 1 (5 min), whole class for 2 and 3.
 :::
 
 ## Exit ticket
 
-> Name the Boulder County planning pages, documents, or released request you will audit Thursday, and one reason they might be at risk.
+> In one sentence: what form of exemption (legal or practical) does the released request you are leaning toward show, and how can you tell from the archive?
 
 ## Before next time (Thu Feb 11, lab)
 
-- Skim the Book Ch 5 (erosion) tutorial (link-rot audit, Wayback recovery, datasheet) and the Book Ch 7 (Law) tutorial on a CORA tracker in SQLite.
-- Collect **20–30 URLs** for Boulder County planning pages and documents (plan pages, land use dockets, staff reports, agendas and packets) related to a matter you care about.
+- **Supplementary:** Warren et al. (2025), "RequestAtlas."
+- Skim the Book Ch 9 tutorial ("A CORA tracker in SQLite") and the Ch 8 evidence ledger section.
 - Choose your released request(s) from your Week 4 shortlist; download the released records and note every date the archive shows.
 - **Open your book-contribution issue by Fri Feb 12.**

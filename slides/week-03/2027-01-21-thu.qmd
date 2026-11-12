@@ -43,8 +43,8 @@ Reproduce one headline statistic from *Machine Bias* and document every choice t
 - The output is a table plus a methods note, not a verdict on COMPAS.
 
 ::: {.notes}
-Book Ch 6 tutorial is the source for every step today.
-Impossibility result (Chouldechova; cited in Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it here; the rejoinder turns on it.
+Book Ch 5 tutorial is the source for every step today.
+Impossibility result (Chouldechova; cited in Ch 5): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it here; the rejoinder turns on it.
 :::
 
 ## Setup and prerequisites {.smaller .scrollable}
@@ -52,7 +52,7 @@ Impossibility result (Chouldechova; cited in Ch 6): with different base rates, e
 - Python with `pandas`; the course repository cloned; a new branch `week-03`.
 - Source: `propublica/compas-analysis`, file `compas-scores-two-years.csv`.
 - **Pin a commit hash** and record it; do not read from a moving branch for your final artifact.
-- **Checkpoint 0:** `df.shape` prints the row and column counts; compare with the Ch 6 tutorial.
+- **Checkpoint 0:** `df.shape` prints the row and column counts; compare with the Ch 5 tutorial.
 
 ```python
 import pandas as pd
@@ -69,7 +69,7 @@ TODO: pick and announce the commit hash the class will pin to; replace `master` 
 ## Lab steps {.smaller .scrollable}
 
 1. **Filter** as ProPublica did: screening within 30 days of arrest, valid recidivism flag, no ordinary-traffic charges, valid score text.
-2. **Checkpoint 1:** the filtered row count matches the count in ProPublica's notebook (Ch 6 gives it).
+2. **Checkpoint 1:** the filtered row count matches the count in ProPublica's notebook (Ch 5 gives it).
 3. **Binarize:** `high_risk = score_text in {"Medium", "High"}`.
 4. **Compute** FPR and FNR by race; keep `n` in the table.
 5. **Checkpoint 2:** compare your African-American and Caucasian rows with the article's figures.
@@ -100,7 +100,7 @@ f.groupby("race").apply(rates)
 ```
 
 ::: {.notes}
-This is a compressed version of the Ch 6 code; students may use the book's version directly.
+This is a compressed version of the Ch 5 code; students may use the book's version directly.
 Point out the `n` column: rates for small groups are noise.
 :::
 
@@ -148,7 +148,7 @@ git push
 
 ## Before next time (Tue Jan 26)
 
-- **Read:** Book Ch 3 (openness).
+- **Read:** Book Ch 6 (Openness).
 - **Read:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
 - Push your methods note today.
 - Piece 1: decide whether you will reproduce "Machine Bias" or the local data story; draft a one-line idea for your city-data extension.

@@ -1,158 +1,146 @@
 ---
-title: "Lab: a disaggregated audit"
-subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Assurance at the national level"
+title: "Lab: an erosion audit of a federal dataset"
+subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Planning at the federal level"
 ---
 
 ## Today's goals
 
 By the end of lab you can:
 
-1. Load a national ACS income task (all states) with `folktables` and document every recoding choice.
-2. Compute metrics by intersectional group with `fairlearn.MetricFrame`, with counts.
-3. Report demographic parity and equalized odds differences and explain why they disagree.
-4. Wrap the audit in workpapers: a manifest, a thresholds file, and a changelog.
+1. Classify a list of URLs as ok, redirected, broken, or unreachable, and explain why "200" can lie.
+2. Recover broken links with the Wayback Machine and request captures of pages you cite.
+3. Write a seven-section datasheet for a federal dataset.
+4. Build a stakeholder map that records who was in the room and who was not.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; what makes this an audit and not a notebook |
-| 10 | Setup: load national ACS data; define the task |
-| 10 | Recode race and sex; train a baseline model |
-| 15 | `MetricFrame` by (race, sex) with counts |
-| 5 | Parity summaries |
-| 20 | Workpapers: manifest, thresholds, changelog, Makefile |
+| 5 | Goals; confirm everyone has a dataset and a URL list |
+| 15 | Step 1: link-rot audit |
+| 15 | Step 2: Wayback recovery and capture-at-citation |
+| 15 | Step 3: the datasheet |
+| 15 | Step 4: the stakeholder map and "who was missing" |
 | 5 | Commit your work |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Assurance (Weeks 13–15)
-- **Level of government:** **Nation** (national ACS data; a federal audience)
-- **Pressure → value:** Exemption (audit-washing) → **Oversight (independent verification)**
-- **Genre:** report (Week 15)
-- **Piece 4 due:** **Fri Apr 16**; today builds the "disaggregated audit on national data with manifest, thresholds, changelog" · **Book PR due tomorrow (Fri Apr 2)**
+- **Module:** M4, Planning (Weeks 13–15)
+- **Level of government:** **Federal**
+- **Pressure → value:** **Erosion** → Ownership
+- **Genre:** public comment (Week 15)
+- **Piece 4 due:** **Fri Apr 16**; today builds the "erosion audit (link rot, Wayback recovery, datasheet)"
 
-## Lab goal
+## Setup and prerequisites
 
-Produce a disaggregated audit **a second auditor could rerun and get the same table**, with every decision written down before the numbers come out.
+- `requests`, `pandas`; branch `week-13`; folder `erosion-audit/`.
+- `urls.txt`: 20–30 URLs about your federal dataset.
+- A `User-Agent` naming you and the course.
+- **Checkpoint 0:** `urls.txt` loads into a list.
+- **Book PR due tomorrow (Fri Apr 2).**
 
-::: {.notes}
-The `fairlearn` audit lives in Book Ch 8; its example uses folktables `ACSIncome` with `states=["CO"]`, followed by the manifest, thresholds, and changelog. We run the same task on all states.
-:::
+## Step 1: link-rot audit (Book Ch 16) {.smaller .scrollable}
 
-## Setup and prerequisites {.smaller .scrollable}
-
-- `pip install folktables fairlearn scikit-learn pandas pyyaml`; branch `week-13`; folder `audit-pipeline/`.
-- **Checkpoint 0:** `features.shape` and `label.mean()` printed.
+1. Use `classify_url()` to fetch each URL (timeout, redirects allowed) and record status, final URL, and category.
+2. Categories: `ok`, `redirect_same_host`, `redirect_offsite`, `client_error`, `server_error`, `timeout`, `dns_fail`.
+3. Tabulate by category; open a sample of "ok" rows **by eye** (soft 404s, block pages, empty JavaScript shells).
+4. **Checkpoint 1:** `linkrot.csv` and a category count.
 
 ```python
-from folktables import ACSDataSource, ACSIncome
+def audit(urls):
+    return pd.DataFrame([classify_url(u) for u in urls])
 
-src = ACSDataSource(survey_year="2022", horizon="1-Year", survey="person")
-acs = src.get_data(download=True)   # all states; a large download
-features, label, group = ACSIncome.df_to_pandas(acs)
-features.shape, label.mean()
+report = audit(urls)
+report.groupby("category").size()
 ```
 
 ::: {.notes}
-TODO: confirm the ACS survey year the class will pin (the book example uses 2022) and record it in the manifest.
-TODO: check the size of the all-states download and memory needs on student laptops; if it is too large, confirm folktables' options for a documented subsample and record the choice in the manifest.
-The task: predict income above $50,000 from demographic and employment features. Deliberately banal, so the audit is the point.
+`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing.
+Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
 :::
 
-## Lab steps: recode and model {.smaller .scrollable}
+## Step 2: Wayback recovery {.smaller .scrollable}
 
-1. Map `SEX` to labels; map `RAC1P` codes to display labels; decide how to treat Hispanic origin and **write the decision down**.
-2. Split train/test (30% holdout, fixed `random_state`, stratified on the label).
-3. Fit a scaled logistic regression; predict on the test set.
-4. **Checkpoint 1:** test-set accuracy printed; recoding decisions in `DECISIONS.md`.
+1. For broken or off-site rows, query the Availability API for the closest capture.
+2. Record `wayback_url`, `captured_at`, and `status`; verify a sample of captures by eye (an archived 404 is still a 404).
+3. For pages you will cite in Piece 4 that are still live, request a capture (Save Page Now) and record it.
+4. **Checkpoint 2:** `recovered.csv` with a capture for each broken URL that has one, and a count of those that do not.
 
 ```python
-X_tr, X_te, y_tr, y_te, r_tr, r_te, s_tr, s_te = train_test_split(
-    features, label, race, sex,
-    test_size=0.3, random_state=42, stratify=label)
-model = Pipeline([("scaler", StandardScaler()),
-                  ("lr", LogisticRegression(max_iter=1000))]).fit(X_tr, y_tr)
-y_pred = model.predict(X_te)
+def find_capture(url, timestamp=None):
+    params = {"url": url, **({"timestamp": timestamp} if timestamp else {})}
+    r = requests.get("http://archive.org/wayback/available",
+                     params=params, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    snap = r.json().get("archived_snapshots", {}).get("closest")
+    return snap if snap and snap.get("available") else None
 ```
 
 ::: {.notes}
-A simple model is a feature, not a bug: if the audit only works on your model, it is commentary, not an audit.
+TODO: confirm the Availability API endpoint and Save Page Now behavior (rate limits, login requirement) the week of class.
 :::
 
-## Lab steps: disaggregate {.smaller .scrollable}
+## Step 3: the datasheet (Gebru et al. 2021; Book Ch 16) {.smaller .scrollable}
 
-5. Build a `MetricFrame` with accuracy, precision, recall, selection rate, FPR, FNR, **and count**.
-6. Set a **minimum cell size** (document it); suppress metrics below it but report that the cell exists.
-7. Compute demographic parity difference and equalized odds difference.
-8. **Checkpoint 2:** `mf.by_group` table with counts; a sentence on each parity summary.
+Fill the seven sections for your federal dataset:
 
-```python
-metrics = {"selection_rate": selection_rate, "fpr": false_positive_rate,
-           "fnr": false_negative_rate, "accuracy": accuracy_score,
-           "count": lambda y_t, y_p: len(y_t)}
-sensitive = pd.DataFrame({"race": r_te, "sex": s_te})
-mf = MetricFrame(metrics=metrics, y_true=y_te, y_pred=y_pred,
-                 sensitive_features=sensitive)
-mf.by_group
-```
+1. **Motivation**: who made it, for what, funded by whom
+2. **Composition**: what an instance is, how many, labels, known imbalances
+3. **Collection process**: source, period, mechanism, consent, review
+4. **Preprocessing**: what was done between raw and released; is raw available?
+5. **Uses**: prior uses; inappropriate uses
+6. **Distribution**: license, channel, restrictions, expected lifetime
+7. **Maintenance**: maintainer, errata channel, versioning, next review
 
-## Lab steps: workpapers {.smaller .scrollable}
+- **Checkpoint 3:** `datasheet.md` with every section filled or explicitly marked "unknown, because…".
 
-9. `manifest.yaml`: audit name, `run_id`, date, analyst; dataset source, year, retrieval date, hash; model and hyperparameters; protected attributes; metrics.
-10. `thresholds.yaml`: `warn` and `fail` levels for each summary metric, with the rationale and who set them.
-11. `CHANGELOG.md`: first entry for run `001`: inputs, findings (which metrics warn or fail), decisions.
-12. `Makefile` with `verify` and `audit` targets.
-13. **Checkpoint 3:** `make audit` (or `python audit.py`) writes a dated report to `reports/`.
+::: {.notes}
+Blank maintenance fields are a finding: no named maintainer means no plan for erosion.
+:::
+
+## Step 4: stakeholder map (Book Ch 17) {.smaller .scrollable}
+
+1. In `stakeholders.yaml`, list producers, funders, mandates, downstream users, the people described, and volunteer mirrors.
+2. For each: `interests`, `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
+3. Write `missing.md`: whose perspectives are absent from decisions about this dataset, and why.
+4. **Checkpoint 4:** at least eight stakeholders and a "who was missing" paragraph.
 
 ```yaml
-# thresholds.yaml
-demographic_parity_difference: {warn: 0.05, fail: 0.10}
-equalized_odds_difference:     {warn: 0.05, fail: 0.10}
-notes: "Illustrative values from Book Ch 8; justify your own."
+stakeholders:
+  - id: program_office
+    name: TODO agency program office
+    role: producer
+    interests: [maintain series, meet statutory mandate]
+    power: {formal: high, informal: medium}
+    access: {in_the_room: yes, documents_produced: [documentation, notices]}
 ```
-
-::: {.notes}
-Book Ch 8's manifest example audits COMPAS; adapt its fields to the folktables task.
-Thresholds are a policy choice; Piece 4 must say who would set them for a federal system, and which federal body would review them.
-:::
-
-## Checkpoints
-
-- [ ] Recoding decisions documented
-- [ ] `by_group` table with counts and a small-cell rule
-- [ ] Parity summaries with a plain-language reading
-- [ ] Manifest, thresholds, changelog, Makefile committed
-- [ ] A dated report in `reports/`
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add audit-pipeline/
-git commit -m "lab 08: national ACS disaggregated audit, run 001 workpapers"
+git add erosion-audit/
+git commit -m "lab 08: link-rot audit, Wayback recovery, datasheet, stakeholders"
 git push
 ```
 
-- Do **not** commit the raw ACS download if it is large; record its source, year, and hash in the manifest instead.
-
 ## Common pitfalls
 
-- Reporting metrics for cells with a handful of people; always show `count`.
-- Recoding race silently; the choice changes the audit.
-- Thresholds chosen after seeing the numbers.
-- Forgetting `random_state`; a rerun gives a different table.
-- Treating demographic parity and equalized odds as interchangeable; they can disagree, and that is information.
-- Large data files committed to git.
+- Trusting status codes; always check a sample by eye.
+- Hammering a server with no delay; you are auditing a public resource, not stress-testing it.
+- Treating a Wayback capture as complete; images, scripts, and linked files may have been captured at other times or not at all.
+- Datasheets that copy agency marketing text instead of answering the questions.
+- Stakeholder maps that only list agencies.
 
 ## Exit ticket
 
-> Paste one row of your `by_group` table (with count) and one sentence a congressional staffer could understand about it.
+> Paste your link-rot category counts and the one stakeholder you think was most clearly missing from the room.
 
 ## Before next time (Tue Apr 6)
 
-- **Read:** Book Ch 10 (Engineering) and Ch 12 (GovTech and Civic Tech).
-- **Read (framing):** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996) on normalization of deviance.
-- **Read (critical):** Miceli, Posada, and Yang (2022), "Studying up machine learning data."
-- **Supplementary:** Bharosa (2022), "The rise of GovTech"; Taylor (2021), "Public actors without public values"; Keegan (2026), Case 2.
+- **Read:** Book Ch 18 (Ownership) and Ch 19 (Critical Data Studies, Data Justice, and Refusal).
+- **Read (framing):** D'Ignazio and Klein (2020), *Data Feminism*, selections.
+- **Read (critical):** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
+- **Supplementary:** Taylor (2017), "What is data justice?"; Garcia et al. (2022), "No!"
+- **Book pull request due Fri Apr 2.**

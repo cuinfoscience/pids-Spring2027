@@ -27,7 +27,7 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** Closing (Week 16)
-- **Level of government:** all four (city, county, state, nation), looking back
+- **Level of government:** all four, looking back
 - **Pressure → value:** the limits of the framework itself
 - **Genre:** **archival deposit** (plus a recast genre for the final project)
 - **Due:** book PR merged and showcase **Thu Apr 22**; **final project Thu Apr 29, 11:59 pm**
@@ -37,9 +37,9 @@ By the end of class you can:
 Choose one of your four pieces and:
 
 - **Deepen** it: new data, a second level of government, a comparison with the non-US counter-case, or a fix for the gaps in your installed-base note.
-- **Recast** it in a different one of the course's four genres (for example, the Piece 4 audit as an op-ed, or the Piece 2 records as a report; INFO 5871 may use the research proposal, Book Ch 16).
+- **Recast** it in a different one of the course's four genres (for example, the Piece 3 audit as an op-ed; INFO 5871 may use the research proposal, Book Ch 21).
 - **Archive** the final artifact and text on Zenodo, or another repository that mints a **DOI**. A DOI is required; an Internet Archive item identifier does not meet the requirement.
-- **Optional:** if you deepen Piece 2 or Piece 3 (or another piece with a county or state angle), file a new CORA request for new records, with the instructor's approval. Agencies typically have 3 working days, extendable by up to 7, so file early.
+- **Optional:** file a new CORA request for new records, with the instructor's approval. Agencies typically have 3 working days, extendable by up to 7, so file early.
 - **Reflect** in a 500-word memo: whose interests it serves and might harm; who was not consulted; where the framework fails for this case; what you would do with more time.
 
 A submission without the reflection memo or the deposit is incomplete. **Rubric:** to be decided.
@@ -67,9 +67,9 @@ Run as a jigsaw: five groups, one critique each, 8 minutes to prepare, 2 minutes
 ## Four blind spots of this course
 
 - **US-centrism:** the framework was built in US institutions; every non-US counter-case tested whether it travels.
-- **Records over refusal:** we mostly treated more and better records as the remedy (Week 7 pressed on this).
+- **Records over refusal:** we mostly treated more and better records as the remedy (Week 14 pressed on this).
 - **Thin treatment of labor:** data work, moderation, and maintenance labor (Gray and Suri; Miceli et al.; worker observatories).
-- **The state as partner and threat:** CORA, comments, testimony, and audits assume a state that answers; SyRI and records-law misuse show a state that harms.
+- **The state as partner and threat:** CORA, audits, and comments assume a state that answers; SyRI and records-law misuse show a state that harms.
 - Prompt: **Which blind spot most affects the piece you are taking forward?**
 
 ::: {.notes}
@@ -80,7 +80,7 @@ Students should address at least one of these in the reflection memo.
 
 **Framing:** Keegan (2026), "Anticipating critiques" and "Discussion"
 **Critical:** the reading the class chose in Week 15 (TODO: insert title)
-**INFO 5871:** Book Ch 16 (Research Proposals)
+**INFO 5871:** Book Ch 21
 
 1. Which of the five critiques does the class-chosen reading make most forcefully? Does Keegan's response hold?
 2. Across the four modules, where did the framework help you see something you would otherwise have missed? Where did it get in the way?
@@ -100,7 +100,7 @@ Prompt 3 connects to Thursday's book showcase.
 - **Checkpoint 1:** a `deposit/` folder with converted files and a checksum list.
 
 ::: {.notes}
-Source: Book Ch 19 (Archival Deposits), on preservation formats.
+Source: Book Ch 22, "Preservation-appropriate formats."
 :::
 
 ## Workshop: Zenodo sandbox (practice first) {.smaller .scrollable}
@@ -120,7 +120,7 @@ dep = requests.post(f"{ZENODO}/deposit/depositions",
 ```
 
 ::: {.notes}
-Book Ch 19 has the full four-step script. Sandbox DOIs are not real; publishing on the real Zenodo mints a DOI and makes the record's files immutable, so students should only publish there when the final project is ready.
+Book Ch 22 has the full four-step script. Sandbox DOIs are not real; publishing on the real Zenodo mints a DOI and makes the record's files immutable, so students should only publish there when the final project is ready.
 TODO: confirm current Zenodo token scopes and sandbox behavior the week of class.
 :::
 
@@ -132,7 +132,7 @@ TODO: confirm current Zenodo token scopes and sandbox behavior the week of class
 - Link the mirror to your Zenodo record with `related_identifiers`: a federated pair.
 
 ::: {.notes}
-Book Ch 19: the client can report success on uploads that produced zero-byte files; always verify.
+Book Ch 22: the client can report success on uploads that produced zero-byte files; always verify.
 Only cover this if time allows; the Zenodo sandbox workshop comes first.
 :::
 

@@ -1,153 +1,164 @@
 ---
-title: "Lab: stewardship plan or refusal specification"
-subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Planning at the county level"
+title: "Lab: from released PDFs to a table"
+subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law at the county level"
 ---
 
 ## Today's goals
 
 By the end of lab you can:
 
-1. Run a **category audit** on a county classification schema and treat missingness as a finding.
-2. Write **either** a stewardship plan for a county dataset or records series (tiered access, a threat model, and retention, migration, custody, and wind-down) **or** a refusal specification (what not to collect, what to collect differently, who decides).
-3. Defend your design to a classmate playing a skeptical county reviewer.
+1. Inventory the records Boulder County released through its Public Records Archive, with file hashes and page counts.
+2. Extract text and tables from born-digital PDFs, and OCR scanned pages.
+3. Log which CORA exemptions were cited, where, and how often.
+4. Draft a remedy and escalation log for Piece 2.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; confirm each student's path |
-| 15 | Step 1: category audit (everyone) |
-| 30 | Step 2: Path A (stewardship) or Path B (refusal) |
-| 10 | Step 3: skeptical-reviewer swap |
+| 5 | Goals; what each released request contains |
+| 10 | Step 1: inventory and hash the release |
+| 20 | Step 2: extract text and tables (text layer first, OCR second) |
+| 15 | Step 3: the exemptions log |
+| 15 | Step 4: the remedy and escalation log |
 | 5 | Commit your work |
 | 5 | Exit ticket |
-| 5 | Buffer for help queue |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M2, Planning (Weeks 6–8)
-- **Level of government:** **County** (Boulder County datasets and records series)
-- **Pressure → value:** Erosion → **Ownership**
-- **Genre:** public comment (Tuesday, with the Piece 2 studio)
-- **Piece 2 due:** **Fri Feb 26**; today builds the "stewardship plan or refusal specification"
+- **Module:** M2, Law (Weeks 6–8)
+- **Level of government:** **County** (records Boulder County released through its Public Records Archive, plus supplementary county records)
+- **Pressure → value:** Exemption → **Oversight (remedy)**
+- **Genre:** testimony; today you build the "extraction notebook" and "exemptions and remedy ledger" in Piece 2's technical artifact
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
+
+## Lab goal
+
+Turn what the county released (or withheld) into **tables you can cite**: one for the records' content, one for the exemptions, one for the remedy path.
 
 ## Setup and prerequisites
 
-- Your `labs/week-06/` erosion audit, datasheet, and tracker; branch `week-07`; folder `labs/week-07/`.
-- Your county dataset or records series (or a documented sample) with its categorical fields identified.
-- **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
+- `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`.
+- Folder `releases/` with the files you downloaded from the Public Records Archive (do not rename originals).
+- Your `cora_tracker.sqlite` from Week 6.
+- **Checkpoint 0:** `releases/` listed with file sizes.
 
 ::: {.notes}
-If a student's county dataset has few categorical fields, let them audit a related county classification schema instead (for example, land use or zoning categories, or the record types and outcome categories in the Public Records Archive).
-TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
+TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
+These steps follow the book's Ch 10 tutorial (an exemptions and remedy ledger in pandas and SQLite) and the Ch 9 PDF-to-table tutorial on Boulder County Resolution 2025-058.
 :::
 
-## Step 1: category audit (Book Ch 13) {.smaller .scrollable}
+## Step 1: inventory and hash {.smaller .scrollable}
 
-1. Inventory every categorical field: value counts and percentages, **including missing and "not collected."**
-2. For each field, a provenance note: who defined the categories, when, for what administrative need, what changed.
-3. Cross-tabulate missingness against a grouping variable (site, region, year) where available.
-4. **Checkpoint 1:** `category_audit.csv` and one paragraph per field.
+1. For every file: name, SHA-256, size, page count, born-digital or scanned.
+2. Insert each into the tracker's `documents` table, linked to the response.
+3. **Checkpoint 1:** an inventory table whose hashes match the tracker.
 
 ```python
-def audit_field(s):
-    counts = s.value_counts(dropna=False).to_frame("n")
-    counts["pct"] = (counts["n"] / len(s) * 100).round(2)
-    counts["field"] = s.name
-    return counts.reset_index(names="value")
+import hashlib, pdfplumber
+from pathlib import Path
 
-audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
+def sha256_of(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 16), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+rows = []
+for pdf in sorted(Path("releases").glob("*.pdf")):
+    with pdfplumber.open(pdf) as doc:
+        text = "".join((p.extract_text() or "") for p in doc.pages)
+        rows.append({"file": pdf.name, "sha256": sha256_of(pdf),
+                     "pages": len(doc.pages), "has_text": len(text) > 100})
+```
+
+## Step 2: extract text and tables {.smaller .scrollable}
+
+1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table as CSV with file and page number.
+2. Scanned pages: `pdftoppm -r 300` then `tesseract` (Book Ch 9 `ocr_pdf()`); keep the OCR text next to the PDF.
+3. Spot-check five extracted values against the PDF by eye; record the check.
+4. **Checkpoint 2:** a tidy table (one row per record or line item) with `source_file` and `page` columns.
+
+```python
+tables = []
+with pdfplumber.open("releases/example.pdf") as doc:
+    for i, page in enumerate(doc.pages, start=1):
+        for t in page.extract_tables():
+            df = pd.DataFrame(t[1:], columns=t[0])
+            df["source_file"], df["page"] = "example.pdf", i
+            tables.append(df)
 ```
 
 ::: {.notes}
-Book Ch 13 uses Denver HMIS as its example; students apply the method to a county classification schema.
-Missing values can be a signal of distrust or refusal, not just poor quality.
+Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs.
 :::
 
-## Step 2, Path A: stewardship plan {.smaller .scrollable}
+## Step 3: the exemptions log {.smaller .scrollable}
 
-1. **Tiers** (Book Ch 5, ownership): public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
-2. `access_policy.yaml`: audience, contents, authentication, logging, review, revocation for each tier.
-3. `threat_model.md`: assets, actors and motivations, attack paths, current mitigations, **gaps**.
-4. `preservation_plan.md` (Book Ch 19): **retention, migration, custody, wind-down**, and access/refusal conditions.
-5. **Checkpoint 2A:** all four files committed.
+1. Search response letters and redaction labels for statutory citations (for example, `24-72-204`) and exemption phrases.
+2. One row per withholding: `request_id`, `document`, `page`, `citation`, `quoted_reason`, `redaction_type` (full, partial, page withheld).
+3. Count by citation and by document type.
+4. **Checkpoint 3:** a frequency table of exemptions cited, plus a list of withholdings with **no** stated basis.
 
-```yaml
-tiers:
-  public:     {audience: anyone, contents: "aggregates, k >= TODO", logging: request-level}
-  researcher: {audience: [TODO], contents: "rows, no direct identifiers"}
-  restricted: {audience: case-by-case, approval: two stewards + one community member}
+```python
+import re
+CITE = re.compile(r"24-72-\d{3}(?:\(\d+\))*(?:\([a-zA-Z]+\))*")
+# texts: {filename: extracted or OCR text} from Step 2
+log = [{"document": f, "citation": m.group(0)}
+       for f, text in texts.items() for m in CITE.finditer(text)]
+pd.DataFrame(log).value_counts("citation")
 ```
 
 ::: {.notes}
-Book Ch 5 (ownership) builds tiers over the Boulder campaign finance file; Ch 19 supplies the preservation plan's four questions. Students adapt both to their county dataset or records series.
-The threat model's "Gaps" section is where honest installed-base notes come from.
+TODO: verify the statutory sections most likely to be cited and their meanings before class; have a short reference table ready. Do not interpret exemptions from memory on the slide.
 :::
 
-## Step 2, Path B: refusal specification {.smaller .scrollable}
+## Step 4: the remedy and escalation log {.smaller .scrollable}
 
-1. YAML front matter with four sections (Book Ch 13):
-   - `would_not_collect` (field + rationale)
-   - `collect_differently` (current vs. proposed)
-   - `collect_under_community_governance`
-   - `decision_process`: who decides, by what process, appeals
-2. Markdown body explaining each choice with evidence from your category audit.
-3. Name the **governance body** and why it has authority (refer to CARE: authority to control).
-4. **Checkpoint 2B:** `refusal_spec.md` with all four sections, including a decision process.
+For each finding or withholding, write a row:
 
-```yaml
-would_not_collect:
-  - field: TODO
-    rationale: |
-      TODO: harm enabled by collection; who could subpoena or link it.
-decision_process:
-  who_decides: TODO
-  by_what_process: TODO
-  appeals: TODO
-```
+| Field | Example question |
+|---|---|
+| `trigger` | What did you find, or what was withheld? |
+| `authority` | Which office or body can act on it? |
+| `remedy_available` | Court review, a new or narrower request, public comment, hearing, none? |
+| `deadline` | Is there a statutory or procedural clock? |
+| `next_step` | What will you do, and by when? |
+
+- **Checkpoint 4:** at least three rows; at least one points to the Board of County Commissioners hearing you will address in Piece 2.
 
 ::: {.notes}
-Book Ch 13 uses Denver HMIS for its refusal specification; the structure transfers.
-Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
-:::
-
-## Step 3: skeptical-reviewer swap
-
-- Swap with someone on the **other** path.
-- Reviewer plays a county official: "Why can't we just collect it?" / "Who pays for the steward?" / "What if the community board never meets?"
-- Author answers in three sentences each (a habit you will use again for testimony in Week 12).
-- Record the hardest question in your `CHANGELOG.md` or README.
-
-::: {.notes}
-Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa.
+Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV.
+TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
 :::
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-07/
-git commit -m "lab 05: county category audit; stewardship plan (or refusal spec)"
+git add labs/week-07/ data/extracted/ exemptions_log.csv escalation_log.yaml
+git commit -m "lab 05: extracted county records; exemptions and remedy logs"
 git push
 ```
 
+- Do not commit records containing personal information; commit hashes and extracted, non-personal fields instead.
+
 ## Common pitfalls
 
-- A category audit that reports counts but no provenance.
-- Treating "Data not collected" as noise to drop.
-- Tiers defined without a minimum cell size for aggregates.
-- A threat model with no gaps listed (every real one has gaps).
-- A refusal spec with no decision process or appeals: a wish list.
-- Speaking *for* a community in a governance section without saying how its authority is established.
+- Trusting `extract_text()` on a scanned page (it returns nothing); check `has_text` first.
+- Merged header cells and multi-line rows breaking `extract_tables()`; fix by hand and document the fix.
+- OCR errors in numbers (0/O, 1/l); always spot-check.
+- Losing the page number, and with it the citation.
+- Treating "no records found" as nothing; log it as a response.
 
 ## Exit ticket
 
-> Paste the single most important line of your access policy or refusal specification, and the question your reviewer pushed hardest on.
+> Paste your exemptions frequency table (or "no exemptions cited") and one sentence on what the pattern suggests.
 
-## Before next time (Tue Feb 23, public comment and studio)
+## Before next time (Tue Feb 23)
 
-- **Read:** Book Ch 18 (Public Comments).
-- **Read (framing):** a guide to effective public comment (TODO: instructor to assign).
-- **Read (critical):** a reading on mass comment campaigns and who is heard (TODO: instructor to assign).
-- Choose the live Boulder County planning or land use matter you will comment on, and find its staff report, draft plan, or docket.
-- Bring a **draft** of your public comment and your Piece 2 artifact, runnable from the README. Tuesday includes the Piece 2 studio.
+- **Read:** Book Ch 11 (Testimony).
+- **Read (framing):** Haugen (2021), Senate testimony transcript.
+- **Read (critical):** a reading on the limits of whistleblower spectacle (TODO: instructor to assign).
+- **Bring a draft** of your written testimony (about 1,000 words) and a timed outline of your 3–5 minute oral statement. Tuesday includes a studio and practice.

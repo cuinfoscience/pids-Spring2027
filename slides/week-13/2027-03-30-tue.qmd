@@ -1,159 +1,129 @@
 ---
-title: "Accounting's public interest mandate, and audit-washing"
-subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Assurance at the national level"
+title: "Erosion and the planner's conscience"
+subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Planning at the federal level"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a revocable credential.
-2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails.
-3. Apply Raji et al.'s (2020) five audit stages to an algorithmic system.
-4. Recognize **audit-washing** in a published "bias audit."
+1. Explain erosion as the slow loss of evidence, and **project time** vs. **infrastructure time**.
+2. Describe the volunteer preservation response to federal dataset removals.
+3. Apply Davidoff's advocacy planning to a data decision: whose interests, which room, who is missing.
+4. Choose the federal dataset you will audit on Thursday.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Module 4 launch; Piece 3 debrief; **book PR due Fri Apr 2** |
-| 10 | Accounting's public interest mandate |
-| 10 | Enron and Arthur Andersen: when the auditor is captured |
-| 10 | From financial to algorithmic audit: Raji et al. (2020) |
-| 10 | National anchor: federal automated decision systems |
-| 5 | Comparisons: NYC Local Law 144 (city); Colorado AI Act (state) |
-| 5 | Non-US counter-case: EU AI Act conformity assessment |
-| 5 | National case: who audits the federal government? |
-| 10 | Discussion: Raji et al. (2020) and Goodman and Trehu (2023) |
+| 5 | Module 4 launch; **book PR due Fri Apr 2** |
+| 15 | Erosion: link rot, deprecation, project time vs. infrastructure time |
+| 10 | US anchor: federal dataset removals and volunteer preservation |
+| 10 | The planner's conscience: advocacy planning |
+| 5 | Who was missing from the room; the geographic imagination |
+| 5 | Local face of federal memory: NOAA, NIST, NCAR in Boulder |
+| 5 | Non-US preview: Māori data sovereignty |
+| 15 | Discussion: Davidoff (1965) and Denton et al. (2021) |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Assurance: accounting and engineering (Weeks 13–15)
-- **Level of government:** **Nation** (federal automated decision systems; national ACS data; a named federal body)
-- **Pressure → value:** **Exemption through audit-washing → Oversight through independent verification**
-- **Genre:** **Report** section for a named federal body (~2,000 words)
+- **Module:** M4, Planning (+ civic tech, refusal) (Weeks 13–15)
+- **Level of government:** **Federal**
+- **Pressure → value:** **Erosion → Ownership** (stewardship, collective governance, sovereignty, refusal)
+- **Genre:** **Public comment** on a live federal rulemaking, ready to submit on regulations.gov
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm**
 
-## Accounting's public interest mandate
+## Erosion: what can be remembered?
 
-- **Independence:** the auditor is not the party being audited and does not depend on it.
-- **Standards:** what counts as sufficient evidence is defined in advance, by someone else.
-- **Disclosure:** the opinion and its basis are published to people who did not pay for it.
-- **Workpapers:** dated, attributable records a reviewer can reconstruct a year later.
-- **A credential that can be revoked.**
-- Baker (2005): the profession invokes "the public interest" while serving paying clients. Public-interested audit protects *all those affected*, not the entity signing the check.
-
-::: {.notes}
-Source: Book Ch 8 (Accounting and Auditing), following Baker (2005).
-:::
-
-## Enron and Arthur Andersen
-
-- An auditor that also sold consulting to the client it audited.
-- Independence eroded by revenue, not by a single bad decision.
-- The collapse led to new rules separating audit from consulting and creating independent oversight of auditors.
-- Question to pose: **Which algorithmic auditors today also sell compliance services to the firms they audit?**
+- A public record that cannot be found is not a public record; a footnote whose link returns 404 is a claim without a witness.
+- Erosion is rarely dramatic: reorganized websites, migrated publishers, defunded dashboards, withdrawn datasets.
+- **Project time vs. infrastructure time** (Karasti and Blomberg): projects end; infrastructures are supposed not to. When the public record lives inside projects, it ends with them.
+- Silent loss: Gaffney and Matias (2018) on gaps in a widely used Reddit corpus.
+- Question to pose: **Whose job description includes keeping this dataset alive in ten years?**
 
 ::: {.notes}
-TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified.
-TODO: add one image (for example, a newspaper front page) with source.
+Source: Book Ch 16.
+TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class.
 :::
 
-## From financial audit to algorithmic audit {.smaller .scrollable}
-
-Raji et al. (2020): an **internal** audit framework borrowed from accounting, aerospace, and medicine.
-
-| Stage | Output |
-|---|---|
-| Scoping | What is audited, against what standard, and why |
-| Mapping | Stakeholders, systems, and data flows |
-| Artifact collection | Documentation, models, datasets |
-| Testing | Disaggregated evaluation and stress tests |
-| Reflection | Findings, risk, remediation, and a record |
-
-- Durable, dated workpapers are the point: a reasonable outsider can reconstruct what was examined, found, and decided.
-
-::: {.notes}
-Stage names per Book Ch 8. Thursday's lab produces a manifest, thresholds file, and changelog: the workpapers.
-:::
-
-## National anchor: federal automated decision systems
+## US anchor: federal dataset removals and volunteer preservation
 
 ::: {.case-us}
-- **IRS audit selection:** outside researchers used administrative data to study racial disparities in which taxpayers an automated selection process sends to audit.
-- **Agency AI use-case inventories:** federal agencies publish lists of the AI systems they use. What does an inventory entry disclose, and what does it leave out?
-- Both show the gap between **disclosure** and **verification**: knowing a system exists is not knowing whether it works, or for whom.
-- Prompt: **What would an independent audit of a federal system need that an inventory entry does not give?**
+- Federal environmental and public health data have been removed, reorganized, or left to decay across administrations.
+- Volunteers responded: **EDGI**, **DataRefuge**, and successors archived pages and datasets and monitored changes.
+- Volunteer preservation is vital and fragile: it runs on project time.
+- Prompt: **Should preservation of federal data depend on volunteers? If not, on whom?**
 :::
 
 ::: {.notes}
-TODO: identify the specific IRS audit-selection study to cite (authors, year, venue, main finding) and state only verified findings; do not paraphrase from memory.
-TODO: verify the current legal basis and status of federal AI use-case inventories (executive orders and OMB guidance change between administrations) and show one agency's current inventory with its URL.
+TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors.
+Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today.
 :::
 
-## Comparisons: a city law and a state law
+## The planner's conscience
 
-::: {.case-us}
-- **NYC Local Law 144 (city):** employers using automated employment decision tools must commission a "bias audit" and publish a summary (Book Ch 8). It leaves open who is an adequate auditor, how data are collected, and what happens when an audit finds a problem.
-- **The Colorado AI Act (state):** SB 24-205 would have required impact assessments; it was repealed and reenacted as SB 26-189 (effective January 1, 2027), which keeps disclosure duties instead (Module 3).
-- **Audit-washing** (Goodman and Trehu 2023): the form of oversight without its substance.
-- Prompt: **What three things would a published audit need to show before you trusted it?**
-:::
+- Robert Moses (Week 1) computed the public interest as an expert and imposed it.
+- **Davidoff (1965):** there is no single neutral public interest; there are many publics with conflicting interests. Planners should make conflicts legible and advocate for under-served communities.
+- Arnstein's ladder of participation: from manipulation to citizen control (Book Ch 17).
+- For data work: a choropleth, a category, a stakeholder list are each a **theory** of whose interests count. Name it and defend it.
 
 ::: {.notes}
-TODO: verify LL144's effective date and any compliance-rate figures before stating numbers (Book Ch 4, oversight, and Ch 8 cite estimates; check primary sources). Show one real published LL144 audit summary (anonymize the employer if appropriate).
-TODO: re-check SB 26-189's status and any court challenge before class (course-design.md section 9).
+Callback to Week 1's Moses case closes the loop on "who gets to say."
 :::
 
-## Non-US counter-case: EU AI Act conformity assessment
+## Who was missing from the room
 
-::: {.case-nonus}
-- High-risk systems require conformity assessment: internal assessment with technical documentation, or a third-party notified body, depending on category (Book Ch 8).
-- Borrows from EU product-safety practice (technical files, notified bodies, CE marking).
-- Risk: the same vendors selling thin attestations now sell conformity packages.
-- Prompt: **Does a third-party assessor fix the independence problem, or relocate it?**
-:::
+- A **stakeholder map** records who each party is, what it wants, its formal and informal power, and whether it was in the room (Book Ch 17).
+- For a federal dataset: producers, funders, mandates, downstream users (state and county agencies, journalists, researchers), the people described, volunteer mirrors.
+- When a series is retired, usually only the program and budget offices were in the room.
+- **Geographic imagination:** every map argues about what counts as "the area."
 
 ::: {.notes}
-TODO: verify the current application timeline for high-risk obligations as of March 2027.
-Canada's Directive on Automated Decision-Making and worker observatories are the other Module 4 counter-cases (next Tuesday).
+Thursday's lab builds a stakeholder map for your federal dataset.
 :::
 
-## National case: who audits the federal government?
+## Local case: the local face of federal memory
 
 ::: {.case-local}
-- **The Government Accountability Office**, agency **inspectors general**, **congressional committees**, and **NIST** each examine federal systems, with different authority and audiences.
-- Piece 4 audience: a **named federal body** that can act on a disaggregated audit of national data.
-- Prompt: **Which of these bodies could act on your audit, and what would it need from you?**
+- Boulder hosts federal research infrastructure: **NOAA**, **NIST**, and **NCAR**.
+- Federal data stewardship decisions land here as jobs, programs, and datasets that local governments and researchers rely on.
+- Prompt: **Which federal dataset produced or used in Boulder would your community miss first?**
 :::
 
 ::: {.notes}
-TODO: shortlist named federal bodies for Piece 4 reports (open item in course-design.md section 9), with each body's authority and a link to one recent report or hearing on automated systems.
+TODO: identify two or three datasets associated with these institutions that students could audit, and check their current landing pages. NCAR is federally funded and operated by UCAR; state the relationship accurately.
+:::
+
+## Non-US preview: Māori data sovereignty
+
+::: {.case-nonus}
+- Te Mana Raraunga (the Māori Data Sovereignty Network) asserts Māori authority over data about Māori people, lands, and resources.
+- A foundational challenge: not "keep more records" but "who has authority over whether records exist and how they are kept."
+- Full treatment next Tuesday, with the CARE Principles and First Nations OCAP principles.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** Raji et al. (2020), "Closing the AI accountability gap"
-**Critical:** Goodman and Trehu (2023), "AI audit-washing and accountability"
-**Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005)
+**Framing:** Davidoff (1965), "Advocacy and pluralism in planning"
+**Critical:** Denton et al. (2021), "On the genealogy of machine learning datasets"
+**Supplementary:** Gebru et al. (2021); Gaffney and Matias (2018); Keegan (2026), Case 3
 
-1. Raji et al. design an *internal* audit. Goodman and Trehu worry about audits that credential anything. Can an internal audit ever be public-interested?
-2. "Gender Shades" was an external audit by researchers with no commercial tie to the vendors. What made it hard to dismiss?
-3. Your Piece 4 audit will be external and unpaid. What gives it authority with a federal body?
+1. Davidoff wants planners to advocate for under-served publics. What would an *advocate data steward* do differently from a neutral one?
+2. Denton et al. reconstruct how a dataset was made after the fact. What would have to be written down at creation time so that genealogy was not archaeology?
+3. Is preserving a dataset always good? When might erosion be a form of justice?
 
 ::: {.notes}
-Pairs on prompt 1, then whole class.
+Prompt 3 sets up next week's refusal material.
 :::
 
 ## Exit ticket
 
-> Name one feature of financial auditing you will build into your Piece 4 audit, and how.
+> Name the federal dataset you will audit Thursday and one reason it might be at risk.
 
 ## Before next time (Thu Apr 1, lab)
 
-- Skim the Book Ch 8 tutorial (manifest, thresholds, changelog) and the `fairlearn` audit steps it builds on.
-- Install `folktables`, `fairlearn`, `scikit-learn`, `pandas`, `pyyaml`; test that `import folktables` works.
-- National ACS data are large: fetch them before class, off campus Wi-Fi if you can (see the lab notes for the year and states to pin).
+- Skim the Book Ch 16 tutorial (link-rot audit, Wayback recovery, datasheet) and the Ch 17 stakeholder map section.
+- Collect **20–30 URLs** related to your federal dataset (landing pages, documentation, download links, citations to it).
 - **Open your book pull request by Fri Apr 2.**

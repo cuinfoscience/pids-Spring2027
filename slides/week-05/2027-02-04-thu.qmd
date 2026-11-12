@@ -101,8 +101,8 @@ TODO: confirm the submission mechanism (Canvas, GitHub release, or both) and fil
 ## Before next time (Tue Feb 9)
 
 - **Submit Piece 1** by Fri Feb 5, 11:59 pm.
-- **Read:** Book Ch 5 (erosion) and Ch 9 (Planning).
-- **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
-- **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
-- **Supplementary:** Gebru et al. (2021), "Datasheets for datasets"; Gaffney and Matias (2018), "Caveat emptor"; Keegan (2026), Case 3.
+- **Read:** Book Ch 8 (Exemption) and Ch 9 (Law).
+- **Read (framing):** Pasquale (2016), *The Black Box Society*, selections.
+- **Read (critical):** Eubanks (2018), *Automating Inequality*, introduction and the Allegheny chapter.
+- **Supplementary:** Albiston (2017).
 - Revisit your Week 4 shortlist from Boulder County's Public Records Archive and narrow it toward the request(s) you will use for Piece 2.

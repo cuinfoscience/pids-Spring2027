@@ -26,7 +26,7 @@ By the end of class you have:
 ## Where we are
 
 - **Module:** Closing (Week 16), last class
-- **Level of government:** all four (city, county, state, nation)
+- **Level of government:** all four
 - **Pressure → value:** the framework, and its limits
 - **Genre:** your book chapter section (today); your recast genre and archival deposit (final project)
 - **Final project due:** **Thu Apr 29, 11:59 pm**
@@ -60,7 +60,7 @@ Collect patterns on the board; they are input for the next edition of the course
 ## Final project checklist {.smaller .scrollable}
 
 - [ ] **Deepen** one piece: new data, a second level of government, a non-US comparison, or a fix for the gaps in your installed-base note.
-- [ ] **Recast** it in a different one of the course's four genres (INFO 5871 may use the research proposal, Book Ch 16).
+- [ ] **Recast** it in a different one of the course's four genres (INFO 5871 may use the research proposal, Book Ch 21).
 - [ ] **Archive** the final artifact and text on Zenodo, or another repository that mints a **DOI**; verify the DOI resolves. An Internet Archive item identifier does not meet the requirement (a mirror there is optional).
 - [ ] **Optional:** if you filed a new CORA request (with the instructor's approval), log its records and dates.
 - [ ] **Reflect** in a 500-word memo: whose interests it serves and might harm; which communities were not consulted; where the framework fails for this case; what you would do with more time.

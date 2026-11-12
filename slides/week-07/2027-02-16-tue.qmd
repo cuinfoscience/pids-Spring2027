@@ -1,151 +1,130 @@
 ---
-title: "Ownership, sovereignty, and refusal"
-subtitle: "Week 7 · Tue February 16, 2027 · Module 2: Planning at the county level"
+title: "Oversight as remedy"
+subtitle: "Week 7 · Tue February 16, 2027 · Module 2: Law at the county level"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Distinguish ownership as **private control** from ownership as **stewardship**, and say what a data trust is.
-2. Explain why Indigenous data sovereignty is a *foundational* challenge to the installed base, not an add-on.
-3. Describe refusal as a design practice, using the Algorithmic Ecology.
-4. Decide whether your Piece 2 artifact includes a **stewardship plan** or a **refusal specification**.
+1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
+2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
+3. Explain discovery as a linkability mechanism, and its costs.
+4. Analyze a case where the state itself is the adversary (SyRI) against a US county redesign (AFST).
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Erosion-audit check-in |
-| 10 | Two senses of ownership; data trusts |
-| 10 | Stewardship obligations; county case: who stewards Boulder County's records? |
-| 15 | Non-US case: Te Mana Raraunga, CARE, OCAP |
-| 10 | US refusal case: Stop LAPD Spying Coalition, "Algorithmic Ecology" |
-| 5 | Data justice |
-| 15 | Discussion: *Data Feminism* and the CARE Principles |
+| 5 | Released-records check-in: what did your request(s) yield? |
+| 15 | Routine auditability vs. episodic audits |
+| 10 | Remedy and escalation pathways |
+| 10 | Discovery; the state as adversary; records laws turned against the public |
+| 10 | Cases: SyRI (Netherlands); AFST redesigns (US) |
+| 5 | County case: who in Boulder County can act? |
+| 15 | Discussion: Nielsen and Albiston (2006); SyRI judgment; Amnesty (2021) |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M2, Planning (Weeks 6–8)
-- **Level of government:** **County** (Boulder County as a planner and a record keeper)
-- **Pressure → value:** Erosion → **Ownership** (stewardship, collective governance, sovereignty, refusal)
-- **Genre:** public comment (next Tuesday, with the Piece 2 studio)
-- **Piece 2 due:** **Fri Feb 26**: erosion audit and tracker entries **plus** a stewardship plan **or** a refusal specification
+- **Module:** M2, Law (Weeks 6–8)
+- **Level of government:** **County** (Boulder County)
+- **Pressure → value:** Exemption → **Oversight (remedy)**
+- **Genre:** testimony (workshop next Tuesday)
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## Two senses of ownership
+## Routine auditability vs. episodic audits
 
-- **Private control:** title, exclusion, sale.
-- **Stewardship:** responsibility over time for evidence others depend on, including the authority to decide use and non-use.
-- **Data trusts:** an independent steward holds data rights on behalf of a group, with fiduciary-style duties.
-- Legal title is not practical control (Book Ch 5, ownership; Ch 12): a vendor that hosts the county's records system controls it, whoever "owns" it.
-- Question to pose: **Who owns the county records you audited in each sense?**
+- **Routine auditability** is built in: parseable logs, archived model versions, metrics recomputed and published on a schedule; the next auditor needs no one's permission.
+- **Episodic audits** are events: a commissioned report, a paper, a records request. Powerful, but bounded by the moment and by the audited party's cooperation.
+- Much recent legislation produces **episodic audits pretending to be routine** (Book Ch 10 on NYC Local Law 144; we return to it in Module 3).
+- Question to pose: **Is a CORA request routine or episodic? What would make records access routine?**
 
 ::: {.notes}
-Source: Book Ch 5 (ownership), on the two senses of ownership and on data trusts.
-TODO: add one real data-trust example with a source, or omit.
+Source: Book Ch 10, "Routine auditability versus episodic audits."
 :::
 
-## Stewardship obligations
+## Remedy and escalation
 
-| Obligation | Question |
-|---|---|
-| **Retention** | How long, under what conditions withdrawn? |
-| **Migration** | What happens when the format ages? Who migrates, how often reviewed? |
-| **Custody** | Who is responsible when you leave? Name a successor or institution. |
-| **Wind-down** | How does the project end without destroying the evidence? |
-| **Access** | Open, tiered, or refused? Who decides, and how is it reviewed? |
+- Oversight depends on two elements the audit cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
+- Remedy types (Book Ch 10): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
+- An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
+- Without it: "an archive of grievances, not a correction mechanism."
+- Prompt: **For your county system, who would be notified, and what could they actually do?**
 
-- "My GitHub account" is not a custody plan (Book Ch 5, erosion; Ch 19).
+::: {.notes}
+Thursday's lab builds a remedy and escalation log from the county's responses to the released requests students chose from the Public Records Archive.
+:::
 
-## Non-US case: Indigenous data sovereignty
+## Discovery, and the state as adversary
+
+- **Discovery** in litigation compels production that no records request would dislodge, under oath; but material is often under a protective order (usable in the case, not releasable).
+- When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 8 Missing Manual).
+- Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 9).
+- Prompt: **Should our trackers or extracted tables, built from records released to other people, ever be withheld? From whom?**
+
+::: {.notes}
+TODO: if you cite a specific instance of records laws being used for immigration enforcement, add a verified source.
+:::
+
+## Non-US case: SyRI and the Dutch childcare-benefits scandal
 
 ::: {.case-nonus}
-- **Te Mana Raraunga** (Aotearoa New Zealand): Māori authority over Māori data.
-- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics: people- and purpose-oriented, complementing the data-oriented FAIR principles.
-- **OCAP** (First Nations in Canada): **O**wnership, **C**ontrol, **A**ccess, **P**ossession.
-- Why foundational: the installed base assumes the state or the institution is the record-keeper. Sovereignty asks *whose authority* makes a record legitimate at all.
-- Prompt: **What would CARE require of the county records you audited?**
+- SyRI: struck down under Article 8 ECHR; remedy was shutdown.
+- Amnesty International (2021), "Xenophobic Machines": a tax-authority risk-classification model, nationality as a risk factor, aggressive clawbacks that harmed many families.
+- Families could not learn why they were flagged, so they could not contest individual decisions; the pattern surfaced only through journalism and parliamentary inquiry.
+- Prompt: **What would routine auditability have changed, and when?**
 :::
 
 ::: {.notes}
-TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly.
-TODO: add one concrete Te Mana Raraunga example with a source.
+TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 8 references before stating them.
 :::
 
-## US refusal case: the "Algorithmic Ecology"
+## US case: Allegheny Family Screening Tool redesigns
 
 ::: {.case-us}
-- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 13).
-- Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
-- Organizing preceded and accompanied the end of programs it targeted.
-- Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
-- Prompt: **What is the difference between refusing a dataset and failing to build one?**
+- The tool has been revised multiple times since its introduction (Book Ch 8 ledger).
+- Redesign is a form of remedy, but a structural one, decided by the deployer.
+- For a family already flagged and investigated, individual remedy is nearly absent (Book Ch 2).
+- Prompt: **Who gets to decide that a redesign is enough? Who should?**
 :::
 
 ::: {.notes}
-TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 13 references before stating them.
+TODO: summarize one documented redesign (what changed, when, and who reported it), with a citation. Do not describe redesign details from memory.
 :::
 
-## County case: who stewards Boulder County's records?
+## County case: who in Boulder County can act?
 
 ::: {.case-local}
-- Return to the county records you audited last Thursday (pages, documents, a records series, your released request(s)).
-- Who is their steward today in practice: a county department, a vendor, a volunteer mirror, nobody?
-- Who is described in them, and did those people have any say in what is recorded or how long it is kept?
-- What would the records' wind-down look like if the program, the vendor, or the website were cut?
-- Prompt: **Steward them, or refuse part of them? What would CARE say?**
+- Map the authority for the system your released request(s) concern: department, county attorney, Board of County Commissioners, state oversight, courts.
+- What remedy exists today for a resident harmed by it?
+- Your testimony (Piece 2) will ask a body that can act to do one specific thing.
 :::
 
 ::: {.notes}
-Use two or three student examples from the Week 6 exit tickets.
-The answer feeds directly into Piece 2's choice between a stewardship plan and a refusal specification.
-TODO: identify who formally stewards county records (for example, a records manager or the Clerk and Recorder for some series) from county sources before naming an office.
+TODO: confirm the Board of County Commissioners' public hearing and public comment procedures for the Week 8 deck.
 :::
 
-## Refusal as design
+## Discussion: the readings
 
-A refusal specification answers (Book Ch 13):
+**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice"
+**Supplementary:** SyRI judgment, selections · Amnesty International (2021), "Xenophobic Machines"
 
-1. What would you **not collect**, and why?
-2. What would you **collect differently**?
-3. What would you collect **only under community governance**?
-4. **Who decides** when the spec changes, by what process, with what **appeals**?
-
-- A refusal spec without the decision process is a wish list, not a governance document.
-- Pair it with a **category audit**: what the categories collapse, and what missingness tells you.
-
-## Data justice
-
-- Taylor (2017): data justice asks for whom data systems work, and adds visibility, engagement, and non-discrimination as concerns alongside privacy.
-- Garcia et al. (2022), "No!": refusal as a feminist data-ethics practice.
-- Openness, oversight, and ownership can conflict: a dataset can be open, interpretable, and linkable and still violate CARE.
+1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
+2. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
+3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Draw it.
 
 ::: {.notes}
-TODO: confirm Taylor's three pillars from the text before presenting them as such.
-:::
-
-## Discussion: framing and critical readings
-
-**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections
-**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance"
-**Supplementary:** Taylor (2017); Garcia et al. (2022)
-
-1. *Data Feminism* asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
-2. This course has treated records as the remedy for enclosure, exemption, and erosion. When are records the harm?
-3. For Piece 2: are your county records ones to steward or ones to refuse (in part)? Defend the choice in one sentence.
-
-::: {.notes}
-Prompt 2 anticipates the Week 16 critique "records over refusal."
+Prompt 3 as a quick sketch exercise in small groups (students who chose related requests together); collect sketches as input for testimony.
 :::
 
 ## Exit ticket
 
-> Stewardship plan or refusal specification? State your choice and your one-sentence reason.
+> Name one specific remedy your Piece 2 testimony could ask for, and the county body that could grant it.
 
 ## Before next time (Thu Feb 18, lab)
 
-- Skim the Book Ch 13 tutorial (category audit and refusal specification) and the Ch 5 (ownership) tutorial (tiered access, access policy, threat model).
-- Bring your Week 6 county dataset or records series (or a documented sample), its datasheet, and your tracker.
-- If you choose stewardship: skim the preservation plan in Book Ch 19 (Archival Deposits).
+- Bring the released records (PDFs, spreadsheets, emails) you downloaded from the Public Records Archive, plus any supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
+- Install PDF tools per the lab notes (`pdfplumber`; optional `tesseract` and `poppler` for scanned pages).
+- Re-read Book Ch 9, "Analyzing a small corpus of released records."

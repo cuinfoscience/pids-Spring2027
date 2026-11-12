@@ -27,16 +27,16 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** Opening (Weeks 1–2): the contested public interest
-- **Level of government:** none yet; we preview the ladder city → county → state → nation
+- **Level of government:** none yet; we preview the ladder city → county → state → federal
 - **Pressure → value:** all six introduced next week (enclosure, exemption, erosion → openness, oversight, ownership)
-- **Genre:** none yet; four genres ahead (op-ed, public comment, testimony, report)
+- **Genre:** none yet; four genres ahead (op-ed, testimony, report, public comment)
 - **Due next:** setup handout before Tue Jan 12; first pull request in the Thu Jan 14 lab; Piece 1 due Fri Feb 5
 
 ## Why this course exists
 
 - Public institutions increasingly act through data systems that the public cannot easily observe or govern.
 - Data science training mostly prepares people to build those systems, not to scrutinize them.
-- This course borrows from professions that already serve a public: **journalism, planning, law, assurance (accounting and engineering)**.
+- This course borrows from professions that already serve a public: **journalism, law, assurance (accounting and engineering), planning**.
 - Each borrowing comes with limits; naming them is part of the work.
 
 ::: {.notes}
@@ -63,14 +63,14 @@ TODO: verify that the three-way typology matches how Washington and Cheung (2024
 ::: {.case-us}
 - Highways, bridges, parks, and housing built in the name of the public.
 - Neighborhoods cleared, and the costs fell on people with the least say in the decision.
-- The planning profession later reformed itself partly in response (we return to this in Module 2, advocacy planning).
+- The planning profession later reformed itself partly in response (we return to this in Module 4, advocacy planning).
 - Prompt: **Which public was served? Which public paid?**
 :::
 
 ::: {.notes}
 TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license.
 TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified.
-Connect forward: Week 6 Davidoff (1965) reading, at the start of Module 2 (planning at the county level).
+Connect forward: Week 13 Davidoff (1965) reading.
 :::
 
 ## Non-US case: Aadhaar (India)
@@ -106,17 +106,17 @@ Students may not have done the reading on day one; give a 2-minute summary of ea
 | Module | Weeks | Lineage | Level | Genre |
 |---|---|---|---|---|
 | M1 | 3–5 | Journalism | City | Op-ed |
-| M2 | 6–8 | Planning | County | Public comment |
-| M3 | 9–10, 12 | Law | State | Testimony |
-| M4 | 13–15 | Assurance | Nation | Report |
+| M2 | 6–8 | Law | County | Testimony |
+| M3 | 9–10, 12 | Assurance | State | Report |
+| M4 | 13–15 | Planning | Federal | Public comment |
 | Closing | 16 | Limits of the framework | n/a | Archival deposit |
 
 - **Tuesday = ideas** (lecture, cases, readings). **Thursday = lab** (book tutorial or genre workshop). Last Thursday of each module = **studio**.
-- Each module: a national anchor case, a non-US counter-case, and a local case at that module's level of government.
+- Each module: a US anchor case, a non-US counter-case, a local case at that level of government.
 
 ::: {.notes}
 Emphasize the ladder: the same skills, applied to a body that can actually act on them.
-Note: Module 3 straddles spring break on purpose: students build their ledgers before the break and prepare testimony after it, while the Colorado General Assembly is in session.
+Note: Module 3 straddles spring break on purpose (audit before, report after).
 :::
 
 ## The portfolio and the final project

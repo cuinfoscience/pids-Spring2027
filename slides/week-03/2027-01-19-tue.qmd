@@ -42,7 +42,7 @@ By the end of class you can:
 - Responses: diversify your sources, plan for access to be withdrawn, archive what you rely on, and know when to refuse.
 
 ::: {.notes}
-Book Ch 3 (enclosure) lists retrievals from ten years ago to try today; use two of them as a quick poll.
+Book Ch 4 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll.
 TODO: add a screenshot of a platform API pricing or shutdown announcement (sourced, dated).
 :::
 
@@ -50,14 +50,14 @@ TODO: add a screenshot of a platform API pricing or shutdown announcement (sourc
 
 ::: {.case-us}
 - Pushshift archived Reddit from 2015 and served it to researchers for free.
-- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (see the timeline in Book Ch 3, enclosure).
+- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (Book Ch 4 timeline).
 - Loss of *new* and *old* data at once: the archive lost the credential it needed to keep serving what it had collected.
 - The same year, Reddit licensed data for model training to a large firm.
 - Prompt: **Is this a business decision or an openness failure? Who decides which description sticks?**
 :::
 
 ::: {.notes}
-TODO: verify month-level dates and the licensing deal against Book Ch 3 (enclosure) references before class.
+TODO: verify month-level dates and the licensing deal against Book Ch 4 references before class.
 Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing.
 :::
 
@@ -77,7 +77,7 @@ TODO: if possible, show one sentence of the article's text on screen with citati
 
 ## The watchdog, operationalized
 
-Four standards journalism uses that academic data work often lacks (Book Ch 6):
+Four standards journalism uses that academic data work often lacks (Book Ch 5):
 
 - **Sourcing:** every claim traces to a document, dataset, or named person.
 - **Corroboration:** claims that matter rest on more than one independent piece of evidence.
@@ -87,8 +87,8 @@ Four standards journalism uses that academic data work often lacks (Book Ch 6):
 Provenance is the floor, not a virtue.
 
 ::: {.notes}
-Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.)
-We will use right of reply as a model for audits in Module 4.
+Ask: which of these does peer review provide? (Book Ch 5 argues: mostly none.)
+We will use right of reply as a model for audits in Module 3.
 :::
 
 ## Non-US counter-case: Pegasus Project and Forbidden Stories
@@ -102,7 +102,7 @@ We will use right of reply as a model for audits in Module 4.
 
 ::: {.notes}
 TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified.
-Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models.
+Book Ch 5 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models.
 :::
 
 ## Local case: Boulder and Denver records
@@ -127,7 +127,7 @@ TODO: choose the local data story for Piece 1 (open item in course-design.md sec
 - Prompt: **Name a dataset you could collect but should not. What is the test?**
 
 ::: {.notes}
-Forward reference: refusal as design (Book Ch 13, critical data studies, data justice, and refusal) in Module 2, Week 7.
+Forward reference: Book Ch 19 (refusal as design) in Module 4.
 Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them?
 :::
 
@@ -153,5 +153,5 @@ Small groups of 3–4 for 10 minutes, one prompt each; 10 minutes report-out.
 
 - **Read (framing):** Angwin et al. (2016), "Machine Bias," and the ProPublica methods note.
 - **Read (critical):** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses."
-- Skim the Book Ch 6 (Journalism) tutorial that reproduces *Machine Bias*.
+- Skim the Book Ch 5 tutorial ("Reproducing *Machine Bias*").
 - Bring a laptop with `pandas` installed; confirm you can reach GitHub.

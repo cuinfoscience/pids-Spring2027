@@ -1,81 +1,84 @@
 ---
-title: "Lab, Week 13: A disaggregated audit"
-subtitle: "Thursday, April 1, 2027 · Module 4: Assurance / Nation · Book Ch 8"
-description: "Run a disaggregated, intersectional audit of a model trained on national ACS data with folktables, fairlearn, and scikit-learn, and wrap it in a manifest, thresholds, and a changelog."
+title: "Lab, Week 13: An erosion audit of a federal dataset"
+subtitle: "Thursday, April 1, 2027 · Module 4: Planning / Federal · Book Ch 16, Ch 17"
+description: "Audit link rot for a federal dataset, recover what you can from the Wayback Machine, write a datasheet, and map stakeholders."
 ---
 
 ## Goal
 
-Run an audit that refuses the single accuracy number, and make it verifiable:
-an outsider should be able to see what you audited, what you would have counted
-as a finding before you looked, and every change you made. This is the core of
-Piece 4's technical artifact.
+Measure how a federal dataset's public record is eroding, recover what can be
+recovered, document what it is, and map who has a stake in whether it survives.
+These are the core of Piece 4's technical artifact.
 
 ## Before the lab
 
-- Read the disaggregated audit tutorial in Book Ch 8, from financial audit to
-  algorithmic audit, and the running example that follows it. The tutorial
-  audits a Colorado model; you run the same audit on national data.
-- Install the audit libraries in your course environment:
+- Read Book Ch 16, "A link-rot audit you can run this afternoon," "Recovering
+  the rot with the Wayback Machine," and "Datasheets as a retention practice";
+  and Book Ch 17, "Stakeholders as a structured document."
+- **Choose a federal dataset.** Good candidates have a landing page,
+  documentation, and download links you can list: for example, an environmental
+  or public health dataset, or one published by a federal research agency with
+  a presence in Boulder (NOAA, NIST, NCAR). Bring a list of at least 20 URLs
+  connected to it: landing pages, documentation, data files, older versions,
+  and pages that cite it.
 
-  ```bash
-  pip install folktables fairlearn scikit-learn joblib
-  ```
+## Steps
 
-- Run the data-loading cell at home, because it **downloads ACS data**, and
-  national data is much larger than one state's. Do not leave the download for
-  the classroom network.
+### 1. The link-rot audit (Book Ch 16 tutorial)
 
-<!-- TODO: verify before the term. Check how long the national folktables
-download takes and how much disk and memory it needs on a student laptop; if
-it is too large, set an approved subset of states or a sample. -->
+1. Put your URLs in `labs/week-13/urls.csv` with a column saying what each one
+   is (landing page, documentation, file, citation).
+2. Use the tutorial's classifier to request each URL, with a `User-Agent` that
+   identifies you and a pause between requests.
+3. Classify each result: live, redirected on the same host, redirected
+   off-site, client error, server error, timeout, DNS failure, other. Record the
+   **date and time** of each check.
+4. Look harder at redirects. A redirect to a generic landing page returns a
+   success code and gives you nothing; the tutorial shows how to catch it.
+5. Summarize: how much of the dataset's public record is intact?
 
-## Steps (Book Ch 8 tutorial)
+### 2. Wayback recovery (Book Ch 16 tutorial)
 
-Work in `labs/week-13/`, structured as the tutorial structures it.
+For each rotted URL, check the Internet Archive's Wayback Machine for captures,
+as the tutorial shows. Record the closest capture's URL and date, and whether it
+contains what the original did (a page shell without the data is not a
+recovery). List what could not be recovered.
 
-1. **Load the task.** Use `folktables` to load the `ACSIncome` task for the
-   nation: request all states rather than the tutorial's `states=["CO"]`, with
-   the survey year the tutorial uses. Split into training and evaluation sets
-   with a fixed random seed.
-2. **Train a simple model** with `scikit-learn`, as in the tutorial. The model is
-   deliberately ordinary; the audit is the point.
-3. **Write `thresholds.yaml` now, before you look at group results.** State
-   which metric gaps would count as a finding (for example, a difference in
-   false positive rates between groups larger than a value you choose), and give
-   a one-line reason for each. Commit it.
-4. **Disaggregate.** Use `fairlearn`'s `MetricFrame` to compute, by group:
-   `n`, selection rate, accuracy, false positive rate, and false negative rate.
-   Do it by race, by sex, and by **race and sex together** (intersectional).
-   Keep the `n` column: it tells your reader which numbers mean anything.
-5. **Compare to thresholds.** Write the result as pass, fail, or "too few cases
-   to say" for each group and metric.
-6. **Write `manifest.yaml`:** data source and vintage, geography (which states),
-   task, model and parameters, random seed, library versions, date.
-7. **Start `CHANGELOG.md`** with a dated entry for this run. Every later change
-   to data, code, or thresholds gets a new entry.
+### 3. The datasheet (Book Ch 16; Gebru et al. 2021)
+
+Start `labs/week-13/datasheet.md` for the dataset: motivation, composition,
+collection, preprocessing, uses, distribution, and maintenance. Add a section
+the original authors did not have to write: **what is now missing**, from your
+audit.
+
+### 4. The stakeholder map (Book Ch 17 tutorial)
+
+Write `labs/week-13/stakeholders.yaml` in the tutorial's structure: who
+produces the dataset, who uses it, who is described by it, who funds it, who
+decides its future, and **who was missing from the room**. For each, note their
+interest in whether the dataset survives.
 
 ## Deliverable
 
 Commit and push by the end of the day:
 
-- `labs/week-13/audit.py` (or a notebook) that reruns the whole audit
-- `labs/week-13/thresholds.yaml`, `manifest.yaml`, and `CHANGELOG.md`
-- the by-group results as CSV
+- `labs/week-13/urls.csv`, the audit notebook or script, and the dated results
+- the Wayback recovery table
+- `labs/week-13/datasheet.md` (a draft is fine)
+- `labs/week-13/stakeholders.yaml`
 
-Do not commit the raw ACS download; the manifest and your code say how to get
-it. Labs are graded complete or incomplete.
+Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] `git log` shows `thresholds.yaml` committed before the results file.
-- [ ] Results include an intersectional breakdown with group sizes.
-- [ ] Rerunning the audit from a fresh clone produces the same numbers.
-- [ ] The manifest records the geography, library versions, and the seed.
+- [ ] Every URL has a classification and a check date.
+- [ ] Redirects to generic pages are caught, not counted as live.
+- [ ] Every rotted URL has a recovery result, including "not recoverable."
+- [ ] The stakeholder map names at least one party missing from the room.
 
 ## Connects to
 
-[Piece 4](../piece-4-assurance-nation.qmd). **Book contribution pull requests
+[Piece 4](../piece-4-planning-federal.qmd). **Book contribution pull requests
 are due tomorrow, Friday, April 2** (see [Book contributions](../common/book-contributions.qmd)).
-Next week you test this pipeline and run the tests in continuous integration.
-Begin noting which federal body should receive your report.
+Next week you decide whether this dataset needs a stewardship plan or a refusal
+specification.

@@ -43,7 +43,7 @@ By the end of class you can:
 - **Call to action:** who should do what, and when. "Policymakers should consider" is not a call to action.
 
 ::: {.notes}
-Source: Book Ch 14 (Op-Eds). Our assignment is 750 words; outlets vary, so check the target outlet's limit.
+Source: Book Ch 7, "The anatomy of an 800-word argument." Our assignment is 750 words; outlets vary, so check the target outlet's limit.
 Suggest students print the five parts on an index card.
 :::
 
@@ -80,7 +80,7 @@ TODO: choose the specific piece, confirm the outlet, date, author, and link.
 - Your Piece 1 pitch paragraph follows this shape.
 
 ::: {.notes}
-Source: Book Ch 14 (Op-Eds), on pitching.
+Source: Book Ch 7, "Pitching is half the work."
 Students are not required to actually submit to an outlet; say so, and encourage it for strong pieces.
 :::
 
@@ -89,7 +89,7 @@ Students are not required to actually submit to an outlet; say so, and encourage
 ::: {.case-local}
 - Examples: **Boulder Reporting Lab**, **Daily Camera**, **Denverite**, **The Colorado Sun**.
 - For each: who reads it, what length and format it takes, how it accepts opinion submissions, and how fast it publishes.
-- Who gets published where: credentials, networks, and topics shape whose voices appear (Book Ch 14).
+- Who gets published where: credentials, networks, and topics shape whose voices appear (Book Ch 7).
 - Prompt: **Which outlet's readers can actually act on your city finding?**
 :::
 

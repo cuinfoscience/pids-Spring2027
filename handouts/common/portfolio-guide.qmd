@@ -11,26 +11,24 @@ plus participation. There is no midterm and no final exam.
 |---|---|---|
 | Participation (attendance, discussion, Thursday labs, book contribution) | 15% | Throughout |
 | Piece 1: Journalism / City / Op-ed | 15% | Fri Feb 5, 11:59 pm |
-| Piece 2: Planning / County / Public comment | 15% | Fri Feb 26, 11:59 pm |
-| Piece 3: Law / State / Testimony | 15% | Fri Mar 26, 11:59 pm |
-| Piece 4: Assurance / Nation / Report | 15% | Fri Apr 16, 11:59 pm |
+| Piece 2: Law / County / Testimony | 15% | Fri Feb 26, 11:59 pm |
+| Piece 3: Assurance / State / Report | 15% | Fri Mar 26, 11:59 pm |
+| Piece 4: Planning / Federal / Public comment | 15% | Fri Apr 16, 11:59 pm |
 | Final project | 25% | Thu Apr 29, 11:59 pm |
 
 ## The logic of the portfolio
 
-Each three-week module borrows one profession's methods (journalism,
-planning, law, assurance) and works at one level of government, climbing from
-the **city** to the **county** to the **state** to the **nation**. Each module ends in a
+Each three-week module borrows one profession's methods (journalism, law,
+assurance, planning) and works at one level of government, climbing from
+**city** to **county** to **state** to **federal**. Each module ends in a
 portfolio piece that does two things a working professional in that lineage
 would do: build evidence that someone else can check, and carry that evidence
 to a named audience in the genre that audience reads.
 
-The pieces build on one another in a deliberate way. Piece 1 starts from data
-someone already published. Piece 2 asks what happens when the county's record
-is disappearing, using records someone else asked for, and whether all of it
-should be kept. Piece 3 asks why some of those records were withheld,
-and which state laws let a government say no. Piece 4 asks you to make your
-own analysis auditable, at national scale.
+The pieces get harder in a deliberate way. Piece 1 starts from data someone
+already published. Piece 2 starts from records you had to ask for. Piece 3
+asks you to make your own analysis auditable. Piece 4 asks what happens when
+the record itself is disappearing, and whether it should be kept at all.
 
 ## The four parts of every piece
 
@@ -55,16 +53,16 @@ A reproducible notebook or small repository that a classmate can clone and run.
 
 A text in the module's genre, written for a **named audience at the module's
 level of government**. "Named" means a specific outlet, body, or docket: the
-Boulder Reporting Lab opinion page, the Boulder County Planning Commission, a
-named Colorado General Assembly committee, a named federal body such as the
-Government Accountability Office. "Policymakers" is not a named audience.
+Boulder Reporting Lab opinion page, the Boulder County Board of County
+Commissioners, a named Colorado legislative committee, a numbered federal
+docket. "Policymakers" is not a named audience.
 
 | Piece | Genre | Length | Audience |
 |---|---|---|---|
 | 1 | Op-ed, plus a one-paragraph pitch | 750 words | A named local outlet |
-| 2 | Substantive public comment on a live planning or land use matter | About 1,000–1,500 words | The Boulder County Planning Commission or Board of County Commissioners |
-| 3 | Written testimony, plus a recorded oral statement | About 1,000 words; 3–5 minutes | A named Colorado General Assembly committee, on a named bill or issue |
-| 4 | Report section: executive summary, methods, findings, recommendations | About 2,000 words | A named federal body |
+| 2 | Written testimony, plus a recorded oral statement | About 1,000 words; 3–5 minutes | Boulder County Board of County Commissioners |
+| 3 | Report section: executive summary, methods, findings, recommendations | About 2,000 words | A named Colorado state body |
+| 4 | Substantive public comment | As long as the questions you answer require | A live federal rulemaking on regulations.gov |
 
 ### 3. Installed-base note (about 300 words)
 
@@ -86,7 +84,7 @@ this part.
 piece-N/
 ├── README.md                 how to run the artifact; what is where
 ├── artifact/                 notebook(s), scripts, data/ or fetch code, provenance file
-├── public-text.md            the op-ed, public comment, testimony, or report section
+├── public-text.md            the op-ed, testimony, report section, or comment
 ├── installed-base-note.md
 └── methods-memo.md           INFO 5871 only
 ```
@@ -132,13 +130,12 @@ Before you submit, clone your own repository into a temporary folder and run
 your artifact from the README instructions. If it does not run for you from a
 fresh clone, it will not run for the instructor.
 
-Piece 3 also has a recording. Upload the recording to the Canvas assignment
-with your link, and commit a transcript of it to `piece-3/`. Do not commit
+Piece 2 also has a recording. Upload the recording to the Canvas assignment
+with your link, and commit a transcript of it to `piece-2/`. Do not commit
 large audio or video files to git.
 
-<!-- TODO: verify with instructor. Confirm the Piece 3 recording upload
-mechanism (Canvas upload versus a linked file) and any file-size limit
-(course design, Section 9). -->
+<!-- TODO: verify with instructor. Confirm the Piece 2 recording upload
+mechanism (Canvas upload versus a linked file) and any file-size limit. -->
 
 ## Late work
 
@@ -185,7 +182,7 @@ handout](../final-project.qmd).
 ## Where to find each piece's sheet
 
 - [Piece 1: Journalism / City / Op-ed](../piece-1-journalism-city.qmd)
-- [Piece 2: Planning / County / Public comment](../piece-2-planning-county.qmd)
-- [Piece 3: Law / State / Testimony](../piece-3-law-state.qmd)
-- [Piece 4: Assurance / Nation / Report](../piece-4-assurance-nation.qmd)
+- [Piece 2: Law / County / Testimony](../piece-2-law-county.qmd)
+- [Piece 3: Assurance / State / Report](../piece-3-assurance-state.qmd)
+- [Piece 4: Planning / Federal / Public comment](../piece-4-planning-federal.qmd)
 - [Final project](../final-project.qmd)

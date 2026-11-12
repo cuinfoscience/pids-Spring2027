@@ -1,157 +1,137 @@
 ---
-title: "Testimony, at the state capitol"
-subtitle: "Week 12 · Tue March 23, 2027 · Module 3: Law at the state level"
+title: "The report"
+subtitle: "Week 12 · Tue March 23, 2027 · Module 3: Assurance at the state level"
 ---
 
 ## Today's goals
 
 By the end of class you can:
 
-1. Explain why the **written** statement is the testimony and the **oral** statement is the advertisement for it.
-2. Structure a timed oral statement (3 or 5 minutes) and a written addendum for the record.
-3. Prepare three-sentence answers to the five common question types.
-4. Describe how a Colorado General Assembly committee takes public testimony, and what your ask can be.
-5. Deliver your Piece 3 oral statement once, on time, and get structured feedback.
+1. Distinguish reports that **inform** from reports that **mobilize**, from their recommendations alone.
+2. Write an executive summary that stands alone as the argument.
+3. Write a recommendation that names an actor, a remedy, and a trade-off.
+4. Name the Colorado state body your Piece 3 addresses and what it can do.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 | 5 | Welcome back; Piece 3 status; book PR due Fri Apr 2 |
-| 10 | Written vs. oral testimony |
-| 10 | The timed statement and the written addendum |
-| 5 | Anticipating questions |
-| 10 | State case: how Colorado General Assembly committees take testimony |
-| 5 | Cases: Haugen (US); civil society and the EU AI Act (non-US) |
-| 10 | Discussion: Haugen transcript and the critique of whistleblower spectacle |
-| 15 | Practice delivery in triads |
+| 10 | Reports that inform vs. reports that mobilize |
+| 10 | The executive summary is the report |
+| 10 | Methods transparency as a credibility move |
+| 10 | The translation gap: actor, remedy, trade-off |
+| 10 | Cases: a US report and a non-US report |
+| 5 | State case: naming your institutional audience |
+| 10 | Discussion: *Data Journalism Handbook* and "report and forget" |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M3, Law (Weeks 9–10, 12), final week
-- **Level of government:** **State**: a committee of the Colorado General Assembly, in session January to May
-- **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** **Testimony**: about 1,000 words written, plus a recorded 3–5 minute oral statement, on a named bill or issue
+- **Module:** M3, Assurance (Weeks 9–10, 12), final week
+- **Level of government:** **State**: a named Colorado legislative committee, state agency, or state task force
+- **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
+- **Genre:** **Report** section: executive summary, methods, findings, recommendations (~2,000 words)
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm** (studio Thursday)
 
-## Written vs. oral testimony
+## Inform or mobilize?
 
-- The **written statement** becomes the permanent record: what staff file, what researchers find, what journalists quote, what lawyers attach.
-- The **oral statement** may not be kept. Treat it as the reason the body reads the written one.
-- The clock starts when the chair says "you may begin."
-- Question to pose: **What belongs only in writing (tables, citations, methods) and what only works aloud (a person, a place, a number)?**
-
-::: {.notes}
-Source: Book Ch 17 (Testimony), including its Missing Manual.
-:::
-
-## The timed statement {.smaller .scrollable}
-
-| 5-minute version | 3-minute version (adapt) |
-|---|---|
-| 0:00–0:30 who you are; the item; your position | 0:00–0:20 |
-| 0:30–1:30 a concrete case or finding (person, place, number) | 0:20–1:00 |
-| 1:30–3:00 the core argument, two or three beats | 1:00–2:00 |
-| 3:00–4:00 what the proposal does well and should fix | 2:00–2:30 |
-| 4:00–4:45 the ask, in one sentence, maybe twice | 2:30–2:50 |
-| 4:45–5:00 thank the chair; stop | 2:50–3:00 |
-
-**Written addendum:** identification · summary of the problem · your finding (with data and code links) · analysis · response to likely objections · the ask · contact and availability.
+- An **informing** report surveys a field and orients the reader.
+- A **mobilizing** report builds to a demand: a rule, a line item, a disclosure.
+- Tell them apart by the recommendations: "policymakers should consider a range of approaches" vs. a named body, a named action, a deadline.
+- If your recommendations could be pasted into a different report unchanged, the report will not cause anything to happen.
+- Question to pose: **Which kind is your Piece 3, and is that a choice?**
 
 ::: {.notes}
-Five-minute structure from Book Ch 17. The three-minute adaptation is a suggestion; tell students to match the body's actual time limit.
+Source: Book Ch 15.
 :::
 
-## Anticipating questions
+## The executive summary is the report
 
-Answer in **three sentences**: direct response · evidence or reasoning · link back to the ask.
+- Most readers read the title, the executive summary, and the recommendations; some read figure captions; few read methods.
+- The executive summary is the **argument compressed** to about a page and a half, with evidence pointers inline and the recommendations included.
+- Headings are the second skeleton: "Findings" is weak; "Three ways the model's error rates differ across groups" is strong.
+- Test: give a colleague only the summary, headings, and captions. Can they say what you found, what you want, and who should do it?
 
-- "Who funded this?" Disclose; then why the finding stands.
-- "Isn't this overreaching?" Acknowledge; point to scope or carve-out.
-- "Are you the right expert?" Name the limit and what you do bring.
-- "Isn't this already handled?" Name the specific gap.
-- "Will this work?" Name a comparable jurisdiction; concede open questions.
+## Methods transparency
 
-If you do not know: say so and offer to follow up in writing.
+- How you got the data: when, from where, with what parameters.
+- A public repository with the code behind every figure (your audit pipeline with CI).
+- A datasheet-style note for each dataset.
+- **What the analysis cannot support.** This line separates reports people cite from reports people weaponize.
 
 ::: {.notes}
-Source: Book Ch 17 (Testimony). Committee members may or may not question witnesses; prepare anyway.
+Connect to Week 9 workpapers and Week 10 tests: they are the methods appendix.
 :::
 
-## State case: testifying to a Colorado General Assembly committee
+## The translation gap
 
-::: {.case-local}
-- Your audience: a **committee of the Colorado General Assembly** hearing a named bill or taking up an issue during the regular session (January to May).
-- Know before you write: how bills are assigned to committees, how to sign up to testify, the time limit per witness, whether remote testimony is allowed, and how written testimony is submitted and enters the record.
-- Your ask must be something the committee can do: for example, amend, pass, or not pass a bill.
-- Tie the ask to your Module 3 ledgers: the CORA exemption or remedy, or the Colorado AI Act provision, your evidence speaks to.
-- Prompt: **Which committee hears your bill or issue, and who on it needs to hear your number?**
-:::
+1. **Name the actor:** not "someone should regulate this" but the body, its authority, its calendar.
+2. **Name the remedy:** a specific disclosure, records release, audit provision, or contract clause; something that could be pasted into a draft rule or bill.
+3. **Name the trade-off:** the strongest objection, taken seriously, and why the recommendation still stands.
 
 ::: {.notes}
-TODO: pick bills or issues before Colorado General Assembly committees in March 2027 (open item in course-design.md section 9), and verify how committees take remote and written testimony, sign-up, and time limits. Show the official pages.
-TODO: re-check the Colorado AI Act's status and any pending amendments before students cite it.
+Source: Book Ch 15, "The translation gap."
 :::
 
-## US case: Frances Haugen's 2021 Senate testimony
+## US case: an AI Now Institute or Data & Society report
 
 ::: {.case-us}
-- A former employee testifying with internal documents about a platform's own research.
-- Watch for: the opening, how evidence is introduced, and how the ask is framed.
-- Prompt: **What made this testimony credible to senators? What did it rely on that you will not have?**
+- Read the executive summary and recommendations only.
+- Classify: inform or mobilize? Who is the named actor? Is there a trade-off?
+- Prompt: **What would you have to read in the body to trust the recommendations?**
 :::
 
 ::: {.notes}
-TODO: pick a 60–90 second clip and the matching transcript passage; verify the hearing date and committee.
+TODO: choose the specific report (title, year, link) and excerpt the executive summary.
 :::
 
-## Non-US case: civil society and the EU AI Act
+## Non-US case: Access Now, Derechos Digitales, or Paradigm Initiative
 
 ::: {.case-nonus}
-- Civil society organizations submitted written positions and joint statements during the negotiations.
-- Coalition submissions trade sharp individual voice for institutional weight.
-- Prompt: **When is a coalition statement stronger than individual testimony before a state legislative committee?**
+- Book Ch 15: Access Now's #KeepItOn reporting as mobilizing; Derechos Digitales as regional advocacy and legal input; Paradigm Initiative's *Londa* as country baselines for African civil society.
+- Different political economy: less foundation money, more distributed authorship, tighter ties to litigation and legislation.
+- Prompt: **Which features would travel to a Colorado state audience, and which would not?**
 :::
 
 ::: {.notes}
-TODO: select one civil society submission or joint statement (organization, date, link) to show; verify before class.
+TODO: choose one report and excerpt its summary and recommendations; verify title, year, and link.
+:::
+
+## State case: naming your institutional audience
+
+::: {.case-local}
+- Options: a Colorado legislative committee, a state agency, or a state task force.
+- For your choice: what is its authority, what is on its calendar, who on staff would read your report?
+- Tie the ask to the Colorado AI Act (SB 24-205) or state procurement only after verifying current provisions.
+:::
+
+::: {.notes}
+TODO: provide a short verified list of candidate bodies (committees of reference, relevant agencies, any AI-related task force) and their public pages.
+TODO: re-check the Colorado AI Act's status before students cite it.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** Haugen (2021), Senate testimony transcript
-**Critical:** a reading on the limits of whistleblower spectacle (TODO: assign)
+**Framing:** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections
+**Critical:** a reading on the "report and forget" cycle (TODO: assign)
 
-1. Testimony is a performance in a public forum. When does the performance help the record, and when does it replace it?
-2. Who is never invited to testify about the systems that affect them? How could your testimony make room for them rather than speak for them?
-3. Your evidence is records the county released to someone else's request and the state law behind its exemptions. What is the equivalent of a whistleblower's "inside knowledge" in your piece?
-
-::: {.notes}
-TODO: choose the critical reading (open item in course-design.md section 9).
-:::
-
-## Practice delivery in triads
-
-**Roles rotate every 5 minutes:** speaker · timer · committee member.
-
-1. Speaker delivers the oral statement (stop at the time limit, even mid-sentence).
-2. Committee member asks **one** question from the five types.
-3. Speaker answers in three sentences.
-4. Timer and committee member give feedback: Was the ask clear? Which sentence would you cut? What number stuck?
+1. The Handbook treats data stories as public goods. What does a report owe its readers that a news story does not?
+2. Why do so many reports get read once and forgotten? What in your installed-base note could prevent that for yours?
+3. Should a mobilizing report ever hide its uncertainty? Where is the line?
 
 ::: {.notes}
-Thursday's studio has the Piece 3 checklist, peer review, and the help queue; today is delivery only.
+TODO: choose the "report and forget" reading (open item in course-design.md section 9).
 :::
 
 ## Exit ticket
 
-> Write your ask in one sentence, and the time your statement ran in practice.
+> Write your Piece 3's first recommendation in one sentence: actor, action, and deadline.
 
 ## Before next time (Thu Mar 25, studio)
 
-- Bring a **full draft** of your written testimony (about 1,000 words) and a timed outline or rough recording of your oral statement.
-- Bring your technical artifact, runnable from the README: evidence ledger, extraction notebook, and exemptions and remedy ledger mapped to state law.
+- Bring a **full draft** of the report section (executive summary, methods, findings, recommendations).
+- Bring your audit repository with **green CI**.
 - Draft the installed-base note; INFO 5871: bring the methods memo draft.
 - Book pull request due **Fri Apr 2**.

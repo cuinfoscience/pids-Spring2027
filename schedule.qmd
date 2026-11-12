@@ -3,8 +3,7 @@ title: "Schedule"
 subtitle: "Spring 2027 · Tuesdays (ideas) and Thursdays (labs)"
 ---
 
-Chapters ("Ch") refer to the course textbook, which is grouped by theme; the
-course assigns its chapters out of order. Deadlines are 11:59 pm Mountain
+Chapters ("Ch") refer to the course textbook. Deadlines are 11:59 pm Mountain
 Time. The [course design specification](docs/course-design.md) has the full
 readings and cases for each meeting; [slides](slides/index.qmd) and
 [handouts](handouts/index.qmd) follow the same numbering.
@@ -15,57 +14,57 @@ readings and cases for each meeting; [slides](slides/index.qmd) and
 |---|---|---|---|
 | 1 | Thu Jan 7 | What is "the public interest," and who gets to say? | Ch 1; Washington and Cheung (2024); Stapleton et al. (2022) |
 | 2 | Tue Jan 12 | Public interest data infrastructuring | Ch 2; Keegan (2026) |
-| 2 | Thu Jan 14 | **Lab:** first request, first pull request | Ch 11; McGuinness and Schank (2021); Aula and Bowles (2023) |
+| 2 | Thu Jan 14 | **Lab:** first request, first pull request | Ch 3; McGuinness and Schank (2021); Aula and Bowles (2023) |
 
 ## Module 1: Journalism at the city level (enclosure → openness; op-ed)
 
 | Week | Date | Meeting | Read |
 |---|---|---|---|
-| 3 | Tue Jan 19 | Enclosure and the watchdog | Ch 3 (enclosure), Ch 6; Bruns (2019); Zong and Matias (2024) |
+| 3 | Tue Jan 19 | Enclosure and the watchdog | Ch 4, Ch 5; Bruns (2019); Zong and Matias (2024) |
 | 3 | Thu Jan 21 | **Lab:** reproduce "Machine Bias" | Angwin et al. (2016); Flores et al. (2016) |
-| 4 | Tue Jan 26 | Openness: posting is not publishing | Ch 3 (openness); Keegan (2026), Case 1 |
+| 4 | Tue Jan 26 | Openness: posting is not publishing | Ch 6; Keegan (2026), Case 1 |
 | 4 | Thu Jan 28 | **Lab:** a responsible scraper and a city dataset; preview the county's Public Records Archive | |
-| 5 | Tue Feb 2 | The op-ed | Ch 14; OpEd Project handbook; McMillan Cottom, *Thick* |
+| 5 | Tue Feb 2 | The op-ed | Ch 7; OpEd Project handbook; McMillan Cottom, *Thick* |
 | 5 | Thu Feb 4 | **Studio:** Piece 1 | **Piece 1 due Fri Feb 5** |
 
-## Module 2: Planning at the county level (erosion → ownership; public comment)
+## Module 2: Law at the county level (exemption → oversight; testimony)
 
 | Week | Date | Meeting | Read |
 |---|---|---|---|
-| 6 | Tue Feb 9 | Erosion and the planner's conscience | Ch 5 (erosion), Ch 9; Davidoff (1965); Denton et al. (2021) |
-| 6 | Thu Feb 11 | **Lab:** an erosion audit of county records | **Book issue due Fri Feb 12** |
-| 7 | Tue Feb 16 | Ownership, sovereignty, and refusal | Ch 5 (ownership), Ch 13; D'Ignazio and Klein (2020); Carroll et al. (2020) |
-| 7 | Thu Feb 18 | **Lab:** stewardship plan or refusal specification | |
-| 8 | Tue Feb 23 | The public comment, and studio for Piece 2 | Ch 18 |
+| 6 | Tue Feb 9 | Exemption: who must answer? | Ch 8, Ch 9; Pasquale (2016); Eubanks (2018) |
+| 6 | Thu Feb 11 | **Lab:** the records tracker and the evidence ledger | Warren et al. (2025); **book issue due Fri Feb 12** |
+| 7 | Tue Feb 16 | Oversight as remedy | Ch 10; Nielsen and Albiston (2006) |
+| 7 | Thu Feb 18 | **Lab:** from released PDFs to a table | |
+| 8 | Tue Feb 23 | Testimony, and studio for Piece 2 | Ch 11; Haugen (2021) |
 | 8 | Thu Feb 25 | *No class: Midsemester Reading Day* | **Piece 2 due Fri Feb 26** |
 
-## Module 3: Law at the state level (exemption → oversight; testimony)
+## Module 3: Assurance at the state level (audit-washing → oversight; report)
 
 | Week | Date | Meeting | Read |
 |---|---|---|---|
-| 9 | Tue Mar 2 | Exemption: who must answer? | Ch 4 (exemption), Ch 7; Pasquale (2016); Eubanks (2018) |
-| 9 | Thu Mar 4 | **Lab:** the evidence ledger and the statute | Warren et al. (2025) |
-| 10 | Tue Mar 9 | Oversight as remedy | Ch 4 (oversight); Nielsen and Albiston (2006) |
-| 10 | Thu Mar 11 | **Lab:** from state documents to a table | |
+| 9 | Tue Mar 2 | Accounting's public interest mandate, and audit-washing | Ch 12; Raji et al. (2020); Goodman and Trehu (2023) |
+| 9 | Thu Mar 4 | **Lab:** a disaggregated audit | |
+| 10 | Tue Mar 9 | Engineering's duty to the public; procurement as governance | Ch 13, Ch 14; Petroski (1992) or Vaughan (1996); Miceli et al. (2022) |
+| 10 | Thu Mar 11 | **Lab:** test the audit | |
 | 11 | Mar 16, 18 | *Spring Break* | |
-| 12 | Tue Mar 23 | Testimony, at the state capitol | Ch 17; Haugen (2021) |
+| 12 | Tue Mar 23 | The report | Ch 15; *The Data Journalism Handbook* |
 | 12 | Thu Mar 25 | **Studio:** Piece 3 | **Piece 3 due Fri Mar 26** |
 
-## Module 4: Assurance at the national level (audit-washing → oversight; report)
+## Module 4: Planning at the federal level (erosion → ownership; public comment)
 
 | Week | Date | Meeting | Read |
 |---|---|---|---|
-| 13 | Tue Mar 30 | Accounting's public interest mandate, and audit-washing | Ch 8; Raji et al. (2020); Goodman and Trehu (2023) |
-| 13 | Thu Apr 1 | **Lab:** a disaggregated audit | **Book PR due Fri Apr 2** |
-| 14 | Tue Apr 6 | Engineering's duty to the public; procurement as governance | Ch 10, Ch 12; Petroski (1992) or Vaughan (1996); Miceli et al. (2022) |
-| 14 | Thu Apr 8 | **Lab:** test the audit | |
-| 15 | Tue Apr 13 | The report | Ch 15; *The Data Journalism Handbook* |
+| 13 | Tue Mar 30 | Erosion and the planner's conscience | Ch 16, Ch 17; Davidoff (1965); Denton et al. (2021) |
+| 13 | Thu Apr 1 | **Lab:** an erosion audit of a federal dataset | **Book PR due Fri Apr 2** |
+| 14 | Tue Apr 6 | Ownership, sovereignty, and refusal | Ch 18, Ch 19; D'Ignazio and Klein (2020); Carroll et al. (2020) |
+| 14 | Thu Apr 8 | **Lab:** stewardship plan or refusal specification | |
+| 15 | Tue Apr 13 | The public comment | Ch 20 |
 | 15 | Thu Apr 15 | **Studio:** Piece 4 | **Piece 4 due Fri Apr 16** |
 
 ## Closing
 
 | Week | Date | Meeting | Read |
 |---|---|---|---|
-| 16 | Tue Apr 20 | The limits of the framework; archiving workshop | Ch 19, Ch 20; Keegan (2026), critiques and discussion; INFO 5871: Ch 16 |
+| 16 | Tue Apr 20 | The limits of the framework; archiving workshop | Ch 22, Ch 23; Keegan (2026), critiques and discussion; INFO 5871: Ch 21 |
 | 16 | Thu Apr 22 | Book showcase and final studio | **Book PR merged and presented** |
 | Finals | Thu Apr 29 | | **Final project due** |

@@ -59,7 +59,7 @@ An environment records which version of each library your analysis used. That
 is part of what makes your technical artifacts reproducible, which is 30% of
 every portfolio piece. It also keeps this course from breaking the libraries of
 another project. Later labs add a few libraries (for example `fairlearn`,
-`scikit-learn`, and `folktables` in Week 13). Each lab handout gives the install
+`scikit-learn`, and `folktables` in Week 9). Each lab handout gives the install
 line when you need it.
 
 > **Note:** do all coursework in Python and plain text. Do not use spreadsheet
