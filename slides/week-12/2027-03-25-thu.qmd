@@ -1,15 +1,15 @@
 ---
 title: "Studio: Piece 3"
-subtitle: "Week 12 · Thu March 25, 2027 · Module 3: Assurance at the state level"
+subtitle: "Week 12 · Thu March 25, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
 
 By the end of studio you have:
 
-1. Checked Piece 3 against the four-part checklist and the rubric.
+1. Checked Piece 3 against the checklist.
 2. Run the three-layer skeleton test on your report with a classmate.
-3. Had a classmate clone your audit and run it (and seen CI green).
+3. Had a classmate clone your audit and run it.
 4. A revision plan for the next 36 hours.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,39 +17,32 @@ By the end of studio you have:
 | Min | Block |
 |---:|---|
 | 5 | Goals; studio norms |
-| 10 | Piece 3 checklist and rubric reminder |
+| 10 | Piece 3 checklist |
 | 25 | Peer review: report skeleton test, then artifact run |
 | 25 | Work time with the help queue |
-| 5 | Submission logistics; book PR reminder |
+| 5 | Submission logistics |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M3, Assurance, final session
-- **Level of government:** **State**
 - **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
-- **Genre:** **Report** section for a named Colorado state body (~2,000 words)
+- **Genre:** **Report** section (~2,000 words) for a named body that can act
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**
 
 ## Piece 3 checklist
 
-1. **Technical artifact**: disaggregated audit with **manifest, thresholds, changelog**, and **tests that run in CI**.
-2. **Public text**: report section for a named Colorado state body: executive summary, methods, findings, recommendations (~2,000 words).
-3. **Installed-base note** (~300 words): pressure met; elements built and missing; provenance, license, AI-use disclosure.
-4. **Graduate methods memo** (INFO 5871, 750–1,000 words; at least five scholarly sources; defend one methodological choice).
+Piece 3 is a **technical artifact** plus a **public text**:
 
-## Rubric reminder (100 points)
+1. **Technical artifact**: a disaggregated audit with a **manifest** and **thresholds**.
+2. **Public text**: a report section of about 2,000 words for a named body that can act, with an **executive summary, methods, findings, and recommendations**.
+3. **README**: how to run the audit, and a disclosure of any AI use (which tool, for what purpose).
 
-| Criterion | Points |
-|---|---:|
-| Technical soundness and reproducibility | 30 |
-| Public text: argument, evidence, and genre fit for the named audience | 30 |
-| Installed-base note: provenance, documentation, honest gaps | 20 |
-| Critical framing: pressure, value, lineage, and the counter-case | 20 |
-
-- Counter-cases for M3: EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories.
-- INFO 5871 memos are scored inside "critical framing."
+::: {.notes}
+Tests, CI, and a changelog from the Week 9 and 10 labs strengthen the audit but are not piece requirements.
+Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the report.
+:::
 
 ## Peer-review protocol {.smaller .scrollable}
 
@@ -61,31 +54,30 @@ By the end of studio you have:
 
 Then the author shows the full draft: where was the missing answer hiding?
 
-**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs `make audit` and `pytest`, checks the CI badge or latest run, and reads the manifest. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count.
+**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs the audit as the README says, and reads the manifest and thresholds. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count.
 
 ::: {.notes}
-The skeleton test comes from Book Ch 15's Missing Manual.
+The skeleton test comes from Book Ch 15 (the report).
 :::
 
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **CI** (Actions failing), **audit** (metrics, small cells, recoding), **report** (summary, recommendations, audience), **note** (installed-base elements).
+- Categories: **runs?** (environment, paths), **audit** (metrics, small cells, recoding), **report** (summary, recommendations, audience), **README** (provenance, AI-use disclosure).
 - Instructor works in order; peers who have solved the same issue are encouraged to help.
 
 ::: {.notes}
-TODO: set up the help-queue doc. Have a known-good `ci.yml` and `requirements.txt` ready to share.
+TODO: set up the help-queue doc. Have a known-good `requirements.txt` ready to share.
 :::
 
 ## Submission logistics
 
 - Submit by **Fri Mar 26, 11:59 pm**.
-- Audit repository at a tagged commit with a passing CI run.
-- Report section, installed-base note (and methods memo): TODO submission location.
-- **Book pull request due Fri Apr 2.**
+- Audit repository at a tagged commit.
+- Report section: submit through Canvas, with everything also in your portfolio repository.
 
 ::: {.notes}
-TODO: confirm submission mechanism and naming convention.
+TODO: confirm the file-naming convention.
 :::
 
 ## Exit ticket
@@ -95,8 +87,7 @@ TODO: confirm submission mechanism and naming convention.
 ## Before next time (Tue Mar 30)
 
 - **Submit Piece 3** by Fri Mar 26, 11:59 pm.
-- **Read:** Book Ch 16 (Erosion) and Ch 17 (Planning).
+- **Read:** Book Ch 5 (Erosion) and Ch 9 (Planning).
 - **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
 - **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
 - **Supplementary:** Gebru et al. (2021), "Datasheets for datasets"; Gaffney and Matias (2018), "Caveat emptor"; Keegan (2026), Case 3.
-- Open your **book pull request** by **Fri Apr 2**.

@@ -1,6 +1,6 @@
 ---
 title: "Erosion and the planner's conscience"
-subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Planning at the federal level"
+subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
@@ -16,7 +16,7 @@ By the end of class you can:
 
 | Min | Block |
 |---:|---|
-| 5 | Module 4 launch; **book PR due Fri Apr 2** |
+| 5 | Module 4 launch: what Piece 4 asks of you |
 | 15 | Erosion: link rot, deprecation, project time vs. infrastructure time |
 | 10 | US anchor: federal dataset removals and volunteer preservation |
 | 10 | The planner's conscience: advocacy planning |
@@ -30,10 +30,10 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M4, Planning (+ civic tech, refusal) (Weeks 13–15)
-- **Level of government:** **Federal**
+- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
 - **Pressure → value:** **Erosion → Ownership** (stewardship, collective governance, sovereignty, refusal)
 - **Genre:** **Public comment** on a live federal rulemaking, ready to submit on regulations.gov
-- **Piece 4 due:** **Fri Apr 16, 11:59 pm**
+- **Piece 4 due:** **Fri Apr 16, 11:59 pm**: evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification
 
 ## Erosion: what can be remembered?
 
@@ -44,7 +44,7 @@ By the end of class you can:
 - Question to pose: **Whose job description includes keeping this dataset alive in ten years?**
 
 ::: {.notes}
-Source: Book Ch 16.
+Source: Book Ch 5 (erosion).
 TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class.
 :::
 
@@ -66,7 +66,7 @@ Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementa
 
 - Robert Moses (Week 1) computed the public interest as an expert and imposed it.
 - **Davidoff (1965):** there is no single neutral public interest; there are many publics with conflicting interests. Planners should make conflicts legible and advocate for under-served communities.
-- Arnstein's ladder of participation: from manipulation to citizen control (Book Ch 17).
+- Arnstein's ladder of participation: from manipulation to citizen control (Book Ch 9).
 - For data work: a choropleth, a category, a stakeholder list are each a **theory** of whose interests count. Name it and defend it.
 
 ::: {.notes}
@@ -75,8 +75,8 @@ Callback to Week 1's Moses case closes the loop on "who gets to say."
 
 ## Who was missing from the room
 
-- A **stakeholder map** records who each party is, what it wants, its formal and informal power, and whether it was in the room (Book Ch 17).
-- For a federal dataset: producers, funders, mandates, downstream users (state and county agencies, journalists, researchers), the people described, volunteer mirrors.
+- A **stakeholder map** records who each party is, what it wants, its formal and informal power, and whether it was in the room (Book Ch 9).
+- For a federal dataset: producers, funders, mandates, downstream users (other public agencies, journalists, researchers), the people described, volunteer mirrors.
 - When a series is retired, usually only the program and budget offices were in the room.
 - **Geographic imagination:** every map argues about what counts as "the area."
 
@@ -124,6 +124,5 @@ Prompt 3 sets up next week's refusal material.
 
 ## Before next time (Thu Apr 1, lab)
 
-- Skim the Book Ch 16 tutorial (link-rot audit, Wayback recovery, datasheet) and the Ch 17 stakeholder map section.
+- Skim the Book Ch 5 (erosion) tutorial on link-rot audits, Wayback recovery, and datasheets, and the stakeholder map in Ch 9 (planning).
 - Collect **20–30 URLs** related to your federal dataset (landing pages, documentation, download links, citations to it).
-- **Open your book pull request by Fri Apr 2.**

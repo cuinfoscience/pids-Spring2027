@@ -1,6 +1,6 @@
 ---
 title: "Ownership, sovereignty, and refusal"
-subtitle: "Week 14 · Tue April 6, 2027 · Module 4: Planning at the federal level"
+subtitle: "Week 14 · Tue April 6, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
@@ -29,21 +29,21 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Level of government:** **Federal**
+- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
 - **Pressure → value:** Erosion → **Ownership** (stewardship, collective governance, sovereignty, refusal)
 - **Genre:** public comment (next week)
-- **Piece 4 due:** **Fri Apr 16**: erosion audit **plus** a stewardship plan **or** a refusal specification
+- **Piece 4 due:** **Fri Apr 16**: an evaluation of a federal dataset's erosion **plus** a stewardship plan **or** a refusal specification
 
 ## Two senses of ownership
 
 - **Private control:** title, exclusion, sale.
 - **Stewardship:** responsibility over time for evidence others depend on, including the authority to decide use and non-use.
 - **Data trusts:** an independent steward holds data rights on behalf of a group, with fiduciary-style duties.
-- Legal title is not practical control (Book Ch 14, 18): a vendor that holds the database controls it, whoever "owns" it.
+- Legal title is not practical control (Book Ch 12, 5): a vendor that holds the database controls it, whoever "owns" it.
 - Question to pose: **Who owns your federal dataset in each sense?**
 
 ::: {.notes}
-Source: Book Ch 18, "Two senses of the word" and "Data trusts, briefly."
+Source: Book Ch 5 (ownership).
 TODO: add one real data-trust example with a source, or omit.
 :::
 
@@ -57,7 +57,7 @@ TODO: add one real data-trust example with a source, or omit.
 | **Wind-down** | How does the project end without destroying the evidence? |
 | **Access** | Open, tiered, or refused? Who decides, and how is it reviewed? |
 
-- "My GitHub account" is not a custody plan (Book Ch 16, 22).
+- "My GitHub account" is not a custody plan (Book Ch 5, 19).
 
 ## Non-US case: Indigenous data sovereignty
 
@@ -77,7 +77,7 @@ TODO: add one concrete Te Mana Raraunga example with a source.
 ## US refusal case: the "Algorithmic Ecology"
 
 ::: {.case-us}
-- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 19).
+- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 13).
 - Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
 - Organizing preceded and accompanied the end of programs it targeted.
 - Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
@@ -85,10 +85,10 @@ TODO: add one concrete Te Mana Raraunga example with a source.
 :::
 
 ::: {.notes}
-TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 19 references before stating them.
+TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 13 references before stating them.
 :::
 
-## Federal case: who stewards your federal dataset?
+## Policy case: who stewards your federal dataset?
 
 ::: {.case-local}
 - Return to the federal dataset you audited last Thursday.
@@ -105,7 +105,7 @@ The answer feeds directly into Piece 4's choice between a stewardship plan and a
 
 ## Refusal as design
 
-A refusal specification answers (Book Ch 19):
+A refusal specification answers (Book Ch 13):
 
 1. What would you **not collect**, and why?
 2. What would you **collect differently**?
@@ -145,6 +145,6 @@ Prompt 2 anticipates the Week 16 critique "records over refusal."
 
 ## Before next time (Thu Apr 8, lab)
 
-- Skim the Book Ch 19 tutorial (category audit and refusal specification) and the Ch 18 tutorial (tiered access, access policy, threat model).
+- Skim the Book Ch 13 (data justice and refusal) tutorial on category audits and refusal specifications, and the Ch 5 (ownership) tutorial on tiered access, access policies, and threat models.
 - Bring your federal dataset (or a documented sample) and its datasheet.
-- If you choose stewardship: skim Book Ch 22, "A preservation plan."
+- If you choose stewardship: skim the preservation plan tutorial in Book Ch 19 (archiving).

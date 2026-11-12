@@ -1,6 +1,6 @@
 ---
 title: "Lab: test the audit"
-subtitle: "Week 10 · Thu March 11, 2027 · Module 3: Assurance at the state level"
+subtitle: "Week 10 · Thu March 11, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
@@ -29,10 +29,9 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M3, Assurance (Weeks 9–10, 12)
-- **Level of government:** **State**
 - **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
 - **Genre:** report (Week 12)
-- **Piece 3 due:** **Fri Mar 26**: "tests that run in continuous integration" is part of the technical artifact
+- **Piece 3 due:** **Fri Mar 26**; tests and CI make your audit more trustworthy, but they are lab practice, not a piece requirement
 
 ## Setup and prerequisites {.smaller .scrollable}
 
@@ -50,7 +49,7 @@ audit-pipeline/
 ```
 
 ::: {.notes}
-Book Ch 13 builds on a COMPAS fixture; we adapt it to the Colorado ACS audit.
+Book Ch 10 builds on a COMPAS fixture; we adapt it to the Colorado ACS audit.
 :::
 
 ## Step 1: the fixture
@@ -87,7 +86,7 @@ def test_bounds(df, col, low, high):
 
 ::: {.notes}
 TODO: set bounds from the ACS PUMS data dictionary for the variables students use; the values above are placeholders.
-Missing Manual (Ch 13): reach for `parametrize` early.
+Practical point (Ch 10): reach for `parametrize` early.
 :::
 
 ## Step 3: regression test on a snapshot {.smaller .scrollable}
@@ -114,7 +113,7 @@ def test_audit_matches_snapshot():
 5. **Checkpoint 4:** two commits (bug, fix) and a failing-then-passing test run.
 
 ::: {.notes}
-Book Ch 13 uses a cents-to-dollars bug; a recoding bug is closer to how audits actually go wrong.
+Book Ch 10 uses a cents-to-dollars bug; a recoding bug is closer to how audits actually go wrong.
 :::
 
 ## Step 5: continuous integration {.smaller .scrollable}
@@ -176,5 +175,4 @@ git push
 - **Read:** Book Ch 15 (Reports).
 - **Read (framing):** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections.
 - **Read (critical):** a reading on the "report and forget" cycle (TODO: instructor to assign).
-- Choose your Piece 3 audience: a **named** Colorado legislative committee, state agency, or state task force.
-- Book pull request due **Fri Apr 2**: use the break to draft it.
+- Choose your Piece 3 audience: a **named** body that can act on your findings.

@@ -1,6 +1,6 @@
 ---
 title: "The public comment"
-subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning at the federal level"
+subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
@@ -20,7 +20,7 @@ By the end of class you can:
 | 10 | Notice-and-comment rulemaking |
 | 10 | The substantive comment standard; the shape of a comment |
 | 10 | Demo: the regulations.gov API |
-| 10 | Federal case: reading our NPRM for its questions |
+| 10 | Policy case: reading our NPRM for its questions |
 | 5 | Non-US comparison: consultation outside the US |
 | 5 | Vote: the class's critical reading for Week 16 |
 | 15 | Discussion: effective comment vs. mass comment campaigns |
@@ -30,7 +30,7 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15), final week
-- **Level of government:** **Federal**
+- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
 - **Pressure → value:** Erosion → **Ownership**
 - **Genre:** **Public comment**: substantive, on a live federal rulemaking, ready to submit on regulations.gov
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm** (studio Thursday)
@@ -40,7 +40,7 @@ By the end of class you can:
 - An agency publishes a proposed rule (NPRM) with its legal authority, analysis, proposed text, and usually **numbered questions** for the public.
 - A comment period opens; anyone can submit; the comments become part of the administrative record.
 - The agency issues a final rule and must respond to significant comments.
-- State and local equivalents exist (for example, Colorado rulemaking via the *Colorado Register*; written comment to city councils) (Book Ch 20).
+- Other venues have equivalents (for example, Colorado rulemaking via the *Colorado Register*; written comment to a city council) (Book Ch 18).
 - Question to pose: **Why do data scientists rarely use this genre?**
 
 ::: {.notes}
@@ -51,7 +51,7 @@ TODO: verify the statutory basis (Administrative Procedure Act section) and the 
 
 - **Substantive:** responds to specific provisions by section, offers evidence the agency does not have, and proposes specific changes.
 - **Form letter:** identical text from a campaign; counted as sentiment, not as argument.
-- Courts reviewing a rule look for whether the agency engaged substantive comments (Book Ch 20).
+- Courts reviewing a rule look for whether the agency engaged substantive comments (Book Ch 18).
 - **Shape:** header (name, affiliation, docket number, NPRM title, Federal Register citation) · introduction (standing, sections addressed, position) · body organized by NPRM question or section · conclusion with numbered proposed changes · exhibits.
 - Best paragraph: names the question, cites the section, proposes redlined text.
 
@@ -75,11 +75,11 @@ for d in r.json()["data"][:5]:
 - Responses follow JSON:API: fields live under `attributes`.
 
 ::: {.notes}
-Book Ch 20 warns the API has changed several times; TODO: test this call the week of class.
+Book Ch 18 warns the API has changed several times; TODO: test this call the week of class.
 Never put the API key in code or commit it; environment variable only.
 :::
 
-## Federal case: our live rulemaking
+## Policy case: our live rulemaking
 
 ::: {.case-local}
 - The class's live federal rulemaking: **TODO** (docket ID, agency, title, comment deadline).
@@ -90,7 +90,7 @@ Never put the API key in code or commit it; environment variable only.
 
 ::: {.notes}
 TODO: pick the live federal rulemaking(s) in early April 2027 (open item in course-design.md section 9); confirm the comment period is open through at least Apr 16.
-Book Ch 20 includes a question-extraction routine for the Federal Register HTML; adjust selectors per document.
+Book Ch 18 includes a question-extraction routine for the Federal Register HTML; adjust selectors per document.
 :::
 
 ## Non-US comparison: consultation outside the US
@@ -137,5 +137,4 @@ TODO: choose both readings (open item in course-design.md section 9).
 
 - Bring a **full draft** of your public comment (header, introduction, responses by question, proposed changes, exhibits list).
 - Bring your erosion audit and stewardship plan or refusal specification, runnable from the README.
-- Draft the installed-base note; INFO 5871: bring the methods memo draft.
-- Your **book pull request** should be in review: respond to reviewers, and review at least one classmate's PR this week if you have not reached three.
+- Draft the README, including a disclosure of any AI use.

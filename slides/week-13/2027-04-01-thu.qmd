@@ -1,6 +1,6 @@
 ---
 title: "Lab: an erosion audit of a federal dataset"
-subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Planning at the federal level"
+subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
@@ -28,10 +28,10 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Level of government:** **Federal**
+- **Policy case:** a federal dataset at risk
 - **Pressure → value:** **Erosion** → Ownership
 - **Genre:** public comment (Week 15)
-- **Piece 4 due:** **Fri Apr 16**; today builds the "erosion audit (link rot, Wayback recovery, datasheet)"
+- **Piece 4 due:** **Fri Apr 16**; today builds the evaluation of your federal dataset's erosion (link rot, Wayback recovery, datasheet)
 
 ## Setup and prerequisites
 
@@ -39,9 +39,8 @@ By the end of lab you can:
 - `urls.txt`: 20–30 URLs about your federal dataset.
 - A `User-Agent` naming you and the course.
 - **Checkpoint 0:** `urls.txt` loads into a list.
-- **Book PR due tomorrow (Fri Apr 2).**
 
-## Step 1: link-rot audit (Book Ch 16) {.smaller .scrollable}
+## Step 1: link-rot audit (Book Ch 5) {.smaller .scrollable}
 
 1. Use `classify_url()` to fetch each URL (timeout, redirects allowed) and record status, final URL, and category.
 2. Categories: `ok`, `redirect_same_host`, `redirect_offsite`, `client_error`, `server_error`, `timeout`, `dns_fail`.
@@ -82,7 +81,7 @@ def find_capture(url, timestamp=None):
 TODO: confirm the Availability API endpoint and Save Page Now behavior (rate limits, login requirement) the week of class.
 :::
 
-## Step 3: the datasheet (Gebru et al. 2021; Book Ch 16) {.smaller .scrollable}
+## Step 3: the datasheet (Gebru et al. 2021; Book Ch 5) {.smaller .scrollable}
 
 Fill the seven sections for your federal dataset:
 
@@ -100,7 +99,7 @@ Fill the seven sections for your federal dataset:
 Blank maintenance fields are a finding: no named maintainer means no plan for erosion.
 :::
 
-## Step 4: stakeholder map (Book Ch 17) {.smaller .scrollable}
+## Step 4: stakeholder map (Book Ch 9) {.smaller .scrollable}
 
 1. In `stakeholders.yaml`, list producers, funders, mandates, downstream users, the people described, and volunteer mirrors.
 2. For each: `interests`, `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
@@ -139,8 +138,7 @@ git push
 
 ## Before next time (Tue Apr 6)
 
-- **Read:** Book Ch 18 (Ownership) and Ch 19 (Critical Data Studies, Data Justice, and Refusal).
+- **Read:** Book Ch 5 (Ownership) and Ch 13 (Critical Data Studies, Data Justice, and Refusal).
 - **Read (framing):** D'Ignazio and Klein (2020), *Data Feminism*, selections.
 - **Read (critical):** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
 - **Supplementary:** Taylor (2017), "What is data justice?"; Garcia et al. (2022), "No!"
-- **Book pull request due Fri Apr 2.**

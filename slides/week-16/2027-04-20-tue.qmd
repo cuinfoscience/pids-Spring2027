@@ -1,5 +1,5 @@
 ---
-title: "The limits of the framework; archiving"
+title: "The limits of the framework"
 subtitle: "Week 16 · Tue April 20, 2027 · Closing"
 ---
 
@@ -9,8 +9,8 @@ By the end of class you can:
 
 1. State the realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring, and apply one to your own work.
 2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, the state as partner and threat.
-3. Deposit a test record to the Zenodo sandbox with complete metadata.
-4. Plan the real Zenodo deposit and DOI for your final project.
+3. Use one critique or blind spot to sharpen the piece you will take forward.
+4. Sketch your final-project plan: which piece, how you will deepen it, and which genre you will recast it in.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -19,34 +19,31 @@ By the end of class you can:
 | 5 | Final project overview |
 | 20 | Five critiques (Keegan 2026, "Anticipating critiques") |
 | 5 | Four blind spots of this course |
-| 10 | Discussion: Keegan (2026) and the class-chosen critical reading |
-| 30 | Workshop: deposit to Zenodo (practice in the Zenodo sandbox) and mint a DOI |
+| 25 | Discussion: Keegan (2026) and the class-chosen critical reading |
+| 15 | Final-project studio: plan your deepening and your recast |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** Closing (Week 16)
-- **Level of government:** all four, looking back
 - **Pressure → value:** the limits of the framework itself
-- **Genre:** **archival deposit** (plus a recast genre for the final project)
-- **Due:** book PR merged and showcase **Thu Apr 22**; **final project Thu Apr 29, 11:59 pm**
+- **Genre:** your recast genre for the final project
+- **Next:** book showcase and final studio on Thursday
 
 ## Final project, in one slide
 
-Choose one of your four pieces and:
+Choose one of your four pieces and take it further:
 
-- **Deepen** it: new data, a second level of government, a comparison with the non-US counter-case, or a fix for the gaps in your installed-base note.
-- **Recast** it in a different one of the course's four genres (for example, the Piece 3 audit as an op-ed; INFO 5871 may use the research proposal, Book Ch 21).
-- **Archive** the final artifact and text on Zenodo, or another repository that mints a **DOI**. A DOI is required; an Internet Archive item identifier does not meet the requirement.
-- **Optional:** file a new CORA request for new records, with the instructor's approval. Agencies typically have 3 working days, extendable by up to 7, so file early.
-- **Reflect** in a 500-word memo: whose interests it serves and might harm; who was not consulted; where the framework fails for this case; what you would do with more time.
-
-A submission without the reflection memo or the deposit is incomplete. **Rubric:** to be decided.
+- **Deepen** the analysis: new data, a second jurisdiction, a comparison with the counter-case, or a fix for gaps you found.
+- **Recast** it in a different genre from the one you used (for example, the Piece 3 audit as an op-ed).
+- **Optional:** with the instructor's approval, file a new CORA request. File early: agencies typically have 3 working days to respond and can extend by up to 7 more.
+- Disclose any AI use in the project's README.
+- **Rubric:** to be decided.
 
 ::: {.notes}
-TODO: the final-project rubric is still to be decided (course-design.md section 9); update this slide once it is.
-TODO: the rules for optional final-project CORA requests (approval, filing deadline, who pays fees) are still to be decided (course-design.md section 9).
+TODO: the final-project rubric is still to be decided; update this slide once it is.
+TODO: the rules for optional final-project CORA requests (approval, filing deadline, who pays fees) are still to be decided.
 :::
 
 ## Five critiques {.smaller .scrollable}
@@ -73,75 +70,43 @@ Run as a jigsaw: five groups, one critique each, 8 minutes to prepare, 2 minutes
 - Prompt: **Which blind spot most affects the piece you are taking forward?**
 
 ::: {.notes}
-Students should address at least one of these in the reflection memo.
+Ask students to keep one blind spot in view as they plan the final project.
 :::
 
 ## Discussion: framing and critical readings
 
 **Framing:** Keegan (2026), "Anticipating critiques" and "Discussion"
 **Critical:** the reading the class chose in Week 15 (TODO: insert title)
-**INFO 5871:** Book Ch 21
 
 1. Which of the five critiques does the class-chosen reading make most forcefully? Does Keegan's response hold?
 2. Across the four modules, where did the framework help you see something you would otherwise have missed? Where did it get in the way?
 3. If you rewrote one chapter of the book after this term, which critique would shape the rewrite?
+4. Which blind spot most affects the piece you are taking forward, and what would it take to address it in your deepening?
 
 ::: {.notes}
-Prompt 3 connects to Thursday's book showcase.
+Prompts 1 and 2 as a whole-class discussion (about 15 minutes); prompts 3 and 4 in small groups (about 10 minutes).
+Prompt 3 connects to Thursday's book showcase; prompt 4 leads into the studio block.
 :::
 
-## Workshop: preservation formats first
+## Final-project studio: plan your deepening and recast
 
-- Tabular: CSV (UTF-8) primary; Parquet companion. Not Excel.
-- Documents: Markdown or plain text (plus PDF for the public text). Not Word alone.
-- Images: PNG or TIFF.
-- Code: plain `.py` files, with notebooks exported to HTML alongside.
-- Include: README, datasheet, LICENSE, preservation plan, and your reflection memo.
-- **Checkpoint 1:** a `deposit/` folder with converted files and a checksum list.
+**Individually (5 min),** write three sentences:
 
-::: {.notes}
-Source: Book Ch 22, "Preservation-appropriate formats."
-:::
+1. The piece you will take forward, and what you found in it.
+2. How you will deepen it: new data, a second jurisdiction, a counter-case comparison, or a fix for a gap.
+3. The new genre, and who its audience is.
 
-## Workshop: Zenodo sandbox (practice first) {.smaller .scrollable}
-
-1. Create a personal access token on the **sandbox** with deposit scopes; store it in an environment variable.
-2. Create an empty deposition; upload files to its bucket.
-3. Attach metadata: title, upload type, description, creators with affiliation, keywords, license, related identifiers (your repository; your source data).
-4. Publish on the sandbox; check the test DOI and the record page.
-5. **Checkpoint 2:** a sandbox record URL.
-
-```python
-ZENODO = "https://sandbox.zenodo.org/api"   # switch to zenodo.org for the real deposit
-PARAMS = {"access_token": os.environ["ZENODO_SANDBOX_TOKEN"]}
-dep = requests.post(f"{ZENODO}/deposit/depositions",
-                    params=PARAMS, json={}).json()
-# upload files to dep["links"]["bucket"], PUT metadata, then POST .../actions/publish
-```
+**Pairs (10 min):** swap plans. Reviewer asks: Is the deepening feasible by Apr 29? What can the new audience do with it? Which critique from today should the project answer?
 
 ::: {.notes}
-Book Ch 22 has the full four-step script. Sandbox DOIs are not real; publishing on the real Zenodo mints a DOI and makes the record's files immutable, so students should only publish there when the final project is ready.
-TODO: confirm current Zenodo token scopes and sandbox behavior the week of class.
-:::
-
-## Optional: an Internet Archive mirror
-
-- **The DOI is required; the mirror is not.** An Internet Archive item identifier alone does not meet the final-project requirement.
-- If you want a second copy: `pip install internetarchive`; run `ia configure` once; choose a permanent, descriptive identifier; upload with Dublin Core metadata.
-- **Verify:** fetch the item back and compare server checksums to yours; an HTTP 200 does not guarantee non-empty files.
-- Link the mirror to your Zenodo record with `related_identifiers`: a federated pair.
-
-::: {.notes}
-Book Ch 22: the client can report success on uploads that produced zero-byte files; always verify.
-Only cover this if time allows; the Zenodo sandbox workshop comes first.
+Students who are considering a new CORA request should talk to the instructor today; approval comes first, and agency response times are short but can be extended.
 :::
 
 ## Exit ticket
 
-> Paste your Zenodo sandbox record URL, and name the critique you will address in your reflection memo.
+> Name the piece you will take forward, how you will deepen it, and the genre you will recast it in. Then name the critique you most want your final project to answer.
 
 ## Before next time (Thu Apr 22)
 
-- **Book showcase:** your chapter-scale pull request must be **merged by Thu Apr 22**. Prepare a short presentation: what you changed, why, and what the book still gets wrong (TODO: time limit per student).
-- Bring your final-project plan (deepen, recast, archive, reflect) for the final studio.
-- **Final project due Thu Apr 29, 11:59 pm.**
+- **Book showcase:** prepare a short presentation of your contributions to the textbook: what you changed, why, and what the book still gets wrong (TODO: time limit per student). INFO 5871: present your chapter revision.
+- Bring your final-project plan (deepen and recast) for the final studio.

@@ -1,6 +1,6 @@
 ---
 title: "Openness: posting is not publishing"
-subtitle: "Week 4 · Tue January 26, 2027 · Module 1: Journalism at the city level"
+subtitle: "Week 4 · Tue January 26, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
@@ -29,7 +29,7 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5)
-- **Level of government:** **City** (Boulder; Denver)
+- **Local case:** City of Boulder and City and County of Denver open data and council records
 - **Pressure → value:** Enclosure → **Openness** (today: the value, defined operationally)
 - **Genre:** op-ed (workshop next Tuesday)
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
@@ -42,7 +42,7 @@ By the end of class you can:
 - A publication = document + record about it + citable handle + institutional commitment that the handle resolves.
 
 ::: {.notes}
-Source: Book Ch 6, "Posting is not publishing." FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 6 adds legibility to publics.
+Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics.
 TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
 :::
 
@@ -58,7 +58,7 @@ TODO: show a real city portal dataset page and walk through what is and is not t
 - Question to pose: **Who does a non-commercial clause actually stop?**
 
 ::: {.notes}
-Source: Book Ch 6, "Licensing as a governance choice."
+Source: Book Ch 3 (openness).
 Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
 :::
 
@@ -73,7 +73,7 @@ motivation · composition · collection process · preprocessing · uses · dist
 - Piece 1 requires a **provenance file**; Thursday you write one.
 
 ::: {.notes}
-Sources: Book Ch 6 (README and datasheet); Gebru et al. (2021) for datasheets (Week 13 supplementary).
+Sources: Book Ch 3 (openness) for the README and datasheet; Gebru et al. (2021) for datasheets (Week 13 supplementary).
 :::
 
 ## US case: ProPublica publishes the data
@@ -86,7 +86,7 @@ Sources: Book Ch 6 (README and datasheet); Gebru et al. (2021) for datasheets (W
 :::
 
 ::: {.notes}
-Callback to Thursday's lab. Book Ch 5 "In the Public Interest" callout makes this argument.
+Callback to Thursday's lab. Book Ch 6 (journalism) makes this argument.
 :::
 
 ## Non-US counter-case: openness among collaborators
@@ -98,7 +98,7 @@ Callback to Thursday's lab. Book Ch 5 "In the Public Interest" callout makes thi
 :::
 
 ::: {.notes}
-This sets up tiered access (Book Ch 18) in Module 4.
+This sets up tiered access (Book Ch 5, ownership) in Module 4.
 TODO: if time allows, add one documented example of how the consortium governed access (cite source).
 :::
 
@@ -129,7 +129,7 @@ No separate critical reading this session; prompt 3 supplies the critical turn.
 
 ## Preview: Thursday we browse released county records
 
-- Module 2 (law, county level) works with records **Boulder County has already released** under the Colorado Open Records Act (CORA).
+- Module 2 (law) works with records **Boulder County has already released** under the Colorado Open Records Act (CORA).
 - They are posted in the **Public Records Archive** of the county's Open Records Center. We **do not file new requests** in Module 2.
 - Thursday you browse the archive and shortlist two or three released requests; for Piece 2 you choose one or more.
 - The archive's metadata (office, dates, outcome, exemptions cited, fees) is data too.
@@ -145,7 +145,7 @@ TODO: before Thursday, confirm the Public Records Archive is still public and ha
 
 ## Before next time (Thu Jan 28, lab)
 
-- Re-read the Book Ch 4 tutorial ("A responsible scraper, from scratch") and the Ch 6 tutorial (Boulder campaign finance).
-- Read the handout on Boulder County's released CORA records (full Book Ch 9 in Week 6).
+- Re-read the Book Ch 3 tutorials on a responsible scraper (enclosure) and on Boulder campaign finance (openness).
+- Read the handout on Boulder County's released CORA records (Book Ch 7, law, comes in Week 6).
 - Bring one idea for a county record you would want to find in the Public Records Archive.
 - Bring a laptop with `pandas` and `requests`; identify the city dataset you will use.

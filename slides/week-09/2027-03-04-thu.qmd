@@ -1,6 +1,6 @@
 ---
 title: "Lab: a disaggregated audit"
-subtitle: "Week 9 · Thu March 4, 2027 · Module 3: Assurance at the state level"
+subtitle: "Week 9 · Thu March 4, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
@@ -29,17 +29,17 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M3, Assurance (Weeks 9–10, 12)
-- **Level of government:** **State** (Colorado data; a Colorado state audience)
+- **Data:** Colorado American Community Survey data (`folktables`)
 - **Pressure → value:** Exemption (audit-washing) → **Oversight (independent verification)**
 - **Genre:** report (Week 12)
-- **Piece 3 due:** **Fri Mar 26**; today builds the "disaggregated audit with manifest, thresholds, changelog"
+- **Piece 3 due:** **Fri Mar 26**; today builds the "disaggregated audit with a manifest and thresholds" (the changelog and Makefile are good practice)
 
 ## Lab goal
 
 Produce a disaggregated audit **a second auditor could rerun and get the same table**, with every decision written down before the numbers come out.
 
 ::: {.notes}
-The `fairlearn` audit lives in Book Ch 12 (folktables `ACSIncome`, `states=["CO"]`), followed by the manifest, thresholds, and changelog.
+The `fairlearn` audit lives in Book Ch 8 (folktables `ACSIncome`, `states=["CO"]`), followed by the manifest, thresholds, and changelog.
 :::
 
 ## Setup and prerequisites {.smaller .scrollable}
@@ -110,12 +110,12 @@ mf.by_group
 # thresholds.yaml
 demographic_parity_difference: {warn: 0.05, fail: 0.10}
 equalized_odds_difference:     {warn: 0.05, fail: 0.10}
-notes: "Illustrative values from Book Ch 12; justify your own."
+notes: "Illustrative values from Book Ch 8; justify your own."
 ```
 
 ::: {.notes}
-Book Ch 12's manifest example audits COMPAS; adapt its fields to the folktables task.
-Thresholds are a policy choice; Piece 3 must say who would set them in a real Colorado context.
+Book Ch 8's manifest example audits COMPAS; adapt its fields to the folktables task.
+Thresholds are a policy choice; in Piece 3, say who would set them in practice.
 :::
 
 ## Checkpoints
@@ -147,11 +147,11 @@ git push
 
 ## Exit ticket
 
-> Paste one row of your `by_group` table (with count) and one sentence a state legislator could understand about it.
+> Paste one row of your `by_group` table (with count) and one sentence a non-specialist decision-maker could understand about it.
 
 ## Before next time (Tue Mar 9)
 
-- **Read:** Book Ch 13 (Engineering) and Ch 14 (GovTech and Civic Tech).
+- **Read:** Book Ch 10 (Engineering) and Ch 12 (GovTech and Civic Tech).
 - **Read (framing):** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996) on normalization of deviance.
 - **Read (critical):** Miceli, Posada, and Yang (2022), "Studying up machine learning data."
 - **Supplementary:** Bharosa (2022), "The rise of GovTech"; Taylor (2021), "Public actors without public values"; Keegan (2026), Case 2.

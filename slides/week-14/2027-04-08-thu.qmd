@@ -1,6 +1,6 @@
 ---
 title: "Lab: stewardship plan or refusal specification"
-subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Planning at the federal level"
+subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
@@ -27,7 +27,7 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Level of government:** **Federal**
+- **Policy case:** a federal dataset at risk
 - **Pressure → value:** Erosion → **Ownership**
 - **Genre:** public comment (Tuesday)
 - **Piece 4 due:** **Fri Apr 16**; today builds the "stewardship plan or refusal specification"
@@ -43,7 +43,7 @@ If a student's federal dataset has few categorical fields, let them audit a rela
 TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
 :::
 
-## Step 1: category audit (Book Ch 19) {.smaller .scrollable}
+## Step 1: category audit (Book Ch 13) {.smaller .scrollable}
 
 1. Inventory every categorical field: value counts and percentages, **including missing and "not collected."**
 2. For each field, a provenance note: who defined the categories, when, for what administrative need, what changed.
@@ -61,16 +61,16 @@ audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
 ```
 
 ::: {.notes}
-Book Ch 19 uses Denver HMIS as its example; students apply the method to their federal dataset.
+Book Ch 13 uses Denver HMIS as its example; students apply the method to their federal dataset.
 Missing values can be a signal of distrust or refusal, not just poor quality.
 :::
 
 ## Step 2, Path A: stewardship plan {.smaller .scrollable}
 
-1. **Tiers** (Book Ch 18): public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
+1. **Tiers** (Book Ch 5): public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
 2. `access_policy.yaml`: audience, contents, authentication, logging, review, revocation for each tier.
 3. `threat_model.md`: assets, actors and motivations, attack paths, current mitigations, **gaps**.
-4. `preservation_plan.md` (Book Ch 22): **retention, migration, custody, wind-down**, and access/refusal conditions.
+4. `preservation_plan.md` (Book Ch 19): **retention, migration, custody, wind-down**, and access/refusal conditions.
 5. **Checkpoint 2A:** all four files committed.
 
 ```yaml
@@ -81,13 +81,13 @@ tiers:
 ```
 
 ::: {.notes}
-Book Ch 18 builds tiers over the Boulder campaign finance file; Ch 22 supplies the preservation plan's four questions. Students adapt both to their federal dataset.
-The threat model's "Gaps" section is where honest installed-base notes come from.
+Book Ch 5 builds tiers over the Boulder campaign finance file; Ch 19 supplies the preservation plan's four questions. Students adapt both to their federal dataset.
+The threat model's "Gaps" section is where the honest gaps in Piece 4 come from.
 :::
 
 ## Step 2, Path B: refusal specification {.smaller .scrollable}
 
-1. YAML front matter with four sections (Book Ch 19):
+1. YAML front matter with four sections (Book Ch 13):
    - `would_not_collect` (field + rationale)
    - `collect_differently` (current vs. proposed)
    - `collect_under_community_governance`
@@ -108,7 +108,7 @@ decision_process:
 ```
 
 ::: {.notes}
-Book Ch 19 uses Denver HMIS for its refusal specification; the structure transfers.
+Book Ch 13 uses Denver HMIS for its refusal specification; the structure transfers.
 Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
 :::
 
@@ -146,7 +146,7 @@ git push
 
 ## Before next time (Tue Apr 13)
 
-- **Read:** Book Ch 20 (Public Comments).
+- **Read:** Book Ch 18 (Public Comments).
 - **Read (framing):** a guide to effective public comment (TODO: instructor to assign).
 - **Read (critical):** a reading on mass comment campaigns and who is heard (TODO: instructor to assign).
 - Request a free regulations.gov API key (via api.data.gov) if you will use the API.

@@ -1,6 +1,6 @@
 ---
 title: "Engineering's duty to the public; procurement as governance"
-subtitle: "Week 10 · Tue March 9, 2027 · Module 3: Assurance at the state level"
+subtitle: "Week 10 · Tue March 9, 2027 · Module 3: Assurance"
 ---
 
 ## Today's goals
@@ -22,7 +22,7 @@ By the end of class you can:
 | 5 | Incident review as a public genre |
 | 10 | Non-US case: worker observatories (Worker Info Exchange, UK) |
 | 5 | Non-US case: Canada's Algorithmic Impact Assessment |
-| 10 | State case: procurement as governance; five clauses |
+| 10 | Local case: procurement as governance; five clauses |
 | 15 | Discussion: Petroski or Vaughan; Miceli, Posada, and Yang |
 | 5 | Exit ticket |
 | **75** | |
@@ -30,14 +30,14 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M3, Assurance (Weeks 9–10, 12)
-- **Level of government:** **State** (Colorado; state procurement of automated decision systems)
+- **Local case:** the Colorado AI Act (now SB 26-189) and Colorado's procurement of automated decision systems
 - **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
 - **Genre:** report (after spring break)
-- **Piece 3 due:** **Fri Mar 26**; your audit must have tests running in CI (Thursday's lab)
+- **Piece 3 due:** **Fri Mar 26**
 
 ## The engineer's duty to the public
 
-- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client (Book Ch 13).
+- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client (Book Ch 10).
 - The duty survives the contract: signing off on an unsafe design is a breach toward the people who use it.
 - Data work inherits a weaker version: you cannot stamp a dataset, but a client's deadline does not overrule the public's exposure to a broken number.
 - Question to pose: **What is the data-science equivalent of refusing to sign the drawings?**
@@ -58,12 +58,12 @@ TODO: quote the exact canon from the current NSPE Code of Ethics with a citation
 
 ::: {.notes}
 TODO: add one image related to the Challenger investigation with source and license.
-Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 13).
+Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 10).
 :::
 
 ## Incident review as a public genre
 
-Five sections (Book Ch 13):
+Five sections (Book Ch 10):
 
 1. **Summary**: what broke, when detected, who was affected, what was done.
 2. **Timeline** in UTC.
@@ -99,17 +99,17 @@ TODO: verify Worker Info Exchange's current activities and one concrete example 
 TODO: verify the current version of the Directive and the AIA tool (impact levels, publication requirements) and show one published AIA.
 :::
 
-## State case: procurement is where the governance is
+## Local case: procurement is where the governance is
 
 ::: {.case-local}
 - Most government technology arrives through contracts. The RFP declares what data the system must produce, what it must expose, and what happens at termination.
-- Five clauses worth writing (Book Ch 14): **data export**, **interoperability** (persistent identifiers), **auditability** (immutable logs, third-party inspection), **source code ownership**, **vendor transition**.
-- Colorado state procurement of automated decision systems: what do current solicitations require?
+- Five clauses worth writing (Book Ch 12): **data export**, **interoperability** (persistent identifiers), **auditability** (immutable logs, third-party inspection), **source code ownership**, **vendor transition**.
+- Colorado's procurement of automated decision systems: what do current solicitations require?
 - Prompt: **Which missing clause would most weaken an audit like yours?**
 :::
 
 ::: {.notes}
-TODO: find one current or recent Colorado state solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL.
+TODO: find one current or recent Colorado solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL.
 GovTech vs. civic tech framing: Bharosa (2022), Taylor (2021) supplementary.
 :::
 
@@ -133,6 +133,6 @@ TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.
 
 ## Before next time (Thu Mar 11, lab)
 
-- Skim the Book Ch 13 tutorial (shape, range, and regression tests; deliberate bug; CI; post-incident review).
+- Skim the Book Ch 10 tutorial (shape, range, and regression tests; deliberate bug; CI; post-incident review).
 - Install `pytest`; make sure your audit repository from Thursday is pushed to GitHub (Actions must be able to see it).
 - Bring your audit pipeline with run `001` complete.

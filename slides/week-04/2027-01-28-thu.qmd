@@ -1,6 +1,6 @@
 ---
-title: "Lab: a responsible scraper, a city dataset, and the Public Records Archive"
-subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism at the city level"
+title: "Lab: a responsible scraper and a city dataset"
+subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
@@ -8,8 +8,8 @@ subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism at the city le
 By the end of lab you can:
 
 1. Check `robots.txt` and terms of service before collecting, and record what you read.
-2. Fetch data with a polite function: named `User-Agent`, rate limit, retries, loud failures (Book Ch 4).
-3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 6).
+2. Fetch data with a polite function: named `User-Agent`, rate limit, retries, loud failures (Book Ch 3).
+3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 3).
 4. **Browse Boulder County's Public Records Archive** and shortlist released CORA requests for Piece 2.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,8 +17,8 @@ By the end of lab you can:
 | Min | Block |
 |---:|---|
 | 5 | Goals; preview of Module 2 |
-| 15 | Part A: `robots.txt`, terms of service, `polite_get()` (Ch 4) |
-| 20 | Part B: ingest, clean, and document a city dataset (Ch 6) |
+| 15 | Part A: `robots.txt`, terms of service, `polite_get()` (Ch 3) |
+| 20 | Part B: ingest, clean, and document a city dataset (Ch 3) |
 | 25 | Part C: browse the Public Records Archive and shortlist released requests |
 | 5 | Commit your work |
 | 5 | Exit ticket |
@@ -27,9 +27,9 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5), with a hand-off to M2
-- **Level of government:** **City** for the dataset; **County** for the Public Records Archive
+- **Cases:** a Boulder or Denver dataset (Piece 1); Boulder County's Public Records Archive (preview of Module 2)
 - **Pressure → value:** Enclosure → **Openness**; the archive previews Exemption → Oversight
-- **Genre:** op-ed (Piece 1); today builds the "city data you scraped or downloaded responsibly, with provenance" half
+- **Genre:** op-ed (Piece 1); today builds the "responsibly collected open data, with a provenance file" half
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm** · **Piece 2 due:** Fri Feb 26
 
 ## Setup and prerequisites
@@ -44,7 +44,7 @@ TODO: link the handout on Boulder County's released CORA records (handouts/modul
 TODO: confirm where the book's raw campaign finance file lives and link it.
 :::
 
-## Part A: read before you scrape (Book Ch 4) {.smaller .scrollable}
+## Part A: read before you scrape (Book Ch 3) {.smaller .scrollable}
 
 1. Fetch and parse `robots.txt` for your target site; test `can_fetch()` for your paths.
 2. Read the site's terms of service; note which clauses you rely on and any you depart from, and why.
@@ -60,11 +60,11 @@ rp.can_fetch("PIDS-Spring2027 (you@colorado.edu)", "/path/you/want")
 ```
 
 ::: {.notes}
-`polite_get()` is in Book Ch 4; students can copy it into a `scraper.py` module and reuse it all term.
-*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 4). We return to this in Module 2.
+`polite_get()` is in Book Ch 3; students can copy it into a `scraper.py` module and reuse it all term.
+*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 3). We return to this in Module 2.
 :::
 
-## Part B: ingest, clean, document (Book Ch 6) {.smaller .scrollable}
+## Part B: ingest, clean, document (Book Ch 3) {.smaller .scrollable}
 
 1. Read everything as strings first (`dtype=str`, `keep_default_na=False`).
 2. Snake-case column names; parse dates with `errors="coerce"` and **count** the failures.
@@ -82,14 +82,14 @@ df["date"].isna().sum()   # report this number in your README
 ```
 
 ::: {.notes}
-Three habits from Ch 6: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline.
-Datasette publishing (Ch 6) is optional extension work, not required today.
+Three habits from Ch 3: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline.
+Datasette publishing (Ch 3) is optional extension work, not required today.
 :::
 
 ## Part C: preview Module 2 with the Public Records Archive
 
 - Boulder County posts records it has **already released** under CORA in the **Public Records Archive** of its Open Records Center.
-- **We do not file new CORA requests** today or in Module 2. For Piece 2, each of you chooses one or more requests someone else filed and the county already answered.
+- **We do not file new CORA requests** today or in Module 2. For Piece 2, the suggested source is one or more requests someone else filed and the county already answered.
 - The archive's request and response metadata (office, dates requested and closed, outcome, redactions, exemptions cited, fees) is **data in its own right**.
 - Board of County Commissioners agendas, minutes, and packets, and budget documents, can supplement the archive.
 
@@ -111,7 +111,7 @@ Filing a new CORA request is only an optional final-project activity, with instr
 
 ::: {.notes}
 Steer students away from requests about a private individual's personal matter; Piece 2 is about how the county governs.
-You commit to your request(s) by the Week 6 lab (Thu Feb 11), where the metadata goes into the SQLite tracker from Book Ch 9.
+You commit to your request(s) by the Week 6 lab (Thu Feb 11), where the metadata goes into the SQLite tracker from Book Ch 7.
 :::
 
 ## Commit your work {.smaller .scrollable}
@@ -140,8 +140,8 @@ git push
 
 ## Before next time (Tue Feb 2)
 
-- **Read:** Book Ch 7 (Op-Eds).
+- **Read:** Book Ch 14 (Op-Eds).
 - **Read (framing):** The OpEd Project handbook, selections.
 - **Read (critical):** Tressie McMillan Cottom, *Thick*, selections.
 - Read one recent op-ed in Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun; bring the link.
-- Piece 1: finish the reproduction and the city-data extension so Tuesday you can draft the argument.
+- Piece 1: finish the reproduction and the open-data extension so Tuesday you can draft the argument.

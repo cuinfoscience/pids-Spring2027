@@ -1,6 +1,6 @@
 ---
 title: "Oversight as remedy"
-subtitle: "Week 7 · Tue February 16, 2027 · Module 2: Law at the county level"
+subtitle: "Week 7 · Tue February 16, 2027 · Module 2: Law"
 ---
 
 ## Today's goals
@@ -10,7 +10,7 @@ By the end of class you can:
 1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
 2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
 3. Explain discovery as a linkability mechanism, and its costs.
-4. Analyze a case where the state itself is the adversary (SyRI) against a US county redesign (AFST).
+4. Analyze a case where the state itself is the adversary (SyRI) against a US redesign (AFST).
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -21,7 +21,7 @@ By the end of class you can:
 | 10 | Remedy and escalation pathways |
 | 10 | Discovery; the state as adversary; records laws turned against the public |
 | 10 | Cases: SyRI (Netherlands); AFST redesigns (US) |
-| 5 | County case: who in Boulder County can act? |
+| 5 | Local case: who in Boulder County can act? |
 | 15 | Discussion: Nielsen and Albiston (2006); SyRI judgment; Amnesty (2021) |
 | 5 | Exit ticket |
 | **75** | |
@@ -29,7 +29,7 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Level of government:** **County** (Boulder County)
+- **Local case:** records Boulder County has already released under CORA (Public Records Archive)
 - **Pressure → value:** Exemption → **Oversight (remedy)**
 - **Genre:** testimony (workshop next Tuesday)
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
@@ -38,20 +38,20 @@ By the end of class you can:
 
 - **Routine auditability** is built in: parseable logs, archived model versions, metrics recomputed and published on a schedule; the next auditor needs no one's permission.
 - **Episodic audits** are events: a commissioned report, a paper, a records request. Powerful, but bounded by the moment and by the audited party's cooperation.
-- Much recent legislation produces **episodic audits pretending to be routine** (Book Ch 10 on NYC Local Law 144; we return to it in Module 3).
+- Much recent legislation produces **episodic audits pretending to be routine** (Book Ch 4 on NYC Local Law 144; we return to it in Module 3).
 - Question to pose: **Is a CORA request routine or episodic? What would make records access routine?**
 
 ::: {.notes}
-Source: Book Ch 10, "Routine auditability versus episodic audits."
+Source: Book Ch 4 (oversight).
 :::
 
 ## Remedy and escalation
 
 - Oversight depends on two elements the audit cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
-- Remedy types (Book Ch 10): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
+- Remedy types (Book Ch 4): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
 - An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
 - Without it: "an archive of grievances, not a correction mechanism."
-- Prompt: **For your county system, who would be notified, and what could they actually do?**
+- Prompt: **For the system your records concern, who would be notified, and what could they actually do?**
 
 ::: {.notes}
 Thursday's lab builds a remedy and escalation log from the county's responses to the released requests students chose from the Public Records Archive.
@@ -60,8 +60,8 @@ Thursday's lab builds a remedy and escalation log from the county's responses to
 ## Discovery, and the state as adversary
 
 - **Discovery** in litigation compels production that no records request would dislodge, under oath; but material is often under a protective order (usable in the case, not releasable).
-- When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 8 Missing Manual).
-- Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 9).
+- When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 4, oversight).
+- Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 7).
 - Prompt: **Should our trackers or extracted tables, built from records released to other people, ever be withheld? From whom?**
 
 ::: {.notes}
@@ -78,13 +78,13 @@ TODO: if you cite a specific instance of records laws being used for immigration
 :::
 
 ::: {.notes}
-TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 8 references before stating them.
+TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 4 references before stating them.
 :::
 
 ## US case: Allegheny Family Screening Tool redesigns
 
 ::: {.case-us}
-- The tool has been revised multiple times since its introduction (Book Ch 8 ledger).
+- The tool has been revised multiple times since its introduction (Book Ch 4 ledger).
 - Redesign is a form of remedy, but a structural one, decided by the deployer.
 - For a family already flagged and investigated, individual remedy is nearly absent (Book Ch 2).
 - Prompt: **Who gets to decide that a redesign is enough? Who should?**
@@ -94,7 +94,7 @@ TODO: verify specific figures (number of families affected) and the government's
 TODO: summarize one documented redesign (what changed, when, and who reported it), with a citation. Do not describe redesign details from memory.
 :::
 
-## County case: who in Boulder County can act?
+## Local case: who in Boulder County can act?
 
 ::: {.case-local}
 - Map the authority for the system your released request(s) concern: department, county attorney, Board of County Commissioners, state oversight, courts.
@@ -103,7 +103,7 @@ TODO: summarize one documented redesign (what changed, when, and who reported it
 :::
 
 ::: {.notes}
-TODO: confirm the Board of County Commissioners' public hearing and public comment procedures for the Week 8 deck.
+TODO: confirm the public hearing and public comment procedures of one body students might address (for example, the Board of County Commissioners) for the Week 8 deck.
 :::
 
 ## Discussion: the readings
@@ -121,10 +121,10 @@ Prompt 3 as a quick sketch exercise in small groups (students who chose related 
 
 ## Exit ticket
 
-> Name one specific remedy your Piece 2 testimony could ask for, and the county body that could grant it.
+> Name one specific remedy your Piece 2 testimony could ask for, and the body that could grant it.
 
 ## Before next time (Thu Feb 18, lab)
 
 - Bring the released records (PDFs, spreadsheets, emails) you downloaded from the Public Records Archive, plus any supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
 - Install PDF tools per the lab notes (`pdfplumber`; optional `tesseract` and `poppler` for scanned pages).
-- Re-read Book Ch 9, "Analyzing a small corpus of released records."
+- Re-read the Book Ch 7 (law) tutorial on analyzing a small corpus of released records.

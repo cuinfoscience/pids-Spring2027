@@ -20,7 +20,7 @@ By the end of class you can:
 | 15 | Three pressures: enclosure, exemption, erosion |
 | 10 | Three values: openness, oversight, ownership |
 | 15 | The installed base: six elements |
-| 10 | Lineages and the ladder of government |
+| 10 | Lineages and the four modules |
 | 15 | Discussion: Keegan (2026) and Plantin et al. (2016) |
 | 5 | Exit ticket |
 | **75** | |
@@ -28,10 +28,9 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** Opening (Weeks 1–2)
-- **Level of government:** none yet; today we set up the ladder city → county → state → federal
 - **Pressure → value:** all three pressures and all three values, introduced today
 - **Genre:** none yet
-- **Due next:** setup handout done before Thursday; first pull request in Thursday's lab; book-contribution issue by **Fri Feb 12**
+- **Due next:** setup handout done before Thursday; first pull request in Thursday's lab; Piece 1 due **Fri Feb 5**
 
 ## Three pressures
 
@@ -42,7 +41,7 @@ By the end of class you can:
 - Question to pose: **Which pressure have you personally run into?**
 
 ::: {.notes}
-Book Ch 2 frames the three pressures; Book Ch 4, 8, and 16 take each up in depth.
+Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth.
 TODO: add one image per pressure (for example: an API pricing announcement, a heavily redacted records release, a 404 page on a government site). Use images you can source and license.
 :::
 
@@ -85,18 +84,18 @@ A city publishes dozens of datasets nightly on a vendor-hosted portal.
 - Prompt: **Which elements would you fix first, and who would have to agree?**
 
 ::: {.notes}
-This scenario is adapted from Book Ch 2 ("What goes wrong when an element is missing"). Run it as a 3-minute pair exercise.
+This scenario is adapted from Book Ch 2 (the installed base). Run it as a 3-minute pair exercise.
 Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
 :::
 
-## Lineages and the ladder
+## Lineages and modules
 
-| Lineage | What it already solved | Module and level |
+| Lineage | What it already solved | Module and genre |
 |---|---|---|
-| Journalism | Verification, provenance, publishing under threat | M1 · City |
-| Law | Rights, duties, discovery, remedy | M2 · County |
-| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · State |
-| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Federal |
+| Journalism | Verification, provenance, publishing under threat | M1 · Op-ed |
+| Law | Rights, duties, discovery, remedy | M2 · Testimony |
+| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · Report |
+| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Public comment |
 
 - Each module: pressure → lineage → value → genre.
 - Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
@@ -125,7 +124,7 @@ No critical reading is assigned for today; play devil's advocate. Ask: is "infra
 ## Before next time (Thu Jan 14, lab)
 
 - **Finish the setup handout.** Bring your laptop charged, with Python 3.11+, git, a GitHub account, and Quarto installed.
-- **Read:** Book Ch 3 (Public Interest Technology and Data for Good).
+- **Read:** Book Ch 11 (public interest technology and data for good).
 - **Read (framing):** McGuinness and Schank (2021), *Power to the Public*, selections.
 - **Read (critical):** Aula and Bowles (2023), "Stepping back from data and AI for good."
 - **Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction.

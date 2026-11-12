@@ -1,15 +1,15 @@
 ---
 title: "Studio: Piece 4"
-subtitle: "Week 15 · Thu April 15, 2027 · Module 4: Planning at the federal level"
+subtitle: "Week 15 · Thu April 15, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
 
 By the end of studio you have:
 
-1. Checked Piece 4 against the four-part checklist and the rubric.
+1. Checked Piece 4 against the checklist.
 2. Run the "agency staffer" test on your comment with a classmate.
-3. Had a classmate run your erosion audit from the README.
+3. Had a classmate run your erosion evaluation from the README.
 4. A revision plan, and a plan to submit (or not) to regulations.gov.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,39 +17,32 @@ By the end of studio you have:
 | Min | Block |
 |---:|---|
 | 5 | Goals; studio norms |
-| 10 | Piece 4 checklist and rubric reminder |
+| 10 | Piece 4 checklist |
 | 25 | Peer review: the comment, then the artifact |
 | 25 | Work time with the help queue |
-| 5 | Submission logistics; book PR merge deadline |
+| 5 | Submission logistics; preview of the book showcase |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M4, Planning, final session
-- **Level of government:** **Federal**
+- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
 - **Pressure → value:** Erosion → Ownership
 - **Genre:** **Public comment**, ready to submit on regulations.gov
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm**
 
 ## Piece 4 checklist
 
-1. **Technical artifact**: erosion audit of a federal dataset (link rot, Wayback recovery, datasheet) **plus** either a stewardship plan **or** a refusal specification.
+Piece 4 is a **technical artifact** plus a **public text**:
+
+1. **Technical artifact**: an evaluation of the erosion of a federal dataset, **plus** either a stewardship plan **or** a refusal specification.
 2. **Public text**: a substantive public comment on a live federal rulemaking, ready to submit on regulations.gov.
-3. **Installed-base note** (~300 words): pressure met; elements built and missing; provenance, license, AI-use disclosure.
-4. **Graduate methods memo** (INFO 5871, 750–1,000 words; at least five scholarly sources).
+3. **README**: how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 
-## Rubric reminder (100 points)
-
-| Criterion | Points |
-|---|---:|
-| Technical soundness and reproducibility | 30 |
-| Public text: argument, evidence, and genre fit for the named audience | 30 |
-| Installed-base note: provenance, documentation, honest gaps | 20 |
-| Critical framing: pressure, value, lineage, and the counter-case | 20 |
-
-- Counter-cases for M4: Te Mana Raraunga, CARE, OCAP; refusal case: the Algorithmic Ecology.
-- INFO 5871 memos are scored inside "critical framing."
+::: {.notes}
+Counter-cases for M4 (Te Mana Raraunga, CARE, OCAP) and the refusal case (the Algorithmic Ecology) are useful for the plan or specification but are not a separate requirement.
+:::
 
 ## Peer-review protocol {.smaller .scrollable}
 
@@ -65,7 +58,7 @@ By the end of studio you have:
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **docket** (finding sections, questions, citations), **evidence** (audit results as exhibits), **plan/spec** (tiers, threat model, decision process), **note**.
+- Categories: **docket** (finding sections, questions, citations), **evidence** (audit results as exhibits), **plan/spec** (tiers, threat model, decision process), **README** (provenance, AI-use disclosure).
 - Peers who have solved the same problem are encouraged to help.
 
 ::: {.notes}
@@ -76,12 +69,12 @@ Remind students that submitting to regulations.gov is their own choice; the assi
 ## Submission logistics
 
 - Submit by **Fri Apr 16, 11:59 pm**.
-- Repository at a tagged commit; comment as PDF and plain text; installed-base note (and methods memo): TODO submission location.
-- If you submit to regulations.gov, include the tracking number in your note.
-- **Book PR must be merged by Thu Apr 22**; you present it at the showcase.
+- Repository at a tagged commit; comment as PDF and plain text; submit through Canvas, with everything also in your portfolio repository.
+- If you submit to regulations.gov, include the tracking number in your README.
+- **Thu Apr 22:** the book showcase, where you present your contributions to the textbook.
 
 ::: {.notes}
-TODO: confirm submission mechanism and naming convention.
+TODO: confirm the file-naming convention.
 :::
 
 ## Exit ticket
@@ -91,9 +84,7 @@ TODO: confirm submission mechanism and naming convention.
 ## Before next time (Tue Apr 20)
 
 - **Submit Piece 4** by Fri Apr 16, 11:59 pm.
-- **Read:** Book Ch 22 (Archival Deposits) and Ch 23 (The Limits of the Framework).
+- **Read:** Book Ch 20 (the limits of the framework).
 - **Read (framing):** Keegan (2026), "Anticipating critiques" and "Discussion."
 - **Read (critical):** the reading the class chose on Tuesday.
-- **INFO 5871:** Book Ch 21 (Research Proposals).
-- Create accounts on **Zenodo** and the **Zenodo sandbox** before Tuesday's archiving workshop (an Internet Archive account is optional, for a mirror).
 - Decide which piece you will take forward for the final project.

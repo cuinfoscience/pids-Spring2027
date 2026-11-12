@@ -1,6 +1,6 @@
 ---
 title: "The op-ed"
-subtitle: "Week 5 · Tue February 2, 2027 · Module 1: Journalism at the city level"
+subtitle: "Week 5 · Tue February 2, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
@@ -29,7 +29,7 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5), final week
-- **Level of government:** **City**: your op-ed asks a city body or city readers to act
+- **Audience:** your op-ed asks local readers, or a local body, to act
 - **Pressure → value:** Enclosure → Openness
 - **Genre:** **Op-ed**: 750 words for a named local outlet, plus a one-paragraph pitch
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm** (studio Thursday)
@@ -43,7 +43,7 @@ By the end of class you can:
 - **Call to action:** who should do what, and when. "Policymakers should consider" is not a call to action.
 
 ::: {.notes}
-Source: Book Ch 7, "The anatomy of an 800-word argument." Our assignment is 750 words; outlets vary, so check the target outlet's limit.
+Source: Book Ch 14 (the op-ed). Our assignment is 750 words; outlets vary, so check the target outlet's limit.
 Suggest students print the five parts on an index card.
 :::
 
@@ -80,7 +80,7 @@ TODO: choose the specific piece, confirm the outlet, date, author, and link.
 - Your Piece 1 pitch paragraph follows this shape.
 
 ::: {.notes}
-Source: Book Ch 7, "Pitching is half the work."
+Source: Book Ch 14 (the op-ed).
 Students are not required to actually submit to an outlet; say so, and encourage it for strong pieces.
 :::
 
@@ -89,8 +89,8 @@ Students are not required to actually submit to an outlet; say so, and encourage
 ::: {.case-local}
 - Examples: **Boulder Reporting Lab**, **Daily Camera**, **Denverite**, **The Colorado Sun**.
 - For each: who reads it, what length and format it takes, how it accepts opinion submissions, and how fast it publishes.
-- Who gets published where: credentials, networks, and topics shape whose voices appear (Book Ch 7).
-- Prompt: **Which outlet's readers can actually act on your city finding?**
+- Who gets published where: credentials, networks, and topics shape whose voices appear (Book Ch 14).
+- Prompt: **Which outlet's readers can actually act on your local finding?**
 :::
 
 ::: {.notes}
@@ -124,7 +124,6 @@ Small groups, then whole class. Push prompt 1: is the template itself a form of 
 ## Before next time (Thu Feb 4, studio)
 
 - Bring a **full draft** of the op-ed (rough is fine) and the one-paragraph pitch.
-- Bring a **runnable** technical artifact: reproduction plus city-data extension, with a provenance file.
-- Draft the **installed-base note** (~300 words): pressure met, elements built and missing, provenance, license, AI-use disclosure.
-- INFO 5871: bring your methods memo outline and source list (at least five scholarly sources).
-- Re-read the Piece 1 rubric (posted in the syllabus).
+- Bring a **runnable** technical artifact: reproduction plus open-data extension, with a provenance file.
+- Draft the piece's **README**: how to run it, and a disclosure of any AI use (tool and purpose).
+- Re-read the Piece 1 description in the syllabus.

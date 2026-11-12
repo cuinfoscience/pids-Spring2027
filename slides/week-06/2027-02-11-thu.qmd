@@ -1,6 +1,6 @@
 ---
 title: "Lab: the records tracker and the evidence ledger"
-subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law at the county level"
+subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law"
 ---
 
 ## Today's goals
@@ -16,9 +16,9 @@ By the end of lab you can:
 
 | Min | Block |
 |---:|---|
-| 5 | Which released request(s) did you choose?; book issue reminder (due tomorrow) |
-| 25 | Part A: the records tracker in SQLite, built from the Public Records Archive (Ch 9) |
-| 25 | Part B: the evidence ledger (Ch 8) |
+| 5 | Which released request(s) did you choose? |
+| 25 | Part A: the records tracker in SQLite, built from the Public Records Archive (Ch 7) |
+| 25 | Part B: the evidence ledger (Ch 4) |
 | 10 | Discuss: RequestAtlas and what request metadata makes visible |
 | 5 | Commit your work |
 | 5 | Exit ticket |
@@ -27,16 +27,16 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Level of government:** **County** (Boulder County)
+- **Local case:** records Boulder County has already released under CORA (Public Records Archive)
 - **Pressure → value:** Exemption → **Oversight** (remedy)
-- **Genre:** testimony; the tracker and ledger become exhibits for your written statement
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact includes tracker entries for the released request(s) you chose)
+- **Genre:** testimony; the tracker and ledger can become exhibits for your testimony
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact: the records you chose, turned into a table)
 
 ## Lab goal
 
 Make the county's released records **legible and iterable**: every archived request you chose, with its dates, outcome, redactions, exemptions cited, and fees in one place, plus a ledger that treats absences as findings.
 
-> "An absence that has a citation is an absence you can litigate." (Book Ch 8)
+> "An absence that has a citation is an absence you can litigate." (Book Ch 4)
 
 ## Setup and prerequisites
 
@@ -50,7 +50,7 @@ TODO: verify what fields each Public Records Archive entry displays, so students
 Remind students: record requests by identifier; do not enter requesters' names.
 :::
 
-## Part A: the CORA tracker (Book Ch 9) {.smaller .scrollable}
+## Part A: the CORA tracker (Book Ch 7) {.smaller .scrollable}
 
 1. Create the schema: `requests`, `responses`, `followups`, `documents` (status and type values are constrained with `CHECK`).
 2. **Add fees** (not in the book's schema yet): a `fees` table with `request_id`, `date`, `amount_estimated`, `amount_paid`, `waiver_requested`, `notes`.
@@ -72,15 +72,15 @@ CREATE TABLE IF NOT EXISTS fees (
 ```
 
 ::: {.notes}
-Students append this table to the `SCHEMA` string from Ch 9.
-County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 9 helpers fit archived (already closed) requests.
+Students append this table to the `SCHEMA` string from Ch 7.
+County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 7 helpers fit archived (already closed) requests.
 When the archive does not show a field, record it as missing; that absence is a finding.
-Missing Manual point (Ch 9): design the tracker for iteration; redactions are metadata.
+Practical point (Ch 7): design the tracker for iteration; redactions are metadata.
 :::
 
-## Part B: the evidence ledger (Book Ch 8) {.smaller .scrollable}
+## Part B: the evidence ledger (Book Ch 4) {.smaller .scrollable}
 
-1. Start from the Ch 8 AFST ledger (five rows) to see the shape.
+1. Start from the Ch 4 AFST ledger (five rows) to see the shape.
 2. Build your own for the **county system or process your released request(s) concern**: one row per public source.
 3. Columns: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
 4. Sort by date; export the gaps (`date`, `source`, `what_it_doesnt`) to CSV.
@@ -135,8 +135,7 @@ git push
 
 ## Before next time (Tue Feb 16)
 
-- **Read:** Book Ch 10 (Oversight).
+- **Read:** Book Ch 4 (Oversight).
 - **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice."
 - **Supplementary:** SyRI judgment, selections; Amnesty International (2021), "Xenophobic Machines."
-- **Book-contribution issue due Fri Feb 12.**
 - Pick the released documents you will extract on Thursday and put them, unedited, in `data/raw/`.

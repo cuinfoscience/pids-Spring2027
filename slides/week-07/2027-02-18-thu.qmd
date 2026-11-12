@@ -1,6 +1,6 @@
 ---
 title: "Lab: from released PDFs to a table"
-subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law at the county level"
+subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law"
 ---
 
 ## Today's goals
@@ -10,7 +10,7 @@ By the end of lab you can:
 1. Inventory the records Boulder County released through its Public Records Archive, with file hashes and page counts.
 2. Extract text and tables from born-digital PDFs, and OCR scanned pages.
 3. Log which CORA exemptions were cited, where, and how often.
-4. Draft a remedy and escalation log for Piece 2.
+4. Draft a remedy and escalation log to inform your Piece 2 testimony.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -28,9 +28,9 @@ By the end of lab you can:
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Level of government:** **County** (records Boulder County released through its Public Records Archive, plus supplementary county records)
+- **Local case:** records Boulder County released through its Public Records Archive, plus supplementary county records
 - **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony; today you build the "extraction notebook" and "exemptions and remedy ledger" in Piece 2's technical artifact
+- **Genre:** testimony; today you turn released records into a table, the core of Piece 2's technical artifact (the exemptions and remedy logs are lab practice, not piece requirements)
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
 ## Lab goal
@@ -46,7 +46,7 @@ Turn what the county released (or withheld) into **tables you can cite**: one fo
 
 ::: {.notes}
 TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
-These steps follow the book's Ch 10 tutorial (an exemptions and remedy ledger in pandas and SQLite) and the Ch 9 PDF-to-table tutorial on Boulder County Resolution 2025-058.
+These steps follow the book's Ch 4 tutorial (an exemptions and remedy ledger in pandas and SQLite) and the Ch 7 PDF-to-table tutorial on Boulder County Resolution 2025-058.
 :::
 
 ## Step 1: inventory and hash {.smaller .scrollable}
@@ -77,7 +77,7 @@ for pdf in sorted(Path("releases").glob("*.pdf")):
 ## Step 2: extract text and tables {.smaller .scrollable}
 
 1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table as CSV with file and page number.
-2. Scanned pages: `pdftoppm -r 300` then `tesseract` (Book Ch 9 `ocr_pdf()`); keep the OCR text next to the PDF.
+2. Scanned pages: `pdftoppm -r 300` then `tesseract` (Book Ch 7 `ocr_pdf()`); keep the OCR text next to the PDF.
 3. Spot-check five extracted values against the PDF by eye; record the check.
 4. **Checkpoint 2:** a tidy table (one row per record or line item) with `source_file` and `page` columns.
 
@@ -127,7 +127,7 @@ For each finding or withholding, write a row:
 | `deadline` | Is there a statutory or procedural clock? |
 | `next_step` | What will you do, and by when? |
 
-- **Checkpoint 4:** at least three rows; at least one points to the Board of County Commissioners hearing you will address in Piece 2.
+- **Checkpoint 4:** at least three rows; at least one points to the public hearing you will address in Piece 2.
 
 ::: {.notes}
 Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV.
@@ -158,7 +158,7 @@ git push
 
 ## Before next time (Tue Feb 23)
 
-- **Read:** Book Ch 11 (Testimony).
+- **Read:** Book Ch 17 (Testimony).
 - **Read (framing):** Haugen (2021), Senate testimony transcript.
-- **Read (critical):** a reading on the limits of whistleblower spectacle (TODO: instructor to assign).
-- **Bring a draft** of your written testimony (about 1,000 words) and a timed outline of your 3–5 minute oral statement. Tuesday includes a studio and practice.
+- **Read (critical):** a reading on the limits of whistleblower testimony (TODO: instructor to assign).
+- **Bring a draft** of your testimony (about 1,000 words). Tuesday includes a studio and delivery practice.

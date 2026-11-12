@@ -4,9 +4,9 @@ subtitle: "Outline decks for all 28 class meetings"
 ---
 
 Each class meeting has an outline deck (Quarto reveal.js). Tuesdays are ideas
-(lecture, cases, readings); Thursdays are labs mapped to a chapter of the
-companion textbook, and the last Thursday of each module is a studio for the
-portfolio piece. There is no class on Thu Feb 25 (Midsemester Reading Day) or
+(lecture, cases, readings); Thursdays are labs that follow a tutorial in the
+companion textbook, or a genre workshop, and the last Thursday of each module
+is a studio for the portfolio piece. There is no class on Thu Feb 25 (Midsemester Reading Day) or
 during Week 11 (Spring Break, March 16 and 18).
 
 Press `S` in a deck for speaker notes, `F` for full screen, and `Esc` for the
@@ -20,18 +20,18 @@ slide overview.
 | 2 | Tue Jan 12 | [Deck](week-02/2027-01-12-tue.html) | Public interest data infrastructuring |
 | 2 | Thu Jan 14 | [Deck](week-02/2027-01-14-thu.html) | Lab: first request, first pull request |
 
-## Module 1: Journalism at the city level (Piece 1 due Fri Feb 5)
+## Module 1: Journalism (Piece 1 due Fri Feb 5)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
 | 3 | Tue Jan 19 | [Deck](week-03/2027-01-19-tue.html) | Enclosure and the watchdog |
 | 3 | Thu Jan 21 | [Deck](week-03/2027-01-21-thu.html) | Lab: reproduce "Machine Bias" |
 | 4 | Tue Jan 26 | [Deck](week-04/2027-01-26-tue.html) | Openness: posting is not publishing |
-| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Lab: a responsible scraper, a city dataset, and the Public Records Archive |
+| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Lab: a responsible scraper and a city dataset |
 | 5 | Tue Feb 2 | [Deck](week-05/2027-02-02-tue.html) | The op-ed |
 | 5 | Thu Feb 4 | [Deck](week-05/2027-02-04-thu.html) | Studio: Piece 1 |
 
-## Module 2: Law at the county level (Piece 2 due Fri Feb 26)
+## Module 2: Law (Piece 2 due Fri Feb 26)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
@@ -42,7 +42,7 @@ slide overview.
 | 8 | Tue Feb 23 | [Deck](week-08/2027-02-23-tue.html) | Testimony, and studio for Piece 2 |
 | 8 | Thu Feb 25 | (no class) | Midsemester Reading Day |
 
-## Module 3: Assurance at the state level (Piece 3 due Fri Mar 26)
+## Module 3: Assurance (Piece 3 due Fri Mar 26)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
@@ -54,7 +54,7 @@ slide overview.
 | 12 | Tue Mar 23 | [Deck](week-12/2027-03-23-tue.html) | The report |
 | 12 | Thu Mar 25 | [Deck](week-12/2027-03-25-thu.html) | Studio: Piece 3 |
 
-## Module 4: Planning at the federal level (Piece 4 due Fri Apr 16)
+## Module 4: Planning (Piece 4 due Fri Apr 16)
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
@@ -69,7 +69,7 @@ slide overview.
 
 | Week | Date | Deck | Topic |
 |---|---|---|---|
-| 16 | Tue Apr 20 | [Deck](week-16/2027-04-20-tue.html) | The limits of the framework; archiving |
+| 16 | Tue Apr 20 | [Deck](week-16/2027-04-20-tue.html) | The limits of the framework |
 | 16 | Thu Apr 22 | [Deck](week-16/2027-04-22-thu.html) | Book showcase and final studio |
 
 ## Rendering the decks
