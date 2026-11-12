@@ -21,17 +21,18 @@ what data scientists can do about it.
 ## How the course works
 
 The course has four three-week modules. Each module borrows the methods of one
-public interest profession, works at one level of government, and ends with one
-portfolio piece: a technical artifact plus a public text.
+public interest profession and ends with one portfolio piece: a technical
+artifact plus a public text in the genre that profession uses to reach the
+public. The final project takes one piece deeper and recasts it in a new genre.
 
-| Module | Weeks | Lineage | Level | Pressure → value | Genre | Piece due |
-|---|---|---|---|---|---|---|
-| Opening | 1–2 | All five | — | All six, introduced | — | — |
-| M1 | 3–5 | Journalism | City | Enclosure → openness | Op-ed | Fri Feb 5 |
-| M2 | 6–8 | Law | County | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
-| M3 | 9–10, 12 | Assurance (accounting and engineering) | State | Audit-washing → oversight (verification) | Report | Fri Mar 26 |
-| M4 | 13–15 | Planning, civic tech, refusal | Federal | Erosion → ownership | Public comment | Fri Apr 16 |
-| Closing | 16 | — | — | Limits of the framework | Archival deposit | Final project Thu Apr 29 |
+| Module | Weeks | Lineage | Pressure → value | Genre | Piece due |
+|---|---|---|---|---|---|
+| Opening | 1–2 | All five | All six, introduced | | |
+| M1 | 3–5 | Journalism | Enclosure → openness | Op-ed | Fri Feb 5 |
+| M2 | 6–8 | Law | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
+| M3 | 9–10, 12 | Assurance (accounting and engineering) | Audit-washing → oversight (verification) | Report | Fri Mar 26 |
+| M4 | 13–15 | Planning | Erosion → ownership | Public comment | Fri Apr 16 |
+| Closing | 16 | | Limits of the framework | | Final project Thu Apr 29 |
 
 **Tuesdays** are for ideas: lecture, cases, and paired framing and critical
 readings. **Thursdays** are for labs that follow the textbook's tutorials, or
@@ -41,9 +42,10 @@ for studio time on the current piece.
 
 | Component | Weight |
 |---|---|
-| Participation, including a required chapter-scale contribution to the textbook | 15% |
+| Participation, including required contributions to the course textbook (INFO 5871 also: a major revision of a textbook chapter) | 15% |
 | Four portfolio pieces (15% each) | 60% |
 | Final project | 25% |
 
-See the [schedule](schedule.qmd), the [handouts](handouts/index.qmd), and the
+See the [syllabus](syllabus/syllabus.pdf) (canonical), the
+[schedule](schedule.qmd), the [handouts](handouts/index.qmd), and the
 [course design specification](docs/course-design.md) for details.
