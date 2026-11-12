@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 9: A disaggregated audit"
-subtitle: "Thursday, March 4, 2027 · Module 3: Assurance / State · Book Ch 12"
+subtitle: "Thursday, March 4, 2027 · Module 3: Assurance · Book Ch 8"
 description: "Run a disaggregated, intersectional audit of a model trained on Colorado ACS data with fairlearn and scikit-learn, and wrap it in a manifest, thresholds, and a changelog."
 ---
 
@@ -13,8 +13,7 @@ Piece 3's technical artifact.
 
 ## Before the lab
 
-- Read Book Ch 12, "From financial audit to algorithmic audit" and the running
-  example that follows it.
+- Read Book Ch 8 (accounting and auditing), including its tutorial.
 - Install the audit libraries in your course environment:
 
   ```bash
@@ -24,7 +23,7 @@ Piece 3's technical artifact.
 - Run the tutorial's first cell at home, because it **downloads ACS data** for
   Colorado. Do not leave the download for the classroom network.
 
-## Steps (Book Ch 12 tutorial)
+## Steps (Book Ch 8 tutorial)
 
 Work in `labs/week-09/`, structured as the tutorial structures it.
 
@@ -67,6 +66,6 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance-state.qmd). Next week you test this pipeline and
-run the tests in continuous integration. Begin noting which Colorado state body
+[Piece 3](../piece-3-assurance.qmd). Next week you test this pipeline and
+run the tests in continuous integration. Begin noting which body that can act
 should receive your report.

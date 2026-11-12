@@ -1,16 +1,20 @@
 ---
 title: "Book contributions"
-subtitle: "Your required chapter-scale revision to the companion textbook"
-description: "Deadlines, what chapter-scale means, kinds of revision, issue and pull request skeletons, click-by-click pull request mechanics, peer review, and assessment."
+subtitle: "Your required contributions to the companion textbook"
+description: "Why and how to contribute to the course textbook: kinds of contribution, issue and pull request skeletons, click-by-click pull request mechanics, and peer review."
 ---
 
 The companion textbook,
 [*Public Interest Data Science*](https://cuinfoscience.github.io/Public-Interest-Data-Science-Book/),
 is open source and lives at
 [cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book).
-This term, every student makes one substantial, merged contribution to it and
-reviews at least three classmates' contributions. This page explains what that
-means and how to do it.
+This term we read it and revise it together. **Contributions to the textbook
+are required** and count toward participation. This page explains how to
+propose, open, and review a contribution.
+
+Graduate students (INFO 5871) also submit a **major revision of a chapter**;
+see the [graduate chapter revision](graduate-chapter-revision.qmd) handout.
+The mechanics on this page apply to it too.
 
 ## Why you, and why now
 
@@ -32,104 +36,99 @@ failures a fluent draft hides. The question that starts every good
 contribution is: **where did this chapter fail me, or fail the case I was
 working on?**
 
-## The requirement and its deadlines
+## How the book is organized
 
-| Step | What you do | Deadline |
-|---|---|---|
-| 1 | **Open an issue** on the book's repository proposing one chapter-scale revision | **Fri Feb 12** |
-| 2 | **Open the pull request** that makes the revision | **Fri Apr 2** |
-| 3 | **Get it merged** after review, and **present it** at the book showcase | **Thu Apr 22** |
-| 4 | **Review at least three** classmates' pull requests substantively | Throughout the term, all three by Thu Apr 22 |
+The book is thematic, with 20 chapters in five parts, and the course assigns
+them out of order. Chapter numbers in the course materials refer to this
+order. Before you propose a change, check that the section you want to change
+still exists on the book's `main` branch.
 
-Step 3's deadline is the showcase itself, so plan backward from it. A pull
-request opened on April 2 needs time for at least one round of review and
-revision before the instructor can merge it. Open yours earlier if you can.
+| Part | Chapters |
+|---|---|
+| I. Pressures and Values | 1 Introduction; 2 The Installed Base; 3 Enclosure and Openness; 4 Exemption and Oversight; 5 Erosion and Ownership |
+| II. Lineages | 6 Journalism; 7 Law; 8 Accounting and Auditing; 9 Planning; 10 Engineering |
+| III. Adjacent Conversations | 11 Public Interest Technology and Data for Good; 12 GovTech and Civic Tech; 13 Critical Data Studies, Data Justice, and Refusal |
+| IV. Genres | 14 Op-Eds; 15 Reports; 16 Research Proposals; 17 Testimony; 18 Public Comments; 19 Archival Deposits |
+| V. Closing | 20 The Limits of the Framework |
 
-## What "chapter-scale" means
+## The book's conventions
 
-A chapter-scale revision is **a new or rewritten section** of a chapter with
-the same parts a chapter has, following the book's contribution contract,
+Every contribution follows the book's contribution contract,
 [`claude.md`](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/blob/main/claude.md).
-Read `claude.md` in full before you write your issue. In short, your section
-needs:
+Read it in full before you write your first issue. The parts that matter most
+for contributors:
 
-- **Narrative.** A conceptual frame that names the question and the stakes,
-  anchored to a concrete case (a named dataset, a dated filing, a specific
-  endpoint), in the book's voice: second person, formal but approachable, dry
-  humor sparingly, concrete over abstract.
-- **A runnable tutorial.** Python code using the book's default toolkit
-  (`pandas`, `requests`, `sqlite3`, `geopandas`, `fairlearn`,
-  `internetarchive`, the Zenodo REST API), with expected output as comments
-  (`# => 42`). The book does not execute code at build time, so **you** must
-  run every block yourself against real data before you submit.
+- **Voice.** Second person, formal but approachable, dry humor sparingly,
+  concrete over abstract: anchor each idea to a named dataset, a dated filing,
+  or a specific endpoint.
+- **Runnable code.** Python using the book's default toolkit (`pandas`,
+  `requests`, `sqlite3`, `geopandas`, `fairlearn`, `internetarchive`, the
+  Zenodo REST API), with expected output as comments (`# => 42`). The book does
+  not execute code at build time, so **you** must run every block yourself
+  against real data before you submit.
 - **Verified references.** Every claim that needs a source has one. Every
   citation key resolves against `references.bib`. Every reference is one you
   have opened and checked. A reference you cannot verify goes in
   `references.bib` with a `TODO:` note, never silently.
-- **Curated resources.** Additions to the chapter's "Further Reading and
-  Resources" list where your section warrants them, each a working link you
-  have opened.
-- **Callouts.** Where your section introduces a surprise, a "Missing Manual"
-  callout (`::: {.callout-tip title="The Missing Manual"}`). Where it bears on
-  openness, oversight, or ownership, an "In the Public Interest" callout
-  (`::: {.callout-note title="In the Public Interest"}`) that names the value
-  and makes a specific claim. If you write or rewrite a whole chapter, it needs
-  at least one of each.
+- **Curated resources.** Additions to a chapter's "Further Reading and
+  Resources" list are working links you have opened.
+- **Callouts.** Every chapter has at least one "Missing Manual" callout
+  (`::: {.callout-tip title="The Missing Manual"}`) and at least one "In the
+  Public Interest" callout (`::: {.callout-note title="In the Public Interest"}`)
+  that names openness, oversight, or ownership and makes a specific claim. A
+  contribution must not leave a chapter with fewer.
 - **No em-dashes.** Use commas, colons, periods, or parentheses. `claude.md`
   is emphatic about this, and reviewers will check.
-- **Length that fits.** A full chapter is 2,700–3,300 words. Your section
-  should leave its chapter inside that range, or say in the issue why the
-  chapter should grow and what you would cut. "Do not add decorative prose to
-  pad word count. Cut a paragraph before adding one."
+- **Length that fits.** Most chapters are about 3,000 words (2,700–3,300);
+  `claude.md` gives the exceptions. A contribution should leave its chapter
+  inside its range, or say in the issue why the chapter should grow and what
+  you would cut. "Do not add decorative prose to pad word count. Cut a
+  paragraph before adding one."
+- **Part IV artifacts.** Genre chapters (14–19) end with a real artifact the
+  reader has produced. A contribution to one of those chapters should keep
+  that promise or strengthen it.
 
-**Typo fixes, link fixes, and one-paragraph edits do not count** toward the
-requirement. They are welcome as separate small pull requests, and they are
-good practice before your main one.
-
-## Kinds of chapter-scale revision
+## Kinds of contribution
 
 Most good contributions come from something that happened to you in a lab or
-a piece. Each row below is chapter-scale when it includes the parts above.
+a piece.
 
-| Kind | You noticed... | Your section includes |
+| Kind | You noticed... | Your contribution |
 |---|---|---|
-| **Broken tutorial** | A tutorial errors, returns nothing, or no longer matches the live data or API | A rewritten tutorial that runs today, the evidence of what changed upstream, and narrative on what the drift itself teaches |
-| **Missing step** | You lost an hour where the chapter skipped a step | A new section that teaches the step, with a worked example and an exercise |
-| **Local case** | The chapter's running example could be a Colorado city, county, or state case you worked on | A section that runs the chapter's method on that case, with public data you can redistribute or a fetch script |
+| **Small fix** | A typo, a broken link, an unclear sentence | A pull request with the fix (no issue needed) |
+| **Broken tutorial** | A tutorial errors, returns nothing, or no longer matches the live data or API | A tutorial that runs today, the evidence of what changed upstream, and what the drift itself teaches |
+| **Missing step** | You lost an hour where the chapter skipped a step | A passage that teaches the step, with a worked example |
+| **Local case** | The chapter's running example could be a Colorado case you worked on | A section that runs the chapter's method on that case, with public data you can redistribute or a fetch script |
 | **Counter-case** | The chapter's argument is US-centric or untested elsewhere | A section on a non-US case that tests the chapter's claim, with sources |
 | **Lineage method** | A profession's method from the course (verification, discovery, workpapers, advocacy planning) is named but never taught | A section that teaches the method as data practice, with a tutorial |
-| **Critique** | The chapter overclaims, or the framework fails for a case you know | A section that states the limit, with evidence, and what a reader should do about it (Chapter 23 on the limits of the framework is new this term and especially open to this) |
-| **Exercises** | A chapter's exercises are vague, unverifiable, or do not reach real public data | A new graduated exercise set (guided to open-ended) with expected outputs and at least one exercise runnable on a laptop against real public data |
+| **Critique** | The chapter overclaims, or the framework fails for a case you know | A passage that states the limit, with evidence, and what a reader should do about it (Chapter 20, on the limits of the framework, is especially open to this) |
+| **Exercises** | A chapter's exercises are vague, unverifiable, or do not reach real public data | New exercises with expected outputs, runnable on a laptop against real public data |
+| **Review** | A classmate's pull request needs a second pair of eyes | A substantive review (see below) |
 
-Part V genre chapters (op-eds, testimony, reports, public comments, research
-proposals, archival deposits) must end with a submittable artifact. A
-contribution to one of those chapters should keep that promise or strengthen
-it.
+## Proposing a contribution: the issue
 
-The book is being restructured this term to match the course modules. Chapter
-numbers on this page follow the new order (for example, Chapter 9 is Law and
-Chapter 12 is Accounting and Auditing). Before you propose a change, check that
-the section you want to change still exists on the book's `main` branch.
+`claude.md` sets three paths:
 
-## Step 1: open the issue (by Fri Feb 12)
+- **Typos and small fixes:** open a pull request directly. No issue required.
+- **Rewriting a section or replacing an example:** open an issue first,
+  explain the change, and wait for a maintainer response before drafting.
+- **A new chapter or a substantial reorganization:** open an issue with a
+  one-page proposal, and do not draft until it is accepted.
 
-`claude.md` says that rewriting a section or replacing an example starts with an
-issue, and that you wait for a maintainer response before drafting. A new
-chapter or a substantial reorganization needs a one-page proposal in the issue.
-Your issue is that proposal.
+To open an issue:
 
 1. Search the [open issues](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/issues)
    and pull requests first. If someone already proposed your idea, comment on
    theirs and pick a different one, or propose to divide the work.
 2. Click **New issue**. Title it with the chapter and the change, for example
-   `Ch 9: rewrite the CORA tracker tutorial around a released Boulder County corpus`.
+   `Ch 7: rewrite the CORA tracker tutorial around a released Boulder County corpus`.
 3. Paste the skeleton below and replace each bracketed prompt.
 
 ```markdown
 **Chapter and section:** [file name and nearest heading, for example
-`ch-09-law.qmd`, "Tutorial: a CORA tracker in SQLite"; or "new section after ..."]
+`ch-07-law.qmd`, the CORA tracker tutorial; or "new section after ..."]
 
-**Kind of revision:** [broken tutorial / missing step / local case /
+**Kind of contribution:** [broken tutorial / missing step / local case /
 counter-case / lineage method / critique / exercises]
 
 **What happened:** [what you were doing (lab, piece), what the chapter said,
@@ -138,7 +137,7 @@ passage.]
 
 **Who it affects:** [one sentence: which readers hit this, and how badly]
 
-**Proposed section:** [one paragraph on the narrative, one on the tutorial
+**Proposed change:** [one paragraph on the narrative, one on the tutorial
 (data source, what the code does, expected output), and a list of the
 references and resources you expect to use]
 
@@ -152,9 +151,9 @@ book can redistribute it]
 ```
 
 4. The instructor responds on the issue. Expect a request to narrow the scope;
-   that is normal. You may start drafting once the instructor approves.
+   that is normal. Start drafting once the instructor approves.
 
-## Step 2: draft the section (February and March)
+## Drafting on a branch
 
 Draft on a branch of your fork. Your fork's `main` falls behind the book as
 the book is revised, so start each work session from the latest version.
@@ -164,7 +163,7 @@ With `gh` (in your clone of the fork from the [setup handout](setup.qmd)):
 ```bash
 cd ~/pids/Public-Interest-Data-Science-Book
 git fetch upstream                         # gh set up "upstream" when you forked
-git switch -c ch09-cora-corpus upstream/main   # one branch for your contribution
+git switch -c ch07-cora-corpus upstream/main   # one branch per contribution
 ```
 
 If `git fetch upstream` fails, add the remote once:
@@ -182,7 +181,7 @@ While you draft:
 - **Preview as you go** with `quarto preview` from the book's folder.
 - **Commit small and often** with messages that say what changed.
 
-## Step 3: open the pull request (by Fri Apr 2)
+## Opening the pull request
 
 ### Before you open it
 
@@ -191,11 +190,11 @@ Run the book's own pre-submission checks from `claude.md`:
 ```bash
 cd ~/pids/Public-Interest-Data-Science-Book
 quarto render --to html                     # clean build of the whole book
-wc -w ch-09-law.qmd                         # use your chapter's file name
-python -c "import sys; [print(n, l.rstrip()) for n, l in enumerate(open(sys.argv[1], encoding='utf-8'), 1) if chr(0x2014) in l]" ch-09-law.qmd
+wc -w ch-07-law.qmd                         # use your chapter's file name
+python -c "import sys; [print(n, l.rstrip()) for n, l in enumerate(open(sys.argv[1], encoding='utf-8'), 1) if chr(0x2014) in l]" ch-07-law.qmd
                                             # prints nothing if there are no em-dashes
-grep -n 'callout-tip title="The Missing Manual"' ch-09-law.qmd
-grep -n 'callout-note title="In the Public Interest"' ch-09-law.qmd
+grep -n 'callout-tip title="The Missing Manual"' ch-07-law.qmd
+grep -n 'callout-note title="In the Public Interest"' ch-07-law.qmd
 ```
 
 Render the whole book, not only your chapter: a chapter rendered alone shows
@@ -212,7 +211,7 @@ to the book repository before the term, describe it here. -->
 With `gh`:
 
 ```bash
-git push -u origin ch09-cora-corpus
+git push -u origin ch07-cora-corpus
 gh pr create --repo cuinfoscience/Public-Interest-Data-Science-Book --base main --web
 ```
 
@@ -226,9 +225,9 @@ GitHub opens the form in your browser. Check that the **base repository** is
 
 Give the pull request a title that names the change, not the fact of a change:
 
-> Not this: "Update ch-09-law.qmd"
+> Not this: "Update ch-07-law.qmd"
 >
-> This: "Ch 9: rewrite the CORA tutorial around a released county corpus"
+> This: "Ch 7: rewrite the CORA tutorial around a released county corpus"
 
 Paste this description and replace each bracketed prompt:
 
@@ -237,8 +236,8 @@ Closes #[your issue number]
 
 **Location:** [file and heading(s) changed or added]
 
-**What this changes:** [two or three sentences on the section: its question,
-its tutorial, what a reader can do after it that they could not before]
+**What this changes:** [two or three sentences: the question, the tutorial,
+what a reader can do after it that they could not before]
 
 **Why:** [link back to the evidence in your issue; one sentence on who
 benefits]
@@ -253,8 +252,8 @@ benefits]
 
 - [ ] I ran every code block against real data and pasted real output.
 - [ ] `quarto render --to html` builds the whole book cleanly.
-- [ ] The chapter is 2,700–3,300 words (`wc -w`), or the issue explains why not.
-- [ ] At least one "Missing Manual" and one "In the Public Interest" callout.
+- [ ] The chapter is within its word range (`wc -w`), or the issue explains why not.
+- [ ] The chapter still has at least one "Missing Manual" and one "In the Public Interest" callout.
 - [ ] Every citation key resolves in `references.bib`; I opened every source.
 - [ ] Cross-references resolve.
 - [ ] No em-dashes.
@@ -272,24 +271,21 @@ pull request updates itself. Do not open a new pull request for revisions, and
 do not merge your own pull request even if GitHub offers you the button. The
 instructor merges approved contributions.
 
-## Step 4: present at the showcase (Thu Apr 22)
+## The book showcase
 
-At the book showcase you present your merged pull request: **what you changed,
-why, and what the book still gets wrong.** The last part is not optional. A
-contributor who has spent weeks inside a chapter knows its remaining weaknesses
-better than anyone, and naming them is the same honesty the installed-base
-note asks of your pieces.
+At the book showcase and final studio (Thursday, April 22) you present your
+contributions to the textbook: **what you changed, why, and what the book
+still gets wrong.** The last part is not optional. A contributor who has spent
+time inside a chapter knows its remaining weaknesses better than anyone.
 
 <!-- TODO: verify with instructor. Set the presentation length and format for
 the April 22 showcase. -->
 
-## Reviewing classmates' pull requests (at least three)
+## Reviewing classmates' pull requests
 
 Review is half of the work of an open-source book, and it is how you learn the
 book's conventions fastest. Find open pull requests from classmates on the
 book's [pull requests page](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/pulls).
-Spread your reviews out: a review on April 21 does not help anyone get merged
-on April 22.
 
 ### Mechanics
 
@@ -302,12 +298,12 @@ on April 22.
 4. Click **Review changes**, write a summary, choose **Comment**, **Approve**,
    or **Request changes**, and submit.
 
-### What "substantive" means
+### What makes a review substantive
 
 A substantive review:
 
 - **checks the tutorial** by running it, or says why you could not;
-- **checks at least two references** by opening them;
+- **checks references** by opening them;
 - **checks the conventions** in `claude.md`: voice, callouts, word count, no
   em-dashes;
 - **separates must-fix from nice-to-have**, so the author knows what blocks a
@@ -332,30 +328,20 @@ A review skeleton you can paste into the summary:
 
 "Looks good to me!" is not a substantive review.
 
-## How your contribution is assessed
+## How contributions count
 
-The book contribution is part of **participation (15% of your grade)**, along
-with attendance, discussion, and Thursday labs. Completing all four steps on
-time is required. Within participation, the instructor assesses:
-
-| Criterion | What it looks like when it is done well |
-|---|---|
-| **The issue** | Located precisely, evidenced with what actually happened, scoped to one section, on time |
-| **The pull request** | Meets every part of "chapter-scale" above; the tutorial runs; references check out; the checks are honestly ticked |
-| **Responsiveness** | Review comments are addressed or answered promptly and courteously |
-| **The showcase** | Says what changed, why, and what the book still gets wrong |
-| **Reviews** | At least three, each substantive as defined above, spread across the term |
+Book contributions are part of **participation (15% of your grade)**, along
+with discussion and Thursday labs. You are assessed on the quality of what you
+contribute, not on how many lines you changed. A tightly scoped change that
+runs, cites correctly, and names its own limits is the target.
 
 <!-- TODO: verify with instructor. Post on Canvas how the components of
-participation (attendance, discussion, labs, book contribution) are weighted. -->
+participation (attendance, discussion, labs, book contributions, and the
+INFO 5871 chapter revision) are weighted, and what minimum counts as meeting
+the contribution requirement. -->
 
-You are assessed on the quality of the contribution and the reviews, not on how
-many lines you changed. A tightly scoped section that runs, cites correctly,
-and names its own limits is the target.
+Things that earn little or no credit:
 
-### What earns little or no credit
-
-- **Typo and formatting changes** in place of a chapter-scale section.
 - **Code you did not run.** If the `# =>` comments are not real output, say so
   in the pull request; better, run it.
 - **Unverified or invented references.** Every reference must be one you have

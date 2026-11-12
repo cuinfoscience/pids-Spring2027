@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 10: Test the audit"
-subtitle: "Thursday, March 11, 2027 · Module 3: Assurance / State · Book Ch 13"
+subtitle: "Thursday, March 11, 2027 · Module 3: Assurance · Book Ch 10"
 description: "Add shape, range, and regression tests to the audit, catch a deliberate bug, run the tests in continuous integration, and write a post-incident review."
 ---
 
@@ -13,12 +13,12 @@ you have practiced the engineering habit of reviewing an incident without blame.
 
 ## Before the lab
 
-- Read Book Ch 13, "From the Ch 12 audit to a tested pipeline" through
-  "Continuous integration."
+- Read Book Ch 10 (engineering), through its tutorial on testing an audit
+  pipeline and continuous integration.
 - Have last week's audit running. Install `pytest` if you have not:
   `pip install pytest`.
 
-## Steps (Book Ch 13 tutorial)
+## Steps (Book Ch 10 tutorial)
 
 Work in `labs/week-10/` (copy your Week 9 pipeline in, or work in `piece-3/`
 directly).
@@ -67,6 +67,8 @@ are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance-state.qmd). Spring break follows. After it, the
+[Piece 3](../piece-3-assurance.qmd). Tests and continuous integration are lab
+work, not required parts of the piece, but they make your audit easier to
+trust. Spring break follows. After it, the
 report workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due Fri
 Mar 26.

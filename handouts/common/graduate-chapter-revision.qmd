@@ -1,0 +1,134 @@
+---
+title: "Graduate chapter revision"
+subtitle: "INFO 5871 only: a major revision of a textbook chapter"
+description: "What counts as a major revision of a chapter of the course textbook, how it differs from the contributions every student makes, and how to propose, open, and land it as an issue and a pull request."
+---
+
+Every student makes required contributions to the course textbook,
+[*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)
+(see [Book contributions](book-contributions.qmd)). Graduate students in
+INFO 5871 also submit a **major revision of a chapter** of the textbook. This
+page explains what that means and how to do it.
+
+## What counts as a major revision
+
+A major revision changes what a chapter teaches, not only how it reads. It
+takes one chapter and leaves it substantially better on at least one of the
+parts every chapter has: the conceptual frame, the tutorial, the interpretive
+reflection, the callouts, the exercises, and the further reading. Examples:
+
+- **Rebuild the tutorial** so that it runs today against real public data,
+  with real output, and teaches the chapter's concept more directly.
+- **Rewrite the conceptual frame** around a better anchor case, or add a
+  non-US counter-case that tests the chapter's claim.
+- **Add a missing method** from the chapter's lineage, taught as data
+  practice, with a tutorial and exercises.
+- **Write the critique** the chapter lacks: where its argument or the
+  framework fails, with evidence, and what a reader should do about it.
+- **Replace the exercises** with a graduated set (guided to open-ended), at
+  least one of which runs on a laptop against real public data.
+
+Several of these together, within one chapter, are typical. A revision that
+spans several chapters at once is too broad; pick one.
+
+Typo fixes, link fixes, small edits, and reviews of other pull requests are
+welcome, but they are not a major revision.
+
+<!-- TODO: verify with instructor. Confirm this definition of a "major
+revision" and how the chapter revision is assessed within participation. -->
+
+## How it differs from undergraduate contributions
+
+| | Every student (INFO 4871 and 5871) | INFO 5871 chapter revision |
+|---|---|---|
+| **Scope** | Contributions of any useful size: fixes, examples, sections, reviews | One chapter, substantially revised |
+| **Starting point** | Something that failed you in a lab or a piece | The same, plus a judgment about what the whole chapter should teach |
+| **Proposal** | An issue for anything beyond a small fix | An issue with a one-page proposal, approved before you draft |
+| **Evidence** | Real output and checked references for what you change | The same, for the whole chapter, plus the chapter-level checks below |
+
+A graduate student's ordinary contributions count toward participation like
+everyone else's. The chapter revision is in addition to them.
+
+## Process
+
+The mechanics (forking, branching, opening a pull request, responding to
+review) are the same as for any contribution; see [Book
+contributions](book-contributions.qmd) for the step-by-step commands. What is
+different is the proposal and the checks.
+
+### 1. Choose a chapter
+
+Pick a chapter you have worked through in the course, ideally one that a lab
+or a piece made you read closely. Search the book's [open
+issues](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/issues)
+and [pull requests](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/pulls)
+first, so you do not duplicate someone else's work.
+
+### 2. Propose it in an issue
+
+The book's contribution guide says that substantial changes start with an
+issue and a one-page proposal, and that you do not draft until the proposal is
+accepted. Open an issue on
+[cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)
+titled with the chapter number and the change. In it, say:
+
+- **which chapter**, by number and file name, and what it currently teaches;
+- **what is wrong or missing**, with evidence (code that fails, output that
+  differs, a claim you could not source, a case the chapter cannot handle);
+- **what the revised chapter will teach**, part by part: frame, tutorial,
+  reflection, callouts, exercises, further reading;
+- **data and license**: where the tutorial's data comes from and whether the
+  book can redistribute it;
+- **length**: the chapter's current word count (`wc -w`) and your estimate
+  after revision; and
+- **AI assistance**: none, or the tool and what it will do.
+
+Wait for the instructor's response before drafting. Expect to be asked to
+narrow the scope.
+
+### 3. Draft on a branch and open a pull request
+
+Draft on a branch of your fork, editing the chapter's `.qmd` file and, if
+needed, `references.bib`. When the draft meets the conventions below, open a
+pull request against the book's `main` branch that links your issue
+(`Closes #<number>`), summarizes what changed and why, and ticks the checks
+honestly.
+
+### 4. Respond to review
+
+Address each review comment with a commit or a reply, on the same branch. Do
+not merge your own pull request; the instructor merges approved
+contributions.
+
+## The book's conventions
+
+Read the book's contribution contract,
+[`claude.md`](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/blob/main/claude.md),
+in full before you write the proposal, and again before you open the pull
+request. A revised chapter must still meet it. In short:
+
+- **Voice.** Second person, formal but approachable; dry humor sparingly;
+  concrete over abstract, anchored to a named dataset, a dated filing, or a
+  specific endpoint.
+- **Structure.** An opening conceptual frame, a transition into a technical
+  problem, a runnable tutorial, interpretive reflection, 4–5 graduated
+  exercises (at least one runnable on a laptop against real public data), a
+  closing reflection, and a curated "Further Reading and Resources" list.
+- **Callouts.** At least one "Missing Manual"
+  (`::: {.callout-tip title="The Missing Manual"}`) and at least one "In the
+  Public Interest" (`::: {.callout-note title="In the Public Interest"}`) that
+  names openness, oversight, or ownership and makes a specific claim.
+- **Length.** About 3,000 words (2,700–3,300) for most chapters; check
+  `claude.md` for the chapters with different ranges.
+- **Code.** Python with the book's default toolkit, not executed at build
+  time, with expected output as comments (`# => 42`). Run every block
+  yourself and paste real output.
+- **References.** Every citation key resolves against `references.bib`, and
+  every source is one you opened. Do not invent citations, datasets, or URLs;
+  flag gaps with `TODO:`.
+- **Out-of-order reading.** The course assigns chapters out of order, so the
+  chapter must make sense to a reader who arrives at it directly: name the
+  concepts it relies on and cross-reference the chapters that develop them.
+- **No em-dashes.**
+- **Clean build.** `quarto render --to html` builds the whole book cleanly,
+  and cross-references resolve.

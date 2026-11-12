@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 14: Stewardship plan or refusal specification"
-subtitle: "Thursday, April 8, 2027 · Module 4: Planning / Federal · Book Ch 18, Ch 19"
+subtitle: "Thursday, April 8, 2027 · Module 4: Planning · Book Ch 5, Ch 13"
 description: "Audit a classification schema, then write either a stewardship plan (tiered access with a threat model; retention, migration, custody, wind-down) or a refusal specification."
 ---
 
@@ -13,15 +13,16 @@ the last part of Piece 4's technical artifact.
 
 ## Before the lab
 
-- Read Book Ch 18, "The tutorial: tiering the Boulder campaign finance file"
-  (including the threat model), and Book Ch 19, "Technical component 1: the
-  category audit" and "Technical component 2: the refusal specification."
+- Read Book Ch 5 (erosion and ownership), through its tutorial on tiered
+  access and a threat model, and Book Ch 13 (critical data studies, data
+  justice, and refusal), through its tutorials on the category audit and the
+  refusal specification.
 - Read Carroll et al. (2020), the CARE Principles.
 - Bring last week's datasheet and stakeholder map.
 
 ## Steps
 
-### 1. Everyone: a category audit (Book Ch 19 tutorial)
+### 1. Everyone: a category audit (Book Ch 13 tutorial)
 
 Audit your dataset's classification schema in `labs/week-14/category-audit.ipynb`:
 
@@ -37,7 +38,7 @@ Audit your dataset's classification schema in `labs/week-14/category-audit.ipynb
 Use the audit, your stakeholder map, and the CARE Principles to decide.
 Write the decision and one paragraph of reasons in `labs/week-14/README.md`.
 
-### 3a. If you choose a stewardship plan (Book Ch 18 tutorial)
+### 3a. If you choose a stewardship plan (Book Ch 5 tutorial)
 
 Write `labs/week-14/stewardship-plan.md` and supporting files:
 
@@ -50,7 +51,7 @@ Write `labs/week-14/stewardship-plan.md` and supporting files:
 - **Custody:** who holds the data and who holds them accountable.
 - **Wind-down:** what happens when the steward can no longer continue.
 
-### 3b. If you choose a refusal specification (Book Ch 19 tutorial)
+### 3b. If you choose a refusal specification (Book Ch 13 tutorial)
 
 Write `labs/week-14/refusal-spec.md` in the tutorial's structure:
 
@@ -89,6 +90,6 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning-federal.qmd). Next Tuesday covers the public
+[Piece 4](../piece-4-planning.qmd). Next Tuesday covers the public
 comment; read the notice for your docket and list its explicit questions before
 class.

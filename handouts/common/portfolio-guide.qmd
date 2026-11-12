@@ -1,7 +1,7 @@
 ---
 title: "Portfolio guide"
 subtitle: "How the four pieces and the final project work"
-description: "The four parts of every portfolio piece, the rubric, submission mechanics, the late policy, and AI-use disclosure."
+description: "What every portfolio piece contains, submission mechanics, the late policy, and AI-use disclosure."
 ---
 
 Your grade in this course comes from a portfolio you build across the term,
@@ -9,33 +9,36 @@ plus participation. There is no midterm and no final exam.
 
 | Component | Weight | Due |
 |---|---|---|
-| Participation (attendance, discussion, Thursday labs, book contribution) | 15% | Throughout |
-| Piece 1: Journalism / City / Op-ed | 15% | Fri Feb 5, 11:59 pm |
-| Piece 2: Law / County / Testimony | 15% | Fri Feb 26, 11:59 pm |
-| Piece 3: Assurance / State / Report | 15% | Fri Mar 26, 11:59 pm |
-| Piece 4: Planning / Federal / Public comment | 15% | Fri Apr 16, 11:59 pm |
+| Participation (including book contributions) | 15% | Throughout |
+| Piece 1: Journalism / Op-ed | 15% | Fri Feb 5, 11:59 pm |
+| Piece 2: Law / Testimony | 15% | Fri Feb 26, 11:59 pm |
+| Piece 3: Assurance / Report | 15% | Fri Mar 26, 11:59 pm |
+| Piece 4: Planning / Public comment | 15% | Fri Apr 16, 11:59 pm |
 | Final project | 25% | Thu Apr 29, 11:59 pm |
+
+All deadlines are 11:59 p.m. Mountain Time.
+
+Participation includes substantive discussion, Thursday lab work committed to
+your repository (graded complete or incomplete), and required contributions to
+the course textbook (see [Book contributions](book-contributions.qmd)).
+Graduate students (INFO 5871) also submit a [major revision of a
+chapter](graduate-chapter-revision.qmd) of the textbook.
 
 ## The logic of the portfolio
 
 Each three-week module borrows one profession's methods (journalism, law,
-assurance, planning) and works at one level of government, climbing from
-**city** to **county** to **state** to **federal**. Each module ends in a
-portfolio piece that does two things a working professional in that lineage
-would do: build evidence that someone else can check, and carry that evidence
-to a named audience in the genre that audience reads.
+assurance, planning), and each module ends in a portfolio piece that does two
+things a working professional in that lineage would do: build evidence that
+someone else can check, and carry that evidence to a named audience in the
+genre that audience reads. Each module brings a new case, so you build range
+across the term; the final project lets you go deep on one.
 
-The pieces get harder in a deliberate way. Piece 1 starts from data someone
-already published. Piece 2 starts from records you had to ask for. Piece 3
-asks you to make your own analysis auditable. Piece 4 asks what happens when
-the record itself is disappearing, and whether it should be kept at all.
+## What every piece contains
 
-## The four parts of every piece
+Every piece is a **technical artifact** plus a **public text**. The assignment
+sheet for each piece says what each looks like in that module.
 
-Every piece has the same four parts. The assignment sheet for each piece says
-what each part looks like in that module.
-
-### 1. Technical artifact
+### Technical artifact
 
 A reproducible notebook or small repository that a classmate can clone and run.
 "Reproducible" means:
@@ -49,68 +52,35 @@ A reproducible notebook or small repository that a classmate can clone and run.
   happens in code.
 - A classmate starting from a fresh clone gets your numbers.
 
-### 2. Public text
+### Public text
 
-A text in the module's genre, written for a **named audience at the module's
-level of government**. "Named" means a specific outlet, body, or docket: the
-Boulder Reporting Lab opinion page, the Boulder County Board of County
-Commissioners, a named Colorado legislative committee, a numbered federal
-docket. "Policymakers" is not a named audience.
+A text in the module's genre, written for a **named audience**. "Named" means
+a specific outlet, body, or docket: the Boulder Reporting Lab opinion page, a
+named board or committee holding a public hearing, a numbered federal docket.
+"Policymakers" is not a named audience.
 
 | Piece | Genre | Length | Audience |
 |---|---|---|---|
-| 1 | Op-ed, plus a one-paragraph pitch | 750 words | A named local outlet |
-| 2 | Written testimony, plus a recorded oral statement | About 1,000 words; 3–5 minutes | Boulder County Board of County Commissioners |
-| 3 | Report section: executive summary, methods, findings, recommendations | About 2,000 words | A named Colorado state body |
+| 1 | Op-ed, plus a pitch | 750 words | A named local outlet |
+| 2 | Testimony | About 1,000 words | A public hearing |
+| 3 | Report section: executive summary, methods, findings, recommendations | About 2,000 words | A named body that can act |
 | 4 | Substantive public comment | As long as the questions you answer require | A live federal rulemaking on regulations.gov |
-
-### 3. Installed-base note (about 300 words)
-
-A short, structured account of what your artifact built and what it did not:
-which pressure you met, which installed-base elements you built and which are
-still missing, and the provenance, license, and AI-use disclosure for the
-piece. See [the installed-base note template](installed-base-note.qmd).
-
-### 4. Graduate methods memo (INFO 5871 only)
-
-750–1,000 words that situate the piece in at least five scholarly sources and
-defend one methodological choice against the literature. See [the methods memo
-template](graduate-methods-memo.qmd). Undergraduates (INFO 4871) do not write
-this part.
 
 ## What goes in each piece folder
 
 ```
 piece-N/
-├── README.md                 how to run the artifact; what is where
-├── artifact/                 notebook(s), scripts, data/ or fetch code, provenance file
-├── public-text.md            the op-ed, testimony, report section, or comment
-├── installed-base-note.md
-└── methods-memo.md           INFO 5871 only
+├── README.md        how to run the artifact; what is where; AI-use disclosure
+├── artifact/        notebook(s), scripts, data/ or fetch code, provenance file
+└── public-text.md   the op-ed, testimony, report section, or comment
 ```
 
 You may write the public text in `.qmd` instead of `.md` if you want to render
 figures into it. Name the files as above so the instructor can find them.
 
-## The rubric (100 points per piece)
+## Rubric
 
-The same four criteria apply to every piece. Each assignment sheet describes
-what "excellent," "proficient," and "developing" look like for that module.
-
-| Criterion | Points | The question it answers |
-|---|---|---|
-| Technical soundness and reproducibility | 30 | Is the analysis correct, and can a classmate rerun it from a fresh clone? |
-| Public text: argument, evidence, and genre fit for the named audience | 30 | Would this text work on the audience it names, in the form that audience expects? |
-| Installed-base note: provenance, documentation, honest gaps | 20 | Can a stranger tell where everything came from, and what your work does not do? |
-| Critical framing: pressure, value, lineage, and the counter-case | 20 | Do you use the course's framework to say something, including where it strains? |
-
-**Graduate students:** your methods memo is scored inside "critical framing."
-Graduate pieces are graded out of the same 100 points, with higher expectations
-in that row.
-
-"Honest gaps" is a real criterion. An installed-base note that says "my
-artifact does not give anyone a remedy, and here is why" scores better than one
-that claims the artifact does everything.
+Rubric: to be decided.
 
 ## Submitting a piece
 
@@ -130,13 +100,6 @@ Before you submit, clone your own repository into a temporary folder and run
 your artifact from the README instructions. If it does not run for you from a
 fresh clone, it will not run for the instructor.
 
-Piece 2 also has a recording. Upload the recording to the Canvas assignment
-with your link, and commit a transcript of it to `piece-2/`. Do not commit
-large audio or video files to git.
-
-<!-- TODO: verify with instructor. Confirm the Piece 2 recording upload
-mechanism (Canvas upload versus a linked file) and any file-size limit. -->
-
 ## Late work
 
 Without an approved excuse, a late portfolio piece or final project loses one
@@ -148,41 +111,37 @@ deadline makes the piece late.
 ## Generative AI: what is allowed and what you must disclose
 
 Generative AI tools are part of contemporary data science practice. You may use
-them in this course within these limits:
+them in this course for exploratory purposes, such as brainstorming,
+understanding unfamiliar library documentation, or getting unstuck on syntax,
+within these limits:
 
-- **Disclose every use.** Each installed-base note ends with an AI-use
-  disclosure that names the tool and what you used it for (for example,
-  "Claude, to explain a `pandas` error message"; "GitHub Copilot, to autocomplete
-  plotting code"). If you used no tool, say "None."
-- **Do not use AI for the primary analytical, argumentative, or
-  critical-reflection content.** The finding, the argument of your public text,
-  the reasoning in your installed-base note and methods memo, and your critical
-  framing must be your own. Using a tool to fix grammar in a sentence you wrote
-  is different from using it to write the sentence.
-- **Submit only code you can explain.** You are responsible for every line. The
-  instructor may ask you to walk through any part of your artifact and say why
-  it is correct.
-- **The final project's critical-reflection memo is entirely your own.** No AI
-  assistance of any kind on that memo.
+- **Disclose every use in the piece's README.** End each piece's README with
+  an AI-use disclosure that names the tool and what you used it for (for
+  example, "Claude, to explain a `pandas` error message"; "GitHub Copilot, to
+  autocomplete plotting code"). If you used no tool, say "None."
+- **Do not use AI for the primary analytical or argumentative content.** The
+  finding, the argument of your public text, and your reasoning must be your
+  own. Using a tool to fix grammar in a sentence you wrote is different from
+  using it to write the sentence.
+- **Submit only code you wrote and can explain.** You are responsible for every
+  line. The instructor may ask you to walk through any part of your artifact
+  and say why it is correct.
 
-Presenting AI-generated work as your own, or using a tool to misrepresent data,
-sources, or effort, violates the Honor Code. Never cite a source you have not
-opened and read: AI tools invent plausible references, and an invented
-citation in a public text is a professional failure as well as an academic one.
-When in doubt, disclose and ask.
+Undisclosed AI use in submitted work is academic misconduct. Never cite a
+source you have not opened and read: AI tools invent plausible references, and
+an invented citation in a public text is a professional failure as well as an
+academic one. When in doubt, disclose and ask.
 
 ## The final project
 
-The final project takes one of your four pieces further: you **deepen** it,
-**recast** it in a new genre, **archive** it on Zenodo (or another repository
-that mints a DOI) with a **DOI**, and **reflect** on it in a 500-word memo. Its
-rubric is to be decided. See the [final project
-handout](../final-project.qmd).
+The final project takes one of your four pieces further: you **deepen** the
+analysis and **recast** it in a different genre. Its rubric is to be decided.
+See the [final project handout](../final-project.qmd).
 
 ## Where to find each piece's sheet
 
-- [Piece 1: Journalism / City / Op-ed](../piece-1-journalism-city.qmd)
-- [Piece 2: Law / County / Testimony](../piece-2-law-county.qmd)
-- [Piece 3: Assurance / State / Report](../piece-3-assurance-state.qmd)
-- [Piece 4: Planning / Federal / Public comment](../piece-4-planning-federal.qmd)
+- [Piece 1: Journalism / Op-ed](../piece-1-journalism.qmd)
+- [Piece 2: Law / Testimony](../piece-2-law.qmd)
+- [Piece 3: Assurance / Report](../piece-3-assurance.qmd)
+- [Piece 4: Planning / Public comment](../piece-4-planning.qmd)
 - [Final project](../final-project.qmd)

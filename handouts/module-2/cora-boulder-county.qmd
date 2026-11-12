@@ -10,8 +10,9 @@ Module 2. Instead, you choose one or more requests that someone else already
 filed and the county already answered, from the **Public Records Archive** in
 the county's Open Records Center, and you treat both the released records and
 the archive's request and response metadata as evidence. This guide covers the
-practical side. Book Chapter 9 ("FOIA, CORA, and the statutory geometry" and
-the tutorial that follows it) covers the legal and analytical side; read both.
+practical side. Book Chapter 7 (law), on CORA and its tutorials, covers the
+legal and analytical side, and Chapter 4 (exemption and oversight) covers
+exemptions and remedy; read them too.
 
 > **Where the county-specific facts come from.** The Boulder County procedures,
 > timelines, and fees below are summarized from the county's [Colorado Open
@@ -34,7 +35,7 @@ counterpart to the federal Freedom of Information Act, and it differs from FOIA
 in ways that matter: shorter deadlines, a different list of exceptions, and
 fees for staff time. Criminal justice records fall under a separate statute, the
 Colorado Criminal Justice Records Act (CCJRA), under which the custodian has
-more discretion to withhold. Book Chapter 9 explains why that difference
+more discretion to withhold. Book Chapter 7 explains why that difference
 matters.
 
 Three things to keep in mind:
@@ -102,14 +103,14 @@ entry displays, from a current look at the portal. -->
 
 A good choice for Piece 2:
 
-- **Concerns a system or decision you can testify about** to the Board of
-  County Commissioners: something with a public consequence and an office that
+- **Concerns a system or decision you can testify about** at a public
+  hearing: something with a public consequence and an office or body that
   answers for it.
 - **Has released records you can turn into a table**: contracts, invoices,
   policies, logs, spreadsheets, or meeting packets, not a single letter.
 - **Shows the process, not only the result**: an extension, a cost estimate, a
-  redaction, or a partial release gives your exemptions and remedy ledger
-  something to count.
+  redaction, or a partial release gives you something to count and to testify
+  about.
 - **Is not about a private individual's personal matter.** Choose requests
   about how the county governs, not about a neighbor.
 
@@ -151,12 +152,12 @@ what the public can learn.
 ## Reading exemptions
 
 When a released record is redacted or a record is withheld, the county should
-say why. In your exemptions ledger (Week 7 lab):
+say why. In the exemptions log you start in the Week 7 lab:
 
 1. Record each ground the county cited, **verbatim**, and which documents and
    pages it applied to.
 2. Match each ground to the provision of CORA (or another statute) it invokes,
-   using Book Chapter 9. If you cannot tell which provision a ground invokes,
+   using Book Chapter 7. If you cannot tell which provision a ground invokes,
    log that.
 3. Check whether non-exempt portions were released. A whole document withheld
    for a reason that seems to apply to only part of it is worth noting.
@@ -192,7 +193,7 @@ name people.
   addresses, contact details, or other personal information about private
   individuals that appear in released records. Remove it in code, keep the
   removal reproducible, and describe what you removed and why in your
-  installed-base note.
+  piece's README.
 - **Requesters are private people too.** If the archive shows who filed a
   request, do not name, contact, or speculate about the requester. Refer to
   the request by its identifier.
@@ -208,9 +209,7 @@ name people.
 ## Filing your own request (final project only)
 
 Filing a new CORA request is an **optional final-project activity**, with the
-**instructor's approval**, for a student who deepens Piece 2 (or another piece
-with a county or state angle). Talk to the instructor before you draft
-anything.
+**instructor's approval**. Talk to the instructor before you draft anything.
 
 <!-- TODO: instructor decision pending. Decide the rules for optional
 final-project CORA requests: how approval works, the latest filing date, and
@@ -257,7 +256,7 @@ records released to you may be posted in the Public Records Archive.
 ### Letter template
 
 Paste this into the Open Records Center's request description and replace
-each bracketed part. (Book Chapter 9 has an annotated example.)
+each bracketed part. (Book Chapter 7 has an annotated example.)
 
 ```text
 This is a request under the Colorado Open Records Act (CORA),

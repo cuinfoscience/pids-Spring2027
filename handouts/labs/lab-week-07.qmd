@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 7: From released PDFs to a table"
-subtitle: "Thursday, February 18, 2027 · Module 2: Law / County · Book Ch 9, Ch 10"
+subtitle: "Thursday, February 18, 2027 · Module 2: Law · Book Ch 4, Ch 7"
 description: "Extract tables and text from records Boulder County released through its Public Records Archive, log the CORA exemptions cited, and draft a remedy and escalation ledger."
 ---
 
@@ -8,21 +8,21 @@ description: "Extract tables and text from records Boulder County released throu
 
 Turn records the county released through its Public Records Archive into a
 table you can analyze, and turn the county's redactions and withholdings into
-evidence. By the end of the lab you have
-Piece 2's extraction notebook and a first draft of its exemptions and remedy
-ledger.
+evidence. By the end of the lab you have Piece 2's extraction notebook, plus an
+exemptions log and a first draft of a remedy and escalation ledger you can
+draw on in your testimony.
 
 ## Before the lab
 
-- Read Book Ch 9's tutorial on going from a county PDF to a table, and Book Ch
-  10 on remedy and escalation.
+- Read the Book Ch 7 (law) tutorial on going from a county PDF to a table,
+  and Book Ch 4 (exemption and oversight) on remedy and escalation.
 - Put the released records you chose (and any supplementary county records)
   in `labs/week-07/data/raw/`. Do not edit them.
 - Install the PDF library the tutorial uses: `pip install pdfplumber`.
 
 ## Steps
 
-### 1. Extract (Book Ch 9 tutorial)
+### 1. Extract (Book Ch 7 tutorial)
 
 1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can
    confirm they have the same documents.
@@ -42,7 +42,7 @@ which grounds are cited most, for which kinds of records? Use your tracker to
 compare across the archived requests you logged. If a request was closed
 without records, log that as a row too, with dates.
 
-### 3. Draft the remedy and escalation ledger (Book Ch 10)
+### 3. Draft the remedy and escalation ledger (Book Ch 4)
 
 For each gap (each thing withheld, redacted, or never answered), record:
 
@@ -76,5 +76,6 @@ released records. Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 2](../piece-2-law-county.qmd). Next Tuesday is the testimony workshop
-and studio: bring a one-paragraph draft of what you will ask the Board to do.
+[Piece 2](../piece-2-law.qmd). Next Tuesday is the testimony workshop and
+studio: bring a one-paragraph draft of what you will ask the hearing body to
+do.
