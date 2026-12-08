@@ -3,8 +3,9 @@
 Course materials for **INFO 4871 / INFO 5871: Public Interest Data Science**,
 University of Colorado Boulder, Spring 2027.
 
-- **Meets:** Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027)
+- **Meets:** Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027), in [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824)
 - **Instructor:** Brian Keegan, Ph.D. · <brian.keegan@colorado.edu>
+- **Office hours:** Tuesdays and Thursdays, 11:00 am–12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office)
 - **Textbook:** the open-source [Public Interest Data Science book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book), which we read and revise together
 - **Website:** <https://cuinfoscience.github.io/pids-Spring2027/> (published from `main` by GitHub Actions)
 
@@ -13,19 +14,23 @@ University of Colorado Boulder, Spring 2027.
 Four three-week modules. Each borrows one public interest lineage and ends in
 one portfolio piece: a technical artifact plus a public text in the lineage's
 genre. The final project deepens one piece and recasts it in a new genre.
+Every meeting pairs about 30 minutes of seminar (Tuesday: the framing reading;
+Thursday: the critical reading and the week's cases) with about 45 minutes of
+lab, and each lab runs in two parts (start Tuesday, finish Thursday).
 
 | Module | Weeks | Lineage | Pressure → value | Genre |
 |---|---|---|---|---|
 | Opening | 1–2 | All five | All six, introduced | |
 | M1 | 3–5 | Journalism | Enclosure → openness | Op-ed |
 | M2 | 6–8 | Law | Exemption → oversight | Testimony |
-| M3 | 9–10, 12 | Assurance (accounting + engineering) | Audit-washing → oversight | Report |
-| M4 | 13–15 | Planning | Erosion → ownership | Public comment |
+| M3 | 9–10, 12 | Assurance (accounting + engineering) | Audit-washing → oversight | Audit |
+| M4 | 13–15 | Planning | Erosion → ownership | Proposal |
 | Closing | 16 | | Limits of the framework | |
 
-Grading: participation including required contributions to the course
-textbook (15%; INFO 5871 students also submit a major revision of a textbook
-chapter), four pieces (4 × 15%), final project (25%).
+Grading: participation including reading responses (due before each
+Tuesday), lab work, and required contributions to the course textbook (15%;
+INFO 5871 students also submit a major revision of a textbook chapter), four
+pieces (4 × 15%), final project (25%).
 
 **[`syllabus/syllabus.tex`](syllabus/syllabus.tex) is canonical.** Change it
 first, then [`docs/course-design.md`](docs/course-design.md) (the expanded

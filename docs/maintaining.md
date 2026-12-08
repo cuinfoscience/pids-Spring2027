@@ -27,8 +27,6 @@ repository for the old value and update each artifact.
 - [ ] Re-check the dates against the Registrar's Spring 2027 academic calendar
       (classes begin Thu Jan 7; reading day Thu Feb 25; spring break Mar 15–19;
       last class Thu Apr 22; finals Apr 26–30).
-- [ ] Set classroom and office hours in `syllabus/syllabus.tex`
-      (`\classroom`, `\instructorofficehours`) and `index.qmd`.
 - [ ] Re-check SB 26-189 (which repealed and reenacted the Colorado AI Act,
       SB 24-205; effective January 1, 2027) and any court challenge.
 - [ ] Confirm that Boulder County's Public Records Archive (Open Records
@@ -36,14 +34,18 @@ repository for the old value and update each artifact.
       shortlist candidates and update `handouts/module-2/`.
 - [ ] Set the rules for optional final-project CORA requests.
 - [ ] Choose the published finding(s) or local data story for Piece 1.
-- [ ] Choose the live federal rulemaking(s) for Piece 4 in early April.
 - [ ] Decide the final-project rubric and the pending handout rules.
 - [ ] Decide the INFO 5871 major chapter revision: expectations, due date, and
       grading.
 - [ ] Decide what the required textbook contributions consist of.
 - [ ] Resolve point (4) of the syllabus's AI policy, which still mentions "the
       memo accompanying the final project" (the reflection memo was removed).
-- [ ] Choose the critical readings marked "a reading on…" (Weeks 8, 12, 15).
+- [ ] Choose the critical reading marked "a reading on…" in Week 8, and the
+      framing and critical readings for the audit (Week 12) and proposal
+      (Week 15) genres.
+- [ ] Update the slides and handouts to the 30-minute seminar and 45-minute
+      lab format and to the audit and proposal genres: the Piece 3 and Piece 4
+      handouts, the Week 12 and Week 15 decks, and every deck's agenda.
 - [ ] Check that chapter numbers in slides and handouts match the reading map
       in `course-design.md` (Section 8).
 - [ ] Resolve the `TODO` notes in slides and handouts

@@ -1,6 +1,6 @@
 ---
 title: "Schedule"
-subtitle: "Spring 2027 · Tuesdays (ideas) and Thursdays (labs)"
+subtitle: "Spring 2027 · Every meeting: about 30 minutes of seminar, then about 45 minutes of lab"
 ---
 
 Chapters ("Ch") refer to the course textbook, which is organized by theme and
@@ -10,63 +10,72 @@ assigned out of order. Deadlines are 11:59 pm Mountain Time. The
 cases for each meeting; [slides](slides/index.qmd) and
 [handouts](handouts/index.qmd) follow the same numbering.
 
+Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and
+cases, then about 45 minutes of **lab** that follows a tutorial in the
+textbook. Tuesday's seminar takes up the week's framing reading; Thursday's
+takes up the critical reading and the week's cases. Each lab runs in two
+parts: start it on Tuesday, finish it on Thursday. A **reading response**
+(about 150 words) is due before every Tuesday class. In the last week of each
+module, Tuesday's lab is a **workshop** on the module's genre, and the meeting
+before the piece is due is a full **studio**.
+
 ## Opening: the contested public interest
 
-| Week | Date | Meeting | Read |
-|---|---|---|---|
-| 1 | Thu Jan 7 | What is "the public interest," and who gets to say? | Ch 1; Washington and Cheung (2024); Stapleton et al. (2022) |
-| 2 | Tue Jan 12 | Public interest data infrastructuring | Ch 2; Keegan (2026) |
-| 2 | Thu Jan 14 | **Lab:** first request, first pull request | Ch 11; McGuinness and Schank (2021); Aula and Bowles (2023) |
+| Week | Date | Seminar | Lab | Read | Due |
+|---|---|---|---|---|---|
+| 1 | Thu Jan 7 | What is "the public interest," and who gets to say? | Start the setup handout | Ch 1; Washington and Cheung (2024); Stapleton et al. (2022) | Setup handout, before Week 2 |
+| 2 | Tue Jan 12 | Public interest data infrastructuring | Part 1: first request | Ch 2; Keegan (2026) | Reading response |
+| 2 | Thu Jan 14 | Public interest technology and data for good | Part 2: a minimum viable installed base; an introduction pull request | Ch 11; McGuinness and Schank (2021); Aula and Bowles (2023) | |
 
 ## Module 1: Journalism (enclosure → openness; op-ed)
 
-| Week | Date | Meeting | Read |
-|---|---|---|---|
-| 3 | Tue Jan 19 | Enclosure and the watchdog | Ch 3 (enclosure), Ch 6; Bruns (2019); Zong and Matias (2024) |
-| 3 | Thu Jan 21 | **Lab:** reproduce "Machine Bias" | Angwin et al. (2016); Flores et al. (2016) |
-| 4 | Tue Jan 26 | Openness: posting is not publishing | Ch 3 (openness); Keegan (2026), "Openness" and Case 1 |
-| 4 | Thu Jan 28 | **Lab:** a responsible scraper and a city dataset; preview the county's Public Records Archive | |
-| 5 | Tue Feb 2 | The op-ed | Ch 14; OpEd Project handbook; McMillan Cottom, *Thick* |
-| 5 | Thu Feb 4 | **Studio:** Piece 1 | **Piece 1 due Fri Feb 5** |
+| Week | Date | Seminar | Lab | Read | Due |
+|---|---|---|---|---|---|
+| 3 | Tue Jan 19 | Enclosure and the watchdog | Reproduce "Machine Bias," part 1 | Ch 3 (enclosure), Ch 6; Bruns (2019); Angwin et al. (2016) | Reading response |
+| 3 | Thu Jan 21 | Critique: the rejoinder and data refusal | Reproduce "Machine Bias," part 2 | Zong and Matias (2024); Flores et al. (2016) | |
+| 4 | Tue Jan 26 | Openness: posting is not publishing | A responsible scraper, part 1 | Ch 3 (openness); Keegan (2026), "Openness" and Case 1 | Reading response |
+| 4 | Thu Jan 28 | Enclosure cases | A city dataset, part 2; preview the county's Public Records Archive | | |
+| 5 | Tue Feb 2 | The op-ed | **Workshop:** outline and pitch your op-ed | Ch 14; OpEd Project handbook; McMillan Cottom, *Thick* | Reading response |
+| 5 | Thu Feb 4 | | **Studio:** Piece 1 | | **Piece 1 due Fri Feb 5** |
 
 ## Module 2: Law (exemption → oversight; testimony)
 
-| Week | Date | Meeting | Read |
-|---|---|---|---|
-| 6 | Tue Feb 9 | Exemption: who must answer? | Ch 4 (exemption), Ch 7; Pasquale (2016); Eubanks (2018) |
-| 6 | Thu Feb 11 | **Lab:** the records tracker and the evidence ledger | Warren et al. (2025) |
-| 7 | Tue Feb 16 | Oversight as remedy | Ch 4 (oversight); Nielsen and Albiston (2006); SyRI judgment |
-| 7 | Thu Feb 18 | **Lab:** from released PDFs to a table | |
-| 8 | Tue Feb 23 | Testimony, and studio for Piece 2 | Ch 17; Haugen (2021) |
-| 8 | Thu Feb 25 | *No class: Midsemester Reading Day* | **Piece 2 due Fri Feb 26** |
+| Week | Date | Seminar | Lab | Read | Due |
+|---|---|---|---|---|---|
+| 6 | Tue Feb 9 | Exemption: who must answer? | Part 1: a records tracker | Ch 4 (exemption), Ch 7; Pasquale (2016) | Reading response |
+| 6 | Thu Feb 11 | Critique: automating inequality | Part 2: an evidence ledger | Eubanks (2018) | |
+| 7 | Tue Feb 16 | Oversight as remedy | Part 1: from released records to a table | Ch 4 (oversight); SyRI judgment | Reading response |
+| 7 | Thu Feb 18 | Critique: who practices public interest law | Part 2: exemptions cited; a remedy and escalation ledger | Nielsen and Albiston (2006) | |
+| 8 | Tue Feb 23 | Testimony | **Studio:** Piece 2 | Ch 17; Haugen (2021) | Reading response |
+| 8 | Thu Feb 25 | *No class: Midsemester Reading Day* | | | **Piece 2 due Fri Feb 26** |
 
-## Module 3: Assurance (audit-washing → oversight; report)
+## Module 3: Assurance (audit-washing → oversight; audit)
 
-| Week | Date | Meeting | Read |
-|---|---|---|---|
-| 9 | Tue Mar 2 | Accounting's public interest mandate, and audit-washing | Ch 8; Raji et al. (2020); Goodman and Trehu (2023) |
-| 9 | Thu Mar 4 | **Lab:** a disaggregated audit | |
-| 10 | Tue Mar 9 | Engineering's duty to the public; procurement as governance | Ch 10, Ch 12; Petroski (1992) or Vaughan (1996); Miceli et al. (2022) |
-| 10 | Thu Mar 11 | **Lab:** test the audit | |
-| 11 | Mar 16, 18 | *Spring Break* | |
-| 12 | Tue Mar 23 | The report | Ch 15; *The Data Journalism Handbook* |
-| 12 | Thu Mar 25 | **Studio:** Piece 3 | **Piece 3 due Fri Mar 26** |
+| Week | Date | Seminar | Lab | Read | Due |
+|---|---|---|---|---|---|
+| 9 | Tue Mar 2 | Accounting's public interest mandate, and audit-washing | A disaggregated audit, part 1 | Ch 8; Raji et al. (2020); Buolamwini and Gebru (2018) | Reading response |
+| 9 | Thu Mar 4 | Critique: audit-washing | A disaggregated audit, part 2 | Goodman and Trehu (2023) | |
+| 10 | Tue Mar 9 | Engineering's duty to the public | Test the audit, part 1 | Ch 10; Petroski (1992) or Vaughan (1996) | Reading response |
+| 10 | Thu Mar 11 | Procurement as governance | Test the audit, part 2 | Ch 12; Miceli et al. (2022); Bharosa (2022) | |
+| 11 | Mar 16, 18 | *Spring Break* | | | |
+| 12 | Tue Mar 23 | The audit | **Workshop:** scope, criteria, and opinion of your audit | Ch 8 (the audit), Ch 15; TBD: a published audit report (for example, GAO or an inspector general); TBD: a reading on audits as accountability theater | Reading response |
+| 12 | Thu Mar 25 | | **Studio:** Piece 3 | | **Piece 3 due Fri Mar 26** |
 
-## Module 4: Planning (erosion → ownership; public comment)
+## Module 4: Planning (erosion → ownership; proposal)
 
-| Week | Date | Meeting | Read |
-|---|---|---|---|
-| 13 | Tue Mar 30 | Erosion and the planner's conscience | Ch 5 (erosion), Ch 9; Davidoff (1965); Denton et al. (2021) |
-| 13 | Thu Apr 1 | **Lab:** an erosion audit of a federal dataset | |
-| 14 | Tue Apr 6 | Ownership, sovereignty, and refusal | Ch 5 (ownership), Ch 13; D'Ignazio and Klein (2020); Carroll et al. (2020) |
-| 14 | Thu Apr 8 | **Lab:** stewardship plan or refusal specification | |
-| 15 | Tue Apr 13 | The public comment | Ch 18 |
-| 15 | Thu Apr 15 | **Studio:** Piece 4 | **Piece 4 due Fri Apr 16** |
+| Week | Date | Seminar | Lab | Read | Due |
+|---|---|---|---|---|---|
+| 13 | Tue Mar 30 | Erosion and the planner's conscience | An erosion audit of a federal dataset, part 1 | Ch 5 (erosion), Ch 9; Davidoff (1965); Gebru et al. (2021); Gaffney and Matias (2018) | Reading response |
+| 13 | Thu Apr 1 | Critique: the genealogy of datasets | Part 2: a datasheet; a stakeholder map | Denton et al. (2021) | |
+| 14 | Tue Apr 6 | Ownership, sovereignty, and refusal | Part 1: a category audit; tiered access | Ch 5 (ownership), Ch 13; D'Ignazio and Klein (2020); Taylor (2017) | Reading response |
+| 14 | Thu Apr 8 | Critique: Indigenous data governance and refusal | Part 2: a stewardship plan or a refusal specification | Carroll et al. (2020) | |
+| 15 | Tue Apr 13 | The proposal | **Workshop:** outline your proposal | Ch 16; TBD: a guide to writing grant proposals; TBD: a reading on the political economy of what gets funded | Reading response |
+| 15 | Thu Apr 15 | | **Studio:** Piece 4 | | **Piece 4 due Fri Apr 16** |
 
 ## Closing
 
-| Week | Date | Meeting | Read |
-|---|---|---|---|
-| 16 | Tue Apr 20 | The limits of the framework | Ch 20; Keegan (2026), "Anticipating critiques" and "Discussion" |
-| 16 | Thu Apr 22 | Book showcase and final studio: present your textbook contributions | |
-| Finals | Thu Apr 29 | | **Final project due** |
+| Week | Date | Seminar | Lab | Read | Due |
+|---|---|---|---|---|---|
+| 16 | Tue Apr 20 | The limits of the framework | **Studio:** plan your final project | Ch 20; Keegan (2026), "Anticipating critiques" and "Discussion" | Reading response |
+| 16 | Thu Apr 22 | | **Studio:** book showcase; present your textbook contributions | | |
+| Finals | Thu Apr 29 | | | | **Final project due** |
