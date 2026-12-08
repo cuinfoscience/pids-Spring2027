@@ -8,22 +8,26 @@ subtitle: "Week 9 · Tue March 2, 2027 · Module 3: Assurance"
 By the end of class you can:
 
 1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a revocable credential.
-2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails.
-3. Apply Raji et al.'s (2020) five audit stages to an algorithmic system.
-4. Recognize **audit-washing** in a published "bias audit."
+2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails, and how audits become accountability theater.
+3. Apply Raji et al.'s (2020) audit stages to an algorithmic system.
+4. Compute metrics by intersectional group for a Colorado `folktables` task with `fairlearn`, with counts.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Module 3 launch; Piece 2 debrief |
-| 15 | Accounting's public interest mandate |
-| 10 | Enron and Arthur Andersen: when the auditor is captured |
-| 10 | From financial to algorithmic audit: Raji et al. (2020) |
-| 10 | US anchor: NYC Local Law 144 and audit-washing |
-| 10 | Non-US and local cases: EU AI Act conformity assessment; Colorado AI Act |
-| 10 | Discussion: Raji et al. (2020) and Goodman and Trehu (2023) |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | Module 3 launch: what Piece 3 asks of you |
+| 5 | Accounting's public interest mandate: independence, standards, disclosure |
+| 5 | Enron and Arthur Andersen: when the auditor is captured |
+| 5 | From financial to algorithmic audit: Raji et al. (2020) |
+| 10 | Discussion: Raji et al. (2020) and "Gender Shades" |
+|  | **Lab, part 1 (45 min): a disaggregated audit** |
+| 10 | Load the Colorado `ACSIncome` task; split; hold back the evaluation set |
+| 10 | Train a simple model |
+| 15 | `MetricFrame` by race, by sex, and by race and sex, with `n` |
+| 5 | Check the code, not the conclusions |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -31,8 +35,12 @@ By the end of class you can:
 - **Module:** M3, Assurance: accounting and engineering (Weeks 9–10, 12)
 - **Local case:** the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems
 - **Pressure → value:** **Exemption through audit-washing → Oversight through independent verification**
-- **Genre:** **Report** section (~2,000 words) for a named body that can act
-- **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Audit before spring break; write the report after it.
+- **Genre:** **Audit**: 1,000–2,000 words for a named body that can act (scope and criteria, methods, findings, an overall opinion, recommendations)
+- **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Lab work before spring break; the audit workshop and studio after it.
+
+::: {.notes}
+Module 3 cases: anchors NYC Local Law 144 bias audits (Thursday) and a disaggregated audit on Colorado ACS data (the labs); counter-cases the EU AI Act's conformity assessments (Thursday), Canada's Directive on Automated Decision-Making and worker observatories (Week 10 Thursday); local case the Colorado AI Act and procurement (Week 10 Thursday).
+:::
 
 ## Accounting's public interest mandate
 
@@ -44,7 +52,7 @@ By the end of class you can:
 - Baker (2005): the profession invokes "the public interest" while serving paying clients. Public-interested audit protects *all those affected*, not the entity signing the check.
 
 ::: {.notes}
-Source: Book Ch 8 (accounting) and Baker (2005).
+Source: Book Ch 8 (accounting) and Baker (2005, supplementary).
 :::
 
 ## Enron and Arthur Andersen
@@ -52,11 +60,11 @@ Source: Book Ch 8 (accounting) and Baker (2005).
 - An auditor that also sold consulting to the client it audited.
 - Independence eroded by revenue, not by a single bad decision.
 - The collapse led to new rules separating audit from consulting and creating independent oversight of auditors.
+- **Audits as accountability theater:** the form of an independent opinion without its substance.
 - Question to pose: **Which algorithmic auditors today also sell compliance services to the firms they audit?**
 
 ::: {.notes}
-TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified.
-TODO: add one image (for example, a newspaper front page) with source.
+TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified. TODO: add one image (for example, a newspaper front page) with source. Thursday's critical reading (Goodman and Trehu 2023) names this "audit-washing"; preview the term only.
 :::
 
 ## From financial audit to algorithmic audit {.smaller .scrollable}
@@ -74,71 +82,94 @@ Raji et al. (2020): an **internal** audit framework borrowed from accounting, ae
 - Durable, dated workpapers are the point: a reasonable outsider can reconstruct what was examined, found, and decided.
 
 ::: {.notes}
-Stage names per Book Ch 8. Thursday's lab produces a manifest, thresholds file, and changelog: the workpapers.
+Stage names per Book Ch 8. Thursday's lab produces the thresholds file, manifest, and changelog: the workpapers.
 :::
 
-## US anchor: NYC Local Law 144 bias audits
+## Discussion: the readings
 
-::: {.case-us}
-- Requires employers using automated employment decision tools to commission a "bias audit" and publish a summary (Book Ch 8).
-- What it leaves open: who is an adequate auditor, how data are collected, and what happens when an audit finds a problem.
-- Published audits range from serious workpapers to one-page attestations.
-- **Audit-washing** (Goodman and Trehu 2023): the form of oversight without its substance.
-- Prompt: **What three things would a published audit need to show before you trusted it?**
-:::
+**Framing:** Raji et al. (2020), "Closing the AI accountability gap" **Read:** Buolamwini and Gebru (2018), "Gender Shades" **Supplementary:** Baker (2005)
 
-::: {.notes}
-TODO: verify the effective date and any compliance-rate figures before stating numbers (Book Ch 4 and 8 cite estimates; check primary sources).
-TODO: show one real published LL144 audit summary (anonymize the employer if appropriate).
-:::
-
-## Non-US counter-case: EU AI Act conformity assessment
-
-::: {.case-nonus}
-- High-risk systems require conformity assessment: internal assessment with technical documentation, or a third-party notified body, depending on category (Book Ch 8).
-- Borrows from EU product-safety practice (technical files, notified bodies, CE marking).
-- Risk: the same vendors selling thin attestations now sell conformity packages.
-- Prompt: **Does a third-party assessor fix the independence problem, or relocate it?**
-:::
-
-::: {.notes}
-TODO: verify the current application timeline for high-risk obligations as of March 2027.
-:::
-
-## Local case: the Colorado AI Act (SB 26-189)
-
-::: {.case-local}
-- SB 24-205 (2024) set obligations for developers and deployers of high-risk AI systems used in consequential decisions.
-- In 2026 it was repealed and reenacted as **SB 26-189** (signed May 14, 2026; effective January 1, 2027): a narrower **disclosure law** for automated decision-making technology.
-- Piece 3 audience: a **named body that can act** on your findings.
-- Prompt: **What does a disclosure law require, and what would an independent audit add that disclosure cannot?**
-:::
-
-::: {.notes}
-TODO: verify SB 26-189's specific disclosure provisions, who enforces them, and any rulemaking status before class; replace this slide's general description with verified specifics and citations.
-Use the history as a case: an audit-and-assessment law narrowed to disclosure before it took effect.
-:::
-
-## Discussion: framing and critical readings
-
-**Framing:** Raji et al. (2020), "Closing the AI accountability gap"
-**Critical:** Goodman and Trehu (2023), "AI audit-washing and accountability"
-**Supplementary:** Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005)
-
-1. Raji et al. design an *internal* audit. Goodman and Trehu worry about audits that credential anything. Can an internal audit ever be public-interested?
+1. Raji et al. design an *internal* audit. Can an internal audit ever be public-interested? What would it have to disclose, and to whom?
 2. "Gender Shades" was an external audit by researchers with no commercial tie to the vendors. What made it hard to dismiss?
 3. Your Piece 3 audit will be external and unpaid. What gives it authority with the body you address?
 
 ::: {.notes}
-Pairs on prompt 1, then whole class.
+Draw on reading responses. Pairs on prompt 1, then whole class.
 :::
+
+## Lab goal: a disaggregated audit
+
+Produce a disaggregated audit **a second auditor could rerun and get the same table**, with every decision written down before the numbers come out.
+
+- **Part 1 (today):** `fairlearn` on a Colorado `folktables` task; metrics by intersectional group, on a development set.
+- **Part 2 (Thursday):** thresholds committed first; then the evaluation run, a manifest, and a changelog.
+- Setup: `pip install folktables fairlearn scikit-learn joblib`; branch `week-09`; the Colorado ACS data downloaded **before class**.
+
+::: {.notes}
+The `fairlearn` audit lives in Book Ch 8 (folktables `ACSIncome`, `states=["CO"]`). TODO: confirm the ACS survey year the class will pin (the book example uses 2022) and record it in the manifest on Thursday. The task: predict income above $50,000 from demographic and employment features. Deliberately banal, so the audit is the point.
+:::
+
+## Load, split, train {.smaller .scrollable}
+
+1. Load `ACSIncome` for Colorado with the survey year the tutorial uses.
+2. Split into training and **evaluation** sets with a fixed random seed; split a **development** set off the training data. **Set the evaluation set aside** until Thursday.
+3. Map `SEX` and `RAC1P` to labels; decide how to treat Hispanic origin and **write the decision down** in `DECISIONS.md`.
+4. Fit a simple `scikit-learn` model, as in the tutorial.
+5. **Checkpoint 1:** development-set accuracy printed; recoding decisions written down.
+
+```python
+from folktables import ACSDataSource, ACSIncome
+
+src = ACSDataSource(survey_year="2022", horizon="1-Year", survey="person")
+co = src.get_data(states=["CO"], download=True)
+features, label, group = ACSIncome.df_to_pandas(co)
+features.shape, label.mean()
+```
+
+::: {.notes}
+A simple model is a feature, not a bug: if the audit only works on your model, it is commentary, not an audit. Holding the evaluation set back until thresholds are committed (Thursday) keeps thresholds ahead of results.
+:::
+
+## Disaggregate on the development set {.smaller .scrollable}
+
+1. Build a `MetricFrame` with `n`, selection rate, accuracy, FPR, and FNR.
+2. By race, by sex, and by **race and sex together** (intersectional).
+3. **Check the code, not the conclusions:** confirm the groups and columns are what you expect and the group sizes add up. Note which cells are too small to say anything about.
+4. **Checkpoint 2:** `mf.by_group` table with `n`, including the intersectional breakdown.
+
+```python
+metrics = {"selection_rate": selection_rate, "fpr": false_positive_rate,
+           "fnr": false_negative_rate, "accuracy": accuracy_score,
+           "count": lambda y_t, y_p: len(y_t)}
+sensitive = pd.DataFrame({"race": r_dev, "sex": s_dev})
+mf = MetricFrame(metrics=metrics, y_true=y_dev, y_pred=y_pred_dev,
+                 sensitive_features=sensitive)
+mf.by_group
+```
+
+## Common pitfalls
+
+- Reporting metrics for cells with a handful of people; always show `n`.
+- Recoding race silently; the choice changes the audit.
+- Scoring the evaluation set today; then Thursday's thresholds are chosen after seeing the numbers.
+- Forgetting `random_state`; a rerun gives a different table.
+- Large data files committed to git.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-09/audit.py labs/week-09/DECISIONS.md
+git commit -m "week 09: Colorado ACS audit, development-set metrics"
+git push
+```
+
+- Do **not** commit the raw ACS download; Thursday you record its source, year, and hash in the manifest.
 
 ## Exit ticket
 
-> Name one feature of financial auditing you will build into your Piece 3 audit, and how.
+> Paste one row of your `by_group` table (with `n`) and one sentence a non-specialist decision-maker could understand about it.
 
-## Before next time (Thu Mar 4, lab)
+## Before next time (Thu Mar 4)
 
-- Skim the Book Ch 8 tutorial (manifest, thresholds, changelog) and the `fairlearn` audit steps it builds on.
-- Install `folktables`, `fairlearn`, `scikit-learn`, `pandas`, `pyyaml`; test that `import folktables` works.
-- Download may take time on campus Wi-Fi: try fetching the Colorado ACS data before class.
+- **Read (critical):** Goodman and Trehu (2023), "AI audit-washing and accountability."
+- Keep the evaluation set untouched; Thursday you commit thresholds before scoring it.

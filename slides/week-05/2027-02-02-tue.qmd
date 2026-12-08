@@ -8,22 +8,25 @@ subtitle: "Week 5 · Tue February 2, 2027 · Module 1: Journalism"
 By the end of class you can:
 
 1. Identify the hook, nut graf, argument, evidence, and call to action in a published op-ed.
-2. Write your Piece 1 nut graf as one declarative sentence.
-3. Draft a three-sentence pitch email: argument, why now, why you.
-4. Name the local outlets you could pitch and what each publishes.
+2. Name the local outlets you could pitch, what each publishes, and who gets published where.
+3. Outline your Piece 1 op-ed, with your nut graf as one declarative sentence.
+4. Draft a three-sentence pitch: argument, why now, why you.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Piece 1 status check |
-| 15 | Anatomy of an op-ed: hook, nut graf, argument, evidence, call |
-| 10 | Case pair: a US op-ed and a non-US op-ed, dissected |
-| 10 | Pitching: the three-sentence email |
-| 10 | The local outlet ecosystem; who gets published where |
-| 15 | Discussion: OpEd Project handbook and McMillan Cottom, *Thick* |
-| 5 | Drill: write your nut graf |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | Anatomy of an op-ed: hook, nut graf, argument, evidence, ask |
+| 10 | Cases: a US op-ed and a non-US op-ed, dissected |
+| 5 | Pitching; local outlets; who gets published where |
+| 10 | Discussion: OpEd Project handbook and McMillan Cottom, *Thick* |
+|  | **Workshop (45 min): outline and pitch your Piece 1 op-ed** |
+| 10 | Write your nut graf; swap and repeat back |
+| 15 | Outline: hook, argument moves, evidence, ask |
+| 10 | Draft the three-sentence pitch; name your outlet |
+| 5 | Partner check: argument, evidence, ask |
+| 5 | Exit ticket and studio prep |
 | **75** | |
 
 ## Where we are
@@ -31,7 +34,7 @@ By the end of class you can:
 - **Module:** M1, Journalism (Weeks 3–5), final week
 - **Audience:** your op-ed asks local readers, or a local body, to act
 - **Pressure → value:** Enclosure → Openness
-- **Genre:** **Op-ed**: 750 words for a named local outlet, plus a one-paragraph pitch
+- **Genre:** **Op-ed**: 750 words for a named local outlet, plus a pitch
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm** (studio Thursday)
 
 ## Anatomy of an op-ed
@@ -43,8 +46,7 @@ By the end of class you can:
 - **Call to action:** who should do what, and when. "Policymakers should consider" is not a call to action.
 
 ::: {.notes}
-Source: Book Ch 14 (the op-ed). Our assignment is 750 words; outlets vary, so check the target outlet's limit.
-Suggest students print the five parts on an index card.
+Source: Book Ch 14 (the op-ed). Our assignment is 750 words; outlets vary, so check the target outlet's limit. Suggest students print the five parts on an index card.
 :::
 
 ## US case: an op-ed by a researcher-advocate
@@ -71,59 +73,68 @@ TODO: choose the specific op-ed, confirm the outlet, date, and link, and check t
 TODO: choose the specific piece, confirm the outlet, date, author, and link.
 :::
 
-## Pitching is half the work
+## Pitching, and the local outlets
 
 - Editors rarely read op-eds they were not pitched.
-- **Subject line:** genre and angle ("Op-ed pitch: what Boulder's ___ data actually shows").
 - **Three sentences:** (1) the argument; (2) why now: a vote, a ruling, a report, an anniversary; (3) why you: the work you have already done.
-- Paste the full draft below the pitch; attach it as `.docx` and plain text; include a one-line bio and a phone number.
-- Your Piece 1 pitch paragraph follows this shape.
+- **Local outlets** (examples): Boulder Reporting Lab, Daily Camera, Denverite, The Colorado Sun. For each: who reads it, what length it takes, how it accepts opinion submissions.
+- **Who gets published where:** credentials, networks, and topics shape whose voices appear (Book Ch 14).
 
 ::: {.notes}
-Source: Book Ch 14 (the op-ed).
-Students are not required to actually submit to an outlet; say so, and encourage it for strong pieces.
-:::
-
-## Local case: the outlet ecosystem
-
-::: {.case-local}
-- Examples: **Boulder Reporting Lab**, **Daily Camera**, **Denverite**, **The Colorado Sun**.
-- For each: who reads it, what length and format it takes, how it accepts opinion submissions, and how fast it publishes.
-- Who gets published where: credentials, networks, and topics shape whose voices appear (Book Ch 14).
-- Prompt: **Which outlet's readers can actually act on your local finding?**
-:::
-
-::: {.notes}
-TODO: verify each outlet's current opinion-submission guidelines, word limits, and contact process; do not state limits until verified.
-TODO: bring one recent local op-ed on a data or records topic as an example.
+Source: Book Ch 14 (the op-ed). Book Ch 14 also covers subject lines and how to send the draft with the pitch. TODO: verify each outlet's current opinion-submission guidelines, word limits, and contact process; do not state limits until verified. Students are not required to actually submit to an outlet; say so, and encourage it for strong pieces.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** The OpEd Project handbook, selections
-**Critical:** Tressie McMillan Cottom, *Thick*, selections
+**Framing:** The OpEd Project handbook, selections **Critical:** Tressie McMillan Cottom, *Thick*, selections
 
 1. The OpEd Project teaches a template so more voices get published. What does the template make it hard to say?
 2. McMillan Cottom writes in a register op-ed pages often resist. What does her work suggest about whose expertise counts as "credible"?
 3. Your op-ed is about data. Where in the five parts does the data belong, and where does it get in the way?
 
 ::: {.notes}
-Small groups, then whole class. Push prompt 1: is the template itself a form of enclosure of public voice?
+Draw on reading responses. Push prompt 1: is the template itself a form of enclosure of public voice?
 :::
 
-## Drill: write your nut graf
+## Workshop: your nut graf
 
 - One sentence. Declarative. What should a Boulder or Denver reader believe after reading your piece?
 - Swap with a neighbor: can they repeat your argument back in their own words?
 - If not, the argument is not ready yet; that is useful to know on Tuesday rather than Friday.
 
+## Workshop: outline the op-ed {.smaller}
+
+| Part | Your outline |
+|---|---|
+| **Hook** | The peg, anecdote, or number that opens the piece |
+| **Nut graf** | Your one declarative sentence |
+| **Argument** | Two to four moves, one per paragraph |
+| **Evidence** | The finding you reproduced; your open-data extension; one chart or number |
+| **Call to action** | Who should do what, and when |
+
+- Keep the reproduction and extension in view: the op-ed argues from **your** evidence.
+
+::: {.notes}
+Circulate; spot-check calls to action first, because they are the most common weakness.
+:::
+
+## Workshop: the pitch
+
+- Name your **outlet** at the top.
+- Write the three sentences: the argument; why now; why you.
+- **Partner check (5 min):** swap outlines and pitches. Partner names the argument, the strongest evidence, and the ask; flags anything missing.
+
+::: {.notes}
+Piece 1 requires a pitch with the op-ed; this draft is the start of it.
+:::
+
 ## Exit ticket
 
-> Paste your nut graf and name the outlet you are writing for.
+> Paste your nut graf and your three-sentence pitch, and name the outlet you are writing for.
 
 ## Before next time (Thu Feb 4, studio)
 
-- Bring a **full draft** of the op-ed (rough is fine) and the one-paragraph pitch.
+- Bring a **full draft** of the op-ed (rough is fine) and the pitch.
 - Bring a **runnable** technical artifact: reproduction plus open-data extension, with a provenance file.
 - Draft the piece's **README**: how to run it, and a disclosure of any AI use (tool and purpose).
 - Re-read the Piece 1 description in the syllabus.

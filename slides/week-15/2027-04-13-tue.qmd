@@ -1,5 +1,5 @@
 ---
-title: "The public comment"
+title: "The proposal"
 subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 ---
 
@@ -7,102 +7,74 @@ subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 
 By the end of class you can:
 
-1. Explain notice-and-comment rulemaking and where a public comment enters the record.
-2. Distinguish a **substantive** comment from a form letter, and say why agencies must engage the first.
-3. Find a docket and its documents with the regulations.gov API.
-4. Extract an NPRM's explicit questions and choose two or three your evidence can answer.
+1. Name the parts of a proposal as a planning genre: aims, approach, budget, and a data management plan.
+2. Ask who funds stewardship, and who decides what gets funded.
+3. Name the funder or public body your Piece 4 proposal addresses and what it funds.
+4. Outline your Piece 4 proposal: aims, approach, and budget.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Piece 4 status check |
-| 10 | Notice-and-comment rulemaking |
-| 10 | The substantive comment standard; the shape of a comment |
-| 10 | Demo: the regulations.gov API |
-| 10 | Policy case: reading our NPRM for its questions |
-| 5 | Non-US comparison: consultation outside the US |
+|  | **Seminar (30 min)** |
+| 10 | The proposal as a planning genre: aims, approach, budget, data management plan |
+| 5 | Who funds stewardship, and who decides what gets funded |
+| 10 | Discussion: the framing and critical readings |
 | 5 | Vote: the class's critical reading for Week 16 |
-| 15 | Discussion: effective comment vs. mass comment campaigns |
-| 5 | Exit ticket |
+|  | **Workshop (45 min): outline your Piece 4 proposal** |
+| 5 | Name your funder or public body |
+| 10 | Aims |
+| 15 | Approach |
+| 10 | Budget |
+| 5 | Exit ticket and studio prep |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15), final week
-- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
+- **Policy case:** a federal dataset at risk
 - **Pressure → value:** Erosion → **Ownership**
-- **Genre:** **Public comment**: substantive, on a live federal rulemaking, ready to submit on regulations.gov
+- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward or recover the dataset: aims, approach, budget, and a data management plan
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm** (studio Thursday)
 
-## Notice-and-comment rulemaking
+## The proposal as a planning genre
 
-- An agency publishes a proposed rule (NPRM) with its legal authority, analysis, proposed text, and usually **numbered questions** for the public.
-- A comment period opens; anyone can submit; the comments become part of the administrative record.
-- The agency issues a final rule and must respond to significant comments.
-- Other venues have equivalents (for example, Colorado rulemaking via the *Colorado Register*; written comment to a city council) (Book Ch 18).
-- Question to pose: **Why do data scientists rarely use this genre?**
+| Part | What it answers |
+|---|---|
+| **Aims** | What will be different if this is funded? For whom? |
+| **Approach** | How you will meet each aim: who does the work, who is consulted, who decides |
+| **Budget** | What it costs and for how long, with a justification for each line |
+| **Data management plan** | What data are kept and produced, in what formats; who may access what; how long; who holds custody; what happens at wind-down |
 
-::: {.notes}
-TODO: verify the statutory basis (Administrative Procedure Act section) and the "respond to significant comments" standard wording from a cited source.
-:::
-
-## The substantive comment
-
-- **Substantive:** responds to specific provisions by section, offers evidence the agency does not have, and proposes specific changes.
-- **Form letter:** identical text from a campaign; counted as sentiment, not as argument.
-- Courts reviewing a rule look for whether the agency engaged substantive comments (Book Ch 18).
-- **Shape:** header (name, affiliation, docket number, NPRM title, Federal Register citation) · introduction (standing, sections addressed, position) · body organized by NPRM question or section · conclusion with numbered proposed changes · exhibits.
-- Best paragraph: names the question, cites the section, proposes redlined text.
-
-## Demo: the regulations.gov API {.smaller .scrollable}
-
-```python
-# Verify endpoint and authentication at https://open.gsa.gov/api/regulationsgov/
-BASE = "https://api.regulations.gov/v4"
-HEADERS = {"X-Api-Key": os.environ["REGULATIONS_GOV_API_KEY"]}
-
-params = {"filter[searchTerm]": "TODO topic",
-          "filter[documentType]": "Proposed Rule",
-          "sort": "-postedDate", "page[size]": 25}
-r = requests.get(f"{BASE}/documents", headers=HEADERS, params=params, timeout=30)
-r.raise_for_status()
-for d in r.json()["data"][:5]:
-    a = d["attributes"]
-    print(a["docketId"], a["title"][:60], a.get("commentEndDate"))
-```
-
-- Responses follow JSON:API: fields live under `attributes`.
+- A proposal is a plan addressed to someone who can pay for it or require it.
+- Your erosion audit is the **need**; your stewardship plan or refusal specification is the start of the **approach** and the **data management plan**.
 
 ::: {.notes}
-Book Ch 18 warns the API has changed several times; TODO: test this call the week of class.
-Never put the API key in code or commit it; environment variable only.
+Source: Book Ch 16 (Research Proposals). TODO: check this slide's labels and definitions against Book Ch 16 and align the wording.
 :::
 
-## Policy case: our live rulemaking
+## Who funds stewardship?
 
-::: {.case-local}
-- The class's live federal rulemaking: **TODO** (docket ID, agency, title, comment deadline).
-- Link it to the federal dataset you audited: what does the rule change about how the data is collected, kept, or published?
-- Extract the NPRM's explicit questions; pick **two or three** your erosion audit and stewardship/refusal work can answer with evidence.
-- Prompt: **Which question can only you answer, given what you built?**
-:::
+- Stewardship runs on **infrastructure time**; most funding runs on **project time** (Week 13).
+- Who decides what gets funded: program officers, review panels, appropriations, agency priorities, foundation boards.
+- What is easy to fund (a new tool, a pilot) is not always what is needed (maintenance, custody, wind-down).
+- If you wrote a **refusal specification**, the proposal still asks to steward or recover the dataset, and the refusal governs it: the aims and the data management plan say what will not be collected, kept, linked, or released.
+- Question to pose: **Who would have to say yes, and why would they?**
 
 ::: {.notes}
-TODO: pick the live federal rulemaking(s) in early April 2027 (open item in course-design.md section 9); confirm the comment period is open through at least Apr 16.
-Book Ch 18 includes a question-extraction routine for the Federal Register HTML; adjust selectors per document.
+Connect to the Week 14 reviewer question "Who pays for the steward?" Avoid naming specific funders or programs on the slide until verified; let students research their own.
 :::
 
-## Non-US comparison: consultation outside the US
+## Discussion: framing and critical readings
 
-::: {.case-nonus}
-- Many governments run public consultations, but the legal weight of a comment differs.
-- Compare one non-US consultation with US notice-and-comment: who can comment, must the government respond, can courts review the response?
-- Prompt: **Does a legal duty to respond make comments more powerful, or just more numerous?**
-:::
+**Framing:** a guide to writing grant proposals (TBD) **Critical:** a reading on the political economy of what gets funded (TBD)
+
+1. A proposal speaks the funder's language. What does that make it hard to propose?
+2. Who is never the applicant for funding to steward data about them? How could your proposal make room for them rather than speak for them?
+3. Your stakeholder map named who was missing from the room. Is your funder in the room, and should it be?
 
 ::: {.notes}
-TODO: choose one non-US consultation example (country, body, link) and verify its rules before class. A Māori or First Nations consultation context would connect to last week's sovereignty case.
+TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide. Draw on reading responses.
 :::
 
 ## Vote: Week 16 critical reading
@@ -116,25 +88,42 @@ TODO: choose one non-US consultation example (country, body, link) and verify it
 TODO: prepare the candidate list. Choose readings that press on US-centrism, records over refusal, labor, or the state as partner and threat.
 :::
 
-## Discussion: framing and critical readings
+## Workshop: name your funder or public body
 
-**Framing:** a guide to effective public comment (TODO: assign)
-**Critical:** a reading on mass comment campaigns and who is heard (TODO: assign)
-
-1. If one substantive comment can outweigh a thousand form letters, who is advantaged by the substantive standard?
-2. What would a coalition comment add to your individual comment, and what would it cost?
-3. Your comment speaks for the public interest on a federal dataset. Whose interest, specifically? Who did your stakeholder map say was missing?
+- A **named** funder or public body that could steward or recover your dataset: what does it say it funds or requires?
+- Who on its staff reads proposals, and on what calendar?
+- Your stakeholder map's funders and deciders are a good place to start.
 
 ::: {.notes}
-TODO: choose both readings (open item in course-design.md section 9).
+TODO: provide a short verified list of candidate funders and public bodies, with their public pages.
+:::
+
+## Workshop: aims
+
+- Two to four specific aims, each one sentence (for example: recover what can be recovered, document what is lost, set up stewardship for what remains).
+- Open with the problem your erosion evaluation shows; each aim answers a finding.
+- Swap with a neighbor: can they say what will be different if your proposal is funded?
+
+## Workshop: approach and budget {.smaller}
+
+| Section | Your outline |
+|---|---|
+| **Approach** | For each aim: the steps, who does the work, who is consulted, and who decides (including anyone your stakeholder map found missing) |
+| **Budget** | People, storage, computing, anything else; for how long; a one-line justification for each line |
+| **Data management plan** | Draw on your stewardship plan or refusal specification: formats, access tiers, custody, wind-down |
+
+- Show how you estimated each figure; every line should trace to a step in the approach.
+
+::: {.notes}
+Circulate; check that every budget line traces to a step in the approach. TODO: decide whether to post a budget template or ceiling (open item in the Piece 4 handout).
 :::
 
 ## Exit ticket
 
-> Paste the NPRM question number you will answer first, and one sentence of evidence you will use.
+> Paste your first aim and name the funder or public body your proposal addresses.
 
 ## Before next time (Thu Apr 15, studio)
 
-- Bring a **full draft** of your public comment (header, introduction, responses by question, proposed changes, exhibits list).
-- Bring your erosion audit and stewardship plan or refusal specification, runnable from the README.
+- Bring a **full draft** of your proposal (aims, approach, budget, a data management plan; 1,000–2,000 words).
+- Bring your erosion evaluation and stewardship plan or refusal specification, runnable from the README.
 - Draft the README, including a disclosure of any AI use.

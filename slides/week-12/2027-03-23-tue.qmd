@@ -1,5 +1,5 @@
 ---
-title: "The report"
+title: "The audit"
 subtitle: "Week 12 · Tue March 23, 2027 · Module 3: Assurance"
 ---
 
@@ -7,24 +7,27 @@ subtitle: "Week 12 · Tue March 23, 2027 · Module 3: Assurance"
 
 By the end of class you can:
 
-1. Distinguish reports that **inform** from reports that **mobilize**, from their recommendations alone.
-2. Write an executive summary that stands alone as the argument.
-3. Write a recommendation that names an actor, a remedy, and a trade-off.
-4. Name the body your Piece 3 addresses and what it can do.
+1. Name the parts of an audit as a public document: scope, criteria, evidence, findings, an overall opinion, and the response of the audited party.
+2. Tell an audit that verifies from an audit that washes, and say what independence requires.
+3. Name the body your Piece 3 audit addresses and what it can do.
+4. Draft the scope, criteria, and overall opinion of your Piece 3 audit.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Welcome back; Piece 3 status |
-| 10 | Reports that inform vs. reports that mobilize |
-| 10 | The executive summary is the report |
-| 10 | Methods transparency as a credibility move |
-| 10 | The translation gap: actor, remedy, trade-off |
-| 10 | Cases: a US report and a non-US report |
-| 5 | Local case: naming your institutional audience |
-| 10 | Discussion: *Data Journalism Handbook* and "report and forget" |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | The audit as a public document |
+| 5 | Independence; audits that verify vs. audits that wash |
+| 10 | Cases: a US audit and a non-US assessment |
+| 5 | Naming the body that can act |
+| 5 | Discussion: the framing and critical readings |
+|  | **Workshop (45 min): scope, criteria, and opinion** |
+| 10 | Scope: what you audited, and what you did not |
+| 10 | Criteria: the standard you held it to, and where it comes from |
+| 15 | The overall opinion, and the body that can act |
+| 5 | Partner check |
+| 5 | Exit ticket and studio prep |
 | **75** | |
 
 ## Where we are
@@ -32,105 +35,114 @@ By the end of class you can:
 - **Module:** M3, Assurance (Weeks 9–10, 12), final week
 - **Audience:** a named body that can act on your findings
 - **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
-- **Genre:** **Report** section: executive summary, methods, findings, recommendations (~2,000 words)
+- **Genre:** **Audit**: 1,000–2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm** (studio Thursday)
 
-## Inform or mobilize?
+## The audit as a public document
 
-- An **informing** report surveys a field and orients the reader.
-- A **mobilizing** report builds to a demand: a rule, a line item, a disclosure.
-- Tell them apart by the recommendations: "policymakers should consider a range of approaches" vs. a named body, a named action, a deadline.
-- If your recommendations could be pasted into a different report unchanged, the report will not cause anything to happen.
-- Question to pose: **Which kind is your Piece 3, and is that a choice?**
+| Part | What it answers |
+|---|---|
+| **Scope** | What was audited, over what period, and what was not |
+| **Criteria** | The standard the system was held to, and its source |
+| **Evidence and methods** | What was examined, how, and what it can support |
+| **Findings** | Where the system met or missed the criteria, with the evidence |
+| **Overall opinion** | The auditor's conclusion, in a sentence a decision-maker can act on |
+| **Response of the audited party** | What the audited party says, published alongside |
 
-::: {.notes}
-Source: Book Ch 15.
-:::
-
-## The executive summary is the report
-
-- Most readers read the title, the executive summary, and the recommendations; some read figure captions; few read methods.
-- The executive summary is the **argument compressed** to about a page and a half, with evidence pointers inline and the recommendations included.
-- Headings are the second skeleton: "Findings" is weak; "Three ways the model's error rates differ across groups" is strong.
-- Test: give a colleague only the summary, headings, and captions. Can they say what you found, what you want, and who should do it?
-
-## Methods transparency
-
-- How you got the data: when, from where, with what parameters.
-- A public repository with the code behind every figure (your audit pipeline).
-- A datasheet-style note for each dataset.
-- **What the analysis cannot support.** This line separates reports people cite from reports people weaponize.
+- Recommendations follow from findings, addressed to a body that can act.
 
 ::: {.notes}
-Connect to Week 9 workpapers and Week 10 tests: they are the methods appendix.
+Source: Book Ch 8 (the audit). Piece 3 requires scope and criteria, methods, findings, an overall opinion, and recommendations; the audited party's response is part of the genre to discuss, not a piece requirement. TODO: check this slide's labels against Book Ch 8's treatment of the audit as a genre and align the wording.
 :::
 
-## The translation gap
+## Independence: verify or wash?
 
-1. **Name the actor:** not "someone should regulate this" but the body, its authority, its calendar.
-2. **Name the remedy:** a specific disclosure, records release, audit provision, or contract clause; something that could be pasted into a draft rule or bill.
-3. **Name the trade-off:** the strongest objection, taken seriously, and why the recommendation still stands.
+- **Verifies:** criteria set in advance; evidence an outsider can re-examine; an opinion that can be adverse; disclosure to people who did not pay for it (Week 9).
+- **Washes:** criteria chosen by the audited party; evidence summarized but not shown; an opinion that can only be favorable (Goodman and Trehu 2023, Week 9).
+- Your workpapers (thresholds committed first, manifest, changelog, tests) are your evidence of independence.
+- Question to pose: **What in your audit could be adverse? If nothing could, is it an audit?**
 
-::: {.notes}
-Source: Book Ch 15 (the report).
-:::
-
-## US case: an AI Now Institute or Data & Society report
+## US case: a published audit
 
 ::: {.case-us}
-- Read the executive summary and recommendations only.
-- Classify: inform or mobilize? Who is the named actor? Is there a trade-off?
-- Prompt: **What would you have to read in the body to trust the recommendations?**
+- Read together: a published **GAO or inspector general audit**, or an **NYC Local Law 144 bias audit summary**.
+- Mark the scope, criteria, findings, overall opinion, and the audited party's response.
+- Prompt: **Which parts would let you check the auditor's work, and which ask you to trust it?**
 :::
 
 ::: {.notes}
-TODO: choose the specific report (title, year, link) and excerpt the executive summary.
+TODO: choose the specific audit (title, issuing body, year, link) and excerpt its scope, criteria, opinion, and response sections. If using an LL144 summary, pair it with the Week 9 discussion of audit-washing.
 :::
 
-## Non-US case: Access Now, Derechos Digitales, or Paradigm Initiative
+## Non-US case: a conformity assessment or an impact assessment
 
 ::: {.case-nonus}
-- Book Ch 15: Access Now's #KeepItOn reporting as mobilizing; Derechos Digitales as regional advocacy and legal input; Paradigm Initiative's *Londa* as country baselines for African civil society.
-- Different political economy: less foundation money, more distributed authorship, tighter ties to litigation and legislation.
-- Prompt: **Which features would travel to the body you are addressing, and which would not?**
+- Read together: an **EU AI Act conformity assessment** or a **Canadian Algorithmic Impact Assessment**.
+- Same markup: scope, criteria, findings, opinion, response.
+- Prompt: **Is this an audit, a self-assessment, or a form? What would make it independent?**
 :::
 
 ::: {.notes}
-TODO: choose one report and excerpt its summary and recommendations; verify title, year, and link.
+TODO: choose one published example (system, body, date, link) and verify it before class. Canada's published AIAs connect to the Week 10 case.
 :::
 
-## Local case: naming your institutional audience
+## Naming the body that can act
 
 ::: {.case-local}
-- Your report goes to a **named body that can act**: a committee, an agency, a board, a council, or a task force.
-- For your choice: what is its authority, what is on its calendar, who on staff would read your report?
-- Tie the ask to the Colorado AI Act (SB 26-189, which replaced SB 24-205) or Colorado's procurement of automated decision systems only after verifying current provisions.
+- Your audit goes to a **named body that can act**: a committee, an agency, a board, a council, an oversight office, or a task force.
+- For your choice: what is its authority, what is on its calendar, who on staff would read your audit?
+- Tie the recommendations to the Colorado AI Act (SB 26-189, which replaced SB 24-205) or Colorado's procurement of automated decision systems only after verifying current provisions.
 :::
 
 ::: {.notes}
-TODO: provide a short verified list of candidate bodies and their public pages.
-TODO: verify SB 26-189's current provisions before students cite it.
+Source: Book Ch 15 (writing for a named body). TODO: provide a short verified list of candidate bodies and their public pages. TODO: verify SB 26-189's current provisions before students cite it.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** *The Data Journalism Handbook* (Gray and Bounegru, eds.), selections
-**Critical:** a reading on the "report and forget" cycle (TODO: assign)
+**Framing:** a published audit report, for example from the GAO or an inspector general (TBD) **Critical:** a reading on audits as accountability theater (TBD)
 
-1. The Handbook treats data stories as public goods. What does a report owe its readers that a news story does not?
-2. Why do so many reports get read once and forgotten? What in your piece's documentation could prevent that for yours?
-3. Should a mobilizing report ever hide its uncertainty? Where is the line?
+1. What does the published audit owe a reader who will never see its workpapers?
+2. When does an audit become accountability theater? Which parts of the genre resist that, and which invite it?
 
 ::: {.notes}
-TODO: choose the "report and forget" reading (open item in course-design.md section 9).
+TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide. Draw on reading responses.
+:::
+
+## Workshop: scope
+
+- **What you audited:** the system or model, the data and their vintage, the period.
+- **What you did not audit,** and why: data you could not get, groups too small to say, questions outside your criteria.
+- One paragraph. Plain language. A decision-maker should know the limits before the findings.
+
+::: {.notes}
+Students audited a model trained on Colorado ACS data in the labs (unless they cleared a substitute with the instructor in Week 10).
+:::
+
+## Workshop: criteria
+
+- The **standard** you held the system to: your thresholds, a statute, a procurement clause, a published guideline.
+- **Where it comes from,** and who would set it in practice.
+- Criteria were committed before results (`thresholds.yaml` in Week 9); say so.
+- Say who you are and what your relationship is to the system: independence is part of what makes an audit credible.
+
+## Workshop: the overall opinion
+
+- One clear judgment on the system as a whole against your criteria. Accounting's audit opinions are a model: it **meets** the criteria; it meets them **except for** stated exceptions; it **does not meet** them; or the evidence was **not enough** to form an opinion.
+- Choose one and justify it from your findings. Write it so it could be **adverse**.
+- Name the **body that can act** and the first thing it should do (your first recommendation).
+- **Partner check (5 min):** swap scope, criteria, and opinion. Partner answers: what was audited, against what, with what conclusion, for whom?
+
+::: {.notes}
+Circulate; check that each opinion follows from the criteria rather than from the student's view of the system.
 :::
 
 ## Exit ticket
 
-> Write your Piece 3's first recommendation in one sentence: actor, action, and deadline.
+> Paste your overall opinion in one or two sentences, and name the body that can act on it.
 
 ## Before next time (Thu Mar 25, studio)
 
-- Bring a **full draft** of the report section (executive summary, methods, findings, recommendations).
+- Bring a **full draft** of the audit (scope and criteria, methods, findings, an overall opinion, recommendations; 1,000–2,000 words).
 - Bring your audit repository (manifest and thresholds), runnable from its README.
 - Draft the README, including a disclosure of any AI use.

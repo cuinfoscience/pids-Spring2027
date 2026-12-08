@@ -70,7 +70,7 @@
 % Course/Instructor metadata -- alter as needed
 \def\coursename{Public Interest Data Science}
 \def\courselisting{INFO 4871 / INFO 5871}
-\def\classroom{TBD}
+\def\classroom{\href{https://www.colorado.edu/map?id=336\#!m/193824}{CLRE 104}}
 \def\canvasurl{https://canvas.colorado.edu/}
 \def\siteurl{https://cuinfoscience.github.io/pids-Spring2027/}
 \def\repourl{https://github.com/cuinfoscience/pids-Spring2027}
@@ -85,10 +85,10 @@
 \def\instructorlastname{Keegan}
 \def\instructorfullname{\instructorfirstname~\instructorlastname, Ph.D.}
 \def\instructortitle{Associate Professor, Information Science}
-\def\instructoroffice{\href{https://www.colorado.edu/map/?id=336\#!m/193981}{INFO} 129}
+\def\instructoroffice{\href{https://www.colorado.edu/map/?id=336\#!m/193981}{INFO} 203}
 \def\instructoremail{brian.keegan@colorado.edu}
 \def\instructorwebsite{http://www.brianckeegan.com}
-\def\instructorofficehours{TBD}
+\def\instructorofficehours{Tuesdays and Thursdays, 11:00 am -- 12:00 pm MT, INFO 203}
 
 % schedule helpers
 \newcommand{\meeting}[2]{\par\noindent\textcolor{CUDarkGray}{\textbf{#1}}~\textit{#2}\par\nopagebreak\vspace{-0.4\baselineskip}}
@@ -129,7 +129,7 @@ Data-driven systems are increasingly found in housing, labor, policing, public h
 
 We treat ``the public interest'' as a contested and partial project, not a settled field. Every module pairs a framing reading with a critical reading, and a US case with a non-US counter-case. The course is built on the framework of \textit{public interest data infrastructuring}. Three \textit{pressures} narrow the public's capacity to see and govern: \textit{enclosure} (who can observe?), \textit{exemption} (who must answer?), and \textit{erosion} (what can be remembered?). Three \textit{values} push back: \textit{openness}, \textit{oversight}, and \textit{ownership}. Those values last only when they are built into an \textit{installed base} of identifiers, records, access tiers, retention rules, and pathways to remedy.
 
-We learn this work from the professions that already solved versions of the problem. The course has four three-week modules, each built on one professional lineage: \textbf{journalism}, \textbf{law}, \textbf{assurance} (accounting and engineering), and \textbf{planning}. Each module ends with a \textbf{portfolio piece}: a technical artifact plus a public text in the genre the lineage uses to reach the public (an op-ed, testimony, a report, and a public comment). The final project takes one of these pieces deeper.
+We learn this work from the professions that already solved versions of the problem. The course has four three-week modules, each built on one professional lineage: \textbf{journalism}, \textbf{law}, \textbf{assurance} (accounting and engineering), and \textbf{planning}. Each module ends with a \textbf{portfolio piece}: a technical artifact plus a public text in the genre the lineage uses to reach the public (an op-ed, testimony, an audit, and a proposal). The final project takes one of these pieces deeper.
 
 \subsection{Learning objectives}
 By the end of the course, you will be able to:
@@ -137,12 +137,12 @@ By the end of the course, you will be able to:
     \item \textbf{Diagnose} a data-governance problem in terms of enclosure, exemption, and erosion, and identify which elements of the installed base (linkability, interpretability, continuity, safe scrutiny, authority, remedy) are missing.
     \item \textbf{Borrow} the methods of a public interest profession (journalism, law, accounting, engineering, planning) and name the limits of that borrowing.
     \item \textbf{Execute} the technical work of public interest data science: reproducing a published analysis, scraping responsibly, requesting and extracting public records, etc.
-    \item \textbf{Write} for non-academic audiences in four genres: op-ed, testimony, report, and public comment.
+    \item \textbf{Write} for non-academic audiences in four genres: op-ed, testimony, audit, and proposal.
     \item \textbf{Critique} your own interventions: whose interests they serve, whom they could harm, which communities were not consulted, and where the framework itself fails.
 \end{itemize}
 
 \subsection{Course Design}
-Class meets twice a week on \meetingdays~from \starttime~to \endtime. \textbf{Tuesdays are for ideas}: lecture, case discussion, and the week's paired readings. \textbf{Thursdays are for labs}: hands-on work that follows a tutorial in the course textbook, or a genre workshop. The last Thursday of each module is a \textbf{studio} for the portfolio piece. Table~\ref{tab:course_outline} shows the structure.
+Class meets twice a week on \meetingdays~from \starttime~to \endtime. Every meeting is a hybrid of two parts. The first is about 30 minutes of \textbf{seminar}: we discuss the readings and the cases. The second is about 45 minutes of \textbf{lab}: you apply the ideas hands-on, following a tutorial in the course textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: you start it on Tuesday and finish it on Thursday. Before each Tuesday, post a short \textbf{reading response} (about 150 words) that the seminar draws on. In the last week of each module, Tuesday's lab becomes a workshop on the module's genre, and the meeting before the piece is due is a full \textbf{studio} for the portfolio piece (in Week 8, the studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day). Table~\ref{tab:course_outline} shows the week-by-week outline.
 
 Each module uses three kinds of case: a national \textit{anchor} case that teaches the method on well-documented public data, a non-US \textit{counter-case} that tests the framework somewhere else, and a \textit{local} case, which your portfolio piece uses. Each module brings a new case, so you build range across the term; the final project lets you go deep on one.
 
@@ -175,8 +175,8 @@ You are evaluated through three components. There is no midterm and no final exa
 Participation (including book contributions) & 15\% & Throughout \\
 Piece 1: Journalism / Op-ed & 15\% & Fri, Feb 5 \\
 Piece 2: Law / Testimony & 15\% & Fri, Feb 26 \\
-Piece 3: Assurance / Report & 15\% & Fri, Mar 26 \\
-Piece 4: Planning / Public comment & 15\% & Fri, Apr 16 \\
+Piece 3: Assurance / Audit & 15\% & Fri, Mar 26 \\
+Piece 4: Planning / Proposal & 15\% & Fri, Apr 16 \\
 Final project & 25\% & Thu, Apr 29 \\
 \bottomrule
 \end{tabular}
@@ -186,14 +186,14 @@ All deadlines are 11:59 p.m.\ Mountain Time.
 
 \begin{description}[itemsep=2pt,labelsep=0pt,leftmargin=1em]
 
-\item[Participation]~(15\%). Attendance is required because the course depends on cumulative, hands-on practice in labs, case discussions, and writing workshops. Participation includes substantive discussion, Thursday lab work committed to your repository (graded complete or incomplete), and \textbf{required contributions to the course textbook}. Graduate students (INFO 5871) also submit a \textbf{major revision of a chapter} of the textbook. If you will miss class, notify the instructor by e-mail so we can make a plan.
+\item[Participation]~(15\%). Attendance is required because the course depends on cumulative, hands-on practice in labs, case discussions, and writing workshops. Participation includes reading responses posted before each Tuesday (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and \textbf{required contributions to the course textbook}. Graduate students (INFO 5871) also submit a \textbf{major revision of a chapter} of the textbook. If you will miss class, notify the instructor by e-mail so we can make a plan.
 
 \item[Portfolio Pieces]~(4 $\times$ 15\% = 60\%). Each module ends in one piece.
 \begin{itemize}
     \item \textbf{Piece 1 (Journalism).} Reproduce one published finding and extend it with responsibly collected open data and a provenance file; write a 750-word op-ed for a named local outlet, with a pitch.
     \item \textbf{Piece 2 (Law).} Choose records from an open records request; turn them into a table; write testimony of about 1,000 words for a public hearing.
-    \item \textbf{Piece 3 (Assurance).} Run a disaggregated audit with a manifest and thresholds; write a report section of about 2,000 words with an executive summary, methods, findings, recommendations.
-    \item \textbf{Piece 4 (Planning).} Evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification; write a substantive public comment on a live federal rulemaking, ready to submit on regulations.gov.
+    \item \textbf{Piece 3 (Assurance).} Run a disaggregated audit with a manifest and thresholds; write it up as an audit of 1,000--2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations.
+    \item \textbf{Piece 4 (Planning).} Evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification; write a proposal of 1,000--2,000 words to a named funder or public body to steward or recover the dataset: aims, approach, budget, and a data management plan.
 \end{itemize}
 
 \item[Final Project]~(25\%). Choose one of your four pieces and take it further. \textbf{Deepen} the analysis (new data, a second jurisdiction, a comparison with the counter-case, or a fix for gaps you found); \textbf{recast} it in a different genre from the one you used. With the instructor's approval, you may also file a new CORA request for your final project; file early, because agencies typically have 3 working days to respond and can extend by up to 7 more. Due \textbf{Thu, Apr 29}.
@@ -207,7 +207,7 @@ In the absence of an approved excuse, late portfolio pieces and final projects l
 \subsection{In-Class Confidentiality}
 The success of this class depends on students feeling comfortable sharing questions, ideas, concerns, and confusions about assignments, work-in-progress, and their personal experiences. Students may read, comment, and run classmates' writing, code, and other class-related content for use within this class. However, students may not use, run, copy, perform, display, distribute, modify, translate, or create derivative works of another student's work outside of this class without that student's expressed written consent or formal license. Students may not create any audio, video, or other records of lectures without the instructor's permission nor may students share comments made in class attributable to another person's identity without permission.
 
-Textbook contributions are different: pull requests to the \textit{Public Interest Data Science} book are made to a \textit{public} open-source repository under an open license, and accepted contributions are visible to anyone. Public texts you choose to submit to outlets, hearings, or rulemakings are also public. If you prefer to contribute under a pseudonym or have concerns about public attribution, email the instructor and we will work out an alternative.
+Textbook contributions are different: pull requests to the \textit{Public Interest Data Science} book are made to a \textit{public} open-source repository under an open license, and accepted contributions are visible to anyone. Public texts you choose to submit to outlets, hearings, oversight bodies, or funders are also public. If you prefer to contribute under a pseudonym or have concerns about public attribution, email the instructor and we will work out an alternative.
 
 \subsection{Generative AI Tools}
 This course includes critical engagement with generative AI systems as objects of study. You may use generative AI tools (ChatGPT, Claude, Gemini, Copilot, \textit{etc.}) for exploratory purposes, such as brainstorming, understanding unfamiliar library documentation, or getting unstuck on syntax, with the following expectations: (1) you must disclose any AI use in the piece or deliverable where it occurred, including which tool was used and for what purpose (the piece's README is the place for this); (2) you may not use AI to produce the primary analytical, argumentative, or content submitted for credit; (3) technical artifacts must include code you wrote and can explain; and (4) the memo accompanying the final project must be entirely your own work. The course emphasizes hands-on practice, judgment calls in data documentation and accountability design, and honest self-assessment. Undisclosed AI use in submitted work will be considered academic misconduct and reported for investigation. The instructor reserves the right to conduct a code review with you on any submitted work. Please contact the instructor to discuss questions or edge cases.
@@ -251,40 +251,49 @@ This syllabus was typeset in \LaTeX~with the \href{http://www.tug.dk/FontCatalog
 \clearpage
 \section{Course Outline}
 
-\begin{table}[ht]
-\centering
-\small
-\begin{tabular}{lllll}
-\toprule
-\textbf{Module} & \textbf{Weeks} & \textbf{Lineage} & \textbf{Pressure $\rightarrow$ value} & \textbf{Genre} \\
-\midrule
-\textit{Opening} & 1--2 & --- & --- & --- \\
-\textbf{M1} & 3--5 & Journalism & Enclosure $\rightarrow$ openness & Op-ed \\
-\textbf{M2} & 6--8 & Law& Exemption $\rightarrow$ oversight (remedy) & Testimony \\
-\textbf{M3} & 9--10,~12 & Assurance & Audit-washing $\rightarrow$ oversight (verification) & Report \\
-\textbf{M4} & 13--15 & Planning & Erosion $\rightarrow$ ownership & Public comment \\
-\textit{Closing} & 16 & --- & Limits of the framework & --- \\
-\bottomrule
-\end{tabular}
-\caption{Course outline. Week 11 is spring break. No class on Thursday, February 25 (Midsemester Reading Day).}
-\label{tab:course_outline}
-\end{table}
+This is a week-by-week outline of the semester, with every deadline. Each meeting combines a seminar and a lab (see \textit{Course Design}); studios are full meetings for the portfolio pieces.
 
 \begin{table}[ht]
 \centering
 \small
-\begin{tabular}{lll}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.4cm} c l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.3cm}@{}}
 \toprule
-\textbf{Date} & \textbf{Deadline} & \textbf{Where} \\
+\textbf{Module} & \textbf{Wk} & \textbf{Dates} & \textbf{Topics (seminar; lab or studio)} & \textbf{Due} \\
 \midrule
-Fri, Feb 5 & Piece 1 (Journalism / Op-ed) & Canvas + portfolio repo \\
-Fri, Feb 26 & Piece 2 (Law / Testimony) & Canvas + portfolio repo \\
-Fri, Mar 26 & Piece 3 (Assurance / Report) & Canvas + portfolio repo \\
-Fri, Apr 16 & Piece 4 (Planning / Public comment) & Canvas + portfolio repo \\
-Thu, Apr 29 & Final project & Canvas + portfolio repo \\
+\multirow{2}{2.4cm}{\textit{Opening}}
+  & 1 & Jan 7 & The contested public interest; setup & \\
+  & 2 & Jan 12, 14 & Public interest data infrastructuring; first request, first pull request & \\
+\midrule
+\multirow{3}{2.4cm}{\textbf{Journalism}\newline{\footnotesize Enclosure $\rightarrow$ openness; op-ed}}
+  & 3 & Jan 19, 21 & Enclosure and the watchdog; reproduce ``Machine Bias'' & \\
+  & 4 & Jan 26, 28 & Openness; a responsible scraper and a city dataset & \\
+  & 5 & Feb 2, 4 & The op-ed; \textit{studio} & Piece 1 (Fri, Feb 5) \\
+\midrule
+\multirow{3}{2.4cm}{\textbf{Law}\newline{\footnotesize Exemption $\rightarrow$ oversight; testimony}}
+  & 6 & Feb 9, 11 & Exemption; the records tracker and the evidence ledger & \\
+  & 7 & Feb 16, 18 & Oversight as remedy; from released PDFs to a table & \\
+  & 8 & Feb 23 & Testimony; \textit{studio} (no class Thu, Feb 25) & Piece 2 (Fri, Feb 26) \\
+\midrule
+\multirow{4}{2.4cm}{\textbf{Assurance}\newline{\footnotesize Audit-washing $\rightarrow$ oversight; audit}}
+  & 9 & Mar 2, 4 & Accounting and audit-washing; a disaggregated audit & \\
+  & 10 & Mar 9, 11 & Engineering and procurement; test the audit & \\
+  & 11 & Mar 16, 18 & \textbf{No class: Spring Break} & \\
+  & 12 & Mar 23, 25 & The audit; \textit{studio} & Piece 3 (Fri, Mar 26) \\
+\midrule
+\multirow{3}{2.4cm}{\textbf{Planning}\newline{\footnotesize Erosion $\rightarrow$ ownership; proposal}}
+  & 13 & Mar 30, Apr 1 & Erosion and planning; an erosion audit of a federal dataset & \\
+  & 14 & Apr 6, 8 & Ownership, sovereignty, and refusal; stewardship plan or refusal specification & \\
+  & 15 & Apr 13, 15 & The proposal; \textit{studio} & Piece 4 (Fri, Apr 16) \\
+\midrule
+\textit{Closing}
+  & 16 & Apr 20, 22 & The limits of the framework; book showcase and final studio & \\
+\midrule
+\textit{Finals} & & Apr 29 & & Final project (Thu, Apr 29) \\
 \bottomrule
-\end{tabular}
-\caption{Deadlines. All are due at 11:59 p.m.\ Mountain Time unless presented in class.}
+\end{tabularx}
+\caption{Course outline by week. Deadlines are 11:59 p.m.\ Mountain Time; submit pieces and the final project on Canvas and in your portfolio repository.}
+\label{tab:course_outline}
 \end{table}
 
 \clearpage
@@ -298,32 +307,36 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 1}
 \meeting{Thu, Jan 7}{What is ``the public interest,'' and who gets to say?}
 \begin{itemize}
-    \item Course overview; the portfolio and final project; the term's emancipatory and exclusionary histories.
-    \item \textbf{Cases:} Robert Moses and urban renewal (US); Aadhaar (India).
+    \item \textbf{Seminar (30 min):} course overview; the portfolio and final project; the term's emancipatory and exclusionary histories. \textbf{Cases:} Robert Moses and urban renewal (US); Aadhaar (India).
+    \item \textbf{Lab (45 min):} start the setup handout: Python, Jupyter, git, GitHub, and Quarto.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 1
         \item Washington \& Cheung (2024), ``Towards defining the public interest in technology'' (framing)
         \item Stapleton et al.\ (2022), ``Who has an interest in `public interest technology'?'' (critical)
     \end{itemize}
-    \item \textbf{Before Week 2:} complete the setup handout.
+    \item \textbf{Due before Week 2:} complete the setup handout.
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 2}
 \meeting{Tue, Jan 12}{Public interest data infrastructuring}
 \begin{itemize}
-    \item Three pressures, three values, the installed base, and five lineages.
+    \item \textbf{Seminar (30 min):} three pressures, three values, the installed base, and five lineages.
+    \item \textbf{Lab (45 min):} part 1: first request. Git, GitHub, and Quarto; the Wikimedia pageviews API.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 2
         \item Keegan (2026), ``Public interest data infrastructuring,'' introduction through the framework (framing)
         \item Plantin, Lagoze, Edwards \& Sandvig (2016), ``Infrastructure studies meet platform studies'' (supplementary)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Jan 14}{Lab: first request, first pull request}
+\meeting{Thu, Jan 14}{Public interest technology and data for good}
 \begin{itemize}
-    \item Public interest technology and data for good, briefly (GetCalFresh, US; Ushahidi, Kenya). Git, GitHub, and Quarto; the Wikimedia pageviews API; a minimum viable installed base; an introduction pull request.
+    \item \textbf{Seminar (30 min):} public interest technology and data for good, briefly. \textbf{Cases:} GetCalFresh (US); Ushahidi (Kenya).
+    \item \textbf{Lab (45 min):} part 2: a minimum viable installed base; an introduction pull request.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 11
@@ -346,57 +359,67 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 3}
 \meeting{Tue, Jan 19}{Enclosure and the watchdog}
 \begin{itemize}
-    \item Who can observe? API shutdowns, paywalls, retired datasets, and when \textit{not} collecting is legitimate. Journalism's watchdog role, verification, and provenance.
+    \item \textbf{Seminar (30 min):} who can observe? API shutdowns, paywalls, retired datasets, and when \textit{not} collecting is legitimate. Journalism's watchdog role, verification, and provenance.
+    \item \textbf{Lab (45 min):} reproduce ``Machine Bias,'' part 1: reproduce the false positive and false negative rates from ProPublica's COMPAS data.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 3 (enclosure), Ch 6
         \item Bruns (2019), ``After the APIcalypse'' (framing)
-        \item Zong \& Matias (2024), ``Data refusal from below'' (critical)
+        \item Angwin et al.\ (2016), ``Machine Bias'' and methods note (framing)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Jan 21}{Lab: reproduce ``Machine Bias''}
+\meeting{Thu, Jan 21}{Critique: the rejoinder and data refusal}
 \begin{itemize}
-    \item Reproduce the false positive and false negative rates from ProPublica's COMPAS data, then apply the rejoinder.
+    \item \textbf{Seminar (30 min):} the rejoinder to ``Machine Bias'' and data refusal from below. \textbf{Case:} the Pegasus Project and Forbidden Stories' cross-border collaborations (non-US).
+    \item \textbf{Lab (45 min):} reproduce ``Machine Bias,'' part 2: apply the rejoinder and document where your numbers diverge.
     \item \textbf{Read:}
     \begin{itemize}
-        \item Angwin et al.\ (2016), ``Machine Bias'' and methods note (framing)
+        \item Zong \& Matias (2024), ``Data refusal from below'' (critical)
         \item Flores, Bechtel \& Lowenkamp (2016), ``False positives, false negatives, and false analyses'' (critical)
     \end{itemize}
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 4}
 \meeting{Tue, Jan 26}{Openness: posting is not publishing}
 \begin{itemize}
-    \item Licensing as governance; what makes a city dataset reusable; city data portals versus city meeting records.
+    \item \textbf{Seminar (30 min):} licensing as governance; what makes a city dataset reusable; city data portals versus city meeting records.
+    \item \textbf{Lab (45 min):} a responsible scraper, part 1: \texttt{robots.txt}, terms of service, and rate limiting.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 3 (openness)
-        \item Keegan (2026), ``Openness'' and Case 1, ``Mining municipal archives.''
+        \item Keegan (2026), ``Openness'' and Case 1, ``Mining municipal archives''
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Jan 28}{Lab: a responsible scraper and a city dataset}
+\meeting{Thu, Jan 28}{Enclosure cases}
 \begin{itemize}
-    \item \texttt{robots.txt}, terms of service, and rate limiting; ingest, clean, and document a city dataset. Preview Module 2: browse Boulder County's Public Records Archive and shortlist released requests.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} Reddit's API pricing and the end of Pushshift (US); EU Digital Services Act Article 40 researcher access (non-US).
+    \item \textbf{Lab (45 min):} a city dataset, part 2: ingest, clean, and document a city dataset. Preview Module 2: browse Boulder County's Public Records Archive and shortlist released requests.
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 5}
 \meeting{Tue, Feb 2}{The op-ed}
 \begin{itemize}
-    \item Hook, nut graf, argument, and ask; pitching; local outlets; who gets published where.
-    \item \textbf{Cases:} op-eds by Emily Bender, Meredith Broussard, or Deborah Raji (US); an op-ed from \textit{The Continent} or \textit{Rest of World} (non-US).
+    \item \textbf{Seminar (30 min):} hook, nut graf, argument, and ask; pitching; local outlets; who gets published where. \textbf{Cases:} op-eds by Emily Bender, Meredith Broussard, or Deborah Raji (US); an op-ed from \textit{The Continent} or \textit{Rest of World} (non-US).
+    \item \textbf{Workshop (45 min):} outline and pitch your Piece 1 op-ed.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 14
         \item The OpEd Project handbook, selections (framing)
         \item Tressie McMillan Cottom, \textit{Thick}, selections (critical)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
 \meeting{Thu, Feb 4}{Studio: Piece 1}
 \begin{itemize}
-    \item \due{Piece 1 due Fri, Feb 5.}
+    \item \textbf{Studio (75 min):} finish Piece 1.
+    \item \textbf{Due:} \due{Piece 1, Fri, Feb 5, 11:59 p.m.}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -411,59 +434,71 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 6}
 \meeting{Tue, Feb 9}{Exemption: who must answer?}
 \begin{itemize}
-    \item Legal carve-outs, trade secrecy, terms of service as regulation, and the CFAA's chilling effect; public interest lawyering and its two tiers.
+    \item \textbf{Seminar (30 min):} legal carve-outs, trade secrecy, terms of service as regulation, and the CFAA's chilling effect; public interest lawyering and its two tiers.
+    \item \textbf{Lab (45 min):} part 1: a records tracker in SQLite built from the county's Public Records Archive.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 4 (exemption), Ch 7
         \item Pasquale (2016), \textit{The Black Box Society}, selections (framing)
-        \item Eubanks (2018), \textit{Automating Inequality}, introduction and Allegheny chapter (critical)
         \item Albiston (2017), ``Public interest law organizations and the two-tier system of access to justice'' (supplementary)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Feb 11}{Lab: the records tracker and the evidence ledger}
+\meeting{Thu, Feb 11}{Critique: automating inequality}
 \begin{itemize}
-    \item A records tracker in SQLite built from the county's Public Records Archive; an evidence ledger for a deployed system.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} the Allegheny Family Screening Tool; \textit{Sandvig v.\ Barr} and the CFAA (US).
+    \item \textbf{Lab (45 min):} part 2: an evidence ledger for a deployed system.
     \item \textbf{Read:}
     \begin{itemize}
+        \item Eubanks (2018), \textit{Automating Inequality}, introduction and Allegheny chapter (critical)
         \item Warren et al.\ (2025), ``RequestAtlas'' (supplementary)
     \end{itemize}
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 7}
 \meeting{Tue, Feb 16}{Oversight as remedy}
 \begin{itemize}
-    \item Routine auditability versus episodic audits; escalation pathways; discovery; the state as adversary.
+    \item \textbf{Seminar (30 min):} routine auditability versus episodic audits; escalation pathways; discovery; the state as adversary.
+    \item \textbf{Lab (45 min):} part 1: extract tables and text from released county records.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 4 (oversight)
-        \item Nielsen \& Albiston (2006), ``The organization of public interest practice'' (critical)
         \item SyRI judgment, selections
         \item Amnesty International (2021), ``Xenophobic Machines'' (supplementary)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Feb 18}{Lab: from released PDFs to a table}
+\meeting{Thu, Feb 18}{Critique: who practices public interest law}
 \begin{itemize}
-    \item Extract tables and text from released county records; log the CORA exemptions cited; draft a remedy and escalation ledger.
+    \item \textbf{Seminar (30 min):} \textbf{Case:} \textit{NJCM v.\ the Netherlands} (SyRI) (non-US).
+    \item \textbf{Lab (45 min):} part 2: log the CORA exemptions cited; draft a remedy and escalation ledger.
+    \item \textbf{Read:}
+    \begin{itemize}
+        \item Nielsen \& Albiston (2006), ``The organization of public interest practice'' (critical)
+    \end{itemize}
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 8}
 \meeting{Tue, Feb 23}{Testimony, and studio for Piece 2}
 \begin{itemize}
-    \item Written and oral testimony; the timed statement and the written addendum; anticipating questions; the format of a public hearing. Practice delivery in small groups.
-    \item \textbf{Cases:} Frances Haugen's 2021 Senate testimony (US); civil society submissions during the EU AI Act negotiations (non-US).
+    \item \textbf{Seminar (30 min):} written and oral testimony; the timed statement and the written addendum; anticipating questions; the format of a public hearing. \textbf{Cases:} Frances Haugen's 2021 Senate testimony (US); civil society submissions during the EU AI Act negotiations (non-US).
+    \item \textbf{Studio (45 min):} Piece 2. Practice delivery in small groups.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 17
         \item Haugen (2021), Senate Commerce Committee testimony (framing)
         \item a reading on the limits of whistleblower testimony (critical)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
 \meeting{Thu, Feb 25}{No class: Midsemester Reading Day}
 \begin{itemize}
-    \item \due{Piece 2 due Fri, Feb 26.}
+    \item \textbf{Due:} \due{Piece 2, Fri, Feb 26, 11:59 p.m.}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -478,61 +513,78 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 9}
 \meeting{Tue, Mar 2}{Accounting's public interest mandate, and audit-washing}
 \begin{itemize}
-    \item Independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater.
+    \item \textbf{Seminar (30 min):} independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater.
+    \item \textbf{Lab (45 min):} a disaggregated audit, part 1: \texttt{fairlearn} on a Colorado \texttt{folktables} task; metrics by intersectional group.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 8
         \item Raji et al.\ (2020), ``Closing the AI accountability gap'' (framing)
-        \item Goodman \& Trehu (2023), ``AI audit-washing and accountability'' (critical)
         \item Buolamwini \& Gebru (2018), ``Gender Shades''
         \item Baker (2005), ``What is the meaning of `the public interest'?'' (supplementary)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Mar 4}{Lab: a disaggregated audit}
+\meeting{Thu, Mar 4}{Critique: audit-washing}
 \begin{itemize}
-    \item \texttt{fairlearn} on a Colorado \texttt{folktables} task; metrics by intersectional group; an audit manifest, thresholds, and a changelog.
-\end{itemize}
-
-\subsection*{Week 10}
-\meeting{Tue, Mar 9}{Engineering's duty to the public; procurement as governance}
-\begin{itemize}
-    \item Safety codes, normalization of deviance, and incident review; worker observatories as counter-records; GovTech, civic tech, and procurement clauses.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} NYC Local Law 144 bias audits (US); the EU AI Act's conformity assessments (non-US).
+    \item \textbf{Lab (45 min):} a disaggregated audit, part 2: an audit manifest, thresholds, and a changelog.
     \item \textbf{Read:}
     \begin{itemize}
-        \item Ch 10, Ch 12
-        \item Petroski (1992), \textit{To Engineer Is Human}, selections, or Vaughan (1996) on normalization of deviance (framing)
-        \item Miceli, Posada \& Yang (2022), ``Studying up machine learning data'' (critical)
-        \item Bharosa (2022), ``The rise of GovTech''
-        \item Taylor (2021), ``Public actors without public values''
-        \item Keegan (2026), Case 2 (supplementary)
+        \item Goodman \& Trehu (2023), ``AI audit-washing and accountability'' (critical)
     \end{itemize}
 \end{itemize}
 
-\meeting{Thu, Mar 11}{Lab: test the audit}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection*{Week 10}
+\meeting{Tue, Mar 9}{Engineering's duty to the public}
 \begin{itemize}
-    \item Shape, range, and regression tests; a deliberate bug; continuous integration; a post-incident review.
+    \item \textbf{Seminar (30 min):} safety codes, normalization of deviance, and incident review; worker observatories as counter-records.
+    \item \textbf{Lab (45 min):} test the audit, part 1: shape, range, and regression tests; a deliberate bug.
+    \item \textbf{Read:}
+    \begin{itemize}
+        \item Ch 10
+        \item Petroski (1992), \textit{To Engineer Is Human}, selections, or Vaughan (1996) on normalization of deviance (framing)
+        \item Keegan (2026), Case 2 (supplementary)
+    \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
+\meeting{Thu, Mar 11}{Procurement as governance}
+\begin{itemize}
+    \item \textbf{Seminar (30 min):} GovTech, civic tech, and procurement clauses. \textbf{Cases:} the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems; Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK).
+    \item \textbf{Lab (45 min):} test the audit, part 2: continuous integration; a post-incident review.
+    \item \textbf{Read:}
+    \begin{itemize}
+        \item Ch 12
+        \item Miceli, Posada \& Yang (2022), ``Studying up machine learning data'' (critical)
+        \item Bharosa (2022), ``The rise of GovTech''
+        \item Taylor (2021), ``Public actors without public values'' (supplementary)
+    \end{itemize}
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 11}
 \meeting{Mar 16 and 18}{Spring Break: no class}
 
 \subsection*{Week 12}
-\meeting{Tue, Mar 23}{The report}
+\meeting{Tue, Mar 23}{The audit}
 \begin{itemize}
-    \item Executive summaries, methods transparency, and recommendations; reports that inform versus reports that mobilize; naming the body that can act.
-    \item \textbf{Cases:} an AI Now Institute or Data \& Society report (US); an Access Now, Derechos Digitales, or Paradigm Initiative report (non-US).
+    \item \textbf{Seminar (30 min):} the audit as a public document: scope, criteria, evidence, findings, an overall opinion, and the response of the audited party; independence; audits that verify versus audits that wash; naming the body that can act. \textbf{Cases:} a published GAO or inspector general audit, or an NYC Local Law 144 bias audit summary (US); an EU AI Act conformity assessment or a Canadian Algorithmic Impact Assessment (non-US).
+    \item \textbf{Workshop (45 min):} draft the scope, criteria, and opinion of your Piece 3 audit.
     \item \textbf{Read:}
     \begin{itemize}
-        \item Ch 15
-        \item Gray \& Bounegru, eds., \textit{The Data Journalism Handbook}, selections (framing)
-        \item a reading on the ``report and forget'' cycle (critical)
+        \item Ch 8 (the audit), Ch 15 (writing for a named body)
+        \item a published audit report, for example from the GAO or an inspector general (framing)
+        \item a reading on audits as accountability theater (critical)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
 \meeting{Thu, Mar 25}{Studio: Piece 3}
 \begin{itemize}
-    \item \due{Piece 3 due Fri, Mar 26.}
+    \item \textbf{Studio (75 min):} finish Piece 3.
+    \item \textbf{Due:} \due{Piece 3, Fri, Mar 26, 11:59 p.m.}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -542,63 +594,80 @@ The schedule will evolve during the semester; consult the course website and Can
     \item \textbf{Anchors:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors); federal research infrastructure in Boulder (NOAA, NIST, NCAR).
     \item \textbf{Counter-cases:} M\={a}ori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles.
     \item \textbf{Refusal case:} the Stop LAPD Spying Coalition's ``Algorithmic Ecology.''
-    \item \textbf{Policy case:} a federal dataset at risk and a live federal rulemaking on regulations.gov.
+    \item \textbf{Policy case:} a federal dataset at risk.
 \end{itemize}
 
 \subsection*{Week 13}
 \meeting{Tue, Mar 30}{Erosion and the planner's conscience}
 \begin{itemize}
-    \item Link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room.
+    \item \textbf{Seminar (30 min):} link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room.
+    \item \textbf{Lab (45 min):} an erosion audit of a federal dataset, part 1: a link-rot audit; recovery with the Wayback Machine.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 5 (erosion), Ch 9
         \item Davidoff (1965), ``Advocacy and pluralism in planning'' (framing)
-        \item Denton et al.\ (2021), ``On the genealogy of machine learning datasets'' (critical)
         \item Gebru et al.\ (2021), ``Datasheets for datasets''
         \item Gaffney \& Matias (2018), ``Caveat emptor''
         \item Keegan (2026), Case 3 (supplementary)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Apr 1}{Lab: an erosion audit of a federal dataset}
+\meeting{Thu, Apr 1}{Critique: the genealogy of datasets}
 \begin{itemize}
-    \item A link-rot audit; recovery with the Wayback Machine; a datasheet; a stakeholder map.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors).
+    \item \textbf{Lab (45 min):} part 2: a datasheet; a stakeholder map.
+    \item \textbf{Read:}
+    \begin{itemize}
+        \item Denton et al.\ (2021), ``On the genealogy of machine learning datasets'' (critical)
+    \end{itemize}
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 14}
 \meeting{Tue, Apr 6}{Ownership, sovereignty, and refusal}
 \begin{itemize}
-    \item Data trusts and stewardship obligations; Indigenous data sovereignty as a foundational challenge to the installed base; refusal as design; data justice.
+    \item \textbf{Seminar (30 min):} data trusts and stewardship obligations; Indigenous data sovereignty as a foundational challenge to the installed base; refusal as design; data justice.
+    \item \textbf{Lab (45 min):} part 1: a category audit of a classification schema; tiered access with a threat model.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 5 (ownership), Ch 13
         \item D'Ignazio \& Klein (2020), \textit{Data Feminism}, selections (framing)
-        \item Carroll et al.\ (2020), ``The CARE Principles for Indigenous Data Governance'' (critical)
         \item Taylor (2017), ``What is data justice?''
+    \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
+\end{itemize}
+
+\meeting{Thu, Apr 8}{Critique: Indigenous data governance and refusal}
+\begin{itemize}
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} M\={a}ori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles (non-US); the Stop LAPD Spying Coalition's ``Algorithmic Ecology'' (US).
+    \item \textbf{Lab (45 min):} part 2: a stewardship plan (retention, custody, and wind-down) or a refusal specification.
+    \item \textbf{Read:}
+    \begin{itemize}
+        \item Carroll et al.\ (2020), ``The CARE Principles for Indigenous Data Governance'' (critical)
         \item Garcia et al.\ (2022), ``No!'' (supplementary)
     \end{itemize}
 \end{itemize}
 
-\meeting{Thu, Apr 8}{Lab: stewardship plan or refusal specification}
-\begin{itemize}
-    \item A category audit of a classification schema; a refusal specification; tiered access with a threat model; retention, custody, and wind-down.
-\end{itemize}
-
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Week 15}
-\meeting{Tue, Apr 13}{The public comment}
+\meeting{Tue, Apr 13}{The proposal}
 \begin{itemize}
-    \item Notice-and-comment rulemaking; the substantive comment standard; the regulations.gov API; reading a proposed rule for its questions.
+    \item \textbf{Seminar (30 min):} the proposal as a planning genre: aims, approach, budget, and a data management plan; who funds stewardship, and who decides what gets funded.
+    \item \textbf{Workshop (45 min):} outline your Piece 4 proposal: aims, approach, and budget.
     \item \textbf{Read:}
     \begin{itemize}
-        \item Ch 18
-        \item a guide to effective public comment (framing)
-        \item a reading on mass comment campaigns and who is heard (critical)
+        \item Ch 16
+        \item a guide to writing grant proposals (framing)
+        \item a reading on the political economy of what gets funded (critical)
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
 \meeting{Thu, Apr 15}{Studio: Piece 4}
 \begin{itemize}
-    \item \due{Piece 4 due Fri, Apr 16.}
+    \item \textbf{Studio (75 min):} finish Piece 4.
+    \item \textbf{Due:} \due{Piece 4, Fri, Apr 16, 11:59 p.m.}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -607,23 +676,25 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 16}
 \meeting{Tue, Apr 20}{The limits of the framework}
 \begin{itemize}
-    \item Realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat.
+    \item \textbf{Seminar (30 min):} realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat.
+    \item \textbf{Studio (45 min):} plan your final project.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 20
         \item Keegan (2026), ``Anticipating critiques'' and ``Discussion'' (framing)
         \item one critical reading the class selects in Week 15
     \end{itemize}
+    \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
 \meeting{Thu, Apr 22}{Book showcase and final studio}
 \begin{itemize}
-    \item Present your contributions to the textbook: what you changed, why, and what the book still gets wrong.
+    \item \textbf{Studio (75 min):} present your contributions to the textbook: what you changed, why, and what the book still gets wrong.
 \end{itemize}
 
 \subsection*{Finals}
 \begin{itemize}
-    \item \due{Final project due Thu, Apr 29, 11:59 p.m.} One piece, deepened and recast in a new genre.
+    \item \textbf{Due:} \due{Final project, Thu, Apr 29, 11:59 p.m.} One piece, deepened and recast in a new genre.
 \end{itemize}
 
 \end{document}

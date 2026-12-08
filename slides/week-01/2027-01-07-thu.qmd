@@ -9,27 +9,31 @@ By the end of class you can:
 
 1. State two competing definitions of "the public interest" and name who benefits from each.
 2. Use one US case (Robert Moses) and one non-US case (Aadhaar) to show how "the public interest" can include and exclude.
-3. Describe the course architecture: four modules, four professional lineages, four genres, one final project.
-4. Name the three things you must do before Tuesday (setup handout, Book Ch 2, Keegan (2026) introduction).
+3. Describe the course design: hybrid meetings (seminar, then lab), four modules, four genres, one final project.
+4. Start the setup handout: Python, Jupyter, git, GitHub, and Quarto.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 10 | Welcome, names, and why you are here |
-| 15 | Mini-lecture: "the public interest" as a contested term |
-| 20 | Case pair: Robert Moses (US) and Aadhaar (India) |
-| 15 | Course architecture: modules, lineages, portfolio, final project |
-| 10 | Logistics: setup handout, book contributions, policies |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | Welcome, names, and why you are here |
+| 5 | "The public interest" as a contested term: emancipatory and exclusionary histories |
+| 10 | Case pair: Robert Moses (US) and Aadhaar (India); Washington and Cheung (2024), Stapleton et al. (2022) |
+| 10 | Course overview: modules, hybrid meetings, reading responses, the portfolio, the final project |
+|  | **Lab (45 min): start the setup handout** |
+| 5 | What the setup handout installs, and why |
+| 30 | Work through the setup handout with the help queue |
+| 5 | Checkpoint: every tool prints a version |
+| 5 | Exit ticket and before next time |
 | **75** | |
 
 ## Where we are
 
 - **Module:** Opening (Weeks 1–2): the contested public interest
 - **Pressure → value:** all six introduced next week (enclosure, exemption, erosion → openness, oversight, ownership)
-- **Genre:** none yet; four genres ahead (op-ed, testimony, report, public comment)
-- **Due next:** setup handout before Tue Jan 12; first pull request in the Thu Jan 14 lab; Piece 1 due Fri Feb 5
+- **Genre:** none yet; four genres ahead (op-ed, testimony, audit, proposal)
+- **Due next:** complete the setup handout and post your first **reading response** (about 150 words) before Tue Jan 12; Piece 1 due Fri Feb 5
 
 ## Why this course exists
 
@@ -39,8 +43,7 @@ By the end of class you can:
 - Each borrowing comes with limits; naming them is part of the work.
 
 ::: {.notes}
-Open with a short personal story about why the instructor teaches this course.
-TODO: add an image or headline that shows a public data system people rely on but cannot inspect (choose a Boulder or Colorado example).
+Open with a short personal story about why the instructor teaches this course. TODO: add an image or headline that shows a public data system people rely on but cannot inspect (choose a Boulder or Colorado example).
 :::
 
 ## "The public interest" is contested
@@ -53,8 +56,7 @@ TODO: add an image or headline that shows a public data system people rely on bu
 - Question to pose: **Who gets to say what the public interest is, and who gets to say no?**
 
 ::: {.notes}
-Keep this brisk; the readings carry the detail.
-TODO: verify that the three-way typology matches how Washington and Cheung (2024) and Book Ch 1 frame definitions; adjust labels if the readings use different terms.
+Keep this brisk (5 minutes); the readings carry the detail. TODO: verify that the three-way typology matches how Washington and Cheung (2024) and Book Ch 1 frame definitions; adjust labels if the readings use different terms.
 :::
 
 ## US case: Robert Moses and urban renewal
@@ -67,9 +69,7 @@ TODO: verify that the three-way typology matches how Washington and Cheung (2024
 :::
 
 ::: {.notes}
-TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license.
-TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified.
-Connect forward: Week 13 Davidoff (1965) reading.
+TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license. TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified. Connect forward: Week 13 Davidoff (1965) reading.
 :::
 
 ## Non-US case: Aadhaar (India)
@@ -82,22 +82,19 @@ Connect forward: Week 13 Davidoff (1965) reading.
 :::
 
 ::: {.notes}
-TODO: add a short, sourced timeline (launch, major court rulings). Verify dates and holdings against Book Ch 1 and its references before presenting.
-Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
+TODO: add a short, sourced timeline (launch, major court rulings). Verify dates and holdings against Book Ch 1 and its references before presenting. Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology"
-**Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?"
+**Read:** Book Ch 1 **Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology" **Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?"
 
 1. Washington and Cheung try to define the term. What does a definition make possible, and what does it close off?
 2. Stapleton et al. ask whose interests the label serves. Apply their question to Moses or to Aadhaar.
 3. Is "public interest data science" a field, a profession, a movement, or a marketing term? What evidence would settle it?
 
 ::: {.notes}
-Think-pair-share: 3 minutes in pairs, then cold-call two pairs.
-Students may not have done the reading on day one; give a 2-minute summary of each before the prompts.
+Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then cold-call two pairs. Students may not have done the reading on day one; give a 1-minute summary of each before the prompts.
 :::
 
 ## Course architecture {.smaller .scrollable}
@@ -106,67 +103,94 @@ Students may not have done the reading on day one; give a 2-minute summary of ea
 |---|---|---|---|---|
 | M1 | 3–5 | Journalism | Enclosure → openness | Op-ed |
 | M2 | 6–8 | Law | Exemption → oversight (remedy) | Testimony |
-| M3 | 9–10, 12 | Assurance | Audit-washing → oversight (verification) | Report |
-| M4 | 13–15 | Planning | Erosion → ownership | Public comment |
+| M3 | 9–10, 12 | Assurance | Audit-washing → oversight (verification) | Audit |
+| M4 | 13–15 | Planning | Erosion → ownership | Proposal |
 | Closing | 16 | Limits of the framework | n/a | n/a |
 
-- **Tuesday = ideas** (lecture, cases, readings). **Thursday = lab** (book tutorial or genre workshop). Last Thursday of each module = **studio**.
+- **Every meeting is a hybrid:** about 30 minutes of **seminar** (readings and cases), then about 45 minutes of **lab** (a hands-on tutorial from the course textbook).
+- **Tuesday's seminar** takes up the week's framing reading; **Thursday's** takes up the critical reading and the week's cases. Each lab runs in **two parts**: start Tuesday, finish Thursday.
+- Last week of each module: Tuesday's lab becomes a **genre workshop**, and the meeting before the piece is due is a full **studio**.
 - Each module: a national anchor case, a non-US counter-case, and a local case that your portfolio piece uses.
 
 ::: {.notes}
-Emphasize range: each module brings a new case, so students build range across the term; the final project lets them go deep on one.
-Note: Module 3 straddles spring break on purpose (audit before, report after).
+Emphasize range: each module brings a new case, so students build range across the term; the final project lets them go deep on one. Note: Module 3 straddles spring break (labs before; the audit workshop and studio after). Week 8 is the exception: the Piece 2 studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day.
 :::
 
-## The portfolio and the final project
+## The portfolio and the final project {.smaller .scrollable}
 
 Each piece is a **technical artifact** plus a **public text** in the module's genre:
 
-1. **Journalism:** reproduce and extend a published finding with open data and a provenance file; 750-word op-ed, with a pitch.
+1. **Journalism:** reproduce and extend a published finding with open data and a provenance file; 750-word op-ed for a named local outlet, with a pitch.
 2. **Law:** records from an open records request, turned into a table; about 1,000 words of testimony for a public hearing.
-3. **Assurance:** a disaggregated audit with a manifest and thresholds; a report section of about 2,000 words.
-4. **Planning:** an erosion evaluation of a federal dataset and a stewardship plan or refusal specification; a public comment ready for regulations.gov.
+3. **Assurance:** a disaggregated audit with a manifest and thresholds; an **audit** of 1,000–2,000 words for a named body that can act (scope and criteria, methods, findings, an overall opinion, recommendations).
+4. **Planning:** an erosion evaluation of a federal dataset and a stewardship plan or refusal specification; a **proposal** of 1,000–2,000 words to a named funder or public body to steward or recover the dataset (aims, approach, budget, a data management plan).
 
 **Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre. Due **Thu Apr 29, 11:59 pm**.
 
 ::: {.notes}
-Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam.
-Late work: one letter grade per day without an approved excuse. Ask early.
-AI use: disclose it in the piece's README (tool and purpose).
-Final project: optionally, with instructor approval, file a new CORA request (agencies typically have 3 working days to respond, extendable by up to 7). Rubric: to be decided.
+Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam. Late work: one letter grade per day without an approved excuse. Ask early. AI use: disclose it in the piece's README (tool and purpose). Final project: optionally, with instructor approval, file a new CORA request (agencies typically have 3 working days to respond, extendable by up to 7). Rubric: to be decided.
 :::
 
-## Book contributions (part of participation)
+## Reading responses and book contributions (participation)
 
-- The companion textbook is open; we read it and revise it together.
-- Participation includes **required contributions to the course textbook**.
+- **Reading responses:** before **each Tuesday**, post a short response (about 150 words) to the week's readings. Tuesday's seminar draws on them. Graded complete/incomplete.
+- **Lab work** committed to your repository is also graded complete/incomplete.
+- The companion textbook is open; we read it and revise it together. Participation includes **required contributions to the course textbook**.
 - **INFO 5871:** graduate students also submit a **major revision of a chapter** of the textbook.
 - In Week 16 you present your contributions at the **book showcase**.
 
 ::: {.notes}
-TODO: show the book's repository and its contribution conventions (the book's `claude.md`) on screen.
-TODO: confirm how contributions will be tracked before class.
+TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here. TODO: show the book's repository and its contribution conventions (the book's `claude.md`) on screen. TODO: confirm how contributions will be tracked before class.
 :::
 
 ## Logistics
 
 - Attendance is required; tell the instructor in advance if you cannot attend.
-- Thursday labs: commit your work to your course repository by the end of the day (complete/incomplete).
+- Classroom: CLRE 104. Office hours: Tuesdays and Thursdays, 11:00 am–12:00 pm MT, INFO 203.
 - Generative AI policy, in-class confidentiality, and CU Boulder required statements: see the syllabus.
-- TODO: classroom location, office hours, and communication channel.
+- TODO: communication channel.
 
 ::: {.notes}
-TODO: confirm room and office hours (open item in course-design.md section 9).
+TODO: confirm the communication channel (Canvas announcements, email, or another tool).
+:::
+
+## Lab: start the setup handout
+
+**Goal:** by Tuesday, every tool the course uses runs on your laptop.
+
+1. **Python 3.11 or newer** in its own environment (Anaconda or `uv`; the handout explains both).
+2. **Jupyter**, with a first request that identifies itself.
+3. **git**, plus GitHub Desktop or the `gh` CLI; tell git who you are.
+4. A free **GitHub account**.
+5. **Quarto 1.4 or newer**.
+6. Three repositories on your laptop: the textbook (your fork), the course repository, and your portfolio repository.
+
+::: {.notes}
+Follow the order of the setup handout (handouts/common/setup.qmd); do not improvise a different order. Work the help queue: PATH and authentication problems first, because nothing else works until git does. Students who finish early help a neighbor, then start on section 6.
+:::
+
+## Lab checkpoint
+
+- [ ] `python3 --version` prints 3.11 or newer
+- [ ] `jupyter lab` (or `jupyter notebook`) opens
+- [ ] `git --version` prints a version, and `git config user.name` is set
+- [ ] You can sign in to GitHub
+- [ ] `quarto --version` prints 1.4 or newer
+
+Anything left unchecked: finish it before Tuesday, using the handout's troubleshooting section, or bring it to office hours.
+
+::: {.notes}
+TODO: confirm how students report setup problems before Tuesday (office hours, a help channel).
 :::
 
 ## Exit ticket
 
-> In one or two sentences: name one decision made "in the public interest" that affected you or your community. Who made it, and who was not asked?
+> In one or two sentences: name one decision made "in the public interest" that affected you or your community. Who made it, and who was not asked? Then list any setup step still failing.
 
 ## Before next time (Tue Jan 12)
 
-- **Complete the setup handout** (Python, git, GitHub account, Quarto). Bring problems to Thursday's lab.
-- **Read:** Book Ch 2 (The Installed Base).
-- **Read (framing):** Keegan (2026), introduction through "Public interest data infrastructuring."
-- **Supplementary:** Plantin et al. (2016), "Infrastructure studies meet platform studies."
-- Skim Book Ch 1 if you have not yet.
+- **Complete the setup handout.** Tuesday's lab starts with git, GitHub, Quarto, and a first API request.
+- **Read:** Book Ch 2.
+- **Read (framing):** Keegan (2026), "Public interest data infrastructuring," introduction through the framework.
+- **Supplementary:** Plantin, Lagoze, Edwards, and Sandvig (2016), "Infrastructure studies meet platform studies."
+- **Post your reading response** (about 150 words) before class.

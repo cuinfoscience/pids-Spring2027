@@ -9,30 +9,33 @@ By the end of class you can:
 
 1. Distinguish ownership as **private control** from ownership as **stewardship**, and say what a data trust is.
 2. Explain why Indigenous data sovereignty is a *foundational* challenge to the installed base, not an add-on.
-3. Describe refusal as a design practice, using the Algorithmic Ecology.
-4. Decide whether your Piece 4 artifact is a **stewardship plan** or a **refusal specification**.
+3. Describe refusal as a design practice, and data justice as a lens on whom data systems work for.
+4. Run a **category audit** on a classification schema, and define tiered access with a threat model.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Erosion-audit check-in |
-| 10 | Two senses of ownership; data trusts |
-| 10 | Stewardship obligations: retention, migration, custody, wind-down |
-| 15 | Non-US case: Te Mana Raraunga, CARE, OCAP |
-| 10 | US refusal case: Stop LAPD Spying Coalition, "Algorithmic Ecology" |
-| 5 | Data justice |
-| 15 | Discussion: *Data Feminism* and the CARE Principles |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | Two senses of ownership; data trusts |
+| 5 | Stewardship obligations |
+| 5 | Indigenous data sovereignty as a foundational challenge |
+| 5 | Refusal as design; data justice |
+| 10 | Discussion: *Data Feminism* and Taylor (2017) |
+|  | **Lab, part 1 (45 min): a category audit; tiered access with a threat model** |
+| 20 | Category audit of your dataset's classification schema |
+| 10 | Tiered access: who may see what |
+| 10 | A threat model |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
+- **Policy case:** a federal dataset at risk
 - **Pressure → value:** Erosion → **Ownership** (stewardship, collective governance, sovereignty, refusal)
-- **Genre:** public comment (next week)
-- **Piece 4 due:** **Fri Apr 16**: an evaluation of a federal dataset's erosion **plus** a stewardship plan **or** a refusal specification
+- **Genre:** proposal (workshop next Tuesday)
+- **Piece 4 due:** **Fri Apr 16**: an evaluation of a federal dataset's erosion **plus** a stewardship plan **or** a refusal specification, and a proposal
 
 ## Two senses of ownership
 
@@ -43,8 +46,7 @@ By the end of class you can:
 - Question to pose: **Who owns your federal dataset in each sense?**
 
 ::: {.notes}
-Source: Book Ch 5 (ownership).
-TODO: add one real data-trust example with a source, or omit.
+Source: Book Ch 5 (ownership). TODO: add one real data-trust example with a source, or omit.
 :::
 
 ## Stewardship obligations
@@ -59,92 +61,114 @@ TODO: add one real data-trust example with a source, or omit.
 
 - "My GitHub account" is not a custody plan (Book Ch 5, 19).
 
-## Non-US case: Indigenous data sovereignty
+## Indigenous data sovereignty: a foundational challenge
 
-::: {.case-nonus}
-- **Te Mana Raraunga** (Aotearoa New Zealand): Māori authority over Māori data.
-- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics: people- and purpose-oriented, complementing the data-oriented FAIR principles.
-- **OCAP** (First Nations in Canada): **O**wnership, **C**ontrol, **A**ccess, **P**ossession.
-- Why foundational: the installed base assumes the state or the institution is the record-keeper. Sovereignty asks *whose authority* makes a record legitimate at all.
-- Prompt: **What would CARE require of the federal dataset you audited?**
-:::
+- The installed base assumes the state or the institution is the record-keeper.
+- Indigenous data sovereignty asks **whose authority** makes a record legitimate at all: not "keep more records" but "who decides whether records exist and how they are kept."
+- Thursday's cases: Te Mana Raraunga (Aotearoa New Zealand), the CARE Principles, and First Nations OCAP principles.
+- Prompt: **If the people described had authority over your federal dataset, what would change first?**
 
 ::: {.notes}
-TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly.
-TODO: add one concrete Te Mana Raraunga example with a source.
+Keep the case detail for Thursday; today, establish why this is foundational rather than an extra principle.
 :::
 
-## US refusal case: the "Algorithmic Ecology"
-
-::: {.case-us}
-- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 13).
-- Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
-- Organizing preceded and accompanied the end of programs it targeted.
-- Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
-- Prompt: **What is the difference between refusing a dataset and failing to build one?**
-:::
-
-::: {.notes}
-TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 13 references before stating them.
-:::
-
-## Policy case: who stewards your federal dataset?
-
-::: {.case-local}
-- Return to the federal dataset you audited last Thursday.
-- Who is its steward today in practice: a program office, a contractor, a volunteer mirror, nobody?
-- Who is described by it, and did they have any say in what it records or how long it is kept?
-- What would the dataset's wind-down look like if its program were cut?
-- Prompt: **Steward it, or refuse part of it? What would CARE say?**
-:::
-
-::: {.notes}
-Use two or three student examples from the Week 13 exit tickets.
-The answer feeds directly into Piece 4's choice between a stewardship plan and a refusal specification.
-:::
-
-## Refusal as design
+## Refusal as design; data justice
 
 A refusal specification answers (Book Ch 13):
 
-1. What would you **not collect**, and why?
-2. What would you **collect differently**?
-3. What would you collect **only under community governance**?
-4. **Who decides** when the spec changes, by what process, with what **appeals**?
+1. What would you **not collect**, and why? 2. What would you **collect differently**? 3. What would you collect **only under community governance**? 4. **Who decides** when the spec changes, by what process, with what **appeals**?
 
 - A refusal spec without the decision process is a wish list, not a governance document.
-- Pair it with a **category audit**: what the categories collapse, and what missingness tells you.
-
-## Data justice
-
-- Taylor (2017): data justice asks for whom data systems work, and adds visibility, engagement, and non-discrimination as concerns alongside privacy.
-- Garcia et al. (2022), "No!": refusal as a feminist data-ethics practice.
-- Openness, oversight, and ownership can conflict: a dataset can be open, interpretable, and linkable and still violate CARE.
+- **Data justice** (Taylor 2017): asks for whom data systems work, alongside privacy.
+- Openness, oversight, and ownership can conflict: a dataset can be open, interpretable, and linkable and still harm the people it describes.
 
 ::: {.notes}
-TODO: confirm Taylor's three pillars from the text before presenting them as such.
+TODO: confirm Taylor's framing (and any "pillars") from the text before presenting them as such. Thursday's lab is where students write a refusal specification or a stewardship plan.
 :::
 
-## Discussion: framing and critical readings
+## Discussion: the readings
 
-**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections
-**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance"
-**Supplementary:** Taylor (2017); Garcia et al. (2022)
+**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections **Read:** Taylor (2017), "What is data justice?"
 
-1. *Data Feminism* asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
+1. *Data Feminism* asks us to examine power and to count what is missing. What does your Week 13 datasheet count, and what does it miss?
 2. This course has treated records as the remedy for enclosure, exemption, and erosion. When are records the harm?
-3. For Piece 4: is your federal dataset one to steward or one to refuse (in part)? Defend the choice in one sentence.
+3. For Piece 4: is your federal dataset one to steward or one to refuse (in part)? Hold your answer until Thursday's cases.
 
 ::: {.notes}
-Prompt 2 anticipates the Week 16 critique "records over refusal."
+Draw on reading responses. Prompt 2 anticipates the Week 16 critique "records over refusal."
 :::
+
+## Lab goal: a category audit; tiered access with a threat model
+
+- **Part 1 (today):** a category audit of a classification schema (Book Ch 13); tiered access with a threat model (Book Ch 5). Everyone does both, whichever path you take Thursday.
+- **Part 2 (Thursday):** a stewardship plan (retention, custody, and wind-down) **or** a refusal specification.
+- Setup: your Week 13 work; your federal dataset (or a documented sample) with its categorical fields identified; branch `week-14`.
+- **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
+
+::: {.notes}
+If a student's federal dataset has few categorical fields, let them audit a related federal classification schema (for example, a code list the dataset uses) instead. TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
+:::
+
+## Step 1: category audit (Book Ch 13) {.smaller .scrollable}
+
+1. Inventory every categorical field: value counts and percentages, **including missing, residual, and "not collected."**
+2. For each field: who defined it, whom does it describe, who is merged into "other" or left out, and what does the category make easy or hard to see?
+3. Note where the people described had any say in the categories (CARE's "authority to control").
+4. **Checkpoint 1:** `labs/week-14/category-audit.ipynb` with counts of residual or unknown categories, by field.
+
+```python
+def audit_field(s):
+    counts = s.value_counts(dropna=False).to_frame("n")
+    counts["pct"] = (counts["n"] / len(s) * 100).round(2)
+    counts["field"] = s.name
+    return counts.reset_index(names="value")
+
+audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
+```
+
+::: {.notes}
+Book Ch 13 uses Denver HMIS as its example; students apply the method to their federal dataset. Missing values can be a signal of distrust or refusal, not just poor quality.
+:::
+
+## Step 2: tiered access with a threat model (Book Ch 5) {.smaller .scrollable}
+
+1. **Tiers:** public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
+2. `access_policy.yaml`: audience, contents, authentication, logging, review, revocation for each tier.
+3. `threat-model.md`: assets, actors and motivations, attack paths, current mitigations, **gaps**.
+4. **Checkpoint 2:** both files committed.
+
+```yaml
+tiers:
+  public:     {audience: anyone, contents: "aggregates, k >= TODO", logging: request-level}
+  researcher: {audience: [TODO], contents: "rows, no direct identifiers"}
+  restricted: {audience: case-by-case, approval: two stewards + one community member}
+```
+
+::: {.notes}
+Book Ch 5 builds tiers over the Boulder campaign finance file; students adapt it to their federal dataset. A refusal specification needs to know what it is protecting, too; that is why everyone does this step. The threat model's "Gaps" section is where the honest gaps in Piece 4 come from.
+:::
+
+## Common pitfalls
+
+- A category audit that reports counts but no provenance.
+- Treating "Data not collected" as noise to drop.
+- Tiers defined without a minimum cell size for aggregates.
+- A threat model with no gaps listed (every real one has gaps).
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-14/
+git commit -m "week 14: category audit; tiered access; threat model"
+git push
+```
 
 ## Exit ticket
 
-> Stewardship plan or refusal specification? State your choice and your one-sentence reason.
+> Stewardship plan or refusal specification? State your leaning and your one-sentence reason, citing one finding from your category audit or threat model.
 
-## Before next time (Thu Apr 8, lab)
+## Before next time (Thu Apr 8)
 
-- Skim the Book Ch 13 (data justice and refusal) tutorial on category audits and refusal specifications, and the Ch 5 (ownership) tutorial on tiered access, access policies, and threat models.
-- Bring your federal dataset (or a documented sample) and its datasheet.
-- If you choose stewardship: skim the preservation plan tutorial in Book Ch 19 (archiving).
+- **Read (critical):** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
+- **Supplementary:** Garcia et al. (2022), "No!"
+- Skim the Book Ch 13 tutorial on the refusal specification; if you lean toward stewardship, skim the Book Ch 5 tutorial on stewardship plans.

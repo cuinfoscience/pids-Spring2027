@@ -14,93 +14,60 @@ description: "Assignment sheet for Portfolio Piece 1: reproduce one published fi
 
 ## The question
 
-Journalism's public interest role is to watch power and to show its work.
-ProPublica's "Machine Bias" published its data and notebook so that anyone
-could check the finding, and Flores, Bechtel, and Lowenkamp did. That is
-openness as a practice, not a slogan. Meanwhile, the platforms and agencies
-whose data watchdogs need are closing doors: API price changes, retired
-datasets, portals that post files nobody can interpret. That is enclosure.
+Journalism's public interest role is to watch power and to show its work. ProPublica's "Machine Bias" published its data and notebook so that anyone could check the finding, and Flores, Bechtel, and Lowenkamp did. That is openness as a practice, not a slogan. Meanwhile, the platforms and agencies whose data watchdogs need are closing doors: API price changes, retired datasets, portals that post files nobody can interpret. That is enclosure.
 
-In this piece you work like a data journalist. You **reproduce one published
-finding**, **extend it with open data** you collected responsibly, document
-where every number came from, and **argue in an op-ed** for what should be
-opened, kept open, or published differently.
+In this piece you work like a data journalist. You **reproduce one published finding**, **extend it with open data** you collected responsibly, document where every number came from, and **argue in an op-ed** for what should be opened, kept open, or published differently.
 
 ## Cases
 
-- **Anchor:** ProPublica, "Machine Bias" (2016), and its published data and
-  methods.
-- **Counter-cases:** the Pegasus Project and Forbidden Stories' cross-border
-  collaborations; EU Digital Services Act Article 40 researcher access.
+- **Anchor:** ProPublica, "Machine Bias" (2016), and its published data and methods.
+- **Counter-cases:** the Pegasus Project and Forbidden Stories' cross-border collaborations; EU Digital Services Act Article 40 researcher access.
 - **Enclosure case:** Reddit's API pricing and the end of Pushshift (US).
-- **Local case:** City of Boulder and City and County of Denver open data and
-  council records (Keegan 2026, Case 1, "Mining municipal archives").
+- **Local case:** City of Boulder and City and County of Denver open data and council records (Keegan 2026, Case 1, "Mining municipal archives").
 
 ## What you submit
 
-A piece is a **technical artifact** plus a **public text**. Both go in
-`piece-1/` in your portfolio repository. See the [portfolio
-guide](common/portfolio-guide.qmd) for the folder layout and submission
-mechanics.
+A piece is a **technical artifact** plus a **public text**. Both go in `piece-1/` in your portfolio repository. See the [portfolio guide](common/portfolio-guide.qmd) for the folder layout and submission mechanics.
 
 ### Technical artifact
 
 A reproducible notebook or small repository that:
 
-1. **Reproduces one published finding**, either from "Machine Bias" (for
-   example, the false positive and false negative rates by race) or from a
-   local data story the instructor posts. Show your number next to the
-   published number, and explain any divergence.
-2. **Extends it with open data** (for example, from the City of Boulder or
-   Denver) that you scraped or downloaded responsibly: you checked
-   `robots.txt` and the terms of service, identified yourself, and
-   rate-limited your requests.
-3. **Includes a provenance file** (for example `provenance.yaml`, as in Book
-   Ch 2 on the installed base) that records each source, its URL, the
-   retrieval date, the license or terms, and every transformation between raw
-   and analysis-ready.
+1. **Reproduces one published finding**, either from "Machine Bias" (for example, the false positive and false negative rates by race) or from a local data story the instructor posts. Show your number next to the published number, and explain any divergence.
+2. **Extends it with open data** (for example, from the City of Boulder or Denver) that you scraped or downloaded responsibly: you checked `robots.txt` and the terms of service, identified yourself, and rate-limited your requests.
+3. **Includes a provenance file** (for example `provenance.yaml`, as in Book Ch 2 on the installed base) that records each source, its URL, the retrieval date, the license or terms, and every transformation between raw and analysis-ready.
 
 <!-- TODO: verify with instructor. Post the local data story option for
 Piece 1 (course design open item: "Choose the local data story for Piece 1"). -->
 
-"Extend" can take several forms. You might test whether the city publishes
-enough data to ask the same question locally (and document what is missing);
-compare a city dataset to the records the city council actually discussed; or
-show how a table's undocumented categories change the answer. The extension
-must use real open data and must connect to the finding you reproduced.
+"Extend" can take several forms. You might test whether the city publishes enough data to ask the same question locally (and document what is missing); compare a city dataset to the records the city council actually discussed; or show how a table's undocumented categories change the answer. The extension must use real open data and must connect to the finding you reproduced.
 
 ### Public text: op-ed and pitch
 
-- A **750-word op-ed** (aim for 700–800) for a **named local outlet**: for
-  example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado
-  Sun. Read that outlet's opinion submission guidelines and follow them.
-- A **pitch** to that outlet's opinion editor: one paragraph with the argument
-  in one sentence, why now, why you, and the word count.
-- Structure from Book Ch 14 (op-eds): a hook, a nut graf, an argument built on
-  your evidence, and a concrete **ask** of a body or official that can act.
+- A **750-word op-ed** (aim for 700–800) for a **named local outlet**: for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun. Read that outlet's opinion submission guidelines and follow them.
+- A **pitch** to that outlet's opinion editor: one paragraph with the argument in one sentence, why now, why you, and the word count.
+- Structure from Book Ch 14 (op-eds): a hook, a nut graf, an argument built on your evidence, and a concrete **ask** of a body or official that can act.
 
-You are not required to submit the op-ed to the outlet. If you want to, talk
-with the instructor first.
+You are not required to submit the op-ed to the outlet. If you want to, talk with the instructor first.
 <!-- TODO: instructor decision pending. The rule to ask before submitting an
 op-ed for real is not yet in the course design. -->
 
 ### README and AI-use disclosure
 
-`piece-1/README.md` says what to install, what to run, and what the reader
-will see. It ends with your AI-use disclosure: which tool you used, if any,
-and for what (see the [portfolio
-guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+`piece-1/README.md` says what to install, what to run, and what the reader will see. It ends with your AI-use disclosure: which tool you used, if any, and for what (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
 
 ## Milestones
 
+Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
+
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Jan 19 | Enclosure and the watchdog | Ch 3 (enclosure), Ch 6 | Read Bruns (2019) and Zong and Matias (2024). Start a list of local open datasets you might use. |
-| **Thu Jan 21** | [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd) | Ch 6 tutorial | Reproduced the false positive and false negative rates; logged divergences; read the Flores, Bechtel, and Lowenkamp rejoinder. Decide whether "Machine Bias" or the local story is your finding. |
-| Tue Jan 26 | Openness: posting is not publishing | Ch 3 (openness) | Picked your dataset. Wrote down its license or terms. |
-| **Thu Jan 28** | [Lab: a responsible scraper and a city dataset](labs/lab-week-04.qmd) | Ch 3 tutorials | Collected, cleaned, and documented your data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
-| Tue Feb 2 | The op-ed | Ch 14 | Chose your outlet and read its submission rules. Drafted your hook, nut graf, and ask. |
-| **Thu Feb 4** | Studio: Piece 1 | | Full draft of the op-ed and pitch; artifact runs from a fresh clone. Trade drafts with a classmate. |
+| Tue Jan 19 | Seminar: Enclosure and the watchdog. [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd), part 1 | Ch 3 (enclosure), Ch 6 | Reading response on Bruns (2019) or Angwin et al. (2016) posted. Reproduced the false positive and false negative rates. Started a list of local open datasets you might use. |
+| **Thu Jan 21** | Seminar: Critique: the rejoinder and data refusal. [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd), part 2 | Ch 6 tutorial | Read Zong and Matias (2024) and the Flores, Bechtel, and Lowenkamp rejoinder. Applied the rejoinder and logged divergences. Decide whether "Machine Bias" or the local story is your finding. |
+| Tue Jan 26 | Seminar: Openness: posting is not publishing. [Lab: a responsible scraper](labs/lab-week-04.qmd), part 1 | Ch 3 (openness) | Reading response posted. Picked your dataset and wrote down its license or terms; checked `robots.txt` and the terms of service; scraper or downloader identifies itself and rate-limits. |
+| **Thu Jan 28** | Seminar: Enclosure cases. [Lab: a city dataset](labs/lab-week-04.qmd), part 2 | Ch 3 tutorials | Ingested, cleaned, and documented your data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
+| Tue Feb 2 | Seminar: The op-ed. Workshop: outline and pitch your Piece 1 op-ed | Ch 14 | Reading response posted. Chose your outlet and read its submission rules. Drafted your hook, nut graf, ask, and pitch. |
+| **Thu Feb 4** | Studio: Piece 1 (full meeting) | | Full draft of the op-ed and pitch; artifact runs from a fresh clone. Trade drafts with a classmate. |
 | **Fri Feb 5** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist
@@ -118,6 +85,4 @@ guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-mus
 
 Rubric: to be decided.
 
-Late work loses one letter grade for each day after the deadline without an
-approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
-submission mechanics and the AI policy.
+Late work loses one letter grade for each day after the deadline without an approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for submission mechanics and the AI policy.

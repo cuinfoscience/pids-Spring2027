@@ -1,28 +1,29 @@
 ---
-title: "Lab: from released PDFs to a table"
+title: "Critique: who practices public interest law"
 subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law"
 ---
 
 ## Today's goals
 
-By the end of lab you can:
+By the end of class you can:
 
-1. Inventory the records Boulder County released through its Public Records Archive, with file hashes and page counts.
-2. Extract text and tables from born-digital PDFs, and OCR scanned pages.
+1. Analyze *NJCM v. the Netherlands* (SyRI) as a case where the state itself is the adversary.
+2. Use Nielsen and Albiston (2006) to predict which algorithmic harms get litigated, and by whom.
 3. Log which CORA exemptions were cited, where, and how often.
-4. Draft a remedy and escalation log to inform your Piece 2 testimony.
+4. Draft a remedy and escalation ledger to inform your Piece 2 testimony.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; what each released request contains |
-| 10 | Step 1: inventory and hash the release |
-| 20 | Step 2: extract text and tables (text layer first, OCR second) |
-| 15 | Step 3: the exemptions log |
-| 15 | Step 4: the remedy and escalation log |
-| 5 | Commit your work |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 15 | Case: *NJCM v. the Netherlands* (SyRI), and the Dutch childcare-benefits scandal |
+| 15 | Discussion: Nielsen and Albiston (2006) |
+|  | **Lab, part 2 (45 min): exemptions and a remedy ledger** |
+| 5 | Goals; what each released request withheld |
+| 15 | Log the CORA exemptions cited |
+| 20 | Draft the remedy and escalation ledger |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -30,82 +31,67 @@ By the end of lab you can:
 - **Module:** M2, Law (Weeks 6–8)
 - **Local case:** records Boulder County released through its Public Records Archive, plus supplementary county records
 - **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony; today you turn released records into a table, the core of Piece 2's technical artifact (the exemptions and remedy logs are lab practice, not piece requirements)
+- **Genre:** testimony; the exemptions and remedy logs are lab practice that can inform it, not piece requirements
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## Lab goal
+## Non-US counter-case: SyRI (*NJCM v. the Netherlands*)
 
-Turn what the county released (or withheld) into **tables you can cite**: one for the records' content, one for the exemptions, one for the remedy path.
-
-## Setup and prerequisites
-
-- `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`.
-- Folder `releases/` with the files you downloaded from the Public Records Archive (do not rename originals).
-- Your `cora_tracker.sqlite` from Week 6.
-- **Checkpoint 0:** `releases/` listed with file sizes.
-
-::: {.notes}
-TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
-These steps follow the book's Ch 4 tutorial (an exemptions and remedy ledger in pandas and SQLite) and the Ch 7 PDF-to-table tutorial on Boulder County Resolution 2025-058.
+::: {.case-nonus}
+- A Dutch cross-agency system that scored households for fraud risk.
+- A civil-society coalition challenged it under Article 8 of the European Convention on Human Rights; the District Court of The Hague ruled against the state.
+- The ruling turned on opacity and breadth, not model accuracy. The remedy was **shutdown**, not disclosure.
+- Here the state is the adversary: the deployer, the data holder, and the party refusing disclosure are one.
+- Prompt: **Is there a US forum where a system-level challenge like this could be brought?**
 :::
 
-## Step 1: inventory and hash {.smaller .scrollable}
-
-1. For every file: name, SHA-256, size, page count, born-digital or scanned.
-2. Insert each into the tracker's `documents` table, linked to the response.
-3. **Checkpoint 1:** an inventory table whose hashes match the tracker.
-
-```python
-import hashlib, pdfplumber
-from pathlib import Path
-
-def sha256_of(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 16), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
-rows = []
-for pdf in sorted(Path("releases").glob("*.pdf")):
-    with pdfplumber.open(pdf) as doc:
-        text = "".join((p.extract_text() or "") for p in doc.pages)
-        rows.append({"file": pdf.name, "sha256": sha256_of(pdf),
-                     "pages": len(doc.pages), "has_text": len(text) > 100})
-```
-
-## Step 2: extract text and tables {.smaller .scrollable}
-
-1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table as CSV with file and page number.
-2. Scanned pages: `pdftoppm -r 300` then `tesseract` (Book Ch 7 `ocr_pdf()`); keep the OCR text next to the PDF.
-3. Spot-check five extracted values against the PDF by eye; record the check.
-4. **Checkpoint 2:** a tidy table (one row per record or line item) with `source_file` and `page` columns.
-
-```python
-tables = []
-with pdfplumber.open("releases/example.pdf") as doc:
-    for i, page in enumerate(doc.pages, start=1):
-        for t in page.extract_tables():
-            df = pd.DataFrame(t[1:], columns=t[0])
-            df["source_file"], df["page"] = "example.pdf", i
-            tables.append(df)
-```
-
 ::: {.notes}
-Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs.
+TODO: verify the judgment date and holding.
 :::
 
-## Step 3: the exemptions log {.smaller .scrollable}
+## Related: the Dutch childcare-benefits scandal
+
+::: {.case-nonus}
+- Amnesty International (2021), "Xenophobic Machines": a tax-authority risk-classification model, nationality as a risk factor, aggressive clawbacks that harmed many families.
+- Families could not learn why they were flagged, so they could not contest individual decisions; the pattern surfaced only through journalism and parliamentary inquiry.
+- Prompt: **What would routine auditability (Tuesday) have changed, and when?**
+:::
+
+::: {.notes}
+TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 4 references before stating them.
+:::
+
+## Discussion: the critical reading
+
+**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice"
+
+1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
+2. SyRI was brought by a coalition. Who in Boulder County could bring a challenge to the system your records concern, and who would pay for it?
+3. Your testimony speaks at a hearing, not in court. What can testimony do that litigation cannot, and the reverse?
+
+::: {.notes}
+Small groups (students who chose related requests together), 8 minutes; whole class, 7 minutes.
+:::
+
+## Lab goal, part 2
+
+Turn what the county withheld or redacted into **evidence**.
+
+- **Part 1 (Tuesday):** hashed inventory and one table, every row traced to a file and page.
+- **Part 2 (today):** `exemptions.csv` and a remedy and escalation ledger.
+- **Checkpoint 0:** Tuesday's table and hashes are pushed; your tracker from Week 6 is at hand.
+
+## Log the CORA exemptions cited {.smaller .scrollable}
 
 1. Search response letters and redaction labels for statutory citations (for example, `24-72-204`) and exemption phrases.
-2. One row per withholding: `request_id`, `document`, `page`, `citation`, `quoted_reason`, `redaction_type` (full, partial, page withheld).
-3. Count by citation and by document type.
-4. **Checkpoint 3:** a frequency table of exemptions cited, plus a list of withholdings with **no** stated basis.
+2. `exemptions.csv`: one row per redaction or withholding: `request_id`, `document`, `page`, the ground cited **verbatim**, kind of record, `redaction_type` (full, partial, page withheld).
+3. Count: which grounds are cited most, for which kinds of records? Compare across the archived requests in your tracker.
+4. A request closed without records is a row too, with dates.
+5. **Checkpoint 1:** a frequency table of exemptions cited, plus a list of withholdings with **no** stated basis.
 
 ```python
 import re
 CITE = re.compile(r"24-72-\d{3}(?:\(\d+\))*(?:\([a-zA-Z]+\))*")
-# texts: {filename: extracted or OCR text} from Step 2
+# texts: {filename: extracted or OCR text} from Tuesday
 log = [{"document": f, "citation": m.group(0)}
        for f, text in texts.items() for m in CITE.finditer(text)]
 pd.DataFrame(log).value_counts("citation")
@@ -115,42 +101,39 @@ pd.DataFrame(log).value_counts("citation")
 TODO: verify the statutory sections most likely to be cited and their meanings before class; have a short reference table ready. Do not interpret exemptions from memory on the slide.
 :::
 
-## Step 4: the remedy and escalation log {.smaller .scrollable}
+## Draft the remedy and escalation ledger (Book Ch 4) {.smaller .scrollable}
 
-For each finding or withholding, write a row:
+For each gap (each thing withheld, redacted, or never answered), write a row:
 
 | Field | Example question |
 |---|---|
-| `trigger` | What did you find, or what was withheld? |
-| `authority` | Which office or body can act on it? |
-| `remedy_available` | Court review, a new or narrower request, public comment, hearing, none? |
+| `gap` | What could you not learn? |
+| `remedy_available` | A new request to the custodian, court review, a question to the Board of County Commissioners in public comment, a request to another office, none? |
+| `who_holds_it` | Which named office or body? |
+| `cost` | What would it cost in time and money? |
 | `deadline` | Is there a statutory or procedural clock? |
-| `next_step` | What will you do, and by when? |
 
-- **Checkpoint 4:** at least three rows; at least one points to the public hearing you will address in Piece 2.
+- You document these paths; you do not pursue them.
+- **Checkpoint 2:** at least three rows; at least one points to the public hearing you will address in Piece 2.
 
 ::: {.notes}
-Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV.
-TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
+Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV. TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
 :::
+
+## Common pitfalls
+
+- Paraphrasing the ground cited instead of quoting it verbatim.
+- Treating "no records found" as nothing; log it as a response.
+- A remedy ledger with no named office or body.
+- Committing records that contain personal information.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-07/ data/extracted/ exemptions_log.csv escalation_log.yaml
-git commit -m "lab 05: extracted county records; exemptions and remedy logs"
+git add labs/week-07/exemptions.csv labs/week-07/remedy-ledger.csv
+git commit -m "week 07: exemptions log; remedy and escalation ledger"
 git push
 ```
-
-- Do not commit records containing personal information; commit hashes and extracted, non-personal fields instead.
-
-## Common pitfalls
-
-- Trusting `extract_text()` on a scanned page (it returns nothing); check `has_text` first.
-- Merged header cells and multi-line rows breaking `extract_tables()`; fix by hand and document the fix.
-- OCR errors in numbers (0/O, 1/l); always spot-check.
-- Losing the page number, and with it the citation.
-- Treating "no records found" as nothing; log it as a response.
 
 ## Exit ticket
 
@@ -158,7 +141,12 @@ git push
 
 ## Before next time (Tue Feb 23)
 
-- **Read:** Book Ch 17 (Testimony).
-- **Read (framing):** Haugen (2021), Senate testimony transcript.
-- **Read (critical):** a reading on the limits of whistleblower testimony (TODO: instructor to assign).
-- **Bring a draft** of your testimony (about 1,000 words). Tuesday includes a studio and delivery practice.
+- **Read:** Book Ch 17.
+- **Read (framing):** Haugen (2021), Senate Commerce Committee testimony.
+- **Read (critical):** a reading on the limits of whistleblower testimony.
+- **Post your reading response** (about 150 words) before class.
+- **Bring a draft** of your testimony (about 1,000 words). Tuesday is a 30-minute seminar plus a 45-minute studio, with delivery practice.
+
+::: {.notes}
+TODO: assign the critical reading on the limits of whistleblower testimony (open item in course-design.md section 9).
+:::

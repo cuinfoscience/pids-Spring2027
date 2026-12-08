@@ -9,21 +9,25 @@ By the end of class you can:
 
 1. Distinguish **formal openness** from **durable legibility**, with a city example.
 2. Choose a license for a civic dataset and defend the choice as a governance decision.
-3. List what makes a city dataset reusable (provenance, documentation, license, citation, hosting commitment).
-4. Compare a city data portal with city meeting records as sources for Piece 1.
+3. Compare a city data portal with city meeting records as sources for Piece 1.
+4. Check `robots.txt` and terms of service before collecting, and fetch data with a polite, rate-limited function (Book Ch 3).
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Exit-ticket themes; Piece 1 check-in |
-| 15 | Posting is not publishing: formal openness vs. durable legibility |
-| 10 | Licensing as governance |
-| 10 | What makes a city dataset reusable: README and datasheet |
-| 10 | Cases: ProPublica's release (US); collaborative openness (non-US); Boulder records (local) |
-| 15 | Discussion: Keegan (2026), "Openness" and Case 1 |
-| 5 | Preview Thursday: Boulder County's Public Records Archive |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | Posting is not publishing: formal openness vs. durable legibility |
+| 5 | Licensing as governance |
+| 5 | What makes a city dataset reusable: README and datasheet |
+| 5 | City data portals vs. city meeting records |
+| 10 | Discussion: Keegan (2026), "Openness" and Case 1 |
+|  | **Lab, part 1 (45 min): a responsible scraper** |
+| 5 | Goal and setup; choose your city source |
+| 10 | Read before you scrape: `robots.txt` and terms of service |
+| 20 | Build the scraper with `polite_get()`: named `User-Agent`, rate limiting, retries, loud failures |
+| 5 | Test on a small request; check the pause |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -42,8 +46,7 @@ By the end of class you can:
 - A publication = document + record about it + citable handle + institutional commitment that the handle resolves.
 
 ::: {.notes}
-Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics.
-TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
+Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics. TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
 :::
 
 ## Licensing as governance
@@ -58,48 +61,19 @@ TODO: show a real city portal dataset page and walk through what is and is not t
 - Question to pose: **Who does a non-commercial clause actually stop?**
 
 ::: {.notes}
-Source: Book Ch 3 (openness).
-Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
+Source: Book Ch 3 (openness). Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
 :::
 
 ## What makes a city dataset reusable
 
-**README (for users), six sections:**
-what this is · provenance · what was done to it · column documentation · license · canonical citation
+**README (for users), six sections:** what this is · provenance · what was done to it · column documentation · license · canonical citation
 
-**Datasheet (for auditors and future maintainers), seven sections:**
-motivation · composition · collection process · preprocessing · uses · distribution · maintenance
+**Datasheet (for auditors and future maintainers), seven sections:** motivation · composition · collection process · preprocessing · uses · distribution · maintenance
 
-- Piece 1 requires a **provenance file**; Thursday you write one.
+- Piece 1 requires a **provenance file**; you start one today and finish it Thursday.
 
 ::: {.notes}
-Sources: Book Ch 3 (openness) for the README and datasheet; Gebru et al. (2021) for datasheets (Week 13 supplementary).
-:::
-
-## US case: ProPublica publishes the data
-
-::: {.case-us}
-- *Machine Bias* ran with its dataset and notebook on GitHub.
-- That release made the Flores et al. rejoinder, and a large follow-on literature, possible.
-- Openness here served the field's ability to **argue with** ProPublica, not only ProPublica's credibility.
-- Prompt: **What would have been lost if the analysis had stayed internal?**
-:::
-
-::: {.notes}
-Callback to Thursday's lab. Book Ch 6 (journalism) makes this argument.
-:::
-
-## Non-US counter-case: openness among collaborators
-
-::: {.case-nonus}
-- Cross-border investigations (Forbidden Stories, the Pegasus Project) share sensitive material among partner newsrooms, not with the public.
-- Openness is **tiered**: wide inside a governed consortium, narrow outside it, with publication as a coordinated act.
-- Prompt: **Is controlled sharing a failure of openness, or a more honest version of it?**
-:::
-
-::: {.notes}
-This sets up tiered access (Book Ch 5, ownership) in Module 4.
-TODO: if time allows, add one documented example of how the consortium governed access (cite source).
+Sources: Book Ch 3 (openness) for the README and datasheet; Gebru et al. (2021) for datasheets (Week 13 reading).
 :::
 
 ## Local case: city portals vs. city meeting records
@@ -117,35 +91,82 @@ TODO: show one Boulder City Council packet and one portal dataset side by side (
 
 ## Discussion: the readings
 
-**Framing:** Keegan (2026), "Openness" · **Case:** Keegan (2026), Case 1, "Mining municipal archives"
+**Read:** Keegan (2026), "Openness" · Keegan (2026), Case 1, "Mining municipal archives"
 
 1. Keegan treats openness as linkability plus interpretability plus continuity. Which of the three is weakest in Boulder's or Denver's records?
 2. Case 1 is speculative. What would a public interest version of "mining municipal archives" need so that it did not become surveillance of residents who speak at council meetings?
-3. Bring back Zong and Matias (2024): is there anything in city records that should **not** be made more linkable?
+3. Bring back last week's critical reading (Zong and Matias 2024): is there anything in city records that should **not** be made more linkable?
 
 ::: {.notes}
-No separate critical reading this session; prompt 3 supplies the critical turn.
+Draw on reading responses. No separate critical reading this session; prompt 3 supplies the critical turn.
 :::
 
-## Preview: Thursday we browse released county records
+## Lab goal: a responsible scraper
 
-- Module 2 (law) works with records **Boulder County has already released** under the Colorado Open Records Act (CORA).
-- They are posted in the **Public Records Archive** of the county's Open Records Center. We **do not file new requests** in Module 2.
-- Thursday you browse the archive and shortlist two or three released requests; for Piece 2 you choose one or more.
-- The archive's metadata (office, dates, outcome, exemptions cited, fees) is data too.
-- Come with one idea: *what county record would show how a data-driven decision is made?*
+Collect the open data for Piece 1 the responsible way, and write down what you checked.
+
+- **Part 1 (today):** `robots.txt`, terms of service, and rate limiting (Book Ch 3).
+- **Part 2 (Thursday):** ingest, clean, and document a city dataset; preview Module 2 in Boulder County's Public Records Archive.
+- Setup: Python with `pandas` and `requests`; branch `week-04`; your chosen source (Boulder campaign finance or a Denver open data table).
+- If there is a download or an API, use it instead of scraping.
 
 ::: {.notes}
-TODO: before Thursday, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9).
+TODO: confirm where the book's raw campaign finance file lives and link it. TODO: verify that the Ch 3 tutorial's Boulder query API still responds and the portal location has not moved (see the Week 4 lab handout).
 :::
+
+## Read before you scrape (Book Ch 3) {.smaller .scrollable}
+
+1. Fetch and parse `robots.txt` for your target site; test `can_fetch()` for your paths.
+2. Read the site's terms of service; note which clauses you rely on and any you depart from, and why.
+3. **Checkpoint 1:** what `robots.txt` and the terms allow, written in `labs/week-04/provenance.yaml`.
+
+```python
+from urllib.robotparser import RobotFileParser
+rp = RobotFileParser()
+rp.set_url("https://example.gov/robots.txt")  # your target site
+rp.read()
+rp.can_fetch("PIDS-Spring2027 (you@colorado.edu)", "/path/you/want")
+```
+
+::: {.notes}
+*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 3). We return to this in Module 2.
+:::
+
+## A polite fetcher {.smaller .scrollable}
+
+1. Build the scraper or downloader with `polite_get()` (Book Ch 3): named `User-Agent` with contact email, `min_interval` sleep, retries with backoff on 429/5xx, raise on other 4xx.
+2. **Test it on a small request** before you collect everything; confirm in its output that the pause between requests is happening.
+3. **Checkpoint 2:** `labs/week-04/provenance.yaml` records the URL, the `robots.txt` result, and your terms-of-service notes.
+
+::: {.notes}
+`polite_get()` is in Book Ch 3; students can copy it into a `scraper.py` module and reuse it all term.
+:::
+
+## Common pitfalls
+
+- Treating `robots.txt` as law or as noise. It is a signal; write down your reasoning.
+- No sleep between requests; retrying 4xx errors that will never succeed.
+- Collecting everything before testing on a small request.
+- Forgetting to record the URL and what the terms allow.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-04/
+git commit -m "week 04: polite scraper; provenance notes"
+git push
+```
+
+- Push by end of day. Do **not** commit secrets, tokens, or personal data you did not need.
 
 ## Exit ticket
 
-> Name the city dataset you will extend for Piece 1 and the license it carries (or "no license stated").
+> Name the city dataset you will extend for Piece 1, the license it carries (or "no license stated"), and what its `robots.txt` or terms allow.
 
-## Before next time (Thu Jan 28, lab)
+## Before next time (Thu Jan 28)
 
-- Re-read the Book Ch 3 tutorials on a responsible scraper (enclosure) and on Boulder campaign finance (openness).
-- Read the handout on Boulder County's released CORA records (Book Ch 7, law, comes in Week 6).
+- No new seminar reading for Thursday.
+- Lab prep: read the handout on Boulder County's released CORA records.
 - Bring one idea for a county record you would want to find in the Public Records Archive.
-- Bring a laptop with `pandas` and `requests`; identify the city dataset you will use.
+- Lab prep: skim the Book Ch 3 tutorial on cleaning Boulder campaign finance data, and Ch 7 (law) on open records.
+- Thursday you run your scraper, then clean and document the city dataset.

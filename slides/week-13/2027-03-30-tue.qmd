@@ -7,59 +7,50 @@ subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Planning"
 
 By the end of class you can:
 
-1. Explain erosion as the slow loss of evidence, and **project time** vs. **infrastructure time**.
-2. Describe the volunteer preservation response to federal dataset removals.
-3. Apply Davidoff's advocacy planning to a data decision: whose interests, which room, who is missing.
-4. Choose the federal dataset you will audit on Thursday.
+1. Explain erosion as the slow loss of evidence: link rot, dataset deprecation, and **project time** vs. **infrastructure time**.
+2. Apply Davidoff's advocacy planning to a data decision: whose interests, which room, who is missing.
+3. Classify a list of URLs as live, redirected, broken, or unreachable, and explain why "200" can lie.
+4. Recover broken links with the Wayback Machine, and say what could not be recovered.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
+|  | **Seminar (30 min)** |
 | 5 | Module 4 launch: what Piece 4 asks of you |
-| 15 | Erosion: link rot, deprecation, project time vs. infrastructure time |
-| 10 | US anchor: federal dataset removals and volunteer preservation |
-| 10 | The planner's conscience: advocacy planning |
-| 5 | Who was missing from the room; the geographic imagination |
-| 5 | Local face of federal memory: NOAA, NIST, NCAR in Boulder |
-| 5 | Non-US preview: Māori data sovereignty |
-| 15 | Discussion: Davidoff (1965) and Denton et al. (2021) |
-| 5 | Exit ticket |
+| 10 | Erosion: link rot, dataset deprecation, infrastructure time |
+| 5 | The planner's conscience: advocacy planning |
+| 5 | Who was missing from the room |
+| 5 | Discussion: Davidoff (1965) |
+|  | **Lab, part 1 (45 min): an erosion audit of a federal dataset** |
+| 5 | Confirm your dataset and URL list |
+| 20 | The link-rot audit |
+| 15 | Wayback recovery |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Planning (+ civic tech, refusal) (Weeks 13–15)
-- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
+- **Module:** M4, Planning (Weeks 13–15)
+- **Policy case:** a federal dataset at risk
 - **Pressure → value:** **Erosion → Ownership** (stewardship, collective governance, sovereignty, refusal)
-- **Genre:** **Public comment** on a live federal rulemaking, ready to submit on regulations.gov
-- **Piece 4 due:** **Fri Apr 16, 11:59 pm**: evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification
+- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward or recover a federal dataset (aims, approach, budget, a data management plan)
+- **Piece 4 due:** **Fri Apr 16, 11:59 pm**: evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification, plus the proposal
+
+::: {.notes}
+Module 4 cases: anchors federal dataset removals and the volunteer preservation response, and federal research infrastructure in Boulder (Thursday); counter-cases Te Mana Raraunga, CARE, and OCAP, and the refusal case the Algorithmic Ecology (Week 14 Thursday).
+:::
 
 ## Erosion: what can be remembered?
 
 - A public record that cannot be found is not a public record; a footnote whose link returns 404 is a claim without a witness.
-- Erosion is rarely dramatic: reorganized websites, migrated publishers, defunded dashboards, withdrawn datasets.
+- Erosion is rarely dramatic: reorganized websites, migrated publishers, defunded dashboards, deprecated and withdrawn datasets.
 - **Project time vs. infrastructure time** (Karasti and Blomberg): projects end; infrastructures are supposed not to. When the public record lives inside projects, it ends with them.
 - Silent loss: Gaffney and Matias (2018) on gaps in a widely used Reddit corpus.
 - Question to pose: **Whose job description includes keeping this dataset alive in ten years?**
 
 ::: {.notes}
-Source: Book Ch 5 (erosion).
-TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class.
-:::
-
-## US anchor: federal dataset removals and volunteer preservation
-
-::: {.case-us}
-- Federal environmental and public health data have been removed, reorganized, or left to decay across administrations.
-- Volunteers responded: **EDGI**, **DataRefuge**, and successors archived pages and datasets and monitored changes.
-- Volunteer preservation is vital and fragile: it runs on project time.
-- Prompt: **Should preservation of federal data depend on volunteers? If not, on whom?**
-:::
-
-::: {.notes}
-TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors.
-Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today.
+Source: Book Ch 5 (erosion). TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class. Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today.
 :::
 
 ## The planner's conscience
@@ -84,45 +75,90 @@ Callback to Week 1's Moses case closes the loop on "who gets to say."
 Thursday's lab builds a stakeholder map for your federal dataset.
 :::
 
-## Local case: the local face of federal memory
+## Discussion: the readings
 
-::: {.case-local}
-- Boulder hosts federal research infrastructure: **NOAA**, **NIST**, and **NCAR**.
-- Federal data stewardship decisions land here as jobs, programs, and datasets that local governments and researchers rely on.
-- Prompt: **Which federal dataset produced or used in Boulder would your community miss first?**
-:::
-
-::: {.notes}
-TODO: identify two or three datasets associated with these institutions that students could audit, and check their current landing pages. NCAR is federally funded and operated by UCAR; state the relationship accurately.
-:::
-
-## Non-US preview: Māori data sovereignty
-
-::: {.case-nonus}
-- Te Mana Raraunga (the Māori Data Sovereignty Network) asserts Māori authority over data about Māori people, lands, and resources.
-- A foundational challenge: not "keep more records" but "who has authority over whether records exist and how they are kept."
-- Full treatment next Tuesday, with the CARE Principles and First Nations OCAP principles.
-:::
-
-## Discussion: framing and critical readings
-
-**Framing:** Davidoff (1965), "Advocacy and pluralism in planning"
-**Critical:** Denton et al. (2021), "On the genealogy of machine learning datasets"
-**Supplementary:** Gebru et al. (2021); Gaffney and Matias (2018); Keegan (2026), Case 3
+**Framing:** Davidoff (1965), "Advocacy and pluralism in planning" **Read:** Gebru et al. (2021), "Datasheets for datasets" · Gaffney and Matias (2018), "Caveat emptor" **Supplementary:** Keegan (2026), Case 3
 
 1. Davidoff wants planners to advocate for under-served publics. What would an *advocate data steward* do differently from a neutral one?
-2. Denton et al. reconstruct how a dataset was made after the fact. What would have to be written down at creation time so that genealogy was not archaeology?
-3. Is preserving a dataset always good? When might erosion be a form of justice?
+2. Is preserving a dataset always good? When might erosion be a form of justice?
 
 ::: {.notes}
-Prompt 3 sets up next week's refusal material.
+Draw on reading responses. Prompt 2 sets up Week 14's refusal material.
 :::
+
+## Lab goal: an erosion audit of a federal dataset
+
+How much of a federal dataset's public record is still intact, and what can be recovered?
+
+- **Part 1 (today):** a link-rot audit; recovery with the Wayback Machine (Book Ch 5).
+- **Part 2 (Thursday):** a datasheet; a stakeholder map.
+- Setup: `requests`, `pandas`; branch `week-13`; `labs/week-13/urls.csv` with at least 20 URLs about your dataset and a column saying what each one is; a `User-Agent` naming you and the course.
+- **Checkpoint 0:** `urls.csv` loads.
+
+::: {.notes}
+Good candidates have a landing page, documentation, and download links: an environmental or public health dataset, or one published by a federal research agency with a presence in Boulder (NOAA, NIST, NCAR). TODO: have two or three fallback datasets ready for students whose choice does not work.
+:::
+
+## Step 1: link-rot audit (Book Ch 5) {.smaller .scrollable}
+
+1. Use `classify_url()` to fetch each URL (timeout, redirects allowed, a pause between requests); record status, final URL, category, and the **date and time** of the check.
+2. Categories: `ok`, `redirect_same_host`, `redirect_offsite`, `client_error`, `server_error`, `timeout`, `dns_fail`.
+3. Look harder at redirects and "ok" rows: soft 404s, generic landing pages, block pages, empty JavaScript shells.
+4. **Checkpoint 1:** `linkrot.csv` and a category count; a sentence on how much of the public record is intact.
+
+```python
+def audit(urls):
+    return pd.DataFrame([classify_url(u) for u in urls])
+
+report = audit(urls)
+report.groupby("category").size()
+```
+
+::: {.notes}
+`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing. Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
+:::
+
+## Step 2: Wayback recovery {.smaller .scrollable}
+
+1. For each rotted URL, query the Availability API for the closest capture.
+2. Record `wayback_url` and `captured_at`; check whether the capture contains what the original did (a page shell without the data is not a recovery).
+3. List what could **not** be recovered.
+4. **Checkpoint 2:** `recovered.csv` with a result for every rotted URL, including "not recoverable."
+
+```python
+def find_capture(url, timestamp=None):
+    params = {"url": url, **({"timestamp": timestamp} if timestamp else {})}
+    r = requests.get("http://archive.org/wayback/available",
+                     params=params, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    snap = r.json().get("archived_snapshots", {}).get("closest")
+    return snap if snap and snap.get("available") else None
+```
+
+::: {.notes}
+TODO: confirm the Availability API endpoint and Save Page Now behavior (rate limits, login requirement) the week of class.
+:::
+
+## Common pitfalls
+
+- Trusting status codes; always check a sample by eye.
+- Hammering a server with no delay; you are auditing a public resource, not stress-testing it.
+- Treating a Wayback capture as complete; images, scripts, and linked files may have been captured at other times or not at all.
+- Forgetting the check date; link rot is a claim about a moment.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-13/
+git commit -m "week 13: link-rot audit; Wayback recovery"
+git push
+```
 
 ## Exit ticket
 
-> Name the federal dataset you will audit Thursday and one reason it might be at risk.
+> Name your federal dataset, paste your link-rot category counts, and name one reason the dataset might be at risk.
 
-## Before next time (Thu Apr 1, lab)
+## Before next time (Thu Apr 1)
 
-- Skim the Book Ch 5 (erosion) tutorial on link-rot audits, Wayback recovery, and datasheets, and the stakeholder map in Ch 9 (planning).
-- Collect **20–30 URLs** related to your federal dataset (landing pages, documentation, download links, citations to it).
+- **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
+- Skim the Book Ch 5 tutorial on datasheets and the Book Ch 9 tutorial on stakeholder maps.
