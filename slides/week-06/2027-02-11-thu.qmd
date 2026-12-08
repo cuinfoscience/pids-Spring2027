@@ -1,5 +1,5 @@
 ---
-title: "Critique: automating inequality"
+title: "Critique: who bears the harm?"
 subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law"
 ---
 
@@ -7,128 +7,137 @@ subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law"
 
 By the end of class you can:
 
-1. Use Eubanks (2018) to ask who is surveilled before asking who can see the system.
-2. Analyze the Allegheny Family Screening Tool as an exemption case: weakest on authority or on remedy?
-3. Explain what *Sandvig v. Barr* changed about the CFAA's chilling effect, and what it did not.
-4. Build a two-column evidence ledger (what a source tells us, what it does not) for a deployed system.
+1. Use the United Church of Christ's *Toxic Wastes and Race* (1987) to ask who bears environmental harm, and how data exposed it.
+2. Analyze the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act as a legal carve-out.
+3. Analyze Colorado's lawsuit against the EPA over air pollution records as a case where the state resists disclosure.
+4. Build an evidence ledger (what each source tells us, what it does not) for one water right or administrative call.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: the Allegheny Family Screening Tool (US) |
-| 10 | Case: *Sandvig v. Barr* and the CFAA (US) |
-| 10 | Discussion: Eubanks (2018); RequestAtlas |
+| 10 | Case: the 2005 fracking exemption (US) |
+| 10 | Case: Colorado sues the EPA over air pollution records (US) |
+| 10 | Discussion: *Toxic Wastes and Race* (1987); RequestAtlas |
 |  | **Lab, part 2 (45 min): the evidence ledger** |
-| 5 | The ledger's shape: the Ch 4 AFST example |
-| 25 | Build your ledger for the system your records concern |
-| 10 | Mark the gaps; decide on your corpus for Week 7 |
+| 5 | The ledger's shape (Book Ch 4) |
+| 25 | Build your ledger for one water right or administrative call |
+| 10 | Mark the gaps; which could the CORA responses fill? |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Local case:** records Boulder County has already released under CORA (Public Records Archive)
-- **Pressure → value:** Exemption → **Oversight** (remedy)
-- **Genre:** testimony; the tracker and ledger can become exhibits for your testimony
+- **Hub work:** **document**
+- **Hub case:** water rights, decrees, and administrative calls in CDSS and HydroBase; the class's CORA responses arrive by about Feb 12
+- **Pressure → value:** **Exemption** → Oversight (remedy)
+- **Genre:** testimony; the table and the ledger can become exhibits for your testimony
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## US anchor: Allegheny Family Screening Tool
+## US anchor: the 2005 fracking exemption
 
 ::: {.case-us}
-- A risk score shown to child-welfare hotline screeners in Allegheny County, Pennsylvania.
-- Unusually documented for a public-sector model, and still incomplete in ways that are not random (Book Ch 4).
-- Eubanks (2018): a predictive instrument that extends surveillance into poor families under the name of decision support.
-- The tool has been revised since its introduction (Book Ch 4 ledger); redesign is a structural remedy decided by the deployer.
-- Prompt: **Which installed-base element is weakest: authority or remedy?**
+- The Energy Policy Act of 2005, section 322, changed the Safe Drinking Water Act's definition of "underground injection" so that it excludes fluids injected for hydraulic fracturing (other than diesel fuels).
+- Wiseman (2009): fracking expanded fast while federal rules stepped back, leaving most oversight to the states.
+- A **legal exemption**: the activity is lawful, and the federal drinking-water program does not ask about it.
+- What follows is a **data gap**: no federal permit file, so no federal record of what was injected, where, or when.
+- Prompt: **When a statute removes the duty to report, who is left to produce the record?**
 :::
 
 ::: {.notes}
-Today's lab starts from the Ch 4 AFST evidence ledger. TODO: verify deployment date, any statistics (referral volume), and one documented redesign (what changed, when, who reported it) against Book Ch 4 references before stating them.
+Read section 322 aloud from the statute text before class and quote it exactly; do not paraphrase beyond the slide. TODO: if you mention later state disclosure rules (for example, chemical disclosure registries), verify each and add a source. Candidate extra reading: CPR (Jun 2, 2025) on fracking chemicals underreported under a new state law (docs/environmental-materials.md).
 :::
 
-## US anchor: the CFAA and *Sandvig v. Barr*
+## US anchor: Colorado sues the EPA over air pollution records
 
 ::: {.case-us}
-- Recall Tuesday: broad readings of the CFAA made terms-of-service violations for audit research a felony risk.
-- *Sandvig v. Barr*: researchers auditing housing and employment platforms sought a ruling that their research was not a crime; the court narrowed the statute (Book Ch 7).
-- What remains: civil suits, bans, state computer-crime laws.
-- Prompt: **Does a narrower statute end the chilling effect, or only the criminal part of it?**
+- The Colorado Sun (2023): "Colorado sues EPA to stop public access to air pollution records."
+- Here the **state** is the party resisting disclosure: the agency that collects the records goes to court over who else may see them.
+- An exemption fight about **access**, not about whether the data exist.
+- Prompt: **What is the state's strongest argument? What would the public lose if it wins?**
 :::
 
 ::: {.notes}
-TODO: verify the ruling's year and holding, and the relationship to *Van Buren v. United States* (2021), against primary sources before presenting.
+Verify the parties, the records at issue, and the state's stated reasons from the article before class; do not add details from memory. The Sun's follow-up (Sep 10, 2024), "EPA lets Colorado off the hook again in air pollution open records, environmentalists say," is a candidate update (docs/research/news-cpr-sun.md). TODO: check the case's current status.
 :::
 
 ## Discussion: critical and supplementary readings
 
-**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter **Supplementary:** Warren et al. (2025), "RequestAtlas"
+**Critical:** United Church of Christ Commission for Racial Justice (1987), *Toxic Wastes and Race in the United States* · **Supplementary:** Warren et al. (2025), "RequestAtlas"
 
-1. Pasquale (Tuesday) asked for transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
-2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
-3. One requester sees a delay; an archive of many requests shows a **pattern**. The requests we reuse were filed by other people: what should we publish from them, and what should we not?
+1. Pasquale (Tuesday) asked for transparency. *Toxic Wastes and Race* asks who lives next to the harm. What did the report have to assemble that no agency had published as one table?
+2. The fracking exemption and the Colorado lawsuit both shape what can be counted. Who bears the cost of what is not counted?
+3. One requester sees a delay; many requests show a **pattern** (Warren et al. 2025). What pattern could our class's CORA requests show?
 
 ::: {.notes}
-Pairs for prompt 1 (5 min), whole class for 2 and 3. TODO: summarize the RequestAtlas paper's main contribution in one line after re-reading it; do not paraphrase from memory.
+Pairs for prompt 1 (5 min), whole class for 2 and 3. Quote the report's own words for its main finding rather than summarizing from memory. TODO: summarize RequestAtlas's main contribution in one line after re-reading it.
 :::
 
 ## Lab goal: the evidence ledger
 
 > "An absence that has a citation is an absence you can litigate." (Book Ch 4)
 
-- **Part 1 (Tuesday):** the records tracker, built from the Public Records Archive.
-- **Part 2 (today):** an evidence ledger for the deployed system or county office your request(s) concern, in `labs/week-06/evidence-ledger.ipynb`.
-- **Checkpoint 0:** your tracker from Tuesday is pushed and its timeliness query runs.
+- **Part 1 (Tuesday):** the water-rights table in SQLite.
+- **Part 2 (today):** an evidence ledger for **one** water right or administrative call, in `labs/week-06/evidence-ledger.ipynb`.
+- **Handout:** [Lab, Week 6](../../handouts/labs/lab-week-06.qmd)
+- **Checkpoint 0:** Tuesday's `water_rights.sqlite` is pushed and your priority query runs.
+
+## Sources for one right or call
+
+| Source | Where | What to expect |
+|---|---|---|
+| The net-amount right | your `rights` table; its `moreInformation` link | amounts, priority, uses (as codes) |
+| Its decrees | `waterrights/transaction/`; each row's `caseNumberUrl` | case numbers; the decree itself is in Water Court records on Laserfiche WebLink |
+| Active calls | `administrativecalls/active/?division=1` | which priority is being called on a stream now |
+| The structure | `structures/` | type, location, period of record |
+| News and hearings | outlets, agendas | why the right matters to people |
+
+::: {.notes}
+All three CDSS endpoints were checked against the live API in December 2026. The CDSS catalog entry's `enclosure_flag` note says some permanent records are only on Laserfiche WebLink: that is a ledger row in itself.
+:::
 
 ## Build the evidence ledger (Book Ch 4) {.smaller .scrollable}
 
-1. Start from the Ch 4 AFST ledger to see the shape.
-2. Find every public document you can about your system or office: Board of County Commissioners agendas and packets, budget lines, contracts already posted, news coverage.
-3. For each: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
-4. **Treat silences as entries:** if no document states something you need, add a row that says so, with the date you looked.
-5. Mark which gaps the released records fill, and which they do not; export the ledger to CSV.
-6. **Checkpoint 1:** at least five rows, including at least one documented silence.
+1. Choose one water right from your table, or one active administrative call.
+2. For each source: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
+3. **Treat silences as entries:** if no source states something you need, add a row that says so, with the date you looked.
+4. Mark which gaps the class's CORA responses might fill, and which they cannot.
+5. **Checkpoint 1:** at least five rows, including at least one documented silence.
 
 ```python
-evidence = pd.DataFrame(rows)
+import pandas as pd
+
+evidence = pd.DataFrame(rows)        # one dict per source, five keys each
 evidence["date"] = pd.to_datetime(evidence["date"])
 gaps = evidence.sort_values("date")[["date", "source", "what_it_doesnt"]]
 gaps.to_csv("ledger_gaps.csv", index=False)
 ```
 
-## Decide on your corpus
-
-- Confirm that the released records you chose can become a table next week.
-- If they are too thin, choose another request from the archive now, or plan supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
-- Write one line in `labs/week-06/README.md`: which released request(s) you chose, and any supplementary records.
-- **Checkpoint 2:** you know which corpus you will extract on Tuesday.
-
 ## Common pitfalls
 
 - A one-column ledger (a bibliography) instead of a two-column ledger (an argument).
-- Writing "the county does not disclose…" in prose and moving on instead of recording the absence as a row.
-- Committing released records that contain personal information.
+- Writing "the state does not disclose..." in prose and moving on, instead of recording the absence as a row.
+- Treating a decree's case number as the decree; follow the link and record what you could and could not open.
+- Copying personal names from a record into the ledger.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
 git add labs/week-06/
-git commit -m "week 06: evidence ledger; corpus decision"
+git commit -m "week 06: evidence ledger for one water right"
 git push
 ```
 
-- Do not commit requesters' names, personal contact information, or unredacted personal data that appears in a release.
-
 ## Exit ticket
 
-> Paste one row from your evidence ledger's `what_it_doesnt` column and the follow-up it suggests.
+> Paste one row from your evidence ledger's `what_it_doesnt` column and the record that could fill it.
 
 ## Before next time (Tue Feb 16)
 
 - **Read:** Book Ch 4 (oversight).
-- **Read:** SyRI judgment, selections.
-- **Supplementary:** Amnesty International (2021), "Xenophobic Machines."
+- **Read (case):** Supreme Court of the Netherlands (2019), *The State of the Netherlands v. Urgenda*, selections.
+- **Supplementary:** Bauer (2004), *Siren Song: Chilean Water Law as a Model for International Reform*, selections.
 - **Post your reading response** (about 150 words) before class.
-- Put the released records you chose, unedited, in `labs/week-07/data/raw/`; install `pdfplumber`.
+- Read the [class CORA requests handout](../../handouts/module-2/cora-requests.qmd); install `pdfplumber`. Tuesday's lab starts from the responses.

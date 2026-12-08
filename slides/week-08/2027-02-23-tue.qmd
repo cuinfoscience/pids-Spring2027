@@ -1,5 +1,5 @@
 ---
-title: "Testimony, and studio for Piece 2"
+title: "Testimony, with a guest, and studio for Piece 2"
 subtitle: "Week 8 · Tue February 23, 2027 · Module 2: Law"
 ---
 
@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. Explain why the **written** statement is the testimony and the **oral** statement is the advertisement for it.
 2. Structure a timed oral statement (3 or 5 minutes) and a written addendum for the record.
-3. Prepare three-sentence answers to the five common question types.
+3. Describe, from a practitioner, how water testimony works in a real hearing.
 4. Practice delivering your Piece 2 testimony in a small group, on time, and get structured feedback.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,22 +17,25 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | Written vs. oral testimony |
-| 5 | The timed statement and the written addendum |
-| 5 | Anticipating questions; the format of a public hearing |
-| 5 | Cases: Haugen (US); civil society and the EU AI Act (non-US) |
-| 10 | Discussion: Haugen transcript and the limits of whistleblower testimony |
+| 5 | Testimony in brief: written vs. oral; the timed statement |
+| 20 | Guest lecture and questions: a water lawyer or advocate who testifies |
+| 5 | Cases: LeeAnne Walters on Flint (US); the Inuit petition (non-US) |
 |  | **Studio (45 min): Piece 2** |
 | 5 | Piece 2 checklist |
 | 30 | Practice delivery in small groups |
-| 5 | Help queue: released records into a table |
+| 5 | Help queue: the documented table |
 | 5 | Exit ticket and logistics |
 | **75** | |
+
+::: {.notes}
+The guest has not been confirmed. Leads are in docs/environmental-materials.md section 4; nobody has been contacted. If no guest is confirmed, use the 20 minutes for the slides marked "backup" below and a longer case discussion. TODO: confirm the guest, their time, and whether they want slides.
+:::
 
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8), final session
-- **Local case:** records Boulder County has already released under CORA (Public Records Archive)
+- **Hub work:** **document**
+- **Hub case:** water rights in CDSS plus the class's CORA responses, as one documented table
 - **Pressure → value:** Exemption → **Oversight (remedy)**
 - **Genre:** **Testimony**: about 1,000 words for a public hearing
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm** · No class Thu Feb 25 (Midsemester Reading Day)
@@ -42,7 +45,7 @@ By the end of class you can:
 - The **written statement** becomes the permanent record: what staff file, what researchers find, what journalists quote, what lawyers attach.
 - The **oral statement** may not be kept. Treat it as the reason the body reads the written one.
 - The clock starts when the chair says "you may begin."
-- Question to pose: **What belongs only in writing (tables, citations, methods) and what only works aloud (a person, a place, a number)?**
+- Question for the guest: **What belongs only in writing (tables, citations, methods), and what only works aloud (a person, a place, a number)?**
 
 ::: {.notes}
 Source: Book Ch 17 (testimony).
@@ -59,86 +62,77 @@ Source: Book Ch 17 (testimony).
 | 4:00–4:45 the ask, in one sentence, maybe twice | 2:30–2:50 |
 | 4:45–5:00 thank the chair; stop | 2:50–3:00 |
 
-**Written addendum:** identification · summary of the problem · your finding (with data and code links) · analysis · response to likely objections · the ask · contact and availability.
+**Written addendum:** identification · summary of the problem · your finding (with the table, its data dictionary, and code links) · analysis · response to likely objections · the ask · contact and availability.
 
 ::: {.notes}
 Five-minute structure from Book Ch 17. The three-minute adaptation is a suggestion; tell students to match the body's actual time limit.
 :::
 
-## Anticipating questions
+## Guest lecture
+
+- **A water lawyer or advocate who testifies** (guest to be confirmed).
+- Questions to ask:
+  1. How do you prepare written testimony on a water matter, and who reads it?
+  2. What data or records have you seen change a hearing's outcome?
+  3. What makes a public commenter credible to a board or committee?
+  4. Where do Colorado water decisions get public testimony?
+
+::: {.notes}
+TODO: confirm the guest and adjust the questions to their practice. Collect two student questions in advance from the reading responses.
+:::
+
+## Anticipating questions (backup)
 
 Answer in **three sentences**: direct response · evidence or reasoning · link back to the ask.
 
 - "Who funded this?" Disclose; then why the finding stands.
-- "Isn't this overreaching?" Acknowledge; point to scope or carve-out.
+- "Isn't this overreaching?" Acknowledge; point to scope.
 - "Are you the right expert?" Name the limit and what you do bring.
 - "Isn't this already handled?" Name the specific gap.
-- "Will this work?" Name a comparable jurisdiction; concede open questions.
+- "Will this work?" Name a comparable place; concede open questions.
 
 If you do not know: say so and offer to follow up in writing.
 
 ::: {.notes}
-Source: Book Ch 17 (testimony). Some public-comment formats do not include questions; prepare anyway.
+Source: Book Ch 17 (testimony). Use this slide if the guest runs short, or in the studio. Some public-comment formats do not include questions; prepare anyway.
 :::
 
-## US case: Frances Haugen's 2021 Senate testimony
+## US case: LeeAnne Walters on Flint (2016)
 
 ::: {.case-us}
-- A former employee testifying with internal documents about a platform's own research.
-- Watch for: the opening, how evidence is introduced, and how the ask is framed.
-- Prompt: **What made this testimony credible to senators? What did it rely on that you will not have?**
+- A Flint resident who testified to the U.S. House Committee on Oversight and Government Reform in 2016.
+- Her testimony is a resident's record: what she saw at her own tap, what she tested, and whom she told.
+- Watch for: how she introduces evidence, how she names who failed to act, and what she asks for.
+- Prompt: **What made this testimony credible to members of Congress? What did it rely on that an expert's testimony would not?**
 :::
 
 ::: {.notes}
-TODO: pick a 60–90 second clip and the matching transcript passage; verify the hearing date and committee.
+TODO: verify the hearing date and pick a 60–90 second passage from the transcript (U.S. House Committee on Oversight and Government Reform 2016). Module 3 returns to Flint as an engineering case in Week 10.
 :::
 
-## Non-US case: civil society and the EU AI Act
+## Non-US case: the Inuit petition (2005)
 
 ::: {.case-nonus}
-- Civil society organizations submitted written positions and joint statements during the negotiations.
-- Coalition submissions trade sharp individual voice for institutional weight.
-- Prompt: **When is a coalition statement stronger than individual testimony at a local hearing?**
+- Watt-Cloutier (2005): a petition to the Inter-American Commission on Human Rights, on behalf of Inuit in the United States and Canada, arguing that harms from climate change violated their human rights.
+- A petition is written testimony to a body with **no power to compel** the party it names.
+- Nixon (2011): **slow violence**, harm that is gradual and out of sight, is hard to bring before a hearing built for events.
+- Prompt: **How do you testify about slow harm, such as a falling water table or a lost water right, at a hearing about one decision?**
 :::
 
 ::: {.notes}
-TODO: select one civil society submission or joint statement (organization, date, link) to show; verify before class.
-:::
-
-## Discussion: framing and critical readings
-
-**Framing:** Haugen (2021), Senate Commerce Committee testimony **Critical:** a reading on the limits of whistleblower testimony (TODO: assign)
-
-1. Testimony is a performance in a public forum. When does the performance help the record, and when does it replace it?
-2. Who is never invited to testify about the systems that affect them? How could your testimony make room for them rather than speak for them?
-3. Your evidence is records the county released to someone else's request. What is the equivalent of a whistleblower's "inside knowledge" in your piece?
-
-::: {.notes}
-TODO: choose the critical reading (open item in course-design.md section 9).
-:::
-
-## Local case: the format of a public hearing
-
-::: {.case-local}
-- Your audience: a public body that holds a hearing and can act on your finding (for example, the Boulder County Board of County Commissioners).
-- Know before you write: how to sign up, time limit per speaker, whether written comments are accepted, and how they enter the record.
-- Your ask must be something that body can do.
-:::
-
-::: {.notes}
-TODO: verify one example body's current public hearing and public comment procedures (sign-up, time limits, written submissions, remote participation) and show the official page.
+TODO: verify what the Commission did with the petition before stating it in class.
 :::
 
 ## Studio: Piece 2 checklist
 
 Piece 2 is a **technical artifact** plus a **public text**:
 
-1. **Technical artifact**: records you chose from an open records request (Boulder County's Public Records Archive is the suggested source), turned into a table.
-2. **Public text**: testimony of about 1,000 words for a public hearing.
-3. **README**: how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
+1. **Technical artifact:** Colorado water-rights records (rights, decrees, and administrative calls) combined with records from the class's CORA requests, as a documented table with a **data dictionary** and a **provenance file**.
+2. **Public text:** testimony of about 1,000 words for a public hearing, addressed to a body that can act.
+3. **README:** how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 
 ::: {.notes}
-Trackers, exemptions logs, and remedy ledgers from the labs can strengthen the piece but are not requirements. If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) can fill in the rest.
+The evidence ledger, request log, and exemptions log from the labs can strengthen the piece. If a CORA request was denied, delayed, or closed without records, the withholding is part of the evidence.
 :::
 
 ## Studio: practice delivery in small groups
@@ -150,15 +144,15 @@ Trackers, exemptions logs, and remedy ledgers from the labs can strengthen the p
 3. Speaker answers in three sentences.
 4. Timer and panel member give feedback: Was the ask clear? Which sentence would you cut? What number stuck?
 
-**Help queue:** open after practice for questions on turning released records into a table; continues in office hours before Friday.
+**Help queue:** open after practice for questions on the table, the data dictionary, or the provenance file; continues in office hours before Friday.
 
 ::: {.notes}
-TODO: confirm office hours or an online help channel for the reading day (Thu Feb 25).
+TODO: confirm office hours or an online help channel for the reading day (Thu Feb 25). Remind students not to testify for real without asking first (open item in course-design.md section 9).
 :::
 
 ## Exit ticket
 
-> Write your ask in one sentence, and the time your statement ran in practice.
+> Write your ask in one sentence, name the body it goes to, and give the time your statement ran in practice.
 
 ## Before next time (Tue Mar 2)
 
@@ -167,6 +161,7 @@ TODO: confirm office hours or an online help channel for the reading day (Thu Fe
 - **Read:** Book Ch 8.
 - **Read (framing):** Raji et al. (2020), "Closing the AI accountability gap."
 - **Read:** Buolamwini and Gebru (2018), "Gender Shades."
+- **Read (Hub case):** The Water Desk (2025), "Scientists clash over how to track the West's vital snowpack."
 - **Supplementary:** Baker (2005), "What is the meaning of 'the public interest'?"
 - **Post your reading response** (about 150 words) before class.
-- Install `folktables`, `fairlearn`, `scikit-learn`, `pandas`, and `pyyaml`; Tuesday's lab starts a disaggregated audit.
+- In your fork of the Hub: `cd pipelines/snowpack && uv sync && uv run pytest`. Tuesday's lab reconciles the snowpack pipeline against NRCS.

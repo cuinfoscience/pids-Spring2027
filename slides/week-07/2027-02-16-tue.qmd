@@ -9,8 +9,8 @@ By the end of class you can:
 
 1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
 2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
-3. Explain discovery as a linkability mechanism, its costs, and what changes when the state is the adversary.
-4. Inventory, hash, and extract tables and text from the records Boulder County released.
+3. Explain discovery, and courts as overseers of the state, using *Urgenda*.
+4. Inventory, hash, and extract tables and text from the responses to the class's CORA requests, and record each request's metadata as data.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -18,91 +18,112 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 10 | Routine auditability vs. episodic audits |
-| 5 | Remedy and escalation pathways; who in Boulder County can act? |
-| 5 | Discovery; the state as adversary |
-| 10 | Discussion: Book Ch 4 (oversight) and the SyRI judgment |
-|  | **Lab, part 1 (45 min): extract tables and text** |
-| 10 | Inventory and hash the release |
-| 20 | Extract text and tables: text layer first, OCR second |
-| 10 | Spot-check rows against the PDFs |
+| 5 | Remedy and escalation pathways |
+| 5 | Discovery; courts as overseers of the state |
+| 10 | Discussion: Book Ch 4 (oversight) and *Urgenda* |
+|  | **Lab, part 1 (45 min): from CORA responses to tables** |
+| 10 | The request log: dates, outcomes, fees |
+| 10 | Inventory and hash the responses |
+| 15 | Extract text and tables: text layer first, OCR second |
+| 5 | Spot-check rows against the PDFs |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Local case:** records Boulder County released through its Public Records Archive, plus supplementary county records
+- **Hub work:** **document**
+- **Hub case:** water rights in CDSS, plus the responses to the class's CORA requests; the request and response metadata (dates, outcomes, exemptions cited, fees) is data too
 - **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony (seminar and studio next Tuesday)
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm**; this week you turn released records into a table, the core of Piece 2's technical artifact
+- **Genre:** testimony (guest and studio next Tuesday)
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**; this week you turn CORA responses into a table, half of Piece 2's technical artifact
 
 ## Routine auditability vs. episodic audits
 
-- **Routine auditability** is built in: parseable logs, archived model versions, metrics recomputed and published on a schedule; the next auditor needs no one's permission.
-- **Episodic audits** are events: a commissioned report, a paper, a records request. Powerful, but bounded by the moment and by the audited party's cooperation.
-- Much recent legislation produces **episodic audits pretending to be routine** (Book Ch 4 on NYC Local Law 144; we return to it in Module 3).
-- Question to pose: **Is a CORA request routine or episodic? What would make records access routine?**
+- **Routine auditability** is built in: records published on a schedule, in a stable format, so the next reader needs no one's permission. CDSS water-rights data are close to this.
+- **Episodic audits** are events: a commissioned report, a lawsuit, a records request. Powerful, but bounded by the moment and by the holder's cooperation.
+- A CORA request is episodic. A dataset that a pipeline refreshes every month is routine.
+- Question to pose: **Which of the records our class requested should be routine? What would it take?**
 
 ::: {.notes}
-Source: Book Ch 4 (oversight).
+Source: Book Ch 4 (oversight). The Hub's monthly CI refresh (`.github/workflows/monthly-data-refresh.yml`) is a concrete example of making access routine.
 :::
 
 ## Remedy and escalation
 
-- Oversight depends on two elements the audit cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
-- Remedy types (Book Ch 4): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
+- Oversight depends on two elements the record cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
+- Remedy types (Book Ch 4): **restorative** (restore what was lost), **structural** (change the rule or the system), **financial** (damages).
 - An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
 - Without it: "an archive of grievances, not a correction mechanism."
-
-::: {.case-local}
-**Local:** for the system your released request(s) concern, map the authority (department, county attorney, Board of County Commissioners, state oversight, courts). What remedy exists today for a resident harmed by it? Your testimony will ask a body that can act to do one specific thing.
-:::
+- Prompt: **For the water body your class asked, who can act on what the records show? What remedy exists today?**
 
 ::: {.notes}
-Thursday's lab builds a remedy and escalation ledger from what the county withheld or redacted. TODO: confirm the public hearing and public comment procedures of one body students might address (for example, the Board of County Commissioners) for the Week 8 deck.
+Thursday's lab logs the exemptions cited in the responses; Week 8's testimony asks a body that can act to do one specific thing. TODO: confirm the public hearing and public comment procedures of one body students might address, for the Week 8 deck.
 :::
 
-## Discovery, and the state as adversary
+## Discovery; courts as overseers of the state
 
-- **Discovery** in litigation compels production that no records request would dislodge, under oath; but material is often under a protective order (usable in the case, not releasable).
-- When the **state is the adversary**, tools built to make vendors accountable to the state stop working (Book Ch 4, oversight).
-- Records laws are neutral on their face but can be **turned against** the people they protect (for example, harvesting records about non-citizens or public commenters; Book Ch 7).
-- Prompt: **Should our trackers or extracted tables, built from records released to other people, ever be withheld? From whom?**
+- **Discovery** in litigation compels production under oath that no records request would dislodge. But material is often under a protective order: usable in the case, not releasable.
+- Courts can also act as **overseers of the state itself**: a citizen group sues its government over what the government has failed to do.
+- *Urgenda* (Supreme Court of the Netherlands 2019): the court upheld an order that the Dutch state cut greenhouse gas emissions by at least 25% below 1990 levels by the end of 2020.
+- Prompt: **Urgenda won with public data about emissions. What did the court need to see, and who had produced it?**
 
 ::: {.notes}
-TODO: if you cite a specific instance of records laws being used for immigration enforcement, add a verified source.
+Verify the order's wording against the selections you assign before class. Thursday pairs *Urgenda* with Chile's Water Code as non-US counter-cases.
 :::
 
 ## Discussion: the readings
 
-**Read:** Book Ch 4 (oversight) · SyRI judgment, selections **Supplementary:** Amnesty International (2021), "Xenophobic Machines"
+**Read:** Book Ch 4 (oversight) · Supreme Court of the Netherlands (2019), *Urgenda*, selections · **Supplementary:** Bauer (2004), *Siren Song*
 
-1. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
-2. Read the judgment as a document: what did the court need to see, and what did it never see?
-3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Sketch it.
+1. *Urgenda*'s remedy was structural: a target, not damages. When is a structural remedy better than disclosure?
+2. Read the judgment as a document: what evidence did the court rely on, and what did it never need?
+3. Bauer (2004) shows a water law built on private rights. What kind of remedy does that design leave to people without rights?
 
 ::: {.notes}
-Draw on reading responses. Thursday takes up SyRI as a case, with the Dutch childcare-benefits scandal from Amnesty (2021); today, read the judgment for what it says about remedy. Prompt 3 as a quick sketch in pairs; collect sketches as input for testimony and Thursday's remedy ledger.
+Draw on reading responses. Prompt 3 sets up Thursday's case on Chile's Water Code.
 :::
 
-## Lab goal: from released PDFs to a table
+## Lab goal: from CORA responses to a table
 
-Turn what the county released into **a table you can cite**: every row traces to a file and a page.
+Turn what the agencies sent back into **a table you can cite**: every row traces to a file and a page.
 
-- **Part 1 (today):** extract tables and text from released county records (Book Ch 7).
-- **Part 2 (Thursday):** log the CORA exemptions cited; draft a remedy and escalation ledger (Book Ch 4).
-- Setup: `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`. The released records, unedited, in `labs/week-07/data/raw/`.
+- **Part 1 (today):** a request log, an inventory, and extracted tables from the class's CORA responses (Book Ch 7).
+- **Part 2 (Thursday):** a data dictionary and a provenance file, modeled on the Hub's; a log of the CORA exemptions cited.
+- **Handouts:** [Lab, Week 7](../../handouts/labs/lab-week-07.qmd) · [Class CORA requests](../../handouts/module-2/cora-requests.qmd)
+- Setup: `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`. The responses, unedited, in `labs/week-07/data/raw/`.
 - **Checkpoint 0:** `data/raw/` listed with file sizes.
 
 ::: {.notes}
-TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common. These steps follow the Book Ch 7 PDF-to-table tutorial (on Boulder County Resolution 2025-058).
+TODO: confirm before class which of the class's requests have been answered, extended, or denied, and post the response files in one place. If a response has not arrived, that is a row in the request log, not a reason to skip it. TODO: decide whether students install `tesseract` and `poppler` locally or use a shared environment.
 :::
 
-## Step 1: inventory and hash {.smaller .scrollable}
+## Step 1: the request log {.smaller .scrollable}
+
+The request and response metadata is data. One row per class request:
+
+| Column | Example question |
+|---|---|
+| `request_id` | Which class request? |
+| `custodian` | Which water body and office? |
+| `filed` | Date filed (on or before Fri Jan 29) |
+| `first_response` | Date of the first reply |
+| `extension_invoked` | Did the custodian extend the deadline? |
+| `closed` | Date the request closed (or blank) |
+| `outcome` | Released in full, in part, denied, no records, or open |
+| `fees_estimated`, `fees_paid` | What did it cost? |
+
+- Compute **working days** from filing to first response and to close. Flag any beyond 3 working days and beyond 10.
+
+::: {.notes}
+CORA's usual window is 3 working days, extendable by up to 7 more (course-design.md section 4). Use the state's holiday calendar for the working-day count. Record requests by identifier; do not enter the names of classmates who filed them unless the class agreed to that.
+:::
+
+## Step 2: inventory and hash {.smaller .scrollable}
 
 1. For every file: name, SHA-256, size, page count, born-digital or scanned.
-2. Insert each into the tracker's `documents` table, linked to the response.
-3. **Checkpoint 1:** an inventory table whose hashes match the tracker.
+2. Link each file to its `request_id`.
+3. **Checkpoint 1:** an inventory table whose hashes you can recompute.
 
 ```python
 import hashlib, pdfplumber
@@ -123,10 +144,14 @@ for pdf in sorted(Path("data/raw").glob("*.pdf")):
                      "pages": len(doc.pages), "has_text": len(text) > 100})
 ```
 
-## Step 2: extract text and tables {.smaller .scrollable}
+::: {.notes}
+The Hub's provenance files record a `sha256` for every extract for the same reason (each pipeline's `data/processed/provenance.csv`).
+:::
+
+## Step 3: extract text and tables {.smaller .scrollable}
 
 1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table with file and page number.
-2. Scanned pages only: `pdftoppm -r 300` then `tesseract` (Book Ch 7 `ocr_pdf()`); note which rows came from OCR.
+2. Scanned pages only: `pdftoppm -r 300`, then `tesseract` (Book Ch 7); note which rows came from OCR.
 3. Build **one table** in which every row records its source file and page; parse dates and amounts in code.
 4. **Spot-check ten rows** against the PDFs by hand; record the result.
 5. **Checkpoint 2:** a tidy table with `source_file` and `page` columns, and a recorded spot check.
@@ -142,7 +167,7 @@ with pdfplumber.open("data/raw/example.pdf") as doc:
 ```
 
 ::: {.notes}
-Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs.
+Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs. Where a response has a natural key that matches CDSS (a `wdid`, a structure name, a case number), keep it: Piece 2 joins these rows to the water-rights table.
 :::
 
 ## Common pitfalls
@@ -151,22 +176,24 @@ Every extracted row must trace back to a file and a page: that is provenance at 
 - Merged header cells and multi-line rows breaking `extract_tables()`; fix by hand and document the fix.
 - OCR errors in numbers (0/O, 1/l); always spot-check.
 - Losing the page number, and with it the citation.
+- Dropping a request that got no records; it stays in the log.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-07/extract.ipynb labs/week-07/data/clean/ labs/week-07/hashes.csv
-git commit -m "week 07: extracted county records; hashes"
+git add labs/week-07/extract.ipynb labs/week-07/data/clean/ labs/week-07/hashes.csv labs/week-07/request_log.csv
+git commit -m "week 07: request log, hashes, and tables from the class CORA responses"
 git push
 ```
 
-- Do not commit records containing personal information; commit hashes and extracted, non-personal fields instead.
+- Do not commit records that contain personal information; commit hashes and extracted, non-personal fields instead.
 
 ## Exit ticket
 
-> Name one specific remedy your Piece 2 testimony could ask for, and the body that could grant it. Then paste your table's row count.
+> Paste your request log's working-days column, and name one remedy your Piece 2 testimony could ask for and the body that could grant it.
 
 ## Before next time (Thu Feb 18)
 
-- **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice."
-- Re-read Book Ch 4 on remedy and escalation; Thursday's lab drafts the ledger.
+- **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice: 1975–2004."
+- **Read (case):** Herrick (2026), Boulder Reporting Lab, "Boulder County wildfire ignited during Xcel's power restoration after windstorm shutoff, fire chief says."
+- Skim the Hub's `pipelines/streamflow/docs/data-dictionary.md`; Thursday you write one like it for your table.
