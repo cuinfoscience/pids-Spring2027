@@ -63,7 +63,7 @@ Leave about 20 minutes for this.
 
 9. **Find what is only available by request.** Filter the catalog for water sources whose `enclosure_flag.status` is `yes`, and read their `access_method`. Two examples: `water-local-secwcd` is "public-information request only (no open portal)," and `water-local-denver-water` uses a registered data request application.
 10. **Draft in groups.** Following the [CORA requests handout](../module-2/cora-requests.qmd), each group drafts one request to a water body: which body and records custodian, which records, what date range, what format (ask for electronic files such as CSV), and a question about fees. Ask for records that could become a table for Piece 2.
-11. **Bring the drafts together.** The instructor decides the final requests, which bodies (and confirms that each is subject to CORA), who files, and who pays any fees. Do not file a request on your own.
+11. **Bring the drafts together.** The instructor approves the final text of each request and the body it goes to (and confirms that each is subject to CORA). Each team then files its request in its own names by Fri Jan 29. Never pay a fee or deposit yourself: forward any cost estimate to the instructor, who decides case by case. Do not file a request on your own.
 
 **The class files its CORA requests by Friday, January 29.** Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses should arrive by about February 12, before the Week 7 lab.
 

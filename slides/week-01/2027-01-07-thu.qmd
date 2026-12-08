@@ -159,7 +159,7 @@ Grading: participation 15%, four pieces at 15% each, final project 25%. No midte
 - **INFO 5871:** graduate students also submit a **major revision of a chapter** of the course textbook.
 
 ::: {.notes}
-Details of what counts as a Hub contribution (how many, what size, unmerged pull requests) are still to be decided; say the instructor will announce them, and do not state a policy. Point to the Hub contributions handout (handouts/common/hub-contributions.qmd) and the graduate chapter revision handout (handouts/common/graduate-chapter-revision.qmd). TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here.
+A substantive pull request counts when the student responds to its review, whether or not it is merged. How many are required is still to be decided; say the instructor will announce it. Point to the Hub contributions handout (handouts/common/hub-contributions.qmd) and the graduate chapter revision handout (handouts/common/graduate-chapter-revision.qmd). TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here.
 :::
 
 ## Logistics

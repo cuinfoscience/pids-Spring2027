@@ -4,7 +4,7 @@ subtitle: "Do this before Tuesday, January 12, 2027"
 description: "Install Python, uv, Jupyter, git, and Quarto; make a GitHub account; fork the Colorado Environmental Data Hub and run one pipeline in demo mode; create your portfolio repository (INFO 5871: fork the book)."
 ---
 
-You start this handout in the lab time of our first meeting (Thursday, January 7) and finish it on your own. Six things must work on your laptop before part 1 of the Week 2 lab on Tuesday, January 12. Allow about an hour. If a step fails and you cannot fix it with the troubleshooting notes at the end, e-mail the instructor before Tuesday, January 12, at [brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the error message to class. Do not arrive at the Week 2 lab with an environment that does not work.
+You start this handout in the lab time of our first meeting (Thursday, January 7) and finish it on your own. Six things must work on your laptop before part 1 of the Week 2 lab on Tuesday, January 12. The seventh step, a free CDSS API key, can wait until the Week 6 lab. Allow about an hour. If a step fails and you cannot fix it with the troubleshooting notes at the end, e-mail the instructor before Tuesday, January 12, at [brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the error message to class. Do not arrive at the Week 2 lab with an environment that does not work.
 
 Every class meeting is about 30 minutes of seminar and about 45 minutes of lab. From Week 2 on, each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday. Every lab assumes the tools below work. Before each Tuesday's class you also post a short [reading response](reading-responses.qmd).
 
@@ -206,6 +206,23 @@ git push
 
 The [Portfolio guide](portfolio-guide.qmd) explains what goes inside each piece folder.
 
+## 7. A free CDSS API key (before Week 6)
+
+Colorado's Decision Support Systems (CDSS) publish water rights, streamflow, and climate data through a web API. Since December 2025, CDSS limits requests made without a key, so each student registers for their **own free key**. You need it by the Week 6 lab (Tuesday, February 9); getting it now is easier.
+
+1. Follow the instructions on the [CDSS REST API help page](https://dwr.state.co.us/rest/get/help) to request a free API key.
+2. Keep the key **out of git**. The Hub's pipelines read it from the `CDSS_API_KEY` environment variable, or from a git-ignored `dwr_api.json` file in the pipeline's folder. For your own notebooks, put it in a git-ignored `.env` file and read the environment variable:
+
+```python
+import os
+key = os.environ.get("CDSS_API_KEY")   # never paste the key itself into a notebook
+```
+
+Never commit a key, paste it into a notebook cell, or put it in an issue or pull request. If a key leaks, request a new one.
+
+<!-- TODO: verify before the term. Confirm the CDSS key registration steps on
+the help page and that keys are still free. -->
+
 ---
 
 ## Checklist
@@ -220,6 +237,7 @@ Before Tuesday, January 12, you can tick every line:
 - [ ] `quarto --version` prints 1.4 or higher (INFO 5871: and the book renders).
 - [ ] Your fork of the Hub is on your laptop (INFO 5871: and your fork of the book).
 - [ ] `pids-portfolio` exists on GitHub, is private, and the instructor is a collaborator.
+- [ ] Before Week 6: you have your own CDSS API key, and it is not in any repository.
 
 ## Troubleshooting
 

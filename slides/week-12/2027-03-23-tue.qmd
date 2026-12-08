@@ -94,11 +94,12 @@ TODO: confirm the guest, the guest's title, and the time. Nobody has been contac
 
 - **Verifies:** criteria set in advance; evidence an outsider can re-examine; an opinion that can be adverse; disclosure to people who did not pay for it (Week 9).
 - **Washes:** criteria chosen by the audited party; evidence summarized but not shown; an opinion that can only be favorable (Goodman and Tréhu 2022, Week 9).
+- **Power (1997):** audit spreads as a ritual of verification. It makes an organization auditable, and it can replace the trust it claims to check.
 - **Hub case:** the Hub's own QA audit (`audits/qa/2026-06-22-qa-audit.md`) states its auditor ("automated audit (Claude) + maintainer review"), its scope, and its checklists as criteria. It found the reservoir reconciliation stubbed while the docs called it done. Is that audit independent?
 - Question to pose: **What in your audit could be adverse? If nothing could, is it an audit?**
 
 ::: {.notes}
-TODO: choose the critical reading on audits as accountability theater (still to be decided; course-design.md Section 9) and add it to this slide. Draw on reading responses.
+Critical reading: Power (1997), *The Audit Society: Rituals of Verification*, selections. TODO: choose the selections and add a short quote here. Draw on reading responses.
 :::
 
 ## Practice claim: Boulder's greenhouse gas cut {.smaller .scrollable}

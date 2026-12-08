@@ -185,11 +185,11 @@ git push
 - **Read:** Book Ch 8 (the audit) and Ch 15 (writing for a named body).
 - **Read (framing):** U.S. Government Accountability Office (2011), *Drinking Water: Unreliable State Data Limit EPA's Ability to Target Enforcement Priorities*.
 - **Read (case):** European Court of Auditors (2021), *Sustainable Water Use in Agriculture*.
-- **Read (critical):** a reading on audits as accountability theater (to be announced).
+- **Read (critical):** Power (1997), *The Audit Society: Rituals of Verification*, selections.
 - **Read (case):** Testa (2025), Boulder Reporting Lab, "Boulder has cut greenhouse gas emissions nearly in half since 2005."
 - **Post your reading response** (about 150 words) before class.
 - Choose your Piece 3 audience: a **named** body that can act on your findings. Tuesday's seminar is a guest lecture.
 
 ::: {.notes}
-TODO: choose the critical reading on audits as accountability theater (open item in course-design.md section 9) and post it before spring break. TODO: confirm the Week 12 guest (a public auditor or environmental data journalist); nobody has been contacted.
+TODO: post the selections from Power (1997) before spring break. TODO: confirm the Week 12 guest (a public auditor or environmental data journalist); nobody has been contacted.
 :::

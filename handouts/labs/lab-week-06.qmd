@@ -24,7 +24,7 @@ Seminar that day: exemption: who must answer?
 
 ### A note on CDSS limits
 
-CDSS throttles requests made without an API key. The Hub's pipeline docs record HTTP 403 throttles on keyless bursts, and a daily data limit (the API returns `"Error: Exceeded Daily Data Limit"`). So pull one district or one structure, not the state, pause between requests, and save every response so you never pull it twice. The instructor will announce whether the class uses CDSS API keys. If you have one, keep it out of git: read it from the `CDSS_API_KEY` environment variable, as the Hub does.
+CDSS throttles requests made without an API key. The Hub's pipeline docs record HTTP 403 throttles on keyless bursts, and a daily data limit (the API returns `"Error: Exceeded Daily Data Limit"`). So pull one district or one structure, not the state, pause between requests, and save every response so you never pull it twice. Use the free CDSS API key you registered for in the [setup handout](../common/setup.qmd). Keep it out of git: read it from the `CDSS_API_KEY` environment variable, as the Hub does.
 
 ### Steps (Book Ch 7 tutorial, part 1)
 

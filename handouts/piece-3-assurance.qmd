@@ -32,7 +32,7 @@ In this piece you work like an auditor, and your Hub work is to **verify**. You 
 
 ## What you audit
 
-Choose one agency data product that Hub data can check. The instructor will post a list of products you may audit: for example, an NRCS basin snowpack report or a state drought declaration. If you want to audit a product that is not on the list, clear it with the instructor by Thursday, March 11 (part 2 of the Week 10 lab).
+Choose one agency data product that Hub data can check. The instructor will post a list of products you may audit: for example, an NRCS basin snowpack report or a state drought declaration. You may also audit a product that is not on the list, if Hub data can check it and you can name a body that can act on your audit.
 
 <!-- TODO: verify with instructor. Post the list of agency data products for
 Piece 3, and confirm that the Hub's data can check each one (course design,

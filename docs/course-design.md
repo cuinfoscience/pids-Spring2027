@@ -82,9 +82,9 @@ The Hub's `docs/responsible-data/INSTALLED-BASE.md` already uses the course fram
 
 **Scope.** Students work with the catalog and the four pipelines. The Hub's planned journalist-to-citation news corpus is **out of scope**: the Hub's `ROADMAP.md` blocks ingesting article text or journalist records until its codebook, fair-use review, and privacy gates are met. Reading a published news story to reproduce its finding (Piece 1) does not ingest it into the Hub.
 
-**Contributions.** Students contribute through **pull requests to the Hub's repository**, under its `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `ROLES.md`, and `CODEOWNERS` review rules. These contributions replace the textbook contributions in participation. Pull requests are public. Students disclose any AI use in the pull request description (Section 7). What counts as a contribution, including whether a pull request that is not merged counts, is still to be decided (Section 9).
+**Contributions.** Students contribute through **pull requests to the Hub's repository**, under its `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `ROLES.md`, and `CODEOWNERS` review rules. These contributions replace the textbook contributions in participation. Pull requests are public. Students disclose any AI use in the pull request description (Section 7). A pull request counts when it is substantive and the student responds to its review, whether or not a maintainer merges it. How many pull requests are required is still to be decided (Section 9).
 
-**Class CORA requests.** In Week 4, the class drafts a small number of shared CORA requests to water bodies, and the class files them by **Fri, Jan 29**. Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses arrive by about Feb 12, before the Week 7 lab. All students use the responses. The targets, who files, and who pays fees are still to be decided (Section 9).
+**Class CORA requests.** In Week 4, the class drafts a small number of shared CORA requests to water bodies, and the class files them by **Fri, Jan 29**. Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses arrive by about Feb 12, before the Week 7 lab. **Teams of students** (about 3 to 5 each) file the requests **in their own names**, after the instructor approves each request's text. All students use the responses. The instructor decides each fee estimate case by case when it arrives; a team never pays a fee or a deposit without the instructor's approval. The target agencies are still to be decided (Section 9).
 
 ## Meeting format
 
@@ -376,7 +376,7 @@ The three speculative cases in Keegan (2026) are read across the modules: *minin
     - Ch 8 (the audit), Ch 15 (writing for a named body)
     - [@gao2011drinking] (framing)
     - [@eca2021sustainable] (case)
-    - a reading on audits as accountability theater (critical; to be decided)
+    - [@power1997audit], selections (critical)
     - [@testa2025boulder] (case)
 - *Due:* reading response (about 150 words), before class.
 
@@ -570,21 +570,21 @@ Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its 
 # 9. Open items to verify before the term
 
 - [ ] Re-check the academic calendar dates.
-- [ ] Decide the class CORA requests: how many, which water bodies (confirm each is subject to CORA), who files them by Fri Jan 29, and who pays fees.
+- [ ] Choose the class CORA targets: how many teams and requests, and which water bodies (confirm each is subject to CORA). (Decided: student teams file in their own names after the instructor approves the text; the instructor decides fees case by case.)
 - [ ] Decide the rules for optional individual final-project CORA requests (approval, filing deadline, who pays fees).
 - [ ] Review the environmental readings and cases (December 2026). Entries in `references.bib` marked `% UNVERIFIED` have fields that could not be confirmed, for example the date of EDGI's "Climate of Suppression," the first appearance of Roy's essay, and the Water Desk bylines. Several news readings list the outlet instead of the reporter because the byline was not confirmed.
 - [ ] Choose page ranges for every reading marked "selections."
-- [ ] Choose the critical reading on audits as accountability theater (Week 12).
+- [ ] Choose the selections from Power (1997), *The Audit Society*, for Week 12.
 - [ ] Invite the four guest lecturers (Weeks 5, 8, 12, 15). Leads are in `docs/environmental-materials.md`; nobody has been contacted.
 - [ ] Replace news case readings that go stale before the term; the full reviews of four Colorado outlets are in `docs/research/`.
 - [ ] Choose the shortlist of 5 to 10 Colorado water stories for Piece 1. Each must cite a source that a Hub pipeline covers, so its headline number can be reproduced.
 - [ ] Choose the agency data products students may audit for Piece 3 (for example, NRCS basin snowpack reports or a state drought declaration), and confirm that the Hub's data can check them.
-- [ ] Decide what the required Hub contributions consist of (how many pull requests, what size, what counts when a pull request is not merged). Coordinate the review load with the Hub's `ROLES.md` and `CODEOWNERS`, and seed enough good first issues for the class (as of December 2026, open examples include verifying the catalog's `needs_followup` sources, normalizing licenses, and defining acronyms).
-- [ ] Decide how students get API keys (the climate-stations pipeline effectively needs a CDSS key; keyless CDSS pulls are throttled), or which labs run in demo mode.
+- [ ] Decide how many Hub pull requests are required and of what size. (Decided: a substantive pull request counts when the student responds to review, merged or not.) Coordinate the review load with the Hub's `ROLES.md` and `CODEOWNERS`, and seed enough good first issues for the class (as of December 2026, open examples include verifying the catalog's `needs_followup` sources, normalizing licenses, and defining acronyms).
+- [ ] Before Week 6, confirm the CDSS API key registration steps in the setup handout. (Decided: each student registers for a free CDSS key and keeps it in a git-ignored `.env` file.)
 - [ ] Re-check the status of USGS's retirement of its legacy NWIS web pages and APIs before Module 4.
-- [ ] Before Week 3, check whether the Hub's streamflow pipeline still calls the legacy USGS `waterservices` API. If USGS has retired it, the Week 3 lab needs a fallback source.
+- [ ] Before Week 3, check whether the Hub's streamflow pipeline still calls the legacy USGS `waterservices` API. (Decided: keep the Week 3 lab, with CDSS streamflow as the fallback, and use the retirement as a live erosion case in Module 4 and a target for a Hub pull request.)
 - [ ] The Palisade gauge in the Week 3 Hub case (USGS 09106150) is not in the streamflow pipeline's site seed. Add it to the Hub, or use it as a student's first pull request.
-- [ ] In the Hub, `uv sync` rewrites the committed `uv.lock` files and `--fresh` deletes tracked `.gitkeep` files. Fix this in the Hub before the term, or keep the warning in the labs that tells students not to commit these files.
+- [ ] Review and merge the Hub fix for stale lockfiles and deleted `.gitkeep` files ([CUPIDS-Lab/co-water-data#71](https://github.com/CUPIDS-Lab/co-water-data/pull/71)) and the repository-name fix ([CUPIDS-Lab/co-water-data#72](https://github.com/CUPIDS-Lab/co-water-data/pull/72)). Then update by hand the files #72 leaves out because they hold a contact address.
 - [ ] Post the reference NRCS basin reports and dates for the Week 9 audit lab.
 - [ ] Confirm the Hub's canonical repository name and URL; parts of its README still link to `CUPIDS-Lab/co-environmental-data`.
 - [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created).

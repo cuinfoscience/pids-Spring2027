@@ -117,7 +117,7 @@ Verified in December 2026 inside `pipelines/streamflow` with `uv run python`. Th
 [Class CORA requests handout](../../handouts/module-2/cora-requests.qmd)
 
 ::: {.notes}
-Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses should arrive by about Feb 12, before the Week 7 lab. TODO: decide the targets (confirm each is subject to CORA), who files, and who pays fees before class (course-design.md section 9); announce them here.
+Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses should arrive by about Feb 12, before the Week 7 lab. Decided: teams of students file the requests in their own names after the instructor approves each request's text; the instructor decides each fee estimate case by case. TODO: choose the target agencies (confirm each is subject to CORA) and the teams before class.
 :::
 
 ## Draft the class's CORA requests {.smaller .scrollable}

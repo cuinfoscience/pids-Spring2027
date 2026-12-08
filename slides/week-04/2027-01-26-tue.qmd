@@ -149,7 +149,7 @@ Verified in December 2026 for the CDSS REST API host: `can_fetch` returns True f
 - **Never** put a key in a notebook cell, a commit, a pull request, or a screenshot.
 
 ::: {.notes}
-TODO: decide how students get API keys, or which labs run in demo mode (course-design.md section 9). The Hub's CONTRIBUTING.md: "API keys like `CDSS_API_KEY` ... are referenced by name, never inlined." Check `.gitignore` before the first commit.
+Decided: each student registers for a free CDSS API key before Week 6 (setup handout) and keeps it in a git-ignored file or the `CDSS_API_KEY` environment variable. The Hub's CONTRIBUTING.md: "API keys like `CDSS_API_KEY` ... are referenced by name, never inlined." Check `.gitignore` before the first commit.
 :::
 
 ## A polite fetch with the Hub's library {.smaller .scrollable}

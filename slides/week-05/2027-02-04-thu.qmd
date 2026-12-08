@@ -88,7 +88,7 @@ TODO: set up the help-queue doc before class. Common fixes to have ready: absolu
 - Found a gap in the Hub while working (a missing gauge, a wrong note)? Open an **issue** on the Hub, and link it in your README.
 
 ::: {.notes}
-TODO: confirm the file-naming convention and whether to tag a release. Do not state whether a Hub issue or pull request from Piece 1 counts toward participation; that is still to be decided.
+TODO: confirm the file-naming convention and whether to tag a release. A substantive Hub pull request from Piece 1 counts toward participation when the student responds to its review, merged or not.
 :::
 
 ## Exit ticket

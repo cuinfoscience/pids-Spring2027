@@ -177,11 +177,10 @@ A review skeleton you can paste into the summary:
 
 ## How contributions count
 
-Hub contributions are part of **participation (15% of your grade)**, along with reading responses, discussion, and labs. You are assessed on the quality of what you contribute, not on how many lines you changed. A tightly scoped change that runs, cites its evidence, and names its own limits is the target.
+Hub contributions are part of **participation (15% of your grade)**, along with reading responses, discussion, and labs. You are assessed on the quality of what you contribute, not on how many lines you changed. A pull request counts when it is substantive and you respond to its review, **whether or not a maintainer merges it**: you do not lose credit because the Hub's maintainers are busy. A tightly scoped change that runs, cites its evidence, and names its own limits is the target.
 
 <!-- TODO: verify with instructor. Post on Canvas how the components of
-participation are weighted, the minimum number of Hub contributions, and
-whether a pull request that is not merged counts. -->
+participation are weighted and the minimum number of Hub contributions. -->
 
 Things that earn little or no credit:
 

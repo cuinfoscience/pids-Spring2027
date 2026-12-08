@@ -51,7 +51,9 @@ Seminar that day: enclosure and the watchdog.
     uv run python -m snowpack.pipeline --mode live --fresh --sites 680:CO:SNTL,713:CO:SNTL
     ```
 
-    `--sources` limits the pull to one source (for example, `--sources usgs_nwis`). The reservoir pipeline has `--sources` but no `--sites`. The NRCS AWDB API and USGS need no key. CDSS throttles requests made without a key, and the climate-stations pipeline needs a key in practice. If your story uses CDSS data, do not start a full live pull; the instructor will announce how the class handles CDSS keys.
+    `--sources` limits the pull to one source (for example, `--sources usgs_nwis`). The reservoir pipeline has `--sources` but no `--sites`. The NRCS AWDB API and USGS need no key. CDSS throttles requests made without a key, and the climate-stations pipeline needs a key in practice. If your story uses CDSS data, do not start a full live pull: you register for your own free CDSS key before Week 6 (see the [setup handout](../common/setup.qmd)), and until then keep CDSS pulls to a site or two.
+
+    **If the USGS pull fails.** The streamflow pipeline reads USGS data from its legacy `waterservices` API, which USGS plans to retire around late 2026 or early 2027. If your `usgs_nwis` pull fails, use the same gauge from CDSS instead: many CDSS stations re-serve a USGS gauge (the `usgs_site_no` column in `data/lookups/sites.csv` shows which). For example, `--sources dwr_cdss --sites COLCAMCO` pulls the CDSS copy of USGS 09095500. Log the failure in your divergence log: it is a live erosion case, which Module 4 returns to, and a fix is a good [Hub contribution](../common/hub-contributions.qmd).
 
 4. **Load the output and compute the number.** Read `data/processed/<pipeline>.csv` in your notebook. Start from the recipe in `docs/filter-pivot-recipes.md` closest to the story's claim: for example, basin snow water equivalent as a percent of normal (snowpack, recipe 4) or annual mean discharge by water year (streamflow, recipe 3).
 5. **Put your number next to the story's,** in a small table: the claim, the story's number, your number, and the difference.

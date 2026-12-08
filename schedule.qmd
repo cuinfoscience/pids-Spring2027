@@ -48,7 +48,7 @@ Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and c
 | 10 | Tue Mar 9 | Engineering's duty to the public. Cases: Flint; Walkerton | Test the audit, part 1: range and regression tests | Ch 10; Petroski (1992) or Vaughan (1996), selections; Hanna-Attisha et al. (2016); O'Connor (2002), summary; Keegan (2026), Case 2 | Reading response |
 | 10 | Thu Mar 11 | Counter-records and civic technoscience. Cases: Public Lab; Safecast; Cañon City tap water | Test the audit, part 2: continuous integration; a post-incident review of a Hub audit | Ch 12; Miceli et al. (2022); Bharosa (2022); Taylor (2021); Wylie et al. (2014); Brown et al. (2016); *Colorado Sun* (2026), on Cañon City | |
 | 11 | Mar 16, 18 | *Spring Break* | | | |
-| 12 | Tue Mar 23 | The audit, with a guest (a public auditor or an environmental data journalist) | **Workshop:** scope, criteria, and opinion of your audit | Ch 8 (the audit), Ch 15; GAO (2011); European Court of Auditors (2021); TBD: a reading on audits as accountability theater; Testa (2025) | Reading response |
+| 12 | Tue Mar 23 | The audit, with a guest (a public auditor or an environmental data journalist) | **Workshop:** scope, criteria, and opinion of your audit | Ch 8 (the audit), Ch 15; GAO (2011); European Court of Auditors (2021); Power (1997), *The Audit Society*, selections; Testa (2025) | Reading response |
 | 12 | Thu Mar 25 | | **Studio:** Piece 3 | | **Piece 3 due Fri Mar 26** |
 
 ## Module 4: Planning (sustain; erosion → ownership; proposal)

@@ -113,7 +113,7 @@ TODO: the final-project rubric is still to be decided; update this slide once it
 **Pairs (15 min):** swap plans. The reviewer asks: Is the deepening feasible by Apr 29? Can the Hub data you need be pulled in time (a CDSS key, or demo mode)? What can the new audience do with it? Which critique or blind spot from today should the project answer?
 
 ::: {.notes}
-Students thinking about a new CORA request should talk to the instructor today; approval comes first, and agency response times are short but can be extended. TODO: confirm how students get CDSS API keys, or which pulls must run in demo mode (open item in course-design.md Section 9).
+Students thinking about a new CORA request should talk to the instructor today; approval comes first, and agency response times are short but can be extended. Students use the CDSS API keys they registered for before Week 6.
 :::
 
 ## Studio: a timeline to Apr 29

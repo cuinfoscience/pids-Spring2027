@@ -11,9 +11,8 @@ Piece 2 asks you to **document** Colorado water law as data. You work with two k
 > class files, check each target agency's current CORA page. If anything here
 > disagrees with the statute or with an agency's current pages, they win.
 
-<!-- TODO: verify before the term. Choose the target agencies, check each
-one's CORA page and portal, decide who files and who pays any fees
-(course design, Section 9). -->
+<!-- TODO: verify before the term. Choose the target agencies and check each
+one's CORA page and portal (course design, Section 9). -->
 
 ## What CORA is
 
@@ -35,7 +34,7 @@ These rules are the yardstick for the response metadata: a request answered in t
 
 ## Why the class files together
 
-The class files **a few shared requests**, not one request per student. That keeps the burden on records staff small, keeps the fees small, and gives everyone the same responses to document from different angles. The requests go to **Colorado water bodies** whose records bear on the Hub's data: how water is measured, administered, reported, or managed.
+The class files **a few shared requests**, not one request per student. **Teams of students** (about 3 to 5 each) each file one request **in their own names**, after the instructor approves the request's text. That keeps the burden on records staff small, keeps the fees small, and gives everyone the same responses to document from different angles. The requests go to **Colorado water bodies** whose records bear on the Hub's data: how water is measured, administered, reported, or managed.
 
 Candidate kinds of target (the instructor chooses the final list):
 
@@ -58,9 +57,15 @@ Good requests ask for records about a **data system or a data product**: how a g
 
 Filing on January 29 gives the agencies their deadlines, plus extensions, plus some slack, before Week 7. If a response is late or does not arrive, the delay is itself a finding: record it, and build Piece 2 on the water-rights records and on what the process shows.
 
-<!-- TODO: instructor decision pending. Say who files each request (the
-instructor in the course's name, or named students), how responses are shared
-with the class, and who pays any fees. -->
+### Who files, and fees
+
+- **Your team files** its request, in your own names, through the agency's portal or the address it names, by Fri Jan 29. File only the text the instructor approved.
+- **Share every response with the class** the day it arrives: the instructor will say where.
+- **Never pay a fee or a deposit yourself.** If an agency sends a cost estimate, forward it to the instructor the same day. The instructor decides each estimate case by case: pay it, narrow the request, or let it close. Whatever happens, log the estimate; it is data.
+- **Be the contact.** Answer clarification requests the same day if you can, and copy the instructor.
+
+<!-- TODO: instructor decision pending. Say where teams share responses
+with the class. -->
 
 ## Scoping a request narrowly
 
@@ -99,7 +104,7 @@ segregable non-exempt portions.
 
 Thank you for your help.
 
-[Name of the requester, per the instructor's guidance]
+[Your name, or the names of your team]
 [Organization, if any]
 [E-mail address]
 ```
@@ -164,4 +169,4 @@ Records staff are public servants doing a demanding job under statutory deadline
 - **Use one channel:** the agency's portal or the address it names.
 - **Be courteous in writing,** especially when you disagree. Your messages are public records too.
 - **Do not use generative AI to draft or send requests in bulk.** A request must be one the class scoped, read, and can stand behind.
-- **Do not file extra requests on your own** for this course without the instructor's approval.
+- **Do not file extra requests on your own** for this course without the instructor's approval, and do not change the approved text.

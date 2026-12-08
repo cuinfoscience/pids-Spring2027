@@ -22,7 +22,7 @@ Four three-week modules, with an environmental theme throughout. The opening wee
 | M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal |
 | Closing | 16 | | Apply | Limits of the framework | |
 
-The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. In the last week of each module, Tuesday's seminar is a guest lecture (guests to be confirmed). The critical reading for the audit genre (Week 12) is still TBD.
+The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. In the last week of each module, Tuesday's seminar is a guest lecture (guests to be confirmed).
 
 Grading: participation including reading responses (due before each Tuesday), lab work, and pull requests to the Hub (15%; INFO 5871 students also submit a major revision of a textbook chapter), four pieces (4 × 15%), final project (25%).
 
