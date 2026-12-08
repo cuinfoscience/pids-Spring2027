@@ -6,37 +6,40 @@ toc: false
 
 Data-driven systems increasingly govern housing, labor, policing, public health, elections, and the environment, yet access to the data needed to scrutinize them is narrowing. This course asks how democratic societies can observe, audit, and hold accountable the data-intensive systems that now mediate public life, and what data scientists can do about it.
 
+This term, every reading, case, and lab is environmental. The course opens with two moves: **data rescue** (copying public data before it disappears) and **data liberation** (turning data that is technically public into data that people can use). One real project runs through the term: the **Colorado Environmental Data Hub** ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)), an open-source catalog of Colorado environmental data sources with pipelines for reservoir storage, streamflow, snowpack, and climate stations. You collect, document, verify, sustain, and apply its data, and you contribute to it through public pull requests.
+
 |  |  |
 |---|---|
 | **Meets** | Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027) |
 | **Classroom** | [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824) |
 | **Instructor** | Brian Keegan, Ph.D. · <brian.keegan@colorado.edu> |
 | **Office hours** | Tuesdays and Thursdays, 11:00 am–12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office) |
-| **Textbook** | The open-source [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) book, which we read and revise together |
+| **Textbook** | The open-source [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) book |
+| **Shared project** | The [Colorado Environmental Data Hub](https://github.com/CUPIDS-Lab/co-water-data) (MIT License) |
 | **Syllabus** | [PDF](syllabus/syllabus.pdf) |
 | **Submissions** | Canvas |
 
 ## How the course works
 
-The course has four three-week modules. Each module borrows the methods of one public interest profession and ends with one portfolio piece: a technical artifact plus a public text in the genre that profession uses to reach the public. The final project takes one piece deeper and recasts it in a new genre.
+The course has four three-week modules. Each module borrows the methods of one public interest profession, adds one kind of work on the Hub, and ends with one portfolio piece: a technical artifact made with Hub data plus a public text in the genre that profession uses to reach the public. The final project takes one piece deeper and recasts it in a new genre.
 
-| Module | Weeks | Lineage | Pressure → value | Genre | Piece due |
-|---|---|---|---|---|---|
-| Opening | 1–2 | All five | All six, introduced | | |
-| M1 | 3–5 | Journalism | Enclosure → openness | Op-ed | Fri Feb 5 |
-| M2 | 6–8 | Law | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
-| M3 | 9–10, 12 | Assurance (accounting and engineering) | Audit-washing → oversight (verification) | Audit | Fri Mar 26 |
-| M4 | 13–15 | Planning | Erosion → ownership | Proposal | Fri Apr 16 |
-| Closing | 16 | | Limits of the framework | | Final project Thu Apr 29 |
+| Module | Weeks | Lineage | Hub work | Pressure → value | Genre | Piece due |
+|---|---|---|---|---|---|---|
+| Opening | 1–2 | All five | Join: rescue and liberation | All six, introduced | | |
+| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed | Fri Feb 5 |
+| M2 | 6–8 | Law | Document | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
+| M3 | 9–10, 12 | Assurance (accounting and engineering) | Verify | Audit-washing → oversight (verification) | Audit | Fri Mar 26 |
+| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal | Fri Apr 16 |
+| Closing | 16 | | Apply | Limits of the framework | | Final project Thu Apr 29 |
 
-Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and cases, then about 45 minutes of **lab** that follows a tutorial in the textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts, started on Tuesday and finished on Thursday. Post a short **reading response** (about 150 words) before each Tuesday. In the last week of each module, Tuesday's lab is a workshop on the module's genre, and the meeting before the piece is due is a full **studio** for the piece.
+Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and cases, then about 45 minutes of **lab** on the Hub that follows a tutorial in the textbook or the Hub's documentation. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts, started on Tuesday and finished on Thursday. Post a short **reading response** (about 150 words) before each Tuesday. In the last week of each module, Tuesday's seminar is a guest lecture by a practitioner of the module's genre, Tuesday's lab is a workshop on the genre, and the meeting before the piece is due is a full **studio** for the piece.
 
 ## Grading
 
 | Component | Weight |
 |---|---|
-| Participation, including reading responses, lab work, and required contributions to the course textbook (INFO 5871 also: a major revision of a textbook chapter) | 15% |
+| Participation, including reading responses, lab work, and pull requests to the Hub (INFO 5871 also: a major revision of a textbook chapter) | 15% |
 | Four portfolio pieces (15% each) | 60% |
 | Final project | 25% |
 
-See the [syllabus](syllabus/syllabus.pdf) (canonical), the [schedule](schedule.qmd), the [handouts](handouts/index.qmd), and the [course design specification](docs/course-design.md) for details.
+See the [syllabus](syllabus/syllabus.pdf) (canonical), the [schedule](schedule.qmd), the [handouts](handouts/index.qmd), the [course design specification](docs/course-design.md), and the [environmental materials](docs/environmental-materials.md) for details.

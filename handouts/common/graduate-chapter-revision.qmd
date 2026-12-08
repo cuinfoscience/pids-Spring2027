@@ -1,17 +1,17 @@
 ---
 title: "Graduate chapter revision"
 subtitle: "INFO 5871 only: a major revision of a textbook chapter"
-description: "What counts as a major revision of a chapter of the course textbook, how it differs from the contributions every student makes, and how to propose, open, and land it as an issue and a pull request."
+description: "What counts as a major revision of a chapter of the course textbook, how it differs from the Hub contributions every student makes, and how to propose, open, and land it as an issue and a pull request."
 ---
 
-Every student makes required contributions to the course textbook, [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) (see [Book contributions](book-contributions.qmd)). Graduate students in INFO 5871 also submit a **major revision of a chapter** of the textbook. This page explains what that means and how to do it.
+Every student makes required pull requests to the Colorado Environmental Data Hub (see [Hub contributions](hub-contributions.qmd)). Graduate students in INFO 5871 also submit a **major revision of a chapter** of the course textbook, [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book). This page explains what that means and how to do it.
 
 ## What counts as a major revision
 
 A major revision changes what a chapter teaches, not only how it reads. It takes one chapter and leaves it substantially better on at least one of the parts every chapter has: the conceptual frame, the tutorial, the interpretive reflection, the callouts, the exercises, and the further reading. Examples:
 
 - **Rebuild the tutorial** so that it runs today against real public data, with real output, and teaches the chapter's concept more directly.
-- **Rewrite the conceptual frame** around a better anchor case, or add a non-US counter-case that tests the chapter's claim.
+- **Rewrite the conceptual frame** around a better anchor case, or add a non-US counter-case that tests the chapter's claim. The course's environmental cases and the Hub are good sources for both.
 - **Add a missing method** from the chapter's lineage, taught as data practice, with a tutorial and exercises.
 - **Write the critique** the chapter lacks: where its argument or the framework fails, with evidence, and what a reader should do about it.
 - **Replace the exercises** with a graduated set (guided to open-ended), at least one of which runs on a laptop against real public data.
@@ -23,20 +23,36 @@ Typo fixes, link fixes, small edits, and reviews of other pull requests are welc
 <!-- TODO: verify with instructor. Confirm this definition of a "major
 revision" and how the chapter revision is assessed within participation. -->
 
-## How it differs from undergraduate contributions
+## How it differs from Hub contributions
 
 | | Every student (INFO 4871 and 5871) | INFO 5871 chapter revision |
 |---|---|---|
-| **Scope** | Contributions of any useful size: fixes, examples, sections, reviews | One chapter, substantially revised |
-| **Starting point** | Something that failed you in a lab or a piece | The same, plus a judgment about what the whole chapter should teach |
+| **Where** | The Hub ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)) | The textbook ([cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)) |
+| **Scope** | Focused pull requests of any useful size: fixes, tests, documentation, catalog corrections, reviews | One chapter, substantially revised |
+| **Starting point** | Something in the Hub that failed you in a lab or a piece | Something in a chapter that failed you, plus a judgment about what the whole chapter should teach |
 | **Proposal** | An issue for anything beyond a small fix | An issue with a one-page proposal, approved before you draft |
-| **Evidence** | Real output and checked references for what you change | The same, for the whole chapter, plus the chapter-level checks below |
+| **Evidence** | Passing tests and checked sources for what you change | Real output and checked references for the whole chapter, plus the chapter-level checks below |
 
-A graduate student's ordinary contributions count toward participation like everyone else's. The chapter revision is in addition to them.
+A graduate student's Hub contributions count toward participation like everyone else's. The chapter revision is in addition to them.
 
 ## Process
 
-The mechanics (forking, branching, opening a pull request, responding to review) are the same as for any contribution; see [Book contributions](book-contributions.qmd) for the step-by-step commands. What is different is the proposal and the checks.
+The mechanics (forking, branching, opening a pull request, responding to review) are the same as for a Hub contribution; see [Hub contributions](hub-contributions.qmd) for the step-by-step version. For the book, you forked and cloned it in the [setup handout](setup.qmd). Start each work session from the book's latest `main`:
+
+```bash
+cd ~/pids/Public-Interest-Data-Science-Book
+git fetch upstream
+git switch -c ch08-revision upstream/main     # one branch for the revision
+```
+
+When the draft is ready, push the branch and open the pull request against the book:
+
+```bash
+git push -u origin ch08-revision
+gh pr create --repo cuinfoscience/Public-Interest-Data-Science-Book --base main --web
+```
+
+What is different from a Hub contribution is the proposal and the checks.
 
 ### 1. Choose a chapter
 

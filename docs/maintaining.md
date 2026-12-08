@@ -20,12 +20,12 @@ When something changes (a date, a case, a weight, a reading), edit `syllabus/syl
 
 - [ ] Re-check the dates against the Registrar's Spring 2027 academic calendar (classes begin Thu Jan 7; reading day Thu Feb 25; spring break Mar 15–19; last class Thu Apr 22; finals Apr 26–30).
 - [ ] Re-check SB 26-189 (which repealed and reenacted the Colorado AI Act, SB 24-205; effective January 1, 2027) and any court challenge.
-- [ ] Confirm that Boulder County's Public Records Archive (Open Records Center) is public and has enough released requests for Module 2; shortlist candidates and update `handouts/module-2/`.
+- [ ] Choose the target agencies for the class's CORA requests (filed Fri Jan 29), check each one's CORA page and fees, decide who files and pays, and update `handouts/module-2/cora-requests.qmd`.
 - [ ] Set the rules for optional final-project CORA requests.
 - [ ] Choose the published finding(s) or local data story for Piece 1.
 - [ ] Decide the final-project rubric and the pending handout rules.
 - [ ] Decide the INFO 5871 major chapter revision: expectations, due date, and grading.
-- [ ] Decide what the required textbook contributions consist of.
+- [ ] Decide what the required Hub contributions consist of (the minimum, and whether a pull request that is not merged counts), and update `handouts/common/hub-contributions.qmd`.
 - [ ] Resolve point (4) of the syllabus's AI policy, which still mentions "the memo accompanying the final project" (the reflection memo was removed).
 - [ ] Choose the critical reading marked "a reading on…" in Week 8, and the framing and critical readings for the audit (Week 12) and proposal (Week 15) genres.
 - [ ] Check that chapter numbers in slides and handouts match the reading map in `course-design.md` (Section 8).

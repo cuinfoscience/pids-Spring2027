@@ -1,12 +1,13 @@
 ---
 title: "Piece 2: Law"
 subtitle: "Technical artifact plus written testimony. Due Fri Feb 26, 2027, 11:59 pm"
-description: "Assignment sheet for Portfolio Piece 2: choose records from an open records request, turn them into a table, and write testimony of about 1,000 words for a public hearing."
+description: "Assignment sheet for Portfolio Piece 2: combine Colorado water-rights records from CDSS with the responses to the class's CORA requests, turn them into a documented table with a data dictionary and a provenance file, and write testimony of about 1,000 words for a public hearing."
 ---
 
 | | |
 |---|---|
 | **Module** | 2: Law (Weeks 6–8) |
+| **Hub work** | Document |
 | **Pressure → value** | Exemption → oversight (as rights, duties, and remedy) |
 | **Genre** | Testimony (about 1,000 words) for a public hearing |
 | **Weight** | 15% of the course grade |
@@ -14,23 +15,28 @@ description: "Assignment sheet for Portfolio Piece 2: choose records from an ope
 
 ## The question
 
-Some systems are exempt from scrutiny by design: trade secrecy, legal carve-outs, terms of service that make research a violation, statutes that chill testing. Public interest law answers exemption with procedure: rights to records, duties to answer, and remedies when the answer is no. The Colorado Open Records Act (CORA) is one such procedure.
+Some actors are exempt from scrutiny by design: legal carve-outs, trade secrecy, and self-reporting regimes. In 2005, Congress exempted hydraulic fracturing from the Safe Drinking Water Act. In 2023, Colorado sued the EPA to stop public access to air pollution records. Public interest law answers exemption with procedure: rights to records, duties to answer, and remedies when the answer is no. The Colorado Open Records Act (CORA) is one such procedure.
 
-In this piece you work like a public interest lawyer. You **choose records from an open records request**, **turn them into a table**, and **testify** at a public hearing about what the records show, or about what was withheld.
+Colorado water law is also a body of records. Water rights, decrees, priority dates, and administrative calls decide who gets water in a dry year, and the state publishes them in Colorado's Decision Support Systems (CDSS and HydroBase). The records exist, but they are hard to read, hard to link, and easy to misread.
+
+In this piece you work like a public interest lawyer, and your Hub work is to **document**. You **combine water-rights records** with the **responses to the class's CORA requests**, turn them into a **documented table** that someone else could use, and **testify** at a public hearing about what the records show, or about what was withheld.
 
 ## Cases
 
-- **Anchors:** *Sandvig v. Barr* and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system).
-- **Counter-case:** *NJCM v. the Netherlands* (SyRI).
-- **Local case:** records that Boulder County has already released under CORA, as posted in the Public Records Archive of the county's Open Records Center.
+- **Anchors:** the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act (US); Colorado's lawsuit against the EPA over public access to air pollution records (US).
+- **Counter-cases:** *Urgenda v. the Netherlands*; Chile's Water Code, which made water rights private property, and its 2022 reform.
+- **Local case:** records-based reporting on a Boulder County wildfire (Herrick 2026, Boulder Reporting Lab).
+- **Hub case:** Colorado water law as data: water rights, decrees, and administrative calls in CDSS and HydroBase, plus the responses to the class's CORA requests. The request and response metadata (dates, outcomes, exemptions cited, fees) is data too.
 
 ## Where the records come from
 
-You **do not file new CORA requests** for this piece. The suggested source is Boulder County's **Public Records Archive**, in the county's [Open Records Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx): you choose **one or more requests** that someone else already filed and the county already answered, and you work with the released records. The archive's request and response metadata (office, dates requested and closed, outcome, redactions, exemptions cited, fees) is **data in its own right**. Board of County Commissioners agendas, minutes, and packets and county budget documents can supplement the archive. What was redacted or withheld is evidence too.
+**Water-rights records.** You pull water rights, decrees, priority dates, structures, and administrative calls from CDSS. CDSS is in the Hub's catalog (its entry is `water-state-cdss-dwr`), and three of the Hub's pipelines already pull from its REST web services. CDSS throttles requests without an API key; the instructor will say how to get a key. The Week 6 lab builds a water-rights table in SQLite.
 
-You shortlist candidate requests in part 2 of the Week 4 lab (Thursday, January 28) and commit to your choice by part 1 of the Week 6 lab (Tuesday, February 9). How to find and choose requests, what metadata to record, how to read exemptions, and the ethics of reusing records that name people are in the [guide to Boulder County's released CORA records](module-2/cora-boulder-county.qmd). Read it before the Week 4 lab.
+**The class's CORA requests.** In Week 4, the class drafts a small number of shared CORA requests to water bodies, and the class files them by **Friday, January 29**. Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses should arrive by about February 12, before the Week 7 lab. Every student uses the responses. The [CORA requests handout](module-2/cora-requests.qmd) says which bodies the class asked, what it asked for, how to read the responses and the exemptions cited, and the ethics of using records that name people. Read it before the Week 4 lab.
 
-Filing a new CORA request is an option only for the [final project](final-project.qmd), with the instructor's approval.
+The request and response metadata (agency, dates filed and answered, outcome, redactions, exemptions cited, and fees) is **data in its own right**. A late, partial, or denied response is evidence too: log it, and the instructor will say how to proceed if a response has not arrived by the Week 7 lab.
+
+You **do not file your own CORA request** for this piece. Filing your own request is an option only for the [final project](final-project.qmd), with the instructor's approval.
 
 ## What you submit
 
@@ -38,16 +44,21 @@ A piece is a **technical artifact** plus a **public text**. Both go in `piece-2/
 
 ### Technical artifact
 
-1. **A record of the request(s) you chose**, from your SQLite records tracker (exported to CSV or shown as a query in your notebook): office, dates requested and closed, outcome, redactions, exemptions cited (verbatim), and fees, with the archive URL and retrieval date.
-2. **An extraction notebook** that turns the released records (and any supplementary county records you used) into a table. Raw files stay untouched in `data/raw/`; every step to the table is in code; each row keeps a link back to the source document and page.
+1. **A water-rights table** from CDSS for the rights, structures, or stretch of river your testimony is about: rights, decrees, priority dates, structures, and administrative calls where they matter. Each row keeps its CDSS identifier, so a reader can look it up.
+2. **A table from the CORA responses**, built by an extraction notebook. Raw response files stay untouched in `data/raw/`; every step to the table is in code; each row keeps a link back to the source document and page. Include the request and response metadata from your records tracker, with exemptions cited verbatim.
+3. **A documented table** that combines the two: say how a CORA record relates to a water right, a structure, or a call, and what you could not link.
+4. **A data dictionary** for the documented table. Model it on the Hub's per-pipeline data dictionaries (for example, `pipelines/snowpack/docs/data-dictionary.md`): one section for each column, with its meaning, type, units, and allowed values, and a "Known issues" section. The catalog's own dictionary, `docs/reference/DATA-DICTIONARY.md`, is a second model.
+5. **A provenance file** for every source, modeled on the Hub's `data/processed/provenance.csv` sidecar: source, URL or request, retrieval date, hash, license or terms, and every transformation.
 
-The labs also build an evidence ledger, an exemptions log, and a remedy and escalation ledger. Use them if they help your testimony; they are not required parts of the piece.
+The labs also build an evidence ledger for one water right or administrative call (what you know, from where, and what you cannot learn) and an exemptions log. Use them if they help your testimony; they are not required parts of the piece.
 
-Do not commit personal information about private individuals that appears in released records, including requesters' names. Say what you removed and why in your README.
+Do not commit personal information about private individuals from the CORA responses, including requesters' names. Water-rights records often name owners, and many owners are private people: use water-right or structure identifiers as keys, and include an owner's name only if your argument needs it. Say what you removed or kept, and why, in your README.
+
+If your work shows a gap in the Hub's own documentation (for example, a CDSS field that a pipeline's data dictionary does not explain), a pull request that fixes it is a good Hub contribution. See [Hub contributions](common/hub-contributions.qmd). A pull request is not a required part of this piece.
 
 ### Public text: testimony
 
-**Written testimony of about 1,000 words** for a **public hearing** before a body that can act on what you found: for example, the Boulder County Board of County Commissioners, a city council, or a legislative committee. Name the body and the hearing (or the kind of hearing) you are writing for, and follow the format of written testimony (Book Ch 17, testimony): who you are, what you are asking for, the evidence, and the specific action the body can take.
+**Written testimony of about 1,000 words** for a **public hearing** before a body that can act on what you found: for example, a committee of the Colorado General Assembly, the Colorado Water Conservation Board, a board of county commissioners, or a city council. Name the body and the hearing (or the kind of hearing) you are writing for, and follow the format of written testimony (Book Ch 17, testimony): who you are, what you are asking for, the evidence, and the specific action the body can take.
 
 You are not required to testify at a real hearing. If you want to, talk with the instructor first.
 <!-- TODO: instructor decision pending. The rule to ask before testifying for
@@ -63,22 +74,25 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| **Thu Jan 28** | Seminar: Enclosure cases. [Lab, Week 4](labs/lab-week-04.qmd), part 2: browse the Public Records Archive | Ch 7 | You have a shortlist of two or three released requests from Boulder County's Public Records Archive. |
-| Tue Feb 9 | Seminar: Exemption: who must answer? [Lab: the records tracker](labs/lab-week-06.qmd), part 1 | Ch 4 (exemption), Ch 7 | Reading response on Pasquale (2016) posted. You have chosen your request(s) and downloaded the released records. Your tracker holds their metadata from the archive. |
-| **Thu Feb 11** | Seminar: Critique: automating inequality. [Lab: the evidence ledger](labs/lab-week-06.qmd), part 2 | Ch 7 and Ch 4 tutorials | Read Eubanks (2018). Evidence ledger started; you know which corpus you will extract. |
-| Tue Feb 16 | Seminar: Oversight as remedy. [Lab: from released PDFs to a table](labs/lab-week-07.qmd), part 1 | Ch 4 (oversight), Ch 7 tutorial | Reading response posted. Extraction notebook produces your table. |
-| **Thu Feb 18** | Seminar: Critique: who practices public interest law. [Lab: exemptions and remedy](labs/lab-week-07.qmd), part 2 | Ch 4 and Ch 7 tutorials | Read Nielsen and Albiston (2006). Exemptions logged; remedy and escalation ledger drafted. Listed the remedy paths that exist for your case. |
-| **Tue Feb 23** | Seminar: Testimony. Studio: Piece 2 | Ch 17 | Reading response posted. Draft written testimony; chose the hearing body and the ask; practiced delivery in a small group. |
+| **Thu Jan 28** | Seminar: Enclosure cases. [Lab, Week 4](labs/lab-week-04.qmd), part 2: draft the class's CORA requests | Ch 7 | You helped draft the class's CORA requests to water bodies. |
+| **Fri Jan 29** | | | **The class CORA requests are filed.** |
+| Tue Feb 9 | Seminar: Exemption: who must answer? [Lab: a water-rights table](labs/lab-week-06.qmd), part 1 | Ch 4 (exemption), Ch 7 | Reading response on Pasquale (2015) posted. A water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures. |
+| **Thu Feb 11** | Seminar: Critique: who bears the harm? [Lab: an evidence ledger](labs/lab-week-06.qmd), part 2 | Ch 4 and Ch 7 tutorials | Read the United Church of Christ Commission for Racial Justice (1987) report. Evidence ledger started for one water right or call. Chose the rights, structures, or stretch of river your testimony is about. |
+| Tue Feb 16 | Seminar: Oversight as remedy. [Lab: from CORA responses to a table](labs/lab-week-07.qmd), part 1 | Ch 4 (oversight) | Reading response posted. CORA responses saved in `data/raw/`; extraction notebook produces a table; request metadata logged. |
+| **Thu Feb 18** | Seminar: Critique: who practices public interest law. [Lab: a data dictionary and a provenance file](labs/lab-week-07.qmd), part 2 | Hub: `docs/reference/DATA-DICTIONARY.md` | Read Nielsen and Albiston (2006). Documented table, data dictionary, and provenance file drafted. Exemptions cited are logged. |
+| **Tue Feb 23** | Seminar: Testimony, with a guest. Studio: Piece 2 | Ch 17 | Reading response posted. Draft written testimony; chose the hearing body and the ask; practiced delivery in a small group. |
 | Thu Feb 25 | No class: Midsemester Reading Day | | Finish the piece. |
 | **Fri Feb 26** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist
 
 - [ ] `piece-2/README.md` says what to install, what to run, and what you will see, and ends with an AI-use disclosure.
-- [ ] The record of the request(s) you chose is in the folder, with archive URLs and retrieval dates.
-- [ ] Raw released (and any supplementary) files are in `data/raw/`, unchanged, or described with retrieval instructions and hashes if they should not be redistributed.
-- [ ] The extraction notebook runs from a fresh clone and produces your table, with each row traceable to a document and page.
-- [ ] No personal information about private individuals is committed.
+- [ ] The water-rights table keeps a CDSS identifier on every row.
+- [ ] Raw CORA response files are in `data/raw/`, unchanged, or described with retrieval instructions and hashes if they should not be redistributed.
+- [ ] The extraction notebook runs from a fresh clone and produces your tables, with each CORA row traceable to a document and page.
+- [ ] The request and response metadata, with exemptions cited verbatim, is in the folder.
+- [ ] The documented table has a data dictionary (one section for each column, plus known issues) and a provenance file.
+- [ ] No personal information about private individuals is committed without a stated reason.
 - [ ] `public-text.md` holds about 1,000 words of written testimony for a named body at a public hearing, with a specific ask.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-2/` at your final commit.
 

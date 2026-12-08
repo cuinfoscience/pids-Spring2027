@@ -1,0 +1,193 @@
+---
+title: "Hub contributions"
+subtitle: "Your required pull requests to the Colorado Environmental Data Hub"
+description: "Why and how to contribute to the Colorado Environmental Data Hub: kinds of contribution by module, the Hub's rules, issue and pull request skeletons, pull request mechanics, and review."
+---
+
+The **Colorado Environmental Data Hub** is an open-source CUPIDS Lab repository at [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data), under the MIT License. It has a documented catalog of Colorado environmental data sources (`docs/planning/colorado_environmental_data_sources.json`) and four data pipelines under `pipelines/`: `reservoir-storage`, `streamflow`, `snowpack`, and `climate-stations`, plus a shared `_core` library. This term we use the Hub and improve it together. **Pull requests to the Hub are required** and count toward participation. They replace the textbook contributions of earlier terms. This page explains how to propose, open, and review a contribution.
+
+Graduate students (INFO 5871) also submit a **major revision of a textbook chapter**; see the [graduate chapter revision](graduate-chapter-revision.qmd) handout.
+
+## Why you, and why now
+
+The Hub is real infrastructure that real people use, and it has the weaknesses of a young project:
+
+- **Documentation that says more than the code does.** The Hub's own quality audit of June 22, 2026 (in `audits/qa/`) found a reservoir reconciliation that the documentation called done but that was a stub, impossible values in the data, and a bug that confused zeros with missing values.
+- **Sources that decay.** A portal moves, an endpoint changes, a dataset is retired. The catalog's `erosion_flag` and `enclosure_flag` fields record some of this, but nobody checks them every week.
+- **Steps that only the author knows.** A pipeline README that skips the step where a first-time user gets stuck.
+
+You use the Hub's data in every lab and every piece. That makes you its best tester. The question that starts every good contribution is: **where did the Hub fail me, or fail the public interest task I was working on?**
+
+## Scope
+
+Contribute to the **catalog** and the **four pipelines** (and their documentation). The Hub's planned news corpus is **out of scope** for this course: its `docs/planning/ROADMAP.md` blocks the ingestion of article text or journalist records until its codebook, fair-use review, and privacy gates are met. Do not add news articles, article text, or records about journalists to the Hub.
+
+## The Hub's rules
+
+Every contribution follows the Hub's own rules. Read these files in full before you open your first issue:
+
+- [`AGENTS.md`](https://github.com/CUPIDS-Lab/co-water-data/blob/main/AGENTS.md): the non-negotiables. Raw data is immutable: never edit a pipeline's `data/original/` or `data/lookups/` in place. Provenance lives with the data. Secrets never land in the repository.
+- [`CONTRIBUTING.md`](https://github.com/CUPIDS-Lab/co-water-data/blob/main/CONTRIBUTING.md): environment setup with `uv`, branch names, commit messages that explain *why*, thin notebooks over a tested `src/<pkg>/` package, and the pull request checklist.
+- [`CODE_OF_CONDUCT.md`](https://github.com/CUPIDS-Lab/co-water-data/blob/main/CODE_OF_CONDUCT.md): community norms.
+- [`docs/governance/ROLES.md`](https://github.com/CUPIDS-Lab/co-water-data/blob/main/docs/governance/ROLES.md) and [`.github/CODEOWNERS`](https://github.com/CUPIDS-Lab/co-water-data/blob/main/.github/CODEOWNERS): who reviews which paths.
+- [`docs/governance/GOVERNANCE.md`](https://github.com/CUPIDS-Lab/co-water-data/blob/main/docs/governance/GOVERNANCE.md): access tiers, retention, and how decisions are made.
+
+Some of the Hub's documents still name the repository `co-environmental-data`, its earlier name. GitHub redirects the old name. Use `CUPIDS-Lab/co-water-data`.
+
+The course adds three rules of its own:
+
+- **No em-dashes** in your prose (course style).
+- **Disclose AI use** in the pull request description, on the **AI assistance** line (see the course AI policy in the syllabus).
+- **Pull requests are public.** Do not put anything in an issue, a commit, or a pull request that you would not want a stranger, an agency, or a future employer to read.
+
+## Kinds of contribution
+
+Most good contributions come from something that happened to you in a lab or a piece. Each module's work suggests a kind.
+
+| Module | Hub work | You noticed... | Your contribution |
+|---|---|---|---|
+| Any | | A typo, a broken link, an unclear sentence | A small fix (no issue needed) |
+| Opening | Join | A catalog source that is at risk of disappearing | A Wayback Machine capture recorded in the catalog entry, or a `good-first-issue` task |
+| M1 Journalism | Collect | A pipeline does not pull the data a Colorado story used, or a catalog source has no collector | A fix to a pipeline, or a responsible collector with a provenance record |
+| M2 Law | Document | A field, code, or table that nobody defined | Entries in `docs/reference/DATA-DICTIONARY.md` or a pipeline's `docs/data-dictionary.md`; a `decision-log.md` entry |
+| M3 Assurance | Verify | A number that does not match its agency source, or an impossible value | A reconciliation, a range or regression test, or a post-incident note |
+| M4 Planning | Sustain | A dead link, a retired endpoint, a wrong flag | A link-rot fix with a Wayback recovery; a corrected `erosion_flag` or `enclosure_flag` with evidence; a datasheet section |
+| Any | | A classmate's pull request needs a second pair of eyes | A substantive review (see below) |
+
+A contribution should be **one concern**: the Hub's `CONTRIBUTING.md` asks for small, focused pull requests.
+
+## Proposing a contribution: the issue
+
+- **Typos and small fixes:** open a pull request directly.
+- **Anything larger** (a new test, a new collector, a change to the catalog's fields, a new pipeline): open an issue first, explain the change, and wait for a maintainer to respond before you write code.
+
+To open an issue:
+
+1. Search the [open issues](https://github.com/CUPIDS-Lab/co-water-data/issues) and pull requests first. If someone already proposed your idea, comment on theirs and pick a different one, or propose to divide the work. Issues labeled `good-first-issue` are a good first landing.
+2. Click **New issue**. Title it with the part of the Hub and the change, for example `snowpack: add a range test for snow water equivalent`.
+3. Paste the skeleton below and replace each bracketed prompt.
+
+```markdown
+**Part of the Hub:** [the catalog entry (its id and name), or the pipeline and
+file, for example `pipelines/snowpack/src/...`]
+
+**Kind of contribution:** [collect / document / verify / sustain / other]
+
+**What happened:** [what you were doing (lab, piece), what the Hub said or
+did, and what went wrong or was missing. Paste the command, output, error,
+or record.]
+
+**Who it affects:** [one sentence: which users hit this, and how badly]
+
+**Proposed change:** [what you will change, how you will test it, and what
+evidence (source URL, retrieval date, archived copy) supports it]
+
+**Data and license:** [where any new data comes from, and its terms]
+
+**AI assistance:** [none, or the tool and what it did]
+```
+
+4. The instructor responds on the issue. Expect a request to narrow the scope; that is normal. Start once the issue is approved.
+
+## Working on a branch
+
+You do not have write access to the Hub, so you work on a **fork**. You made the fork in the [setup handout](setup.qmd). Start each contribution from the latest `main`, in a branch named with the Hub's kind prefix: `data/<slug>`, `docs/<slug>`, `fix/<slug>`, or `scaffold/<slug>`.
+
+```bash
+cd ~/pids/co-water-data
+git fetch upstream
+git switch -c fix/snowpack-swe-range-test upstream/main
+```
+
+If `git fetch upstream` fails, add the remote once: `git remote add upstream https://github.com/CUPIDS-Lab/co-water-data.git`.
+
+While you work:
+
+- **Set up only the pipeline you change.** In `pipelines/<name>/`, run `uv sync`, then `uv run pytest` to confirm that the tests pass before you start.
+- **Never edit `data/original/` or `data/lookups/` in place.** Derived data must be regenerable from the source.
+- **Keep secrets out.** API keys (for example `CDSS_API_KEY`) go in a git-ignored `.env`, never in code or a notebook.
+- **Run `nbstripout --install` once** if you touch a notebook, so its outputs are stripped.
+- **Commit small and often,** with messages that explain why.
+
+## Opening the pull request
+
+### Before you open it
+
+In the pipeline you changed:
+
+```bash
+uv run pytest                 # the tests pass in a clean `uv sync` environment
+git diff --stat upstream/main # only the files you meant to change
+```
+
+Then work through the checklist in the Hub's `.github/PULL_REQUEST_TEMPLATE.md`: nothing under `data/original/` or `data/lookups/` edited in place, no secrets, docs updated (`README.md`, `DATA-DICTIONARY.md`, `decision-log.md`, `CHANGELOG.md`) for any change a user would notice.
+
+### Open it
+
+```bash
+git push -u origin fix/snowpack-swe-range-test
+gh pr create --repo CUPIDS-Lab/co-water-data --base main --web
+```
+
+With GitHub Desktop: click **Push origin**, then **Create Pull Request**. Check that the **base repository** is `CUPIDS-Lab/co-water-data` and the base branch is `main`, not your own fork.
+
+Give the pull request a title that names the change: not "Update pipeline.py" but "snowpack: add a range test for snow water equivalent". GitHub fills the description with the Hub's template. Fill in its **Summary** (what changed and, more importantly, why), write `Closes #` and your issue number, tick the checklist, and add one line at the end:
+
+```markdown
+**AI assistance:** [none, or the tool and what it did]
+```
+
+### Respond to review
+
+`.github/CODEOWNERS` requests a review from the owner of the paths you changed. Classmates review too. For each comment, either push a commit that addresses it or reply with your reasoning. Push follow-up commits to the **same branch**; do not open a new pull request for revisions. Do not merge your own pull request. A maintainer merges approved contributions.
+
+## The Hub showcase
+
+At the Hub showcase and final studio (Thursday, April 22) you present your contributions to the Hub: **what you changed, why, and what the Hub still gets wrong.** The last part is not optional. A contributor who has spent time inside a pipeline knows its remaining weaknesses better than anyone.
+
+<!-- TODO: verify with instructor. Set the presentation length and format for
+the April 22 showcase. -->
+
+## Reviewing classmates' pull requests
+
+Review is half the work of an open-source project, and it is how you learn the Hub's rules fastest. Find open pull requests on the Hub's [pull requests page](https://github.com/CUPIDS-Lab/co-water-data/pulls).
+
+1. Open the pull request and click **Files changed**. Comment on specific lines whenever you can.
+2. **Run it** if you can: `gh pr checkout <number> --repo CUPIDS-Lab/co-water-data`, then `uv sync` and `uv run pytest` in the pipeline. A review that says "I ran it and got X" is worth more than ten style notes.
+3. **Check the evidence:** open the source URLs and archived copies the pull request cites.
+4. Click **Review changes**, write a summary, and choose **Comment**, **Approve**, or **Request changes**.
+
+A review skeleton you can paste into the summary:
+
+```markdown
+**I ran:** [what you ran and what happened, or why you could not run it]
+
+**Evidence checked:** [which sources, and whether they say what the change claims]
+
+**Must fix before merge:**
+- [specific, with line references]
+
+**Nice to have:**
+- [specific]
+
+**Verdict:** [approve / approve after must-fix items / needs another round]
+```
+
+"Looks good to me!" is not a substantive review.
+
+## How contributions count
+
+Hub contributions are part of **participation (15% of your grade)**, along with reading responses, discussion, and labs. You are assessed on the quality of what you contribute, not on how many lines you changed. A tightly scoped change that runs, cites its evidence, and names its own limits is the target.
+
+<!-- TODO: verify with instructor. Post on Canvas how the components of
+participation are weighted, the minimum number of Hub contributions, and
+whether a pull request that is not merged counts. -->
+
+Things that earn little or no credit:
+
+- **Code you did not run.** If the tests do not pass on your machine, say so in the pull request.
+- **Unverified claims.** Every source URL, flag change, or number must be one you checked.
+- **Undisclosed AI use.** Using a tool is allowed under the course AI policy when you disclose it. Passing off generated code or prose as your own is an Honor Code matter.
+- **Scope sprawl.** A pull request that changes three things at once gets sent back to be split.
+- **Out-of-scope work.** Nothing for the news corpus.
+- **Duplicates.** Check open issues and pull requests before you start.

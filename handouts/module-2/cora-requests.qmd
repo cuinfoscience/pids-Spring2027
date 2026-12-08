@@ -1,0 +1,167 @@
+---
+title: "The class's CORA requests"
+subtitle: "A practical guide for Module 2 and Piece 2"
+description: "What CORA is, how the class drafts and files a few shared requests to Colorado water bodies, how to track them, what metadata to record, how to read exemptions, and the ethics of reusing records that name people."
+---
+
+Piece 2 asks you to **document** Colorado water law as data. You work with two kinds of records. The first is water rights, decrees, and administrative calls from Colorado's Decision Support Systems (CDSS and HydroBase), which you load in the [Week 6 lab](../labs/lab-week-06.qmd). The second is the responses to a **few shared requests that the class files together** under the Colorado Open Records Act. This guide covers the second kind: how the class drafts and files the requests, how you track them, and how you turn the responses and their metadata into evidence. Book Chapter 7 (law), on CORA and its tutorials, covers the legal and analytical side, and Chapter 4 (exemption and oversight) covers exemptions and remedy; read them too.
+
+> **Where the facts come from.** The general CORA rules below come from the
+> statute. Each agency has its own procedures, portal, and fees. Before the
+> class files, check each target agency's current CORA page. If anything here
+> disagrees with the statute or with an agency's current pages, they win.
+
+<!-- TODO: verify before the term. Choose the target agencies, check each
+one's CORA page and portal, decide who files and who pays any fees
+(course design, Section 9). -->
+
+## What CORA is
+
+The **Colorado Open Records Act** (CORA), C.R.S. 24-72-200.1 et seq., makes the records of Colorado state and local governments open to public inspection unless a specific exception applies. It covers state agencies, and it covers local public bodies such as cities, counties, and special districts. It is Colorado's counterpart to the federal Freedom of Information Act, and it differs from FOIA in ways that matter: shorter deadlines, a different list of exceptions, and fees for staff time. Book Chapter 7 explains why those differences matter.
+
+Three things to keep in mind:
+
+- **CORA covers existing records.** An agency does not have to create a record, compile a new dataset, or reformat data for a requester. Ask for records that already exist.
+- **A request is a negotiation, not a transaction.** A response may be partial, redacted, delayed, narrowed after a cost estimate, or closed without records. Every step of that negotiation is evidence.
+- **Redactions and withholdings are data.** Which exceptions an agency cites, and for which kinds of records, is evidence about how it governs access. Log it.
+
+## The general rules
+
+- **Timelines.** An agency typically has **three working days** to respond, and it can extend that by up to **seven more working days** when extenuating circumstances apply. A cost estimate or a request for clarification adds time.
+- **Fees.** Agencies may charge for research and retrieval time after a **free first hour**, at an hourly rate capped by statute, plus a per-page charge for copies. An agency may ask for a deposit before it starts.
+- **A request must say what it is.** Name the Colorado Open Records Act (or "CORA"), describe the records, and give a name and a way to reply. Many agencies require their own online portal.
+
+These rules are the yardstick for the response metadata: a request answered in two working days, one answered after an extension, and one that stopped at a cost estimate tell three different stories about access.
+
+## Why the class files together
+
+The class files **a few shared requests**, not one request per student. That keeps the burden on records staff small, keeps the fees small, and gives everyone the same responses to document from different angles. The requests go to **Colorado water bodies** whose records bear on the Hub's data: how water is measured, administered, reported, or managed.
+
+Candidate kinds of target (the instructor chooses the final list):
+
+- a **state agency** that administers water rights or measures water, for example the Colorado Division of Water Resources;
+- a **state agency** that monitors or regulates water quality, for example the Colorado Department of Public Health and Environment's Water Quality Control Division;
+- a **local water provider or district** that publishes data the Hub uses or could use.
+
+Good requests ask for records about a **data system or a data product**: how a gauge network or a dataset is maintained, quality-checked, corrected, or retired; contracts and statements of work with the vendors who run a monitoring network; internal standards or procedures for publishing data; or correspondence-free records such as logs, policies, and data-sharing agreements.
+
+### The timeline
+
+| When | What |
+|---|---|
+| Thu Jan 28 (Week 4 lab, part 2) | Draft the requests together in class |
+| **Fri Jan 29** | **The class's requests are filed** |
+| Early February | Responses, estimates, and clarification requests arrive; log every event |
+| Tue Feb 16 (Week 7 lab, part 1) | Extract tables and text from the responses |
+| Thu Feb 18 (Week 7 lab, part 2) | A data dictionary, a provenance file, and a log of the exemptions cited |
+| Fri Feb 26 | Piece 2 due |
+
+Filing on January 29 gives the agencies their deadlines, plus extensions, plus some slack, before Week 7. If a response is late or does not arrive, the delay is itself a finding: record it, and build Piece 2 on the water-rights records and on what the process shows.
+
+<!-- TODO: instructor decision pending. Say who files each request (the
+instructor in the course's name, or named students), how responses are shared
+with the class, and who pays any fees. -->
+
+## Scoping a request narrowly
+
+A narrow request comes back faster, costs less, and is harder to refuse. Name the **office**; the **type of record** (contract, statement of work, data-sharing agreement, procedure, quality-control log, policy); the **subject**, as specifically as you can; a **date range**, as short as your question allows; and the **format** (electronic copies, in the format the agency already keeps them).
+
+> Too broad: "All records about water data."
+>
+> Narrow: "Written procedures, in effect between January 1, 2024 and the date
+> of this request, for the quality review and correction of published
+> streamflow records from [named gauge network]."
+
+Ask for documents, not answers; avoid "all e-mails mentioning X"; and write as if the request will be public, because it may be.
+
+### Letter template
+
+Replace each bracketed part. If the agency uses a portal, paste the text into its request description.
+
+```text
+This is a request under the Colorado Open Records Act (CORA),
+C.R.S. 24-72-200.1 et seq.
+
+I request copies of the following records maintained by [agency and office]:
+
+1. [Record type] concerning [specific subject], dated or in effect between
+   [start date] and [end date or "the date of this request"].
+2. [Second record type, if needed, with the same subject and date range.]
+
+I request electronic copies, in the format in which the agency maintains them.
+
+If the estimated cost of research and retrieval exceeds the free first hour,
+please send the estimate before proceeding so that I can narrow the request.
+
+If any record or part of a record is withheld or redacted, please identify the
+legal basis for each withholding or redaction and release all reasonably
+segregable non-exempt portions.
+
+Thank you for your help.
+
+[Name of the requester, per the instructor's guidance]
+[Organization, if any]
+[E-mail address]
+```
+
+The required elements (a name, a contact address, the words "Colorado Open Records Act" or "CORA," and a description of the records) are all in the template. Do not remove them.
+
+## What metadata to record
+
+The request and response metadata is data in its own right. Keep one shared **tracker** for the class's requests, and log every event the day it happens:
+
+| What | Fields |
+|---|---|
+| **The request** | Agency, office, request identifier, date filed, the request text as filed |
+| **The response** | Date of each response, outcome (released in full, in part, no records, withdrawn, closed), number of documents and pages released |
+| **Redactions and withholdings** | Each exception or ground cited, verbatim, and which documents it applied to |
+| **Fees** | Any estimate, deposit, or fee, and the amount |
+| **Process** | Any extension, clarification, or narrowing, with dates |
+| **Retrieval** | Where each file came from, the date you saved it, and a SHA-256 hash of each file |
+
+Two habits make the tracker useful as evidence:
+
+- **Log the agency's words, not your summary.** Paste the stated reason for a redaction or an extension exactly.
+- **Log dates, so you can count working days.** Whether a response was timely is a claim you may make in testimony; the tracker is where you prove it.
+
+When a response does not say something (for example, which exception it relies on), record that it is missing. That is itself a finding about what the public can learn.
+
+## Reading exemptions
+
+When a released record is redacted or a record is withheld, the agency should say why. In the exemptions log you make in part 2 of the [Week 7 lab](../labs/lab-week-07.qmd):
+
+1. Record each ground the agency cited, **verbatim**, and which documents and pages it applied to.
+2. Match each ground to the provision of CORA (or another statute) it invokes, using Book Chapter 7. If you cannot tell which provision a ground invokes, log that.
+3. Check whether non-exempt portions were released. A whole document withheld for a reason that seems to apply to only part of it is worth noting.
+4. Count: which grounds are cited, for which kinds of records, by which agency?
+5. **Ask what remedy exists.** CORA provides for review by a court when a requester is denied. In this course you **document** that path, who holds it, and what it would cost; you do not pursue it.
+
+## Connecting the responses to the Hub
+
+The responses are most useful next to the data. For each response, ask:
+
+- Which **catalog entry** or **pipeline** in the Hub does it bear on?
+- Does it explain a field, a code, a correction, or a gap that the Hub's data dictionary leaves undefined? If so, that is a candidate [Hub contribution](../common/hub-contributions.qmd): a data-dictionary entry or a `decision-log.md` note, with the response as the cited source.
+- Does it show that a source is more enclosed (available only by request) or more eroded than the catalog's flags say? Then the flag may need a correction, with evidence.
+
+Do not commit the released files themselves to the Hub. A citation, a retrieval date, and a hash are enough; the files stay in the course's private space.
+
+## Ethics of reusing records that name people
+
+Released records were released for a public purpose. Reusing them is legal, but it carries responsibilities, especially when the records name people.
+
+- **Private individuals stay out of your repository and out of the Hub.** Do not commit names, addresses, contact details, or other personal information about private individuals that appear in released records. Remove it in code, keep the removal reproducible, and describe what you removed and why in your piece's README.
+- **Water-rights holders can be private people.** CDSS publishes owner names for many water rights. You may use them in analysis, but do not feature a private owner in a public text unless your argument needs it.
+- **Public officials acting in their public role are different,** but name them only when your argument needs it, and never for a personal matter.
+- **Context travels with the record.** A record answered a specific question on a specific date. Say what was asked and when, and do not present a partial release as the whole story.
+
+## Etiquette toward records staff
+
+Records staff are public servants doing a demanding job under statutory deadlines. They are not the adversary.
+
+- **Be precise.** A clear request is the most respectful thing you can send.
+- **Be prompt.** Answer clarification requests the same day if you can; an agency may close a request whose requester does not answer.
+- **Use one channel:** the agency's portal or the address it names.
+- **Be courteous in writing,** especially when you disagree. Your messages are public records too.
+- **Do not use generative AI to draft or send requests in bulk.** A request must be one the class scoped, read, and can stand behind.
+- **Do not file extra requests on your own** for this course without the instructor's approval.

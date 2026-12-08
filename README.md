@@ -5,25 +5,26 @@ Course materials for **INFO 4871 / INFO 5871: Public Interest Data Science**, Un
 - **Meets:** Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027), in [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824)
 - **Instructor:** Brian Keegan, Ph.D. · <brian.keegan@colorado.edu>
 - **Office hours:** Tuesdays and Thursdays, 11:00 am–12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office)
-- **Textbook:** the open-source [Public Interest Data Science book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book), which we read and revise together
+- **Textbook:** the open-source [Public Interest Data Science book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)
+- **Shared project:** the Colorado Environmental Data Hub, [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data) (MIT License)
 - **Website:** <https://cuinfoscience.github.io/pids-Spring2027/> (published from `main` by GitHub Actions)
 
 ## Design at a glance
 
-Four three-week modules. Each borrows one public interest lineage and ends in one portfolio piece: a technical artifact plus a public text in the lineage's genre. The final project deepens one piece and recasts it in a new genre. Every meeting pairs about 30 minutes of seminar (Tuesday: the framing reading; Thursday: the critical reading and the week's cases) with about 45 minutes of lab, and each lab runs in two parts (start Tuesday, finish Thursday).
+Four three-week modules, with an environmental theme throughout. The opening weeks introduce data rescue and data liberation alongside public interest data infrastructuring. One real project, the Colorado Environmental Data Hub, runs through the term: students collect, document, verify, sustain, and apply its data, and contribute to it through pull requests. Each module borrows one public interest lineage and ends in one portfolio piece: a technical artifact made with Hub data plus a public text in the lineage's genre. The final project deepens one piece and recasts it in a new genre. Every meeting pairs about 30 minutes of seminar (Tuesday: the framing reading; Thursday: the critical reading and the week's cases) with about 45 minutes of lab, and each lab runs in two parts (start Tuesday, finish Thursday).
 
-| Module | Weeks | Lineage | Pressure → value | Genre |
-|---|---|---|---|---|
-| Opening | 1–2 | All five | All six, introduced | |
-| M1 | 3–5 | Journalism | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Law | Exemption → oversight | Testimony |
-| M3 | 9–10, 12 | Assurance (accounting + engineering) | Audit-washing → oversight | Audit |
-| M4 | 13–15 | Planning | Erosion → ownership | Proposal |
-| Closing | 16 | | Limits of the framework | |
+| Module | Weeks | Lineage | Hub work | Pressure → value | Genre |
+|---|---|---|---|---|---|
+| Opening | 1–2 | All five | Join | All six, introduced | |
+| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed |
+| M2 | 6–8 | Law | Document | Exemption → oversight | Testimony |
+| M3 | 9–10, 12 | Assurance (accounting + engineering) | Verify | Audit-washing → oversight | Audit |
+| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal |
+| Closing | 16 | | Apply | Limits of the framework | |
 
-The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. The framing and critical readings for the audit (Week 12) and proposal (Week 15) genres are placeholders, still TBD.
+The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. In the last week of each module, Tuesday's seminar is a guest lecture (guests to be confirmed). The critical reading for the audit genre (Week 12) is still TBD.
 
-Grading: participation including reading responses (due before each Tuesday), lab work, and required contributions to the course textbook (15%; INFO 5871 students also submit a major revision of a textbook chapter), four pieces (4 × 15%), final project (25%).
+Grading: participation including reading responses (due before each Tuesday), lab work, and pull requests to the Hub (15%; INFO 5871 students also submit a major revision of a textbook chapter), four pieces (4 × 15%), final project (25%).
 
 **[`syllabus/syllabus.tex`](syllabus/syllabus.tex) is canonical.** Change it first, then [`docs/course-design.md`](docs/course-design.md) (the expanded design), then the slides, handouts, and site pages.
 
@@ -31,7 +32,8 @@ Grading: participation including reading responses (due before each Tuesday), la
 
 | Path | Contents |
 |---|---|
-| [`docs/`](docs/) | Course design specification and maintainer documentation |
+| [`docs/`](docs/) | Course design specification, environmental materials (news, extensions, guest leads), research notes, and maintainer documentation |
+| [`references.bib`](references.bib) | The course bibliography, used by the syllabus and the course design |
 | [`syllabus/`](syllabus/) | LaTeX syllabus source (`syllabus.tex`, `mako-mem.sty`) and the built `syllabus.pdf` |
 | [`slides/`](slides/) | Quarto reveal.js outline decks, one per meeting, in `week-NN/` folders |
 | [`handouts/`](handouts/) | Piece assignments, the final project, labs, setup, and guides |

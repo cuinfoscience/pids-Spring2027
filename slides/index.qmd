@@ -3,69 +3,69 @@ title: "Slides"
 subtitle: "Outline decks for all 28 class meetings"
 ---
 
-Each class meeting has an outline deck (Quarto reveal.js). Every meeting is a hybrid: about 30 minutes of seminar on the readings and cases, then about 45 minutes of lab that follows a tutorial in the companion textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts, started on Tuesday and finished on Thursday. In the last week of each module, Tuesday's lab becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for the portfolio piece (in Week 8, the studio follows a 30-minute seminar on Tuesday). Reading responses (about 150 words) are due before each Tuesday. There is no class on Thu Feb 25 (Midsemester Reading Day) or during Week 11 (Spring Break, March 16 and 18).
+Each class meeting has an outline deck (Quarto reveal.js). Every meeting is a hybrid: about 30 minutes of seminar on the readings and cases, then about 45 minutes of lab on the Colorado Environmental Data Hub ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)) that follows a tutorial in the companion textbook or the Hub's documentation. All cases are environmental. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts, started on Tuesday and finished on Thursday. In the last week of each module, Tuesday's seminar is a guest lecture by a practitioner of the module's genre, Tuesday's lab becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for the portfolio piece (in Week 8, the studio follows a 30-minute seminar on Tuesday). Reading responses (about 150 words) are due before each Tuesday. There is no class on Thu Feb 25 (Midsemester Reading Day) or during Week 11 (Spring Break, March 16 and 18).
 
 Press `S` in a deck for speaker notes, `F` for full screen, and `Esc` for the slide overview.
 
-## Opening: the contested public interest
+## Opening: the contested public interest, rescue, and liberation
 
 | Week | Date | Deck | Seminar | Lab, workshop, or studio |
 |---|---|---|---|---|
-| 1 | Thu Jan 7 | [Deck](week-01/2027-01-07-thu.html) | What is "the public interest," and who gets to say? | Lab: start the setup handout |
-| 2 | Tue Jan 12 | [Deck](week-02/2027-01-12-tue.html) | Public interest data infrastructuring | Lab, part 1: first request |
-| 2 | Thu Jan 14 | [Deck](week-02/2027-01-14-thu.html) | Public interest technology and data for good | Lab, part 2: a minimum viable installed base; an introduction pull request |
+| 1 | Thu Jan 7 | [Deck](week-01/2027-01-07-thu.html) | What is "the public interest," and who gets to say? | Lab: start the setup handout; run a Hub pipeline in demo mode |
+| 2 | Tue Jan 12 | [Deck](week-02/2027-01-12-tue.html) | Public interest data infrastructuring | Lab, part 1: first request to a catalog source |
+| 2 | Thu Jan 14 | [Deck](week-02/2027-01-14-thu.html) | Data rescue and data liberation | Lab, part 2: a Wayback capture of an at-risk source; a first pull request to the Hub |
 
-## Module 1: Journalism (Piece 1 due Fri Feb 5)
+## Module 1: Journalism, collect (Piece 1 due Fri Feb 5)
 
 | Week | Date | Deck | Seminar | Lab, workshop, or studio |
 |---|---|---|---|---|
-| 3 | Tue Jan 19 | [Deck](week-03/2027-01-19-tue.html) | Enclosure and the watchdog | Lab, part 1: reproduce "Machine Bias" |
-| 3 | Thu Jan 21 | [Deck](week-03/2027-01-21-thu.html) | Critique: the rejoinder and data refusal | Lab, part 2: apply the rejoinder; document divergences |
-| 4 | Tue Jan 26 | [Deck](week-04/2027-01-26-tue.html) | Openness: posting is not publishing | Lab, part 1: a responsible scraper |
-| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Enclosure cases | Lab, part 2: a city dataset; preview Module 2 |
-| 5 | Tue Feb 2 | [Deck](week-05/2027-02-02-tue.html) | The op-ed | Workshop: outline and pitch your op-ed |
+| 3 | Tue Jan 19 | [Deck](week-03/2027-01-19-tue.html) | Enclosure and the watchdog | Lab, part 1: reproduce a Colorado water story |
+| 3 | Thu Jan 21 | [Deck](week-03/2027-01-21-thu.html) | Critique: self-reported data and data refusal | Lab, part 2: document divergences |
+| 4 | Tue Jan 26 | [Deck](week-04/2027-01-26-tue.html) | Openness: posting is not publishing | Lab, part 1: a responsible collector |
+| 4 | Thu Jan 28 | [Deck](week-04/2027-01-28-thu.html) | Enclosure cases | Lab, part 2: a second catalog source; draft the class's CORA requests |
+| 5 | Tue Feb 2 | [Deck](week-05/2027-02-02-tue.html) | The op-ed, with a guest | Workshop: outline and pitch your op-ed |
 | 5 | Thu Feb 4 | [Deck](week-05/2027-02-04-thu.html) | (none) | Studio: Piece 1 (full 75 minutes) |
 
-## Module 2: Law (Piece 2 due Fri Feb 26)
+## Module 2: Law, document (Piece 2 due Fri Feb 26)
 
 | Week | Date | Deck | Seminar | Lab, workshop, or studio |
 |---|---|---|---|---|
-| 6 | Tue Feb 9 | [Deck](week-06/2027-02-09-tue.html) | Exemption: who must answer? | Lab, part 1: the records tracker |
-| 6 | Thu Feb 11 | [Deck](week-06/2027-02-11-thu.html) | Critique: automating inequality | Lab, part 2: the evidence ledger |
-| 7 | Tue Feb 16 | [Deck](week-07/2027-02-16-tue.html) | Oversight as remedy | Lab, part 1: extract tables and text |
-| 7 | Thu Feb 18 | [Deck](week-07/2027-02-18-thu.html) | Critique: who practices public interest law | Lab, part 2: exemptions and a remedy ledger |
-| 8 | Tue Feb 23 | [Deck](week-08/2027-02-23-tue.html) | Testimony | Studio: Piece 2 |
+| 6 | Tue Feb 9 | [Deck](week-06/2027-02-09-tue.html) | Exemption: who must answer? | Lab, part 1: a water-rights table from CDSS |
+| 6 | Thu Feb 11 | [Deck](week-06/2027-02-11-thu.html) | Critique: who bears the harm? | Lab, part 2: an evidence ledger |
+| 7 | Tue Feb 16 | [Deck](week-07/2027-02-16-tue.html) | Oversight as remedy | Lab, part 1: tables from the CORA responses |
+| 7 | Thu Feb 18 | [Deck](week-07/2027-02-18-thu.html) | Critique: who practices public interest law | Lab, part 2: a data dictionary, provenance, and an exemptions log |
+| 8 | Tue Feb 23 | [Deck](week-08/2027-02-23-tue.html) | Testimony, with a guest | Studio: Piece 2 |
 | 8 | Thu Feb 25 | (no class) | Midsemester Reading Day |  |
 
-## Module 3: Assurance (Piece 3 due Fri Mar 26)
+## Module 3: Assurance, verify (Piece 3 due Fri Mar 26)
 
 | Week | Date | Deck | Seminar | Lab, workshop, or studio |
 |---|---|---|---|---|
-| 9 | Tue Mar 2 | [Deck](week-09/2027-03-02-tue.html) | Accounting's public interest mandate, and audit-washing | Lab, part 1: a disaggregated audit |
+| 9 | Tue Mar 2 | [Deck](week-09/2027-03-02-tue.html) | Accounting's public interest mandate, and audit-washing | Lab, part 1: reconcile a Hub pipeline against its source |
 | 9 | Thu Mar 4 | [Deck](week-09/2027-03-04-thu.html) | Critique: audit-washing | Lab, part 2: manifest, thresholds, and changelog |
-| 10 | Tue Mar 9 | [Deck](week-10/2027-03-09-tue.html) | Engineering's duty to the public | Lab, part 1: test the audit |
-| 10 | Thu Mar 11 | [Deck](week-10/2027-03-11-thu.html) | Procurement as governance | Lab, part 2: continuous integration; a post-incident review |
+| 10 | Tue Mar 9 | [Deck](week-10/2027-03-09-tue.html) | Engineering's duty to the public | Lab, part 1: range and regression tests |
+| 10 | Thu Mar 11 | [Deck](week-10/2027-03-11-thu.html) | Counter-records and civic technoscience | Lab, part 2: continuous integration; a post-incident review of a Hub audit |
 | 11 | Mar 16, 18 | (no class) | Spring Break |  |
-| 12 | Tue Mar 23 | [Deck](week-12/2027-03-23-tue.html) | The audit | Workshop: scope, criteria, and opinion |
+| 12 | Tue Mar 23 | [Deck](week-12/2027-03-23-tue.html) | The audit, with a guest | Workshop: scope, criteria, and opinion |
 | 12 | Thu Mar 25 | [Deck](week-12/2027-03-25-thu.html) | (none) | Studio: Piece 3 (full 75 minutes) |
 
-## Module 4: Planning (Piece 4 due Fri Apr 16)
+## Module 4: Planning, sustain (Piece 4 due Fri Apr 16)
 
 | Week | Date | Deck | Seminar | Lab, workshop, or studio |
 |---|---|---|---|---|
-| 13 | Tue Mar 30 | [Deck](week-13/2027-03-30-tue.html) | Erosion and the planner's conscience | Lab, part 1: a link-rot audit; Wayback recovery |
+| 13 | Tue Mar 30 | [Deck](week-13/2027-03-30-tue.html) | Erosion and the planner's conscience | Lab, part 1: a link-rot audit of the catalog; Wayback recovery |
 | 13 | Thu Apr 1 | [Deck](week-13/2027-04-01-thu.html) | Critique: the genealogy of datasets | Lab, part 2: a datasheet; a stakeholder map |
-| 14 | Tue Apr 6 | [Deck](week-14/2027-04-06-tue.html) | Ownership, sovereignty, and refusal | Lab, part 1: a category audit; tiered access with a threat model |
+| 14 | Tue Apr 6 | [Deck](week-14/2027-04-06-tue.html) | Ownership, sovereignty, and refusal | Lab, part 1: a category audit of the catalog's flags; tiered access |
 | 14 | Thu Apr 8 | [Deck](week-14/2027-04-08-thu.html) | Critique: Indigenous data governance and refusal | Lab, part 2: a stewardship plan or a refusal specification |
-| 15 | Tue Apr 13 | [Deck](week-15/2027-04-13-tue.html) | The proposal | Workshop: outline your proposal |
+| 15 | Tue Apr 13 | [Deck](week-15/2027-04-13-tue.html) | The proposal, with a guest | Workshop: outline your proposal |
 | 15 | Thu Apr 15 | [Deck](week-15/2027-04-15-thu.html) | (none) | Studio: Piece 4 (full 75 minutes) |
 
-## Closing (final project due Thu Apr 29)
+## Closing, apply (final project due Thu Apr 29)
 
 | Week | Date | Deck | Seminar | Lab, workshop, or studio |
 |---|---|---|---|---|
 | 16 | Tue Apr 20 | [Deck](week-16/2027-04-20-tue.html) | The limits of the framework | Studio: plan your final project |
-| 16 | Thu Apr 22 | [Deck](week-16/2027-04-22-thu.html) | (none) | Studio: book showcase and final studio (full 75 minutes) |
+| 16 | Thu Apr 22 | [Deck](week-16/2027-04-22-thu.html) | (none) | Studio: Hub showcase and final studio (full 75 minutes) |
 
 ## Rendering the decks
 

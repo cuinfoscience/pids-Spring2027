@@ -1,11 +1,12 @@
 ---
 title: "Final project"
-subtitle: "Deepen and recast one piece. Due Thu Apr 29, 2027, 11:59 pm"
-description: "Choose one of your four portfolio pieces and take it further: deepen the analysis and recast it in a different genre."
+subtitle: "Apply the Hub: deepen and recast one piece. Due Thu Apr 29, 2027, 11:59 pm"
+description: "Apply the Colorado Environmental Data Hub to a public interest task: choose one of your four portfolio pieces, deepen the analysis, and recast it in a different genre."
 ---
 
 | | |
 |---|---|
+| **Hub work** | Apply |
 | **Weight** | 25% of the course grade |
 | **Due** | **Thursday, April 29, 2027, 11:59 pm** (finals period is April 26–30) |
 | **Book** | Ch 20 (the limits of the framework); the genre chapter for your new genre |
@@ -13,29 +14,29 @@ description: "Choose one of your four portfolio pieces and take it further: deep
 
 ## The idea
 
-Each portfolio piece was built in three weeks. The final project asks what one of them becomes with more time and a different audience. You choose **one** of your four pieces, **deepen** the analysis, and **recast** it in a different genre from the one you used.
+Each portfolio piece was built in three weeks, and each used the Hub in one way: you collected, documented, verified, and sustained. The final project asks what one of those pieces becomes with more time and a different audience. You **apply** the Hub to a public interest task: choose **one** of your four pieces, **deepen** the analysis, and **recast** it in a different genre from the one you used.
 
 ## Deepen
 
 Take the analysis further in at least one of these ways:
 
-- **New data:** a second source, a longer time span, or more released requests from Boulder County's Public Records Archive (or records from a new CORA request; see below).
-- **A second jurisdiction:** run the same method, or test the same claim, in another city, county, state, or country.
+- **New data:** a second Hub pipeline or catalog source, a longer record, more stations or gauges, or records from your own CORA request (see below).
+- **A second jurisdiction:** run the same method, or test the same claim, in another basin, state, or country.
 - **A comparison with the counter-case:** set your case against the module's non-US counter-case.
-- **A fix for gaps you found:** build something your piece showed was missing.
+- **A fix for gaps you found:** build something your piece showed was missing. Often this is a Hub contribution: a new station in a pipeline's seed, a corrected catalog entry, a test that catches the problem you found, or a first version of a new pipeline. See [Hub contributions](common/hub-contributions.qmd).
 
-Your final README says which you chose and points to the new work.
+Your final README says which you chose and points to the new work. Stay within the Hub's catalog and its four pipelines: the Hub's planned news corpus is out of scope.
 
-### Optional: file a new CORA request
+### Optional: file your own CORA request
 
-With the **instructor's approval**, you may file a new CORA request for your final project. Colorado agencies typically have 3 working days to respond, extendable by up to 7 more, so **file early** enough for the records to arrive before the deadline. The [guide to Boulder County's released CORA records](module-2/cora-boulder-county.qmd#filing-your-own-request-final-project-only) covers the county's rules, scoping, and a letter template.
+With the **instructor's approval**, you may file your own CORA request for your final project. Colorado agencies typically have 3 working days to respond and can extend by up to 7 more, so **file early** enough for the records to arrive before the deadline. The [CORA requests handout](module-2/cora-requests.qmd) covers how the class scoped and wrote its requests; use it as a model.
 
 <!-- TODO: instructor decision pending. Decide the rules for optional
 final-project CORA requests: approval, latest filing date, and who pays fees (course design, Section 9). -->
 
 ## Recast
 
-Rewrite the piece in **one of the course's other genres**: any of the four except the one the piece was first written in. For example, turn the Piece 3 audit into an op-ed, or the Piece 4 proposal into testimony. The genres are op-ed (Book Ch 14), testimony (Ch 17), audit (Ch 8 and Ch 15), and proposal (Ch 16).
+Rewrite the piece in **one of the course's other genres**: any of the four except the one the piece was first written in. For example, turn the Piece 3 audit into an op-ed, or the Piece 2 testimony into a proposal. The genres are op-ed (Book Ch 14), testimony (Ch 17), audit (Ch 8 and Ch 15), and proposal (Ch 16).
 
 The recast text must be written for a **named audience** that fits the new genre, and it must follow the length and form conventions taught for that genre. A recast is not a trimmed copy of the original: the audience, the ask, and the evidence you foreground should all change.
 
@@ -48,20 +49,20 @@ final-project/
 └── recast-text.md   the new-genre text, naming its audience
 ```
 
-The README ends with your AI-use disclosure for the artifact and the recast text (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)). If you redistribute data, check each source's license or terms first, and keep personal information about private individuals out of the repository.
+The README names the Hub commit and pipelines you used, and links any Hub pull requests that came out of the project. It ends with your AI-use disclosure for the artifact and the recast text (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)). If you redistribute data, check each source's license or terms first (each Hub pipeline records them in its `provenance.csv`), and keep personal information about private individuals out of the repository.
 
 ## Milestones
 
 | When | What |
 |---|---|
 | **Tue Apr 20** | Seminar: The limits of the framework (Book Ch 20). Studio: plan your final project. Have chosen your piece, how you will deepen it, and your new genre. |
-| **Thu Apr 22** | Book showcase and final studio. Bring your recast draft. |
+| **Thu Apr 22** | Hub showcase and final studio. Present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. Bring your recast draft. |
 | Apr 23–28 | Finish the deepened artifact and the recast text. |
 | **Thu Apr 29** | **Submit by 11:59 pm.** |
 
 ## Submission checklist
 
-- [ ] `final-project/README.md` names the piece you chose and how you deepened it, and ends with an AI-use disclosure.
+- [ ] `final-project/README.md` names the piece you chose, how you deepened it, and the Hub commit and pipelines you used, and ends with an AI-use disclosure.
 - [ ] The deepened artifact runs from a fresh clone.
 - [ ] `recast-text.md` is in a different course genre, names its audience, and follows the genre's conventions.
 - [ ] Nothing you lack the right to share, and no personal information about private individuals, is committed.
