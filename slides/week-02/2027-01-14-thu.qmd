@@ -54,8 +54,7 @@ Source: Book Ch 11. Keep to 5 minutes; the readings carry the argument.
 :::
 
 ::: {.notes}
-TODO: verify the transition year and any usage figures against Book Ch 11 references before putting numbers on the slide.
-Link to McGuinness and Schank (2021): delivery-focused public interest technology.
+TODO: verify the transition year and any usage figures against Book Ch 11 references before putting numbers on the slide. Link to McGuinness and Schank (2021): delivery-focused public interest technology.
 :::
 
 ## Non-US case: Ushahidi (Kenya)
@@ -68,15 +67,12 @@ Link to McGuinness and Schank (2021): delivery-focused public interest technolog
 :::
 
 ::: {.notes}
-TODO: verify deployment counts against the Ushahidi source cited in Book Ch 11 before stating a number.
-Bridge to Gray and Suri (2019): whose invisible labor (translation, moderation, verification) keeps a crowdsourcing platform running?
+TODO: verify deployment counts against the Ushahidi source cited in Book Ch 11 before stating a number. Bridge to Gray and Suri (2019): whose invisible labor (translation, moderation, verification) keeps a crowdsourcing platform running?
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** McGuinness and Schank (2021), *Power to the Public*, selections
-**Critical:** Aula and Bowles (2023), "Stepping back from data and AI for good"
-**Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction
+**Framing:** McGuinness and Schank (2021), *Power to the Public*, selections **Critical:** Aula and Bowles (2023), "Stepping back from data and AI for good" **Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction
 
 1. McGuinness and Schank argue for building capacity inside government. What does that assume about the state, and when does the assumption fail?
 2. Aula and Bowles ask us to step back. Step back from what, toward what?
@@ -114,8 +110,7 @@ df["content_hash"] = df.apply(content_hash, axis=1)
 ```
 
 ::: {.notes}
-If time is short, make steps 4–5 homework; steps 1–3 are the core.
-Practical point from Ch 2: a UUID is not an identifier unless some office commits to carrying it forward.
+If time is short, make steps 4–5 homework; steps 1–3 are the core. Practical point from Ch 2: a UUID is not an identifier unless some office commits to carrying it forward.
 :::
 
 ## Your first pull request
@@ -126,8 +121,7 @@ Practical point from Ch 2: a UUID is not an identifier unless some office commit
 4. **Checkpoint 4:** your introduction PR link pasted into the exit ticket.
 
 ::: {.notes}
-TODO: confirm the introduction-PR convention (file path, template, whether students fork the course repository) with the setup handout before class.
-Model the review: approve one PR live on screen and leave a substantive comment, previewing how we review contributions to the course textbook.
+TODO: confirm the introduction-PR convention (file path, template, whether students fork the course repository) with the setup handout before class. Model the review: approve one PR live on screen and leave a substantive comment, previewing how we review contributions to the course textbook.
 :::
 
 ## Commit your work

@@ -48,9 +48,7 @@ Piece 4 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required.
-Counter-cases for M4 (Te Mana Raraunga, CARE, OCAP) and the refusal case (the Algorithmic Ecology) are useful for the plan or specification but are not a separate requirement.
-If a student wrote a refusal specification, the proposal still asks to steward or recover the dataset, and the refusal governs its aims and data management plan.
+The syllabus's piece description is the checklist; nothing beyond it is required. Counter-cases for M4 (Te Mana Raraunga, CARE, OCAP) and the refusal case (the Algorithmic Ecology) are useful for the plan or specification but are not a separate requirement. If a student wrote a refusal specification, the proposal still asks to steward or recover the dataset, and the refusal governs its aims and data management plan.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -76,8 +74,7 @@ TODO: confirm with Book Ch 16 whether it offers a reviewer checklist for proposa
 - Peers who have solved the same problem are encouraged to help.
 
 ::: {.notes}
-TODO: set up the help-queue doc.
-Remind students that submitting the proposal is not required; if they want to submit, they talk with the instructor first and follow the funder's own instructions.
+TODO: set up the help-queue doc. Remind students that submitting the proposal is not required; if they want to submit, they talk with the instructor first and follow the funder's own instructions.
 :::
 
 ## Submission logistics

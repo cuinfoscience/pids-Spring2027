@@ -3,20 +3,9 @@ title: "Slides"
 subtitle: "Outline decks for all 28 class meetings"
 ---
 
-Each class meeting has an outline deck (Quarto reveal.js). Every meeting is a
-hybrid: about 30 minutes of seminar on the readings and cases, then about 45
-minutes of lab that follows a tutorial in the companion textbook. Tuesday's
-seminar takes up the week's framing reading; Thursday's takes up the critical
-reading and the week's cases. Each lab runs in two parts, started on Tuesday and
-finished on Thursday. In the last week of each module, Tuesday's lab becomes a
-workshop on the module's genre, and the meeting before the piece is due is a
-full studio for the portfolio piece (in Week 8, the studio follows a 30-minute
-seminar on Tuesday). Reading responses (about 150 words) are due before each
-Tuesday. There is no class on Thu Feb 25 (Midsemester Reading Day) or during
-Week 11 (Spring Break, March 16 and 18).
+Each class meeting has an outline deck (Quarto reveal.js). Every meeting is a hybrid: about 30 minutes of seminar on the readings and cases, then about 45 minutes of lab that follows a tutorial in the companion textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts, started on Tuesday and finished on Thursday. In the last week of each module, Tuesday's lab becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for the portfolio piece (in Week 8, the studio follows a 30-minute seminar on Tuesday). Reading responses (about 150 words) are due before each Tuesday. There is no class on Thu Feb 25 (Midsemester Reading Day) or during Week 11 (Spring Break, March 16 and 18).
 
-Press `S` in a deck for speaker notes, `F` for full screen, and `Esc` for the
-slide overview.
+Press `S` in a deck for speaker notes, `F` for full screen, and `Esc` for the slide overview.
 
 ## Opening: the contested public interest
 
@@ -80,9 +69,7 @@ slide overview.
 
 ## Rendering the decks
 
-The decks are outlines for the instructor to flesh out. Speaker notes marked
-`TODO:` flag images to add, examples to choose, and facts to verify before
-class. Code blocks are illustrative and are not executed.
+The decks are outlines for the instructor to flesh out. Speaker notes marked `TODO:` flag images to add, examples to choose, and facts to verify before class. Code blocks are illustrative and are not executed.
 
 From the repository root:
 
@@ -92,6 +79,4 @@ quarto render slides/week-03/2027-01-21-thu.qmd        # one deck
 quarto preview slides/week-03/2027-01-21-thu.qmd       # live preview while editing
 ```
 
-Rendered files go to `_site/slides/`. Deck format, theme, and footer come from
-each `slides/week-NN/_metadata.yml` and `slides/custom.scss`. Case slides use three styled
-blocks: `::: {.case-us}`, `::: {.case-nonus}`, and `::: {.case-local}`.
+Rendered files go to `_site/slides/`. Deck format, theme, and footer come from each `slides/week-NN/_metadata.yml` and `slides/custom.scss`. Case slides use three styled blocks: `::: {.case-us}`, `::: {.case-nonus}`, and `::: {.case-local}`.

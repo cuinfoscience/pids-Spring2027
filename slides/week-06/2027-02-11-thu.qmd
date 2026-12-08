@@ -46,8 +46,7 @@ By the end of class you can:
 :::
 
 ::: {.notes}
-Today's lab starts from the Ch 4 AFST evidence ledger.
-TODO: verify deployment date, any statistics (referral volume), and one documented redesign (what changed, when, who reported it) against Book Ch 4 references before stating them.
+Today's lab starts from the Ch 4 AFST evidence ledger. TODO: verify deployment date, any statistics (referral volume), and one documented redesign (what changed, when, who reported it) against Book Ch 4 references before stating them.
 :::
 
 ## US anchor: the CFAA and *Sandvig v. Barr*
@@ -65,16 +64,14 @@ TODO: verify the ruling's year and holding, and the relationship to *Van Buren v
 
 ## Discussion: critical and supplementary readings
 
-**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter
-**Supplementary:** Warren et al. (2025), "RequestAtlas"
+**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter **Supplementary:** Warren et al. (2025), "RequestAtlas"
 
 1. Pasquale (Tuesday) asked for transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
 2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
 3. One requester sees a delay; an archive of many requests shows a **pattern**. The requests we reuse were filed by other people: what should we publish from them, and what should we not?
 
 ::: {.notes}
-Pairs for prompt 1 (5 min), whole class for 2 and 3.
-TODO: summarize the RequestAtlas paper's main contribution in one line after re-reading it; do not paraphrase from memory.
+Pairs for prompt 1 (5 min), whole class for 2 and 3. TODO: summarize the RequestAtlas paper's main contribution in one line after re-reading it; do not paraphrase from memory.
 :::
 
 ## Lab goal: the evidence ledger

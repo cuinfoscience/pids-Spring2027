@@ -50,9 +50,7 @@ Module 4 cases: anchors federal dataset removals and the volunteer preservation 
 - Question to pose: **Whose job description includes keeping this dataset alive in ten years?**
 
 ::: {.notes}
-Source: Book Ch 5 (erosion).
-TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class.
-Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today.
+Source: Book Ch 5 (erosion). TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class. Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today.
 :::
 
 ## The planner's conscience
@@ -79,9 +77,7 @@ Thursday's lab builds a stakeholder map for your federal dataset.
 
 ## Discussion: the readings
 
-**Framing:** Davidoff (1965), "Advocacy and pluralism in planning"
-**Read:** Gebru et al. (2021), "Datasheets for datasets" · Gaffney and Matias (2018), "Caveat emptor"
-**Supplementary:** Keegan (2026), Case 3
+**Framing:** Davidoff (1965), "Advocacy and pluralism in planning" **Read:** Gebru et al. (2021), "Datasheets for datasets" · Gaffney and Matias (2018), "Caveat emptor" **Supplementary:** Keegan (2026), Case 3
 
 1. Davidoff wants planners to advocate for under-served publics. What would an *advocate data steward* do differently from a neutral one?
 2. Is preserving a dataset always good? When might erosion be a form of justice?
@@ -100,8 +96,7 @@ How much of a federal dataset's public record is still intact, and what can be r
 - **Checkpoint 0:** `urls.csv` loads.
 
 ::: {.notes}
-Good candidates have a landing page, documentation, and download links: an environmental or public health dataset, or one published by a federal research agency with a presence in Boulder (NOAA, NIST, NCAR).
-TODO: have two or three fallback datasets ready for students whose choice does not work.
+Good candidates have a landing page, documentation, and download links: an environmental or public health dataset, or one published by a federal research agency with a presence in Boulder (NOAA, NIST, NCAR). TODO: have two or three fallback datasets ready for students whose choice does not work.
 :::
 
 ## Step 1: link-rot audit (Book Ch 5) {.smaller .scrollable}
@@ -120,8 +115,7 @@ report.groupby("category").size()
 ```
 
 ::: {.notes}
-`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing.
-Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
+`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing. Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
 :::
 
 ## Step 2: Wayback recovery {.smaller .scrollable}

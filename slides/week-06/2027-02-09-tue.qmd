@@ -50,8 +50,7 @@ Module 2 cases: anchors *Sandvig v. Barr* and the CFAA, and the Allegheny Family
 - Question to pose: **When the agency runs a vendor's system it cannot inspect, who is answerable?**
 
 ::: {.notes}
-Source: Book Ch 4 (exemption).
-TODO: add an image of a heavily redacted public record (sourced) to make practical exemption concrete.
+Source: Book Ch 4 (exemption). TODO: add an image of a heavily redacted public record (sourced) to make practical exemption concrete.
 :::
 
 ## The CFAA's chilling effect
@@ -78,15 +77,13 @@ Source: Book Ch 7. Albiston (2017) is supplementary today; Nielsen and Albiston 
 
 ## Discussion: framing and supplementary readings
 
-**Framing:** Pasquale (2016), *The Black Box Society*, selections
-**Supplementary:** Albiston (2017), "Public interest law organizations and the two-tier system of access to justice"
+**Framing:** Pasquale (2016), *The Black Box Society*, selections **Supplementary:** Albiston (2017), "Public interest law organizations and the two-tier system of access to justice"
 
 1. Pasquale's remedy is largely transparency. When the deployer is a county and the system is a vendor's, who should be made transparent to whom?
 2. Which tier of public interest practice could act on what your released records show, and what would it need from you?
 
 ::: {.notes}
-Draw on reading responses. Pairs for prompt 1 (3 min), whole class for prompt 2.
-Thursday's critical reading (Eubanks 2018) asks who is surveilled in the first place; plant that question.
+Draw on reading responses. Pairs for prompt 1 (3 min), whole class for prompt 2. Thursday's critical reading (Eubanks 2018) asks who is surveilled in the first place; plant that question.
 :::
 
 ## Lab goal: the records tracker
@@ -98,8 +95,7 @@ Make the county's released records **legible and iterable**: every archived requ
 - Setup: Python with `pandas` and the standard-library `sqlite3`; branch `week-06`; your chosen request(s) and the released files, downloaded with your retrieval date.
 
 ::: {.notes}
-TODO: verify what fields each Public Records Archive entry displays, so students know which tracker columns they can fill and which they must mark missing.
-Remind students: record requests by identifier; do not enter requesters' names.
+TODO: verify what fields each Public Records Archive entry displays, so students know which tracker columns they can fill and which they must mark missing. Remind students: record requests by identifier; do not enter requesters' names.
 :::
 
 ## The CORA tracker (Book Ch 7) {.smaller .scrollable}
@@ -124,10 +120,7 @@ CREATE TABLE IF NOT EXISTS fees (
 ```
 
 ::: {.notes}
-Students append this table to the `SCHEMA` string from Ch 7.
-County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 7 helpers fit archived (already closed) requests, and re-check the policy against the county's current CORA page and Book Ch 7 before class.
-When the archive does not show a field, record it as missing; that absence is a finding.
-Practical point (Ch 7): design the tracker for iteration; redactions are metadata.
+Students append this table to the `SCHEMA` string from Ch 7. County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 7 helpers fit archived (already closed) requests, and re-check the policy against the county's current CORA page and Book Ch 7 before class. When the archive does not show a field, record it as missing; that absence is a finding. Practical point (Ch 7): design the tracker for iteration; redactions are metadata.
 :::
 
 ## Common pitfalls

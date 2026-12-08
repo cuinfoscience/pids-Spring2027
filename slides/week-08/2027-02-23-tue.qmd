@@ -107,8 +107,7 @@ TODO: select one civil society submission or joint statement (organization, date
 
 ## Discussion: framing and critical readings
 
-**Framing:** Haugen (2021), Senate Commerce Committee testimony
-**Critical:** a reading on the limits of whistleblower testimony (TODO: assign)
+**Framing:** Haugen (2021), Senate Commerce Committee testimony **Critical:** a reading on the limits of whistleblower testimony (TODO: assign)
 
 1. Testimony is a performance in a public forum. When does the performance help the record, and when does it replace it?
 2. Who is never invited to testify about the systems that affect them? How could your testimony make room for them rather than speak for them?
@@ -139,8 +138,7 @@ Piece 2 is a **technical artifact** plus a **public text**:
 3. **README**: how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 
 ::: {.notes}
-Trackers, exemptions logs, and remedy ledgers from the labs can strengthen the piece but are not requirements.
-If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) can fill in the rest.
+Trackers, exemptions logs, and remedy ledgers from the labs can strengthen the piece but are not requirements. If the released request a student chose was partial, redacted, or closed without records, the withholding is part of the evidence; supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) can fill in the rest.
 :::
 
 ## Studio: practice delivery in small groups

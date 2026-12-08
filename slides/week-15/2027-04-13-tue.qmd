@@ -50,8 +50,7 @@ By the end of class you can:
 - Your erosion audit is the **need**; your stewardship plan or refusal specification is the start of the **approach** and the **data management plan**.
 
 ::: {.notes}
-Source: Book Ch 16 (Research Proposals).
-TODO: check this slide's labels and definitions against Book Ch 16 and align the wording.
+Source: Book Ch 16 (Research Proposals). TODO: check this slide's labels and definitions against Book Ch 16 and align the wording.
 :::
 
 ## Who funds stewardship?
@@ -63,22 +62,19 @@ TODO: check this slide's labels and definitions against Book Ch 16 and align the
 - Question to pose: **Who would have to say yes, and why would they?**
 
 ::: {.notes}
-Connect to the Week 14 reviewer question "Who pays for the steward?"
-Avoid naming specific funders or programs on the slide until verified; let students research their own.
+Connect to the Week 14 reviewer question "Who pays for the steward?" Avoid naming specific funders or programs on the slide until verified; let students research their own.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** a guide to writing grant proposals (TBD)
-**Critical:** a reading on the political economy of what gets funded (TBD)
+**Framing:** a guide to writing grant proposals (TBD) **Critical:** a reading on the political economy of what gets funded (TBD)
 
 1. A proposal speaks the funder's language. What does that make it hard to propose?
 2. Who is never the applicant for funding to steward data about them? How could your proposal make room for them rather than speak for them?
 3. Your stakeholder map named who was missing from the room. Is your funder in the room, and should it be?
 
 ::: {.notes}
-TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide.
-Draw on reading responses.
+TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide. Draw on reading responses.
 :::
 
 ## Vote: Week 16 critical reading
@@ -119,8 +115,7 @@ TODO: provide a short verified list of candidate funders and public bodies, with
 - Show how you estimated each figure; every line should trace to a step in the approach.
 
 ::: {.notes}
-Circulate; check that every budget line traces to a step in the approach.
-TODO: decide whether to post a budget template or ceiling (open item in the Piece 4 handout).
+Circulate; check that every budget line traces to a step in the approach. TODO: decide whether to post a budget template or ceiling (open item in the Piece 4 handout).
 :::
 
 ## Exit ticket

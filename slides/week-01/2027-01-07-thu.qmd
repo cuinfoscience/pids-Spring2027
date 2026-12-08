@@ -43,8 +43,7 @@ By the end of class you can:
 - Each borrowing comes with limits; naming them is part of the work.
 
 ::: {.notes}
-Open with a short personal story about why the instructor teaches this course.
-TODO: add an image or headline that shows a public data system people rely on but cannot inspect (choose a Boulder or Colorado example).
+Open with a short personal story about why the instructor teaches this course. TODO: add an image or headline that shows a public data system people rely on but cannot inspect (choose a Boulder or Colorado example).
 :::
 
 ## "The public interest" is contested
@@ -57,8 +56,7 @@ TODO: add an image or headline that shows a public data system people rely on bu
 - Question to pose: **Who gets to say what the public interest is, and who gets to say no?**
 
 ::: {.notes}
-Keep this brisk (5 minutes); the readings carry the detail.
-TODO: verify that the three-way typology matches how Washington and Cheung (2024) and Book Ch 1 frame definitions; adjust labels if the readings use different terms.
+Keep this brisk (5 minutes); the readings carry the detail. TODO: verify that the three-way typology matches how Washington and Cheung (2024) and Book Ch 1 frame definitions; adjust labels if the readings use different terms.
 :::
 
 ## US case: Robert Moses and urban renewal
@@ -71,9 +69,7 @@ TODO: verify that the three-way typology matches how Washington and Cheung (2024
 :::
 
 ::: {.notes}
-TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license.
-TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified.
-Connect forward: Week 13 Davidoff (1965) reading.
+TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license. TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified. Connect forward: Week 13 Davidoff (1965) reading.
 :::
 
 ## Non-US case: Aadhaar (India)
@@ -86,23 +82,19 @@ Connect forward: Week 13 Davidoff (1965) reading.
 :::
 
 ::: {.notes}
-TODO: add a short, sourced timeline (launch, major court rulings). Verify dates and holdings against Book Ch 1 and its references before presenting.
-Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
+TODO: add a short, sourced timeline (launch, major court rulings). Verify dates and holdings against Book Ch 1 and its references before presenting. Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
 :::
 
 ## Discussion: framing and critical readings
 
-**Read:** Book Ch 1
-**Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology"
-**Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?"
+**Read:** Book Ch 1 **Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology" **Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?"
 
 1. Washington and Cheung try to define the term. What does a definition make possible, and what does it close off?
 2. Stapleton et al. ask whose interests the label serves. Apply their question to Moses or to Aadhaar.
 3. Is "public interest data science" a field, a profession, a movement, or a marketing term? What evidence would settle it?
 
 ::: {.notes}
-Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then cold-call two pairs.
-Students may not have done the reading on day one; give a 1-minute summary of each before the prompts.
+Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then cold-call two pairs. Students may not have done the reading on day one; give a 1-minute summary of each before the prompts.
 :::
 
 ## Course architecture {.smaller .scrollable}
@@ -121,9 +113,7 @@ Students may not have done the reading on day one; give a 1-minute summary of ea
 - Each module: a national anchor case, a non-US counter-case, and a local case that your portfolio piece uses.
 
 ::: {.notes}
-Emphasize range: each module brings a new case, so students build range across the term; the final project lets them go deep on one.
-Note: Module 3 straddles spring break (labs before; the audit workshop and studio after).
-Week 8 is the exception: the Piece 2 studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day.
+Emphasize range: each module brings a new case, so students build range across the term; the final project lets them go deep on one. Note: Module 3 straddles spring break (labs before; the audit workshop and studio after). Week 8 is the exception: the Piece 2 studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day.
 :::
 
 ## The portfolio and the final project {.smaller .scrollable}
@@ -138,10 +128,7 @@ Each piece is a **technical artifact** plus a **public text** in the module's ge
 **Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre. Due **Thu Apr 29, 11:59 pm**.
 
 ::: {.notes}
-Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam.
-Late work: one letter grade per day without an approved excuse. Ask early.
-AI use: disclose it in the piece's README (tool and purpose).
-Final project: optionally, with instructor approval, file a new CORA request (agencies typically have 3 working days to respond, extendable by up to 7). Rubric: to be decided.
+Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam. Late work: one letter grade per day without an approved excuse. Ask early. AI use: disclose it in the piece's README (tool and purpose). Final project: optionally, with instructor approval, file a new CORA request (agencies typically have 3 working days to respond, extendable by up to 7). Rubric: to be decided.
 :::
 
 ## Reading responses and book contributions (participation)
@@ -153,9 +140,7 @@ Final project: optionally, with instructor approval, file a new CORA request (ag
 - In Week 16 you present your contributions at the **book showcase**.
 
 ::: {.notes}
-TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here.
-TODO: show the book's repository and its contribution conventions (the book's `claude.md`) on screen.
-TODO: confirm how contributions will be tracked before class.
+TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here. TODO: show the book's repository and its contribution conventions (the book's `claude.md`) on screen. TODO: confirm how contributions will be tracked before class.
 :::
 
 ## Logistics
@@ -181,9 +166,7 @@ TODO: confirm the communication channel (Canvas announcements, email, or another
 6. Three repositories on your laptop: the textbook (your fork), the course repository, and your portfolio repository.
 
 ::: {.notes}
-Follow the order of the setup handout (handouts/common/setup.qmd); do not improvise a different order.
-Work the help queue: PATH and authentication problems first, because nothing else works until git does.
-Students who finish early help a neighbor, then start on section 6.
+Follow the order of the setup handout (handouts/common/setup.qmd); do not improvise a different order. Work the help queue: PATH and authentication problems first, because nothing else works until git does. Students who finish early help a neighbor, then start on section 6.
 :::
 
 ## Lab checkpoint

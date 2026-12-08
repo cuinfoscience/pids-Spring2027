@@ -52,8 +52,7 @@ By the end of class you can:
 - Recommendations follow from findings, addressed to a body that can act.
 
 ::: {.notes}
-Source: Book Ch 8 (the audit). Piece 3 requires scope and criteria, methods, findings, an overall opinion, and recommendations; the audited party's response is part of the genre to discuss, not a piece requirement.
-TODO: check this slide's labels against Book Ch 8's treatment of the audit as a genre and align the wording.
+Source: Book Ch 8 (the audit). Piece 3 requires scope and criteria, methods, findings, an overall opinion, and recommendations; the audited party's response is part of the genre to discuss, not a piece requirement. TODO: check this slide's labels against Book Ch 8's treatment of the audit as a genre and align the wording.
 :::
 
 ## Independence: verify or wash?
@@ -96,22 +95,18 @@ TODO: choose one published example (system, body, date, link) and verify it befo
 :::
 
 ::: {.notes}
-Source: Book Ch 15 (writing for a named body).
-TODO: provide a short verified list of candidate bodies and their public pages.
-TODO: verify SB 26-189's current provisions before students cite it.
+Source: Book Ch 15 (writing for a named body). TODO: provide a short verified list of candidate bodies and their public pages. TODO: verify SB 26-189's current provisions before students cite it.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** a published audit report, for example from the GAO or an inspector general (TBD)
-**Critical:** a reading on audits as accountability theater (TBD)
+**Framing:** a published audit report, for example from the GAO or an inspector general (TBD) **Critical:** a reading on audits as accountability theater (TBD)
 
 1. What does the published audit owe a reader who will never see its workpapers?
 2. When does an audit become accountability theater? Which parts of the genre resist that, and which invite it?
 
 ::: {.notes}
-TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide.
-Draw on reading responses.
+TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide. Draw on reading responses.
 :::
 
 ## Workshop: scope

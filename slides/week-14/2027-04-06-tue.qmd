@@ -46,8 +46,7 @@ By the end of class you can:
 - Question to pose: **Who owns your federal dataset in each sense?**
 
 ::: {.notes}
-Source: Book Ch 5 (ownership).
-TODO: add one real data-trust example with a source, or omit.
+Source: Book Ch 5 (ownership). TODO: add one real data-trust example with a source, or omit.
 :::
 
 ## Stewardship obligations
@@ -84,14 +83,12 @@ A refusal specification answers (Book Ch 13):
 - Openness, oversight, and ownership can conflict: a dataset can be open, interpretable, and linkable and still harm the people it describes.
 
 ::: {.notes}
-TODO: confirm Taylor's framing (and any "pillars") from the text before presenting them as such.
-Thursday's lab is where students write a refusal specification or a stewardship plan.
+TODO: confirm Taylor's framing (and any "pillars") from the text before presenting them as such. Thursday's lab is where students write a refusal specification or a stewardship plan.
 :::
 
 ## Discussion: the readings
 
-**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections
-**Read:** Taylor (2017), "What is data justice?"
+**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections **Read:** Taylor (2017), "What is data justice?"
 
 1. *Data Feminism* asks us to examine power and to count what is missing. What does your Week 13 datasheet count, and what does it miss?
 2. This course has treated records as the remedy for enclosure, exemption, and erosion. When are records the harm?
@@ -109,8 +106,7 @@ Draw on reading responses. Prompt 2 anticipates the Week 16 critique "records ov
 - **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
 
 ::: {.notes}
-If a student's federal dataset has few categorical fields, let them audit a related federal classification schema (for example, a code list the dataset uses) instead.
-TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
+If a student's federal dataset has few categorical fields, let them audit a related federal classification schema (for example, a code list the dataset uses) instead. TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
 :::
 
 ## Step 1: category audit (Book Ch 13) {.smaller .scrollable}
@@ -131,8 +127,7 @@ audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
 ```
 
 ::: {.notes}
-Book Ch 13 uses Denver HMIS as its example; students apply the method to their federal dataset.
-Missing values can be a signal of distrust or refusal, not just poor quality.
+Book Ch 13 uses Denver HMIS as its example; students apply the method to their federal dataset. Missing values can be a signal of distrust or refusal, not just poor quality.
 :::
 
 ## Step 2: tiered access with a threat model (Book Ch 5) {.smaller .scrollable}
@@ -150,9 +145,7 @@ tiers:
 ```
 
 ::: {.notes}
-Book Ch 5 builds tiers over the Boulder campaign finance file; students adapt it to their federal dataset.
-A refusal specification needs to know what it is protecting, too; that is why everyone does this step.
-The threat model's "Gaps" section is where the honest gaps in Piece 4 come from.
+Book Ch 5 builds tiers over the Boulder campaign finance file; students adapt it to their federal dataset. A refusal specification needs to know what it is protecting, too; that is why everyone does this step. The threat model's "Gaps" section is where the honest gaps in Piece 4 come from.
 :::
 
 ## Common pitfalls

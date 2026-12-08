@@ -43,8 +43,7 @@ Piece 1 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required.
-Counter-cases for M1 (Pegasus Project / Forbidden Stories, DSA Article 40) are good material for the op-ed's argument but are not a requirement.
+The syllabus's piece description is the checklist; nothing beyond it is required. Counter-cases for M1 (Pegasus Project / Forbidden Stories, DSA Article 40) are good material for the op-ed's argument but are not a requirement.
 :::
 
 ## Peer-review protocol
@@ -60,8 +59,7 @@ Counter-cases for M1 (Pegasus Project / Forbidden Stories, DSA Article 40) are g
 **Round 2, artifact (13 min):** swap repository links. Reviewer clones and runs from the README alone; notes the first thing that breaks, whether the provenance file answers *where, when, how, under what terms*, and one honest gap the README should mention.
 
 ::: {.notes}
-Author listens and takes notes; no defending during review. One warm and one cool comment minimum each round.
-Rotate pairs so nobody reviews the same person twice in the term if possible.
+Author listens and takes notes; no defending during review. One warm and one cool comment minimum each round. Rotate pairs so nobody reviews the same person twice in the term if possible.
 :::
 
 ## Help queue
@@ -71,8 +69,7 @@ Rotate pairs so nobody reviews the same person twice in the term if possible.
 - Instructor works the queue in order; classmates who have solved the same problem are encouraged to help.
 
 ::: {.notes}
-TODO: set up the help-queue doc before class.
-Common fixes to have ready: absolute file paths in notebooks, missing `requirements.txt`, unpinned data URLs.
+TODO: set up the help-queue doc before class. Common fixes to have ready: absolute file paths in notebooks, missing `requirements.txt`, unpinned data URLs.
 :::
 
 ## Submission logistics

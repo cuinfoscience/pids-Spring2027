@@ -58,8 +58,7 @@ TODO: quote the exact canon from the current NSPE Code of Ethics with a citation
 - Prompt: **Where in your audit pipeline could deviance normalize?**
 
 ::: {.notes}
-TODO: add one image related to the Challenger investigation with source and license.
-Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 10).
+TODO: add one image related to the Challenger investigation with source and license. Perrow's "normal accidents" is a useful counterpoint if time allows (Book Ch 10).
 :::
 
 ## Incident review as a public genre
@@ -87,15 +86,13 @@ Keep this to a framing; the case itself is Thursday.
 
 ## Discussion: the framing reading
 
-**Framing:** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996) on normalization of deviance
-**Supplementary:** Keegan (2026), Case 2
+**Framing:** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996) on normalization of deviance **Supplementary:** Keegan (2026), Case 2
 
 1. Petroski argues engineers learn from failure. Who learns when a public data system fails, and who pays for the lesson?
 2. Which tests would have made the drift Vaughan describes visible earlier?
 
 ::: {.notes}
-TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.
-Draw on reading responses.
+TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term. Draw on reading responses.
 :::
 
 ## Lab goal: test the audit
@@ -150,8 +147,7 @@ def test_bounds(df, col, low, high):
 - **Checkpoint 2:** shape and range tests pass.
 
 ::: {.notes}
-TODO: set bounds from the ACS PUMS data dictionary for the variables students use; the values above are placeholders.
-Practical point (Ch 10): reach for `parametrize` early.
+TODO: set bounds from the ACS PUMS data dictionary for the variables students use; the values above are placeholders. Practical point (Ch 10): reach for `parametrize` early.
 :::
 
 ## Step 3: regression test on a snapshot {.smaller .scrollable}
@@ -179,8 +175,7 @@ def test_audit_matches_snapshot():
 6. **Checkpoint 4:** a failing test run on the bug branch.
 
 ::: {.notes}
-Book Ch 10 uses a cents-to-dollars bug; a recoding bug is closer to how audits actually go wrong.
-Leave the fix for Thursday if time is short; the bug branch is what CI will catch.
+Book Ch 10 uses a cents-to-dollars bug; a recoding bug is closer to how audits actually go wrong. Leave the fix for Thursday if time is short; the bug branch is what CI will catch.
 :::
 
 ## Common pitfalls

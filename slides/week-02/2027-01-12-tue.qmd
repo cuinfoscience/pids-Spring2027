@@ -47,8 +47,7 @@ Reading responses are graded complete/incomplete as part of participation. Thank
 - Question to pose: **Which pressure have you personally run into?**
 
 ::: {.notes}
-Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth.
-TODO: add one image per pressure (for example: an API pricing announcement, a heavily redacted records release, a 404 page on a government site). Use images you can source and license.
+Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth. TODO: add one image per pressure (for example: an API pricing announcement, a heavily redacted records release, a 404 page on a government site). Use images you can source and license.
 :::
 
 ## Three values
@@ -76,8 +75,7 @@ Stress that each value is defined operationally in this course. "Openness" as a 
 - Later elements presuppose earlier ones: no remedy over records that cannot be linked.
 
 ::: {.notes}
-Source: Book Ch 2, following Keegan (2026) and Star and Ruhleder (1994) on the installed base.
-Mapping to values (Book Ch 2): openness ~ linkability, interpretability, part of continuity; oversight ~ safe scrutiny, authority; ownership ~ remedy and stewardship of continuity.
+Source: Book Ch 2, following Keegan (2026) and Star and Ruhleder (1994) on the installed base. Mapping to values (Book Ch 2): openness ~ linkability, interpretability, part of continuity; oversight ~ safe scrutiny, authority; ownership ~ remedy and stewardship of continuity.
 :::
 
 ## Diagnose it: a five-star open data portal
@@ -90,8 +88,7 @@ A city publishes dozens of datasets nightly on a vendor-hosted portal.
 - Prompt: **Which elements would you fix first, and who would have to agree?**
 
 ::: {.notes}
-This scenario is adapted from Book Ch 2 (the installed base). Run it as a 3-minute pair exercise.
-Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
+This scenario is adapted from Book Ch 2 (the installed base). Run it as a 3-minute pair exercise. Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
 :::
 
 ## Lineages and modules {.smaller}
@@ -107,21 +104,18 @@ Contrast case from the same section: the Allegheny Family Screening Tool, strong
 - Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
 
 ::: {.notes}
-The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance.
-Present this slide in 2 minutes; spend the rest of the block on the discussion slide.
+The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance. Present this slide in 2 minutes; spend the rest of the block on the discussion slide.
 :::
 
 ## Discussion: framing and supplementary readings
 
-**Framing:** Keegan (2026), introduction through the framework
-**Supplementary:** Plantin et al. (2016), "Infrastructure studies meet platform studies"
+**Framing:** Keegan (2026), introduction through the framework **Supplementary:** Plantin et al. (2016), "Infrastructure studies meet platform studies"
 
 1. Keegan argues that values become durable only in an installed base. What is lost if we treat "public interest" as a property of a dashboard or model instead?
 2. Plantin et al. contrast infrastructures and platforms. Is a city open data portal an infrastructure or a platform? Why does the answer matter for continuity?
 
 ::: {.notes}
-No critical reading is assigned for today; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16.
-Draw on two or three reading responses to open the discussion.
+No critical reading is assigned for today; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16. Draw on two or three reading responses to open the discussion.
 :::
 
 ## Lab goal: a first request
@@ -133,8 +127,7 @@ Get the toolchain working end to end, then make one well-behaved request to a pu
 - **Checkpoint 0:** `python3 --version`, `git --version`, `quarto --version` all print a version.
 
 ::: {.notes}
-TODO: confirm how students get their course repository (GitHub Classroom, template repository, or fork) and match the setup handout.
-Have TAs or early finishers circulate to fix PATH and authentication problems first; nothing else works until git does.
+TODO: confirm how students get their course repository (GitHub Classroom, template repository, or fork) and match the setup handout. Have TAs or early finishers circulate to fix PATH and authentication problems first; nothing else works until git does.
 :::
 
 ## Lab steps: git, GitHub, Quarto {.smaller .scrollable}
@@ -154,8 +147,7 @@ git push -u origin week-02
 ```
 
 ::: {.notes}
-TODO: confirm the folder layout (`labs/`) against the setup handout and the course repository template.
-Common GitHub auth issue: HTTPS password prompts. Point students to the setup handout's authentication section (SSH key or credential manager).
+TODO: confirm the folder layout (`labs/`) against the setup handout and the course repository template. Common GitHub auth issue: HTTPS password prompts. Point students to the setup handout's authentication section (SSH key or credential manager).
 :::
 
 ## Lab steps: Wikimedia pageviews (Book Ch 1) {.smaller .scrollable}
@@ -177,9 +169,7 @@ items = r.json()["items"]
 ```
 
 ::: {.notes}
-Practical point from Ch 1: keep the `Response` object around; calling `.json()` on an error page hides the status code.
-Discussion hook: the three articles are not translations of one concept; publics have different calendars.
-If time runs short, steps 3–4 finish at the start of Thursday's lab.
+Practical point from Ch 1: keep the `Response` object around; calling `.json()` on an error page hides the status code. Discussion hook: the three articles are not translations of one concept; publics have different calendars. If time runs short, steps 3–4 finish at the start of Thursday's lab.
 :::
 
 ## Common pitfalls

@@ -58,9 +58,7 @@ Source: Book Ch 12.
 :::
 
 ::: {.notes}
-TODO: verify SB 26-189's specific disclosure provisions, who enforces them, and any rulemaking status before class; replace this slide's general description with verified specifics and citations.
-TODO: find one current or recent Colorado solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL.
-Use the history as a case: an audit-and-assessment law narrowed to disclosure before it took effect.
+TODO: verify SB 26-189's specific disclosure provisions, who enforces them, and any rulemaking status before class; replace this slide's general description with verified specifics and citations. TODO: find one current or recent Colorado solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL. Use the history as a case: an audit-and-assessment law narrowed to disclosure before it took effect.
 :::
 
 ## Non-US case: Canada's Directive on Automated Decision-Making
@@ -90,8 +88,7 @@ TODO: verify Worker Info Exchange's current activities and one concrete example 
 
 ## Discussion: the critical reading
 
-**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data"
-**Read:** Bharosa (2022) · **Supplementary:** Taylor (2021)
+**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data" **Read:** Bharosa (2022) · **Supplementary:** Taylor (2021)
 
 1. Miceli et al. ask us to study up. In your audit, who produced the data, and who is invisible in it?
 2. Is a procurement clause a better oversight tool than an audit? What does each need from the other?
@@ -128,8 +125,7 @@ jobs:
 - **Checkpoint 5:** a link to a red run and a green run.
 
 ::: {.notes}
-TODO: check the current major versions of the checkout and setup-python actions before class.
-Students need a `requirements.txt`; pin versions they used in Week 9.
+TODO: check the current major versions of the checkout and setup-python actions before class. Students need a `requirements.txt`; pin versions they used in Week 9.
 :::
 
 ## Step 6: post-incident review

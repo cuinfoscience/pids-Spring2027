@@ -38,8 +38,7 @@ By the end of class you can:
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**: reproduce one published finding and extend it with responsibly collected open data and a provenance file
 
 ::: {.notes}
-Module 1 cases: anchor ProPublica, "Machine Bias" (US); counter-cases the Pegasus Project and Forbidden Stories (Thursday) and EU DSA Article 40 (Week 4 Thursday); enclosure case Reddit and Pushshift (Week 4 Thursday); local case Boulder and Denver.
-TODO: choose the local data story for Piece 1 (open item in course-design.md section 9) and announce it here or Thursday.
+Module 1 cases: anchor ProPublica, "Machine Bias" (US); counter-cases the Pegasus Project and Forbidden Stories (Thursday) and EU DSA Article 40 (Week 4 Thursday); enclosure case Reddit and Pushshift (Week 4 Thursday); local case Boulder and Denver. TODO: choose the local data story for Piece 1 (open item in course-design.md section 9) and announce it here or Thursday.
 :::
 
 ## Enclosure: who can observe?
@@ -51,9 +50,7 @@ TODO: choose the local data story for Piece 1 (open item in course-design.md sec
 - Responses: diversify your sources, plan for access to be withdrawn, archive what you rely on, and know when to refuse.
 
 ::: {.notes}
-Book Ch 3 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll.
-TODO: add a screenshot of a platform API pricing or shutdown announcement (sourced, dated).
-The Reddit and Pushshift case and DSA Article 40 are Week 4 Thursday's cases; mention them only as a preview.
+Book Ch 3 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll. TODO: add a screenshot of a platform API pricing or shutdown announcement (sourced, dated). The Reddit and Pushshift case and DSA Article 40 are Week 4 Thursday's cases; mention them only as a preview.
 :::
 
 ## When is *not* collecting legitimate?
@@ -63,8 +60,7 @@ The Reddit and Pushshift case and DSA Article 40 are Week 4 Thursday's cases; me
 - Prompt: **Name a dataset you could collect but should not. What is the test?**
 
 ::: {.notes}
-Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them?
-Thursday's critical reading (Zong and Matias 2024, "Data refusal from below") takes this up directly; plant the question today.
+Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them? Thursday's critical reading (Zong and Matias 2024, "Data refusal from below") takes this up directly; plant the question today.
 :::
 
 ## The watchdog, operationalized
@@ -79,8 +75,7 @@ Four standards journalism uses that academic data work often lacks (Book Ch 6):
 Provenance is the floor, not a virtue.
 
 ::: {.notes}
-Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.)
-We will use right of reply as a model for audits in Module 3.
+Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.) We will use right of reply as a model for audits in Module 3.
 :::
 
 ## Discussion: the framing readings
@@ -104,8 +99,7 @@ Reproduce one headline statistic from *Machine Bias* and document every choice t
 - A **false negative:** labeled Low risk, **did** reoffend within two years.
 
 ::: {.notes}
-Book Ch 6 tutorial is the source for every step.
-Impossibility result (Chouldechova; cited in Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it Thursday; the rejoinder turns on it.
+Book Ch 6 tutorial is the source for every step. Impossibility result (Chouldechova; cited in Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it Thursday; the rejoinder turns on it.
 :::
 
 ## Setup and prerequisites {.smaller .scrollable}
@@ -159,8 +153,7 @@ f.groupby("race").apply(rates)
 ```
 
 ::: {.notes}
-This is a compressed version of the Ch 6 code; students may use the book's version directly.
-Point out the `n` column: rates for small groups are noise.
+This is a compressed version of the Ch 6 code; students may use the book's version directly. Point out the `n` column: rates for small groups are noise.
 :::
 
 ## Common pitfalls

@@ -47,8 +47,7 @@ By the end of class you can:
 :::
 
 ::: {.notes}
-TODO: verify the effective date and any compliance-rate figures before stating numbers (Book Ch 4 and 8 cite estimates; check primary sources).
-TODO: show one real published LL144 audit summary (anonymize the employer if appropriate).
+TODO: verify the effective date and any compliance-rate figures before stating numbers (Book Ch 4 and 8 cite estimates; check primary sources). TODO: show one real published LL144 audit summary (anonymize the employer if appropriate).
 :::
 
 ## Non-US counter-case: EU AI Act conformity assessment

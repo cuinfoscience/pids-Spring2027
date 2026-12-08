@@ -44,8 +44,7 @@ Each presenter, in order:
 - TODO: time per presenter = 45 minutes ÷ enrollment (set the timer accordingly).
 
 ::: {.notes}
-TODO: set the presentation order and time limit once enrollment is known; if enrollment is large, run parallel sessions or a gallery walk.
-TODO: confirm how each student will show their contributions (pull request links or rendered chapter pages).
+TODO: set the presentation order and time limit once enrollment is known; if enrollment is large, run parallel sessions or a gallery walk. TODO: confirm how each student will show their contributions (pull request links or rendered chapter pages).
 :::
 
 ## Showcase: what to listen for

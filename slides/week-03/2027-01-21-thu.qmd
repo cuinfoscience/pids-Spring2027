@@ -46,8 +46,7 @@ By the end of class you can:
 - The rejoinder exists **because the data were public**.
 
 ::: {.notes}
-Impossibility result (Chouldechova; cited in Book Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold.
-Tie back to openness: publication enabled the dispute and the literature that followed. Book Ch 6 (journalism) makes this argument.
+Impossibility result (Chouldechova; cited in Book Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Tie back to openness: publication enabled the dispute and the literature that followed. Book Ch 6 (journalism) makes this argument.
 :::
 
 ## Data refusal from below
@@ -71,15 +70,12 @@ Forward reference: Book Ch 13 (refusal as design) in Module 4.
 :::
 
 ::: {.notes}
-TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified.
-Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models.
-Tiered openness sets up tiered access (Book Ch 5, ownership) in Module 4.
+TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified. Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models. Tiered openness sets up tiered access (Book Ch 5, ownership) in Module 4.
 :::
 
 ## Discussion: the critical readings
 
-**Critical:** Zong and Matias (2024), "Data refusal from below"
-**Critical:** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses"
+**Critical:** Zong and Matias (2024), "Data refusal from below" **Critical:** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses"
 
 1. Flores et al. could only write their rejoinder because ProPublica published. Does openness favor the critic or the vendor?
 2. Who in the COMPAS data could not refuse to be in it? What would refusal from below look like for them?

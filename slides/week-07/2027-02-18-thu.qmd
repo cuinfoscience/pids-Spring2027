@@ -117,8 +117,7 @@ For each gap (each thing withheld, redacted, or never answered), write a row:
 - **Checkpoint 2:** at least three rows; at least one points to the public hearing you will address in Piece 2.
 
 ::: {.notes}
-Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV.
-TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
+Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV. TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
 :::
 
 ## Common pitfalls

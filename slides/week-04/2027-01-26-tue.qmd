@@ -46,8 +46,7 @@ By the end of class you can:
 - A publication = document + record about it + citable handle + institutional commitment that the handle resolves.
 
 ::: {.notes}
-Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics.
-TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
+Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics. TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
 :::
 
 ## Licensing as governance
@@ -62,17 +61,14 @@ TODO: show a real city portal dataset page and walk through what is and is not t
 - Question to pose: **Who does a non-commercial clause actually stop?**
 
 ::: {.notes}
-Source: Book Ch 3 (openness).
-Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
+Source: Book Ch 3 (openness). Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
 :::
 
 ## What makes a city dataset reusable
 
-**README (for users), six sections:**
-what this is · provenance · what was done to it · column documentation · license · canonical citation
+**README (for users), six sections:** what this is · provenance · what was done to it · column documentation · license · canonical citation
 
-**Datasheet (for auditors and future maintainers), seven sections:**
-motivation · composition · collection process · preprocessing · uses · distribution · maintenance
+**Datasheet (for auditors and future maintainers), seven sections:** motivation · composition · collection process · preprocessing · uses · distribution · maintenance
 
 - Piece 1 requires a **provenance file**; you start one today and finish it Thursday.
 
@@ -115,8 +111,7 @@ Collect the open data for Piece 1 the responsible way, and write down what you c
 - If there is a download or an API, use it instead of scraping.
 
 ::: {.notes}
-TODO: confirm where the book's raw campaign finance file lives and link it.
-TODO: verify that the Ch 3 tutorial's Boulder query API still responds and the portal location has not moved (see the Week 4 lab handout).
+TODO: confirm where the book's raw campaign finance file lives and link it. TODO: verify that the Ch 3 tutorial's Boulder query API still responds and the portal location has not moved (see the Week 4 lab handout).
 :::
 
 ## Read before you scrape (Book Ch 3) {.smaller .scrollable}

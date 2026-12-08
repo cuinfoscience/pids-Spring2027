@@ -44,8 +44,7 @@ By the end of class you can:
 :::
 
 ::: {.notes}
-TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors.
-The "who would pay" question sets up the Week 15 proposal: a funder or public body that could steward or recover the dataset.
+TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors. The "who would pay" question sets up the Week 15 proposal: a funder or public body that could steward or recover the dataset.
 :::
 
 ## Local anchor: the local face of federal memory

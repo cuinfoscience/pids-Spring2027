@@ -46,8 +46,7 @@ By the end of class you can:
 :::
 
 ::: {.notes}
-TODO: verify month-level dates and the licensing deal against Book Ch 3 references before class.
-Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing (a Week 13 reading).
+TODO: verify month-level dates and the licensing deal against Book Ch 3 references before class. Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing (a Week 13 reading).
 :::
 
 ## Non-US case: EU Digital Services Act, Article 40
@@ -60,8 +59,7 @@ Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: 
 :::
 
 ::: {.notes}
-TODO: verify the current implementation status of Article 40 (delegated act, data access portal) as of January 2027 and update this slide.
-TODO: if possible, show one sentence of the article's text on screen with citation.
+TODO: verify the current implementation status of Article 40 (delegated act, data access portal) as of January 2027 and update this slide. TODO: if possible, show one sentence of the article's text on screen with citation.
 :::
 
 ## Discussion: the enclosure cases
@@ -71,8 +69,7 @@ TODO: if possible, show one sentence of the article's text on screen with citati
 3. Your Piece 1 data come from a city, not a platform. What would enclosure of your source look like, and how would you notice?
 
 ::: {.notes}
-No new reading this Thursday; the discussion draws on Bruns (2019) and Zong and Matias (2024) from last week.
-Small groups, one prompt each, 5 minutes; 5 minutes report-out.
+No new reading this Thursday; the discussion draws on Bruns (2019) and Zong and Matias (2024) from last week. Small groups, one prompt each, 5 minutes; 5 minutes report-out.
 :::
 
 ## Lab goal, part 2
@@ -103,8 +100,7 @@ df["date"].isna().sum()   # report this number in your README
 ```
 
 ::: {.notes}
-Three habits from Ch 3: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline.
-A gap in the portal's documentation (no versioning, no changelog, undocumented codes) is evidence for the op-ed.
+Three habits from Ch 3: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline. A gap in the portal's documentation (no versioning, no changelog, undocumented codes) is evidence for the op-ed.
 :::
 
 ## Preview Module 2: the Public Records Archive
@@ -115,10 +111,7 @@ A gap in the portal's documentation (no versioning, no changelog, undocumented c
 - Board of County Commissioners agendas, minutes, and packets, and budget documents, can supplement the archive.
 
 ::: {.notes}
-Portal: https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx (county CORA page: https://bouldercounty.gov/records/colorado-open-records-act/).
-TODO: before class, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9).
-TODO: verify how the archive is searched and what each archived entry displays, and demo it live.
-Filing a new CORA request is only an optional final-project activity, with instructor approval.
+Portal: https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx (county CORA page: https://bouldercounty.gov/records/colorado-open-records-act/). TODO: before class, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9). TODO: verify how the archive is searched and what each archived entry displays, and demo it live. Filing a new CORA request is only an optional final-project activity, with instructor approval.
 :::
 
 ## Browse and shortlist {.smaller .scrollable}
@@ -131,9 +124,7 @@ Filing a new CORA request is only an optional final-project activity, with instr
 6. **Checkpoint 2:** `labs/week-04/records-shortlist.md` lists your candidates with their metadata.
 
 ::: {.notes}
-Steer students away from requests about a private individual's personal matter; Piece 2 is about how the county governs.
-Students commit to their request(s) by part 1 of the Week 6 lab (Tue Feb 9), where the metadata goes into the SQLite tracker from Book Ch 7.
-If time runs short, students finish the shortlist as homework before Week 6.
+Steer students away from requests about a private individual's personal matter; Piece 2 is about how the county governs. Students commit to their request(s) by part 1 of the Week 6 lab (Tue Feb 9), where the metadata goes into the SQLite tracker from Book Ch 7. If time runs short, students finish the shortlist as homework before Week 6.
 :::
 
 ## Commit your work {.smaller .scrollable}

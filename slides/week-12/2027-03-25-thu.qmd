@@ -48,9 +48,7 @@ Piece 3 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required.
-Tests, CI, and a changelog from the Week 9 and 10 labs strengthen the audit but are not piece requirements.
-Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the audit.
+The syllabus's piece description is the checklist; nothing beyond it is required. Tests, CI, and a changelog from the Week 9 and 10 labs strengthen the audit but are not piece requirements. Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the audit.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -67,8 +65,7 @@ Then the author shows the full draft: where was the missing answer hiding?
 **Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs the audit as the README says, and reads the manifest and thresholds. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count; whether the findings in the text match the numbers the code produces.
 
 ::: {.notes}
-The skeleton test is adapted from Book Ch 15 (writing for a named body).
-TODO: confirm the skeleton test's wording against Book Ch 15 after its revision for the audit genre.
+The skeleton test is adapted from Book Ch 15 (writing for a named body). TODO: confirm the skeleton test's wording against Book Ch 15 after its revision for the audit genre.
 :::
 
 ## Help queue

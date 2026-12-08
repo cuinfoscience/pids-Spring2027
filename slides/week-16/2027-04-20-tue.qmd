@@ -46,8 +46,7 @@ By the end of class you can:
 | **Pessimist** | "These systems are too complex to oversee." | "Auditable complexity": change logs, lineage, retention, role-based access, and routinized incident response; otherwise "too complex to oversee" becomes a self-fulfilling exemption |
 
 ::: {.notes}
-Quotations and responses follow Keegan (2026), "Anticipating critiques." The paper's framing: critiques are treated "as design constraints on the installed base," each naming a failure mode (missing identifiers, absent provenance, weak retention, unsafe access, ineffective escalation).
-Run as a quick jigsaw: five groups, one critique each, 5 minutes to prepare, 2 minutes each to report: the critique, the strongest example from our cases, the best response.
+Quotations and responses follow Keegan (2026), "Anticipating critiques." The paper's framing: critiques are treated "as design constraints on the installed base," each naming a failure mode (missing identifiers, absent provenance, weak retention, unsafe access, ineffective escalation). Run as a quick jigsaw: five groups, one critique each, 5 minutes to prepare, 2 minutes each to report: the critique, the strongest example from our cases, the best response.
 :::
 
 ## Four blind spots of this course
@@ -64,16 +63,14 @@ Ask students to keep one blind spot in view as they plan the final project.
 
 ## Discussion: framing and critical readings
 
-**Framing:** Keegan (2026), "Anticipating critiques" and "Discussion"
-**Critical:** the reading the class chose in Week 15 (TODO: insert title)
+**Framing:** Keegan (2026), "Anticipating critiques" and "Discussion" **Critical:** the reading the class chose in Week 15 (TODO: insert title)
 
 1. Which of the five critiques does the class-chosen reading make most forcefully? Does Keegan's response hold?
 2. Across the four modules, where did the framework help you see something you would otherwise have missed? Where did it get in the way?
 3. If you rewrote one chapter of the book after this term, which critique would shape the rewrite?
 
 ::: {.notes}
-Whole-class discussion, about 10 minutes; draw on reading responses. Prompt 3 connects to Thursday's book showcase.
-The question of which blind spot most affects each student's piece carries into the studio.
+Whole-class discussion, about 10 minutes; draw on reading responses. Prompt 3 connects to Thursday's book showcase. The question of which blind spot most affects each student's piece carries into the studio.
 :::
 
 ## Final project, in one slide
@@ -87,8 +84,7 @@ Choose one of your four pieces and take it further:
 - **Rubric:** to be decided.
 
 ::: {.notes}
-TODO: the final-project rubric is still to be decided; update this slide once it is.
-TODO: the rules for optional final-project CORA requests (approval, filing deadline, who pays fees) are still to be decided.
+TODO: the final-project rubric is still to be decided; update this slide once it is. TODO: the rules for optional final-project CORA requests (approval, filing deadline, who pays fees) are still to be decided.
 :::
 
 ## Studio: plan your deepening and recast

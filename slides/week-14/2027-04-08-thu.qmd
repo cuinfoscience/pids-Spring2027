@@ -45,8 +45,7 @@ By the end of class you can:
 :::
 
 ::: {.notes}
-TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly.
-TODO: add one concrete Te Mana Raraunga example with a source.
+TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly. TODO: add one concrete Te Mana Raraunga example with a source.
 :::
 
 ## US refusal case: the "Algorithmic Ecology"
@@ -65,8 +64,7 @@ TODO: verify the dates and program names (PredPol, LASER) and the coalition's ro
 
 ## Discussion: critical and supplementary readings
 
-**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance"
-**Supplementary:** Garcia et al. (2022), "No!"
+**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance" **Supplementary:** Garcia et al. (2022), "No!"
 
 1. *Data Feminism* (Tuesday) asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
 2. Garcia et al. treat refusal as a practice. What does the Algorithmic Ecology add to that: who refused, with what power?
@@ -112,8 +110,7 @@ Write `labs/week-14/refusal-spec.md` in the Book Ch 13 structure:
 7. **Checkpoint 1B:** all sections, including who decides and how the refusal is revisited.
 
 ::: {.notes}
-Book Ch 13 uses Denver HMIS for its refusal specification; the structure transfers.
-Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
+Book Ch 13 uses Denver HMIS for its refusal specification; the structure transfers. Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
 :::
 
 ## Skeptical-reviewer swap
@@ -124,8 +121,7 @@ Push students to name a real or plausible governance body and to say how its aut
 - Record the hardest question in your README; it is a likely objection for your proposal.
 
 ::: {.notes}
-Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa.
-"Who pays for the steward?" leads directly into Tuesday's proposal seminar.
+Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa. "Who pays for the steward?" leads directly into Tuesday's proposal seminar.
 :::
 
 ## Common pitfalls

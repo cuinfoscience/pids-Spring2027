@@ -59,8 +59,7 @@ Source: Book Ch 4 (oversight).
 :::
 
 ::: {.notes}
-Thursday's lab builds a remedy and escalation ledger from what the county withheld or redacted.
-TODO: confirm the public hearing and public comment procedures of one body students might address (for example, the Board of County Commissioners) for the Week 8 deck.
+Thursday's lab builds a remedy and escalation ledger from what the county withheld or redacted. TODO: confirm the public hearing and public comment procedures of one body students might address (for example, the Board of County Commissioners) for the Week 8 deck.
 :::
 
 ## Discovery, and the state as adversary
@@ -76,16 +75,14 @@ TODO: if you cite a specific instance of records laws being used for immigration
 
 ## Discussion: the readings
 
-**Read:** Book Ch 4 (oversight) · SyRI judgment, selections
-**Supplementary:** Amnesty International (2021), "Xenophobic Machines"
+**Read:** Book Ch 4 (oversight) · SyRI judgment, selections **Supplementary:** Amnesty International (2021), "Xenophobic Machines"
 
 1. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
 2. Read the judgment as a document: what did the court need to see, and what did it never see?
 3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Sketch it.
 
 ::: {.notes}
-Draw on reading responses. Thursday takes up SyRI as a case, with the Dutch childcare-benefits scandal from Amnesty (2021); today, read the judgment for what it says about remedy.
-Prompt 3 as a quick sketch in pairs; collect sketches as input for testimony and Thursday's remedy ledger.
+Draw on reading responses. Thursday takes up SyRI as a case, with the Dutch childcare-benefits scandal from Amnesty (2021); today, read the judgment for what it says about remedy. Prompt 3 as a quick sketch in pairs; collect sketches as input for testimony and Thursday's remedy ledger.
 :::
 
 ## Lab goal: from released PDFs to a table
@@ -98,8 +95,7 @@ Turn what the county released into **a table you can cite**: every row traces to
 - **Checkpoint 0:** `data/raw/` listed with file sizes.
 
 ::: {.notes}
-TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
-These steps follow the Book Ch 7 PDF-to-table tutorial (on Boulder County Resolution 2025-058).
+TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common. These steps follow the Book Ch 7 PDF-to-table tutorial (on Boulder County Resolution 2025-058).
 :::
 
 ## Step 1: inventory and hash {.smaller .scrollable}

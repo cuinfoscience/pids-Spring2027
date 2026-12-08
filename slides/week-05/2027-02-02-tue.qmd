@@ -46,8 +46,7 @@ By the end of class you can:
 - **Call to action:** who should do what, and when. "Policymakers should consider" is not a call to action.
 
 ::: {.notes}
-Source: Book Ch 14 (the op-ed). Our assignment is 750 words; outlets vary, so check the target outlet's limit.
-Suggest students print the five parts on an index card.
+Source: Book Ch 14 (the op-ed). Our assignment is 750 words; outlets vary, so check the target outlet's limit. Suggest students print the five parts on an index card.
 :::
 
 ## US case: an op-ed by a researcher-advocate
@@ -82,15 +81,12 @@ TODO: choose the specific piece, confirm the outlet, date, author, and link.
 - **Who gets published where:** credentials, networks, and topics shape whose voices appear (Book Ch 14).
 
 ::: {.notes}
-Source: Book Ch 14 (the op-ed). Book Ch 14 also covers subject lines and how to send the draft with the pitch.
-TODO: verify each outlet's current opinion-submission guidelines, word limits, and contact process; do not state limits until verified.
-Students are not required to actually submit to an outlet; say so, and encourage it for strong pieces.
+Source: Book Ch 14 (the op-ed). Book Ch 14 also covers subject lines and how to send the draft with the pitch. TODO: verify each outlet's current opinion-submission guidelines, word limits, and contact process; do not state limits until verified. Students are not required to actually submit to an outlet; say so, and encourage it for strong pieces.
 :::
 
 ## Discussion: framing and critical readings
 
-**Framing:** The OpEd Project handbook, selections
-**Critical:** Tressie McMillan Cottom, *Thick*, selections
+**Framing:** The OpEd Project handbook, selections **Critical:** Tressie McMillan Cottom, *Thick*, selections
 
 1. The OpEd Project teaches a template so more voices get published. What does the template make it hard to say?
 2. McMillan Cottom writes in a register op-ed pages often resist. What does her work suggest about whose expertise counts as "credible"?
