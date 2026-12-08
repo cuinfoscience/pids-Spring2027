@@ -27,6 +27,10 @@ lab, and each lab runs in two parts (start Tuesday, finish Thursday).
 | M4 | 13–15 | Planning | Erosion → ownership | Proposal |
 | Closing | 16 | | Limits of the framework | |
 
+The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. The
+framing and critical readings for the audit (Week 12) and proposal (Week 15)
+genres are placeholders, still TBD.
+
 Grading: participation including reading responses (due before each
 Tuesday), lab work, and required contributions to the course textbook (15%;
 INFO 5871 students also submit a major revision of a textbook chapter), four
