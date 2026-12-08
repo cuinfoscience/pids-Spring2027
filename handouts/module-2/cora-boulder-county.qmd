@@ -119,9 +119,10 @@ or on the same subject over time, let you compare how the county answered.
 Several students may choose the same request and analyze it from different
 angles.
 
-The [Week 4 lab](../labs/lab-week-04.qmd) is a first pass: you shortlist two or
-three candidates. You commit to your request(s) by the [Week 6
-lab](../labs/lab-week-06.qmd).
+Part 2 of the [Week 4 lab](../labs/lab-week-04.qmd) (Thursday, January 28) is
+a first pass: you shortlist two or three candidates. You commit to your
+request(s) by part 1 of the [Week 6 lab](../labs/lab-week-06.qmd) (Tuesday,
+February 9).
 
 ## What metadata to record
 
@@ -152,7 +153,8 @@ what the public can learn.
 ## Reading exemptions
 
 When a released record is redacted or a record is withheld, the county should
-say why. In the exemptions log you start in the Week 7 lab:
+say why. In the exemptions log you start in part 2 of the Week 7 lab (Thursday,
+February 18):
 
 1. Record each ground the county cited, **verbatim**, and which documents and
    pages it applied to.

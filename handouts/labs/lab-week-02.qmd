@@ -1,30 +1,35 @@
 ---
 title: "Lab, Week 2: First request, first pull request"
-subtitle: "Thursday, January 14, 2027 · Opening · Book Ch 1, Ch 2, Ch 11"
-description: "Use git, GitHub, and Quarto; call the Wikimedia pageviews API; build a minimum viable installed base; open an introduction pull request to the course repository."
+subtitle: "Part 1: Tuesday, January 12 · Part 2: Thursday, January 14, 2027 · Opening · Book Ch 1, Ch 2, Ch 11"
+description: "Use git, GitHub, and Quarto and call the Wikimedia pageviews API (part 1); build a minimum viable installed base and open an introduction pull request to the course repository (part 2)."
 ---
 
 ## Goal
 
-Leave the lab with a working toolchain, two small artifacts in your portfolio,
-and your first pull request open. Every later lab assumes you can do each of
-these steps without help.
+Leave the week with a working toolchain, two small artifacts in your
+portfolio, and your first pull request open. Every later lab assumes you can
+do each of these steps without help.
 
-## Before the lab
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining
+45 minutes. Part 1 runs on Tuesday and part 2 on Thursday.
+
+## Part 1 (Tuesday, January 12): first request
+
+Seminar that day: public interest data infrastructuring.
+
+### Before part 1
 
 - Finish the [setup handout](../common/setup.qmd). Bring any error you could
   not fix, with its full text.
-- Read Book Ch 2 (the installed base) and Ch 11 (public interest technology
-  and data for good), and skim the Ch 1 (introduction) tutorial on the
-  Wikimedia pageviews API.
-
-## Steps
+- Read Book Ch 2 (the installed base), and skim the Ch 1 (introduction)
+  tutorial on the Wikimedia pageviews API.
+- Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### 1. Check your toolchain (10 minutes)
 
 Activate your environment, start Jupyter, and run the pageviews cell from the
-setup handout. Run `git status` inside `pids-portfolio`. If anything fails, ask
-now.
+setup handout. Run `git status` inside `pids-portfolio`, and run `quarto
+--version`. If anything fails, ask now.
 
 ### 2. A first request (Book Ch 1 tutorial)
 
@@ -38,6 +43,17 @@ In `labs/week-02/pageviews.ipynb`:
    and compare.
 4. In a Markdown cell, write three sentences: what the API lets you observe,
    what it does not, and who decided.
+
+Commit the notebook and push it to `pids-portfolio` before you leave.
+
+## Part 2 (Thursday, January 14): a minimum viable installed base and an introduction pull request
+
+Seminar that day: public interest technology and data for good.
+
+### Before part 2
+
+- Read Book Ch 11 (public interest technology and data for good).
+- Skim the Ch 2 tutorial on the minimum viable installed base.
 
 ### 3. A minimum viable installed base (Book Ch 2 tutorial)
 
@@ -72,25 +88,26 @@ introductions in the course repository (for example
 
 ## Deliverable
 
-Commit and push to `pids-portfolio` by the end of the day:
+Commit and push to `pids-portfolio` by the end of the day on Thursday:
 
-- `labs/week-02/pageviews.ipynb`
-- `labs/week-02/installed-base/` with the cleaned table and the three YAML files
+- `labs/week-02/pageviews.ipynb` (part 1)
+- `labs/week-02/installed-base/` with the cleaned table and the three YAML
+  files (part 2)
 
 and have your introduction pull request open on the course repository. Labs are
 graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Your notebook returns pageviews and plots them, with your `User-Agent`.
-- [ ] Every row of your cleaned procurement table has an identifier.
-- [ ] `provenance.yaml` names the undocumented transformation.
-- [ ] Your introduction pull request is open and you have commented on a classmate's.
+- [ ] Part 1: your notebook returns pageviews and plots them, with your `User-Agent`.
+- [ ] Part 2: every row of your cleaned procurement table has an identifier.
+- [ ] Part 2: `provenance.yaml` names the undocumented transformation.
+- [ ] Part 2: your introduction pull request is open and you have commented on a classmate's.
 - [ ] `git log` in `pids-portfolio` shows your lab commits, and they are pushed.
 
 ## Looking ahead
 
 Next week's lab reproduces "Machine Bias." Read Book Ch 3 (enclosure) and
-Ch 6 (journalism) before Tuesday. Start noting where the book fails you: that
-is where your contributions to it begin (see [Book
-contributions](../common/book-contributions.qmd)).
+Ch 6 (journalism), and post your reading response, before Tuesday. Start
+noting where the book fails you: that is where your contributions to it begin
+(see [Book contributions](../common/book-contributions.qmd)).

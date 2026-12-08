@@ -1,28 +1,34 @@
 ---
 title: "Lab, Week 13: An erosion audit of a federal dataset"
-subtitle: "Thursday, April 1, 2027 · Module 4: Planning · Book Ch 5, Ch 9"
-description: "Audit link rot for a federal dataset, recover what you can from the Wayback Machine, write a datasheet, and map stakeholders."
+subtitle: "Part 1: Tuesday, March 30 · Part 2: Thursday, April 1, 2027 · Module 4: Planning · Book Ch 5, Ch 9"
+description: "Audit link rot for a federal dataset and recover what you can from the Wayback Machine (part 1), then write a datasheet and map stakeholders (part 2)."
 ---
 
 ## Goal
 
 Measure how a federal dataset's public record is eroding, recover what can be
 recovered, document what it is, and map who has a stake in whether it survives.
-These are the core of Piece 4's technical artifact.
+These are the core of Piece 4's technical artifact, and the evidence your
+Piece 4 proposal rests on.
 
-## Before the lab
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining
+45 minutes. Work in `labs/week-13/` both days.
+
+## Part 1 (Tuesday, March 30): a link-rot audit and Wayback recovery
+
+Seminar that day: erosion and the planner's conscience.
+
+### Before part 1
 
 - Read Book Ch 5 (erosion and ownership), through its tutorials on link-rot
-  audits, Wayback Machine recovery, and datasheets; and Book Ch 9 (planning),
-  through its tutorial on stakeholder maps.
+  audits and Wayback Machine recovery.
 - **Choose a federal dataset.** Good candidates have a landing page,
   documentation, and download links you can list: for example, an environmental
   or public health dataset, or one published by a federal research agency with
   a presence in Boulder (NOAA, NIST, NCAR). Bring a list of at least 20 URLs
   connected to it: landing pages, documentation, data files, older versions,
   and pages that cite it.
-
-## Steps
+- Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### 1. The link-rot audit (Book Ch 5 tutorial)
 
@@ -44,39 +50,55 @@ as the tutorial shows. Record the closest capture's URL and date, and whether it
 contains what the original did (a page shell without the data is not a
 recovery). List what could not be recovered.
 
+Commit and push the audit and the recovery table before you leave.
+
+## Part 2 (Thursday, April 1): a datasheet and a stakeholder map
+
+Seminar that day: critique: the genealogy of datasets.
+
+### Before part 2
+
+- Read the Book Ch 5 tutorial on datasheets, Gebru et al. (2021), "Datasheets
+  for datasets," and Book Ch 9 (planning), through its tutorial on stakeholder
+  maps.
+- Read Denton et al. (2021), "On the genealogy of machine learning datasets."
+
 ### 3. The datasheet (Book Ch 5; Gebru et al. 2021)
 
 Start `labs/week-13/datasheet.md` for the dataset: motivation, composition,
 collection, preprocessing, uses, distribution, and maintenance. Add a section
-the original authors did not have to write: **what is now missing**, from your
-audit.
+the original authors did not have to write: **what is now missing**, from
+Tuesday's audit.
 
 ### 4. The stakeholder map (Book Ch 9 tutorial)
 
 Write `labs/week-13/stakeholders.yaml` in the tutorial's structure: who
 produces the dataset, who uses it, who is described by it, who funds it, who
 decides its future, and **who was missing from the room**. For each, note their
-interest in whether the dataset survives.
+interest in whether the dataset survives. The funders and deciders you list
+here are candidates for the body your Piece 4 proposal addresses.
 
 ## Deliverable
 
-Commit and push by the end of the day:
+Commit and push by the end of the day on Thursday:
 
 - `labs/week-13/urls.csv`, the audit notebook or script, and the dated results
-- the Wayback recovery table
-- `labs/week-13/datasheet.md` (a draft is fine)
-- `labs/week-13/stakeholders.yaml`
+  (part 1)
+- the Wayback recovery table (part 1)
+- `labs/week-13/datasheet.md` (a draft is fine) (part 2)
+- `labs/week-13/stakeholders.yaml` (part 2)
 
 Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Every URL has a classification and a check date.
-- [ ] Redirects to generic pages are caught, not counted as live.
-- [ ] Every rotted URL has a recovery result, including "not recoverable."
-- [ ] The stakeholder map names at least one party missing from the room.
+- [ ] Part 1: every URL has a classification and a check date.
+- [ ] Part 1: redirects to generic pages are caught, not counted as live.
+- [ ] Part 1: every rotted URL has a recovery result, including "not recoverable."
+- [ ] Part 2: the datasheet says what is now missing.
+- [ ] Part 2: the stakeholder map names at least one party missing from the room.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning.qmd). Next week you decide whether this dataset needs a stewardship plan or a refusal
-specification.
+[Piece 4](../piece-4-planning.qmd). Next week you decide whether this dataset
+needs a stewardship plan or a refusal specification.

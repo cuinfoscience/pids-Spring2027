@@ -46,8 +46,9 @@ Board of County Commissioners agendas, minutes, and packets and county budget
 documents can supplement the archive. What was redacted or withheld is
 evidence too.
 
-You shortlist candidate requests in the Week 4 lab (Thursday, January 28) and
-commit to your choice by the Week 6 lab. How to find and choose requests, what
+You shortlist candidate requests in part 2 of the Week 4 lab (Thursday,
+January 28) and commit to your choice by part 1 of the Week 6 lab (Tuesday,
+February 9). How to find and choose requests, what
 metadata to record, how to read exemptions, and the ethics of reusing records
 that name people are in the [guide to Boulder County's released CORA
 records](module-2/cora-boulder-county.qmd). Read it before the Week 4 lab.
@@ -102,15 +103,19 @@ guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-mus
 
 ## Milestones
 
+Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and
+each lab runs in two parts, Tuesday and Thursday. Post a [reading
+response](common/reading-responses.qmd) before each Tuesday's class.
+
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| **Thu Jan 28** | [Lab, Week 4](labs/lab-week-04.qmd): browse the Public Records Archive | Ch 7 | You have a shortlist of two or three released requests from Boulder County's Public Records Archive. |
-| Tue Feb 9 | Exemption: who must answer? | Ch 4 (exemption), Ch 7 | Read Pasquale and Eubanks. Narrowed your shortlist. |
-| **Thu Feb 11** | [Lab: the records tracker and the evidence ledger](labs/lab-week-06.qmd) | Ch 7 and Ch 4 tutorials | You have chosen your request(s) and downloaded the released records. Your tracker holds their metadata from the archive. |
-| Tue Feb 16 | Oversight as remedy | Ch 4 (oversight) | Read the SyRI judgment selections. Listed the remedy paths that exist for your case. |
-| **Thu Feb 18** | [Lab: from released PDFs to a table](labs/lab-week-07.qmd) | Ch 7 and Ch 4 tutorials | Extraction notebook produces your table. |
-| **Tue Feb 23** | Testimony, and studio for Piece 2 | Ch 17 | Draft written testimony; chose the hearing body and the ask. |
-| Thu Feb 25 | No class (Midsemester Reading Day) | | Finish the piece. |
+| **Thu Jan 28** | Seminar: Enclosure cases. [Lab, Week 4](labs/lab-week-04.qmd), part 2: browse the Public Records Archive | Ch 7 | You have a shortlist of two or three released requests from Boulder County's Public Records Archive. |
+| Tue Feb 9 | Seminar: Exemption: who must answer? [Lab: the records tracker](labs/lab-week-06.qmd), part 1 | Ch 4 (exemption), Ch 7 | Reading response on Pasquale (2016) posted. You have chosen your request(s) and downloaded the released records. Your tracker holds their metadata from the archive. |
+| **Thu Feb 11** | Seminar: Critique: automating inequality. [Lab: the evidence ledger](labs/lab-week-06.qmd), part 2 | Ch 7 and Ch 4 tutorials | Read Eubanks (2018). Evidence ledger started; you know which corpus you will extract. |
+| Tue Feb 16 | Seminar: Oversight as remedy. [Lab: from released PDFs to a table](labs/lab-week-07.qmd), part 1 | Ch 4 (oversight), Ch 7 tutorial | Reading response posted. Extraction notebook produces your table. |
+| **Thu Feb 18** | Seminar: Critique: who practices public interest law. [Lab: exemptions and remedy](labs/lab-week-07.qmd), part 2 | Ch 4 and Ch 7 tutorials | Read Nielsen and Albiston (2006). Exemptions logged; remedy and escalation ledger drafted. Listed the remedy paths that exist for your case. |
+| **Tue Feb 23** | Seminar: Testimony. Studio: Piece 2 | Ch 17 | Reading response posted. Draft written testimony; chose the hearing body and the ask; practiced delivery in a small group. |
+| Thu Feb 25 | No class: Midsemester Reading Day | | Finish the piece. |
 | **Fri Feb 26** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist

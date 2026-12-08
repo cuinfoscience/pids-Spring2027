@@ -4,12 +4,19 @@ subtitle: "Do this before Tuesday, January 12, 2027"
 description: "Install Python, Jupyter, git, and Quarto; make a GitHub account; clone the book and course repositories; create your portfolio repository."
 ---
 
-Six things must work on your laptop before the Week 2 lab on Thursday, January
-14. Allow about an hour. If a step fails and you cannot fix it with the
-troubleshooting notes at the end, e-mail the instructor before Tuesday,
-January 12, at [brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu),
-and bring the error message to Tuesday's class. Do not arrive at the first lab
-with an environment that does not work.
+You start this handout in the lab time of our first meeting (Thursday,
+January 7) and finish it on your own. Six things must work on your laptop
+before part 1 of the Week 2 lab on Tuesday, January 12. Allow about an hour.
+If a step fails and you cannot fix it with the troubleshooting notes at the
+end, e-mail the instructor before Tuesday, January 12, at
+[brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the
+error message to class. Do not arrive at the Week 2 lab with an environment
+that does not work.
+
+Every class meeting is about 30 minutes of seminar and about 45 minutes of
+lab. From Week 2 on, each lab runs in two parts: part 1 on Tuesday, part 2 on
+Thursday. Every lab assumes the tools below work. Before each Tuesday's class
+you also post a short [reading response](reading-responses.qmd).
 
 | | What | Why |
 |---|---|---|
@@ -186,7 +193,8 @@ quarto render --to html
 
 The course site (this page, the schedule, the slides, every handout) lives in
 [cuinfoscience/pids-Spring2027](https://github.com/cuinfoscience/pids-Spring2027).
-In the Week 2 lab you open your first pull request to it. Fork and clone it the
+In part 2 of the Week 2 lab (Thursday, January 14) you open your first pull
+request to it. Fork and clone it the
 same way:
 
 ```bash

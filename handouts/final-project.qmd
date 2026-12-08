@@ -51,13 +51,9 @@ final-project CORA requests: approval, latest filing date, and who pays fees
 
 Rewrite the piece in **one of the course's other genres**: any of the four
 except the one the piece was first written in. For example, turn the Piece 3
-audit into an op-ed, or the Piece 2 records into a report. The genres are
-op-ed (Book Ch 14), report (Ch 15), testimony (Ch 17), and public comment
-(Ch 18).
-
-<!-- TODO: verify with instructor. The October 2 handout also let INFO 5871
-students recast in the research-proposal genre (Book Ch 16). The syllabus does
-not mention this option, so it is left out here. -->
+audit into an op-ed, or the Piece 4 proposal into testimony. The genres are
+op-ed (Book Ch 14), testimony (Ch 17), audit (Ch 8 and Ch 15), and proposal
+(Ch 16).
 
 The recast text must be written for a **named audience** that fits the new
 genre, and it must follow the length and form conventions taught for that
@@ -83,7 +79,7 @@ personal information about private individuals out of the repository.
 
 | When | What |
 |---|---|
-| **Tue Apr 20** | The limits of the framework (Book Ch 20). Have chosen your piece and how you will deepen it. |
+| **Tue Apr 20** | Seminar: The limits of the framework (Book Ch 20). Studio: plan your final project. Have chosen your piece, how you will deepen it, and your new genre. |
 | **Thu Apr 22** | Book showcase and final studio. Bring your recast draft. |
 | Apr 23–28 | Finish the deepened artifact and the recast text. |
 | **Thu Apr 29** | **Submit by 11:59 pm.** |

@@ -1,7 +1,7 @@
 ---
 title: "Lab, Week 14: Stewardship plan or refusal specification"
-subtitle: "Thursday, April 8, 2027 · Module 4: Planning · Book Ch 5, Ch 13"
-description: "Audit a classification schema, then write either a stewardship plan (tiered access with a threat model; retention, migration, custody, wind-down) or a refusal specification."
+subtitle: "Part 1: Tuesday, April 6 · Part 2: Thursday, April 8, 2027 · Module 4: Planning · Book Ch 5, Ch 13"
+description: "Audit a classification schema and design tiered access with a threat model (part 1), then write either a stewardship plan (retention, custody, and wind-down) or a refusal specification (part 2)."
 ---
 
 ## Goal
@@ -9,20 +9,25 @@ description: "Audit a classification schema, then write either a stewardship pla
 Decide what your federal dataset needs: someone to keep it well, or a decision
 that parts of it should not be kept, linked, or released at all. Then write that
 decision down precisely enough that someone else could carry it out. This is
-the last part of Piece 4's technical artifact.
+the last part of Piece 4's technical artifact, and it becomes the data
+management plan in your Piece 4 proposal.
 
-## Before the lab
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining
+45 minutes. Work in `labs/week-14/` both days, and bring last week's datasheet
+and stakeholder map.
+
+## Part 1 (Tuesday, April 6): a category audit, and tiered access with a threat model
+
+Seminar that day: ownership, sovereignty, and refusal.
+
+### Before part 1
 
 - Read Book Ch 5 (erosion and ownership), through its tutorial on tiered
   access and a threat model, and Book Ch 13 (critical data studies, data
-  justice, and refusal), through its tutorials on the category audit and the
-  refusal specification.
-- Read Carroll et al. (2020), the CARE Principles.
-- Bring last week's datasheet and stakeholder map.
+  justice, and refusal), through its tutorial on the category audit.
+- Post your [reading response](../common/reading-responses.qmd) before class.
 
-## Steps
-
-### 1. Everyone: a category audit (Book Ch 13 tutorial)
+### 1. A category audit (Book Ch 13 tutorial)
 
 Audit your dataset's classification schema in `labs/week-14/category-audit.ipynb`:
 
@@ -33,63 +38,80 @@ Audit your dataset's classification schema in `labs/week-14/category-audit.ipynb
 4. Note where the people described had any say in the categories (CARE's
    "authority to control").
 
-### 2. Choose your path
+### 2. Tiered access with a threat model (Book Ch 5 tutorial)
 
-Use the audit, your stakeholder map, and the CARE Principles to decide.
-Write the decision and one paragraph of reasons in `labs/week-14/README.md`.
+Everyone does this step, whichever path you take on Thursday: a refusal
+specification needs to know what it is protecting, too.
 
-### 3a. If you choose a stewardship plan (Book Ch 5 tutorial)
+5. **Tiered access:** who may see what, at what level of detail, as in the
+   tutorial's views and `access_policy.yaml`.
+6. **A threat model** in `labs/week-14/threat-model.md`: assets, actors and
+   motivations, attack paths, current mitigations, and gaps.
 
-Write `labs/week-14/stewardship-plan.md` and supporting files:
+Commit and push before you leave.
 
-- **Tiered access:** who may see what, at what level of detail, as in the
-  tutorial's views and `access_policy.yaml`.
-- **A threat model:** assets, actors and motivations, attack paths, current
-  mitigations, and gaps.
-- **Retention:** what is kept, for how long, and why.
-- **Migration:** what happens when formats, platforms, or hosts change.
+## Part 2 (Thursday, April 8): a stewardship plan or a refusal specification
+
+Seminar that day: critique: Indigenous data governance and refusal.
+
+### Before part 2
+
+- Read Carroll et al. (2020), "The CARE Principles for Indigenous Data
+  Governance."
+- Read the Book Ch 13 tutorial on the refusal specification.
+- Optional: Garcia et al. (2022), "No!"
+
+### 3. Choose your path
+
+Use the category audit, the threat model, your stakeholder map, and the CARE
+Principles to decide. Write the decision and one paragraph of reasons in
+`labs/week-14/README.md`.
+
+### 4a. If you choose a stewardship plan (Book Ch 5 tutorial)
+
+Write `labs/week-14/stewardship-plan.md`. It builds on Tuesday's tiered access
+and threat model, and adds:
+
+- **Retention:** what is kept, for how long, and why, including what happens
+  when formats, platforms, or hosts change.
 - **Custody:** who holds the data and who holds them accountable.
 - **Wind-down:** what happens when the steward can no longer continue.
 
-### 3b. If you choose a refusal specification (Book Ch 13 tutorial)
+### 4b. If you choose a refusal specification (Book Ch 13 tutorial)
 
 Write `labs/week-14/refusal-spec.md` in the tutorial's structure:
 
 - **What is refused:** which fields, linkages, releases, or uses.
 - **For whom and by whom:** whose interests the refusal protects, and who
   decided.
-- **Why:** grounded in your category audit and stakeholder map.
+- **Why:** grounded in your category audit, threat model, and stakeholder map.
 - **Enforcement:** how the refusal is implemented and checked.
 - **Revisiting:** when and by whom the refusal is reconsidered.
 
 Compare your specification with the Stop LAPD Spying Coalition's "Algorithmic
 Ecology" in a short paragraph.
 
-### 4. Pick your rulemaking
-
-Choose the federal rulemaking you will comment on for Piece 4 from the
-instructor's list (or clear another open docket with the instructor today).
-Record the agency, docket number, and comment deadline in your README.
-
 ## Deliverable
 
-Commit and push by the end of the day:
+Commit and push by the end of the day on Thursday:
 
-- `labs/week-14/category-audit.ipynb`
-- `labs/week-14/README.md` with your decision, reasons, and chosen docket
-- `stewardship-plan.md` with its supporting files, **or** `refusal-spec.md`
+- `labs/week-14/category-audit.ipynb`, `access_policy.yaml`, and
+  `threat-model.md` (part 1)
+- `labs/week-14/README.md` with your decision and reasons (part 2)
+- `stewardship-plan.md` **or** `refusal-spec.md` (part 2)
 
 Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] The category audit counts residual or unknown categories.
-- [ ] Your decision is justified with your own audit and map, not only in general terms.
-- [ ] The plan or specification is concrete enough for someone else to carry out.
-- [ ] Your docket is recorded.
+- [ ] Part 1: the category audit counts residual or unknown categories.
+- [ ] Part 1: the threat model names assets, actors, attack paths, mitigations, and gaps.
+- [ ] Part 2: your decision is justified with your own audit, threat model, and map, not only in general terms.
+- [ ] Part 2: the plan or specification is concrete enough for someone else to carry out.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning.qmd). Next Tuesday covers the public
-comment; read the notice for your docket and list its explicit questions before
-class.
+[Piece 4](../piece-4-planning.qmd). Next Tuesday (April 13) is the proposal
+seminar and workshop, where you outline your aims, approach, and budget. Before
+then, pick a candidate funder or public body (your stakeholder map is a good
+place to start) and read what it says it funds.

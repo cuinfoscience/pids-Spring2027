@@ -1,28 +1,33 @@
 ---
 title: "Lab, Week 7: From released PDFs to a table"
-subtitle: "Thursday, February 18, 2027 · Module 2: Law · Book Ch 4, Ch 7"
-description: "Extract tables and text from records Boulder County released through its Public Records Archive, log the CORA exemptions cited, and draft a remedy and escalation ledger."
+subtitle: "Part 1: Tuesday, February 16 · Part 2: Thursday, February 18, 2027 · Module 2: Law · Book Ch 4, Ch 7"
+description: "Extract tables and text from records Boulder County released through its Public Records Archive (part 1), then log the CORA exemptions cited and draft a remedy and escalation ledger (part 2)."
 ---
 
 ## Goal
 
 Turn records the county released through its Public Records Archive into a
 table you can analyze, and turn the county's redactions and withholdings into
-evidence. By the end of the lab you have Piece 2's extraction notebook, plus an
-exemptions log and a first draft of a remedy and escalation ledger you can
+evidence. By the end of the week you have Piece 2's extraction notebook, plus
+an exemptions log and a first draft of a remedy and escalation ledger you can
 draw on in your testimony.
 
-## Before the lab
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining
+45 minutes.
 
-- Read the Book Ch 7 (law) tutorial on going from a county PDF to a table,
-  and Book Ch 4 (exemption and oversight) on remedy and escalation.
+## Part 1 (Tuesday, February 16): extract tables and text
+
+Seminar that day: oversight as remedy.
+
+### Before part 1
+
+- Read the Book Ch 7 (law) tutorial on going from a county PDF to a table.
 - Put the released records you chose (and any supplementary county records)
   in `labs/week-07/data/raw/`. Do not edit them.
 - Install the PDF library the tutorial uses: `pip install pdfplumber`.
+- Post your [reading response](../common/reading-responses.qmd) before class.
 
-## Steps
-
-### 1. Extract (Book Ch 7 tutorial)
+### Steps (Book Ch 7 tutorial)
 
 1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can
    confirm they have the same documents.
@@ -34,7 +39,19 @@ draw on in your testimony.
    Parse dates and amounts in code.
 5. **Spot-check ten rows** against the PDFs by hand, and record the result.
 
-### 2. Log the exemptions
+Commit and push the notebook, the table, and the hashes before you leave.
+
+## Part 2 (Thursday, February 18): exemptions and a remedy ledger
+
+Seminar that day: critique: who practices public interest law.
+
+### Before part 2
+
+- Read Book Ch 4 (exemption and oversight) on remedy and escalation.
+- Read Nielsen and Albiston (2006), "The organization of public interest
+  practice."
+
+### 6. Log the CORA exemptions cited
 
 Make `exemptions.csv` with one row per redaction or withholding: document,
 page (if any), the ground cited **verbatim**, and the kind of record. Then count:
@@ -42,7 +59,7 @@ which grounds are cited most, for which kinds of records? Use your tracker to
 compare across the archived requests you logged. If a request was closed
 without records, log that as a row too, with dates.
 
-### 3. Draft the remedy and escalation ledger (Book Ch 4)
+### 7. Draft the remedy and escalation ledger (Book Ch 4)
 
 For each gap (each thing withheld, redacted, or never answered), record:
 
@@ -57,25 +74,26 @@ You document these paths; you do not pursue them.
 
 ## Deliverable
 
-Commit and push by the end of the day:
+Commit and push by the end of the day on Thursday:
 
 - `labs/week-07/extract.ipynb`, the output table in `data/clean/`, and a file of
-  hashes
-- `labs/week-07/exemptions.csv`
-- `labs/week-07/remedy-ledger.csv` (or `.yaml`)
+  hashes (part 1)
+- `labs/week-07/exemptions.csv` (part 2)
+- `labs/week-07/remedy-ledger.csv` (or `.yaml`) (part 2)
 
 Do not commit personal information about private individuals that appears in
 released records. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Every row of your table traces to a file and page.
-- [ ] Your ten-row spot check is recorded.
-- [ ] Every redaction or withholding is in `exemptions.csv` with the verbatim ground.
-- [ ] Every gap in the remedy ledger names who holds the next step.
+- [ ] Part 1: every row of your table traces to a file and page.
+- [ ] Part 1: your ten-row spot check is recorded.
+- [ ] Part 2: every redaction or withholding is in `exemptions.csv` with the verbatim ground.
+- [ ] Part 2: every gap in the remedy ledger names who holds the next step.
 
 ## Connects to
 
-[Piece 2](../piece-2-law.qmd). Next Tuesday is the testimony workshop and
-studio: bring a one-paragraph draft of what you will ask the hearing body to
-do.
+[Piece 2](../piece-2-law.qmd). Next Tuesday (February 23) is the testimony
+seminar followed by the studio for Piece 2; Thursday, February 25, is the
+Midsemester Reading Day, so that Tuesday studio is your only one. Bring a
+one-paragraph draft of what you will ask the hearing body to do.

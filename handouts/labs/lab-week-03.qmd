@@ -1,7 +1,7 @@
 ---
 title: "Lab, Week 3: Reproduce \"Machine Bias\""
-subtitle: "Thursday, January 21, 2027 · Module 1: Journalism · Book Ch 6"
-description: "Reproduce ProPublica's false positive and false negative rates from the COMPAS data, document divergences, and read the Flores, Bechtel, and Lowenkamp rejoinder."
+subtitle: "Part 1: Tuesday, January 19 · Part 2: Thursday, January 21, 2027 · Module 1: Journalism · Book Ch 6"
+description: "Reproduce ProPublica's false positive and false negative rates from the COMPAS data (part 1), then apply the Flores, Bechtel, and Lowenkamp rejoinder and document where your numbers diverge (part 2)."
 ---
 
 ## Goal
@@ -11,16 +11,20 @@ where your numbers differ, and see what the rejoinder argues. This is the first
 half of Piece 1's technical artifact if you choose "Machine Bias" as your
 finding.
 
-## Before the lab
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining
+45 minutes. Work in `labs/week-03/machine-bias.ipynb` both days.
+
+## Part 1 (Tuesday, January 19): reproduce the error rates
+
+Seminar that day: enclosure and the watchdog.
+
+### Before part 1
 
 - Read Angwin et al. (2016), "Machine Bias," and its methods note.
-- Read Flores, Bechtel, and Lowenkamp (2016), "False positives, false
-  negatives, and false analyses."
 - Skim the Book Ch 6 (journalism) tutorial that reproduces *Machine Bias*.
+- Post your [reading response](../common/reading-responses.qmd) before class.
 
-## Steps (Book Ch 6 tutorial)
-
-Work in `labs/week-03/machine-bias.ipynb`.
+### Steps (Book Ch 6 tutorial)
 
 1. **Pin your source.** Load `compas-scores-two-years.csv` from ProPublica's
    `propublica/compas-analysis` repository. Record the commit hash of the
@@ -33,10 +37,25 @@ Work in `labs/week-03/machine-bias.ipynb`.
    tutorial does.
 4. **Compute false positive and false negative rates by race.** Put your
    numbers in a table next to the published numbers.
-5. **Log every divergence.** For each difference, write one line on its likely
-   source (library version, binarization rule, filtering, data changes since
-   2016).
-6. **Read the rejoinder against your table.** In a Markdown cell, write a short
+
+Commit and push the notebook before you leave.
+
+## Part 2 (Thursday, January 21): apply the rejoinder and document divergences
+
+Seminar that day: critique: the rejoinder and data refusal.
+
+### Before part 2
+
+- Read Flores, Bechtel, and Lowenkamp (2016), "False positives, false
+  negatives, and false analyses."
+- Read Zong and Matias (2024), "Data refusal from below."
+
+### Steps (Book Ch 6 tutorial)
+
+5. **Log every divergence.** For each difference between your table and the
+   published numbers, write one line on its likely source (library version,
+   binarization rule, filtering, data changes since 2016).
+6. **Apply the rejoinder to your table.** In a Markdown cell, write a short
    paragraph: which of Flores and colleagues' criticisms your reproduction can
    speak to, and which would need data ProPublica did not release.
 7. **Start a provenance file,** `labs/week-03/provenance.yaml`: source URL,
@@ -44,20 +63,20 @@ Work in `labs/week-03/machine-bias.ipynb`.
 
 ## Deliverable
 
-Commit and push by the end of the day:
+Commit and push by the end of the day on Thursday:
 
-- `labs/week-03/machine-bias.ipynb`, with the comparison table, divergence log,
-  and rejoinder paragraph
+- `labs/week-03/machine-bias.ipynb`, with the comparison table (part 1), the
+  divergence log, and the rejoinder paragraph (part 2)
 - `labs/week-03/provenance.yaml`
 
 Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Your filtered row count matches the tutorial's, or you explain why not.
-- [ ] Your rates and the published rates are side by side.
-- [ ] Every divergence has a one-line explanation.
-- [ ] The provenance file pins the source to a commit hash.
+- [ ] Part 1: your filtered row count matches the tutorial's, or you explain why not.
+- [ ] Part 1: your rates and the published rates are side by side.
+- [ ] Part 2: every divergence has a one-line explanation.
+- [ ] Part 2: the provenance file pins the source to a commit hash.
 
 ## Connects to
 

@@ -331,14 +331,14 @@ A review skeleton you can paste into the summary:
 ## How contributions count
 
 Book contributions are part of **participation (15% of your grade)**, along
-with discussion and Thursday labs. You are assessed on the quality of what you
-contribute, not on how many lines you changed. A tightly scoped change that
-runs, cites correctly, and names its own limits is the target.
+with reading responses, discussion, and labs. You are assessed on the quality
+of what you contribute, not on how many lines you changed. A tightly scoped
+change that runs, cites correctly, and names its own limits is the target.
 
 <!-- TODO: verify with instructor. Post on Canvas how the components of
-participation (attendance, discussion, labs, book contributions, and the
-INFO 5871 chapter revision) are weighted, and what minimum counts as meeting
-the contribution requirement. -->
+participation (attendance, reading responses, discussion, labs, book
+contributions, and the INFO 5871 chapter revision) are weighted, and what
+minimum counts as meeting the contribution requirement. -->
 
 Things that earn little or no credit:
 

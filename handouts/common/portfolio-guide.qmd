@@ -12,15 +12,17 @@ plus participation. There is no midterm and no final exam.
 | Participation (including book contributions) | 15% | Throughout |
 | Piece 1: Journalism / Op-ed | 15% | Fri Feb 5, 11:59 pm |
 | Piece 2: Law / Testimony | 15% | Fri Feb 26, 11:59 pm |
-| Piece 3: Assurance / Report | 15% | Fri Mar 26, 11:59 pm |
-| Piece 4: Planning / Public comment | 15% | Fri Apr 16, 11:59 pm |
+| Piece 3: Assurance / Audit | 15% | Fri Mar 26, 11:59 pm |
+| Piece 4: Planning / Proposal | 15% | Fri Apr 16, 11:59 pm |
 | Final project | 25% | Thu Apr 29, 11:59 pm |
 
 All deadlines are 11:59 p.m. Mountain Time.
 
-Participation includes substantive discussion, Thursday lab work committed to
-your repository (graded complete or incomplete), and required contributions to
-the course textbook (see [Book contributions](book-contributions.qmd)).
+Participation includes [reading responses](reading-responses.qmd) posted
+before each Tuesday's class (graded complete or incomplete), substantive
+discussion, lab work committed to your repository (graded complete or
+incomplete), and required contributions to the course textbook (see [Book
+contributions](book-contributions.qmd)).
 Graduate students (INFO 5871) also submit a [major revision of a
 chapter](graduate-chapter-revision.qmd) of the textbook.
 
@@ -32,6 +34,21 @@ things a working professional in that lineage would do: build evidence that
 someone else can check, and carry that evidence to a named audience in the
 genre that audience reads. Each module brings a new case, so you build range
 across the term; the final project lets you go deep on one.
+
+## The weekly rhythm
+
+Every class meeting is a hybrid: about 30 minutes of **seminar**, then about
+45 minutes of **lab**. Tuesday's seminar takes up the week's framing reading,
+and your [reading response](reading-responses.qmd) is due before it;
+Thursday's seminar takes up the critical reading and the week's cases. Each
+lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs
+build most of each piece's technical artifact.
+
+The last week of each module turns to the piece. Tuesday's lab time becomes a
+workshop on the module's genre, and the meeting before the piece is due is a
+full studio for it. In Week 8 the Piece 2 studio follows Tuesday's seminar,
+because Thursday is the Midsemester Reading Day. Each piece is due on the
+Friday of that week.
 
 ## What every piece contains
 
@@ -55,16 +72,18 @@ A reproducible notebook or small repository that a classmate can clone and run.
 ### Public text
 
 A text in the module's genre, written for a **named audience**. "Named" means
-a specific outlet, body, or docket: the Boulder Reporting Lab opinion page, a
-named board or committee holding a public hearing, a numbered federal docket.
+a specific outlet, body, or funder: the Boulder Reporting Lab opinion page, a
+named board or committee holding a public hearing, a named oversight body that
+can act on an audit, a named funder or public body that could pay for
+stewardship.
 "Policymakers" is not a named audience.
 
 | Piece | Genre | Length | Audience |
 |---|---|---|---|
 | 1 | Op-ed, plus a pitch | 750 words | A named local outlet |
 | 2 | Testimony | About 1,000 words | A public hearing |
-| 3 | Report section: executive summary, methods, findings, recommendations | About 2,000 words | A named body that can act |
-| 4 | Substantive public comment | As long as the questions you answer require | A live federal rulemaking on regulations.gov |
+| 3 | Audit: scope and criteria, methods, findings, an overall opinion, recommendations | 1,000–2,000 words | A named body that can act |
+| 4 | Proposal: aims, approach, budget, data management plan | 1,000–2,000 words | A named funder or public body |
 
 ## What goes in each piece folder
 
@@ -72,7 +91,7 @@ named board or committee holding a public hearing, a numbered federal docket.
 piece-N/
 ├── README.md        how to run the artifact; what is where; AI-use disclosure
 ├── artifact/        notebook(s), scripts, data/ or fetch code, provenance file
-└── public-text.md   the op-ed, testimony, report section, or comment
+└── public-text.md   the op-ed, testimony, audit, or proposal
 ```
 
 You may write the public text in `.qmd` instead of `.md` if you want to render
@@ -142,6 +161,6 @@ See the [final project handout](../final-project.qmd).
 
 - [Piece 1: Journalism / Op-ed](../piece-1-journalism.qmd)
 - [Piece 2: Law / Testimony](../piece-2-law.qmd)
-- [Piece 3: Assurance / Report](../piece-3-assurance.qmd)
-- [Piece 4: Planning / Public comment](../piece-4-planning.qmd)
+- [Piece 3: Assurance / Audit](../piece-3-assurance.qmd)
+- [Piece 4: Planning / Proposal](../piece-4-planning.qmd)
 - [Final project](../final-project.qmd)

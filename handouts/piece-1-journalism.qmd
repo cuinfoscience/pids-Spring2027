@@ -93,14 +93,18 @@ guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-mus
 
 ## Milestones
 
+Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and
+each lab runs in two parts, Tuesday and Thursday. Post a [reading
+response](common/reading-responses.qmd) before each Tuesday's class.
+
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Jan 19 | Enclosure and the watchdog | Ch 3 (enclosure), Ch 6 | Read Bruns (2019) and Zong and Matias (2024). Start a list of local open datasets you might use. |
-| **Thu Jan 21** | [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd) | Ch 6 tutorial | Reproduced the false positive and false negative rates; logged divergences; read the Flores, Bechtel, and Lowenkamp rejoinder. Decide whether "Machine Bias" or the local story is your finding. |
-| Tue Jan 26 | Openness: posting is not publishing | Ch 3 (openness) | Picked your dataset. Wrote down its license or terms. |
-| **Thu Jan 28** | [Lab: a responsible scraper and a city dataset](labs/lab-week-04.qmd) | Ch 3 tutorials | Collected, cleaned, and documented your data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
-| Tue Feb 2 | The op-ed | Ch 14 | Chose your outlet and read its submission rules. Drafted your hook, nut graf, and ask. |
-| **Thu Feb 4** | Studio: Piece 1 | | Full draft of the op-ed and pitch; artifact runs from a fresh clone. Trade drafts with a classmate. |
+| Tue Jan 19 | Seminar: Enclosure and the watchdog. [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd), part 1 | Ch 3 (enclosure), Ch 6 | Reading response on Bruns (2019) or Angwin et al. (2016) posted. Reproduced the false positive and false negative rates. Started a list of local open datasets you might use. |
+| **Thu Jan 21** | Seminar: Critique: the rejoinder and data refusal. [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd), part 2 | Ch 6 tutorial | Read Zong and Matias (2024) and the Flores, Bechtel, and Lowenkamp rejoinder. Applied the rejoinder and logged divergences. Decide whether "Machine Bias" or the local story is your finding. |
+| Tue Jan 26 | Seminar: Openness: posting is not publishing. [Lab: a responsible scraper](labs/lab-week-04.qmd), part 1 | Ch 3 (openness) | Reading response posted. Picked your dataset and wrote down its license or terms; checked `robots.txt` and the terms of service; scraper or downloader identifies itself and rate-limits. |
+| **Thu Jan 28** | Seminar: Enclosure cases. [Lab: a city dataset](labs/lab-week-04.qmd), part 2 | Ch 3 tutorials | Ingested, cleaned, and documented your data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
+| Tue Feb 2 | Seminar: The op-ed. Workshop: outline and pitch your Piece 1 op-ed | Ch 14 | Reading response posted. Chose your outlet and read its submission rules. Drafted your hook, nut graf, ask, and pitch. |
+| **Thu Feb 4** | Studio: Piece 1 (full meeting) | | Full draft of the op-ed and pitch; artifact runs from a fresh clone. Trade drafts with a classmate. |
 | **Fri Feb 5** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist
