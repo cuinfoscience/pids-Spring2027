@@ -1,75 +1,104 @@
 ---
-title: "Lab, Week 13: An erosion audit of a federal dataset"
+title: "Lab, Week 13: An erosion audit of the Hub's catalog"
 subtitle: "Part 1: Tuesday, March 30 · Part 2: Thursday, April 1, 2027 · Module 4: Planning · Book Ch 5, Ch 9"
-description: "Audit link rot for a federal dataset and recover what you can from the Wayback Machine (part 1), then write a datasheet and map stakeholders (part 2)."
+description: "Audit link rot across the Hub catalog's URLs and recover what you can from the Wayback Machine (part 1), then write a datasheet for your Piece 4 choice, modeled on the Hub's data card, and map its stakeholders (part 2)."
 ---
 
 ## Goal
 
-Measure how a federal dataset's public record is eroding, recover what can be recovered, document what it is, and map who has a stake in whether it survives. These are the core of Piece 4's technical artifact, and the evidence your Piece 4 proposal rests on.
+Measure how the public record behind the Hub's catalog is eroding, recover what can be recovered, document your Piece 4 choice, and map who has a stake in whether it survives. These are the core of Piece 4's technical artifact, and the evidence your Piece 4 proposal rests on.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-13/` both days.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Read the catalog from your clone of the Hub (`CUPIDS-Lab/co-water-data`). Keep your lab files in `labs/week-13/` in your portfolio repository.
+
+**Your Piece 4 choice.** By Thursday, choose one: a catalog source that is eroding (for example, USGS's retirement of its legacy NWIS web pages and APIs), a catalog source that has no Hub pipeline yet, or the Hub itself. Tuesday's audit helps you choose.
 
 ## Part 1 (Tuesday, March 30): a link-rot audit and Wayback recovery
 
-Seminar that day: erosion and the planner's conscience.
+Seminar that day: erosion and the planner's conscience. Case: the Colorado River.
 
 ### Before part 1
 
-- Read Book Ch 5 (erosion and ownership), through its tutorials on link-rot audits and Wayback Machine recovery.
-- **Choose a federal dataset.** Good candidates have a landing page, documentation, and download links you can list: for example, an environmental or public health dataset, or one published by a federal research agency with a presence in Boulder (NOAA, NIST, NCAR). Bring a list of at least 20 URLs connected to it: landing pages, documentation, data files, older versions, and pages that cite it.
+- Read Book Ch 5 (erosion), through its tutorial "a link-rot audit with Wayback recovery," and Book Ch 9 (planning).
+- Read Davidoff (1965) (framing), Gebru et al. (2021), and Nost et al. (2021).
+- Read the executive summary of U.S. Bureau of Reclamation (2026) and Mullane (2026), "Antiquated dams are compounding the Colorado River crisis," in *The Colorado Sun* (case). Selections from Kuhn and Fleck (2019) and Keegan (2026), Case 3, are supplementary.
+- Read the catalog's schema in `docs/reference/DATA-DICTIONARY.md`, especially the nested `links` object, the `erosion_flag`, and the known issue "Flags are point-in-time."
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### 1. The link-rot audit (Book Ch 5 tutorial)
+### 1. List the catalog's links
 
-1. Put your URLs in `labs/week-13/urls.csv` with a column saying what each one is (landing page, documentation, file, citation).
-2. Use the tutorial's classifier to request each URL, with a `User-Agent` that identifies you and a pause between requests.
-3. Classify each result: live, redirected on the same host, redirected off-site, client error, server error, timeout, DNS failure, other. Record the **date and time** of each check.
-4. Look harder at redirects. A redirect to a generic landing page returns a success code and gives you nothing; the tutorial shows how to catch it.
-5. Summarize: how much of the dataset's public record is intact?
+The catalog is `docs/planning/colorado_environmental_data_sources.json`. Each of its sources has a `links` object with up to five kinds of URL: `landing_page`, `documentation`, `api`, `download`, and `notes_url`. (The Hub's 2026-06-22 QA audit noted that `download` is not yet declared in the data dictionary.) Put every URL in `labs/week-13/urls.csv`, one row per link:
 
-### 2. Wayback recovery (Book Ch 5 tutorial)
+```python
+import json
+import pandas as pd
 
-For each rotted URL, check the Internet Archive's Wayback Machine for captures, as the tutorial shows. Record the closest capture's URL and date, and whether it contains what the original did (a page shell without the data is not a recovery). List what could not be recovered.
+cat = json.load(open("docs/planning/colorado_environmental_data_sources.json"))
+rows = [{"id": s["id"], "tier": s["tier"], "link_kind": kind, "url": url,
+         "erosion_flag": s["erosion_flag"]["status"],
+         "verification_status": s["verification_status"]}
+        for s in cat["sources"] for kind, url in s["links"].items()]
+pd.DataFrame(rows).to_csv("path/to/your-portfolio/labs/week-13/urls.csv", index=False)
+```
 
-Commit and push the audit and the recovery table before you leave.
+Run it from the root of your Hub clone, and change the output path to your portfolio repository. Note the catalog's `compiled_date`. A few sources have an empty `links` object: list them, because a source with no URL cannot rot and cannot be checked.
+
+### 2. The link-rot audit (Book Ch 5 tutorial, Step 2)
+
+1. Use the tutorial's `classify_url` on every URL, with a `User-Agent` that identifies the course and a pause between requests. Do not download large files: the tutorial's `stream=True` matters for `download` links.
+2. Classify each result: ok, redirected on the same host, redirected off-site, client error, server error, timeout, DNS failure, or other. Record the **date and time** of each check.
+3. Look harder at redirects and 200s. A redirect to a generic landing page, a "soft 404," or a notice that a product is retired returns a success code and gives you nothing. Open a sample of every category in a browser before you report a number.
+4. Summarize by `tier`, `link_kind`, and `erosion_flag`. Does the catalog's flag predict what you found? Name each source whose flag now looks wrong, in either direction.
+
+### 3. Wayback recovery (Book Ch 5 tutorial, Step 3)
+
+For each rotted or redirected URL, use the tutorial's `find_capture` (the Wayback Machine's Availability API) to find the closest capture, and `capture_history` to date when the page changed. Record the capture URL and date, and whether it holds what the original did. A landing page without its data is not a recovery. List what could not be recovered.
+
+Commit and push the audit and the recovery table before you leave. If you find a link that has rotted since the catalog was compiled, you can report it to the Hub with its **Data issue** template; see [Hub contributions](../common/hub-contributions.qmd).
 
 ## Part 2 (Thursday, April 1): a datasheet and a stakeholder map
 
-Seminar that day: critique: the genealogy of datasets.
+Seminar that day: critique: the genealogy of datasets. Cases: the threats to Boulder's federal research infrastructure; Cape Town's "Day Zero."
 
 ### Before part 2
 
-- Read the Book Ch 5 tutorial on datasheets, Gebru et al. (2021), "Datasheets for datasets," and Book Ch 9 (planning), through its tutorial on stakeholder maps.
-- Read Denton et al. (2021), "On the genealogy of machine learning datasets."
+- Read Denton et al. (2021), "On the genealogy of machine learning datasets" (critical).
+- Read Stephenson (2026), "NSF asks how to dismantle Boulder's NCAR," in *Boulder Reporting Lab*, and Millington and Scheba (2021) (cases).
+- Read the Hub's data card, `docs/responsible-data/data-card.md`, and the stakeholder-map section of Book Ch 9.
+- Choose your Piece 4 option and source, and write it in `labs/week-13/README.md` with two sentences on why.
 
-### 3. The datasheet (Book Ch 5; Gebru et al. 2021)
+### 4. The datasheet (modeled on the Hub's data card)
 
-Start `labs/week-13/datasheet.md` for the dataset: motivation, composition, collection, preprocessing, uses, distribution, and maintenance. Add a section the original authors did not have to write: **what is now missing**, from Tuesday's audit.
+Write `labs/week-13/datasheet.md` for your Piece 4 choice. Use the data card's sections: Overview; Motivation and intended use; Provenance and collection; Composition; Recommended and out-of-scope uses; Sensitive attributes and fairness; Known limitations and caveats; Maintenance and governance; Citation. Where a question from Gebru et al. (2021) has no home in the data card, add it. Then add two things the data card does not have:
 
-### 4. The stakeholder map (Book Ch 9 tutorial)
+- **What is now missing,** from Tuesday's audit: dead links, recovered captures, and what could not be recovered.
+- **The erosion fields** from the Book Ch 5 tutorial, Step 5: `mandate`, `steward_of_record`, `collection_status`, `access_status`, `known_mirrors`, `last_verified_capture`, and `discontinuation_notice`. Where you cannot find an answer, say where you looked.
 
-Write `labs/week-13/stakeholders.yaml` in the tutorial's structure: who produces the dataset, who uses it, who is described by it, who funds it, who decides its future, and **who was missing from the room**. For each, note their interest in whether the dataset survives. The funders and deciders you list here are candidates for the body your Piece 4 proposal addresses.
+If you chose a catalog source, start from its catalog entry (`agency`, `license`, `update_cadence`, `enclosure_flag`, `erosion_flag`, and their notes). If you chose the Hub itself, start from the data card and say what it leaves out.
+
+### 5. The stakeholder map (Book Ch 9)
+
+Write `labs/week-13/stakeholders.yaml` in the structure of the Book Ch 9 example: for each party, its `role`, `interests`, `power` (formal and informal), and `access` (whether it is `in_the_room`). Include who produces the data, who uses it, who is described by it, who funds it, and who decides its future. If you chose the Hub, read `docs/governance/ROLES.md` and the design partners and beneficiaries in `docs/governance/CHARTER.md`. Then write a short companion section in the same file: **who was missing from the room,** and how your proposal could compensate. The funders and deciders you list are candidates for the body your Piece 4 proposal addresses.
 
 ## Deliverable
 
-Commit and push by the end of the day on Thursday:
+Commit and push to your portfolio repository by the end of the day on Thursday:
 
-- `labs/week-13/urls.csv`, the audit notebook or script, and the dated results (part 1)
+- `labs/week-13/urls.csv`, the audit script or notebook, and the dated results (part 1)
 - the Wayback recovery table (part 1)
-- `labs/week-13/datasheet.md` (a draft is fine) (part 2)
-- `labs/week-13/stakeholders.yaml` (part 2)
+- `labs/week-13/README.md` with your Piece 4 choice (part 2)
+- `labs/week-13/datasheet.md` (a draft is fine) and `labs/week-13/stakeholders.yaml` (part 2)
 
 Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: every URL has a classification and a check date.
-- [ ] Part 1: redirects to generic pages are caught, not counted as live.
+- [ ] Part 1: every catalog URL has a classification and a check date.
+- [ ] Part 1: redirects to generic pages and soft 404s are caught, not counted as ok.
 - [ ] Part 1: every rotted URL has a recovery result, including "not recoverable."
-- [ ] Part 2: the datasheet says what is now missing.
+- [ ] Part 1: you compared your results with the catalog's `erosion_flag`.
+- [ ] Part 2: the datasheet follows the data card's sections and says what is now missing.
 - [ ] Part 2: the stakeholder map names at least one party missing from the room.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning.qmd). Next week you decide whether this dataset needs a stewardship plan or a refusal specification.
+[Piece 4](../piece-4-planning.qmd). Next week you audit the catalog's categories, design tiered access, and decide whether your choice needs a stewardship plan or a refusal specification.

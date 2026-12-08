@@ -1,67 +1,81 @@
 ---
 title: "Lab, Week 10: Test the audit"
-subtitle: "Part 1: Tuesday, March 9 · Part 2: Thursday, March 11, 2027 · Module 3: Assurance · Book Ch 10"
-description: "Add shape, range, and regression tests to the audit and catch a deliberate bug (part 1), then run the tests in continuous integration and write a post-incident review (part 2)."
+subtitle: "Part 1: Tuesday, March 9 · Part 2: Thursday, March 11, 2027 · Module 3: Assurance · Book Ch 10, Ch 12"
+description: "Write range and regression tests for a Hub pipeline, screen impossible values, test zeros against missing values, and catch a deliberate bug (part 1); then run the tests in the Hub's continuous integration and write a post-incident review of one of the Hub's QA audits (part 2)."
 ---
 
 ## Goal
 
-Make the audit fail loudly when something goes wrong. An audit that silently produces different numbers after a library update is not assurance. By the end of the week your Piece 3 pipeline is tested, the tests run on every push, and you have practiced the engineering habit of reviewing an incident without blame.
+Make a pipeline fail loudly when something goes wrong. A pipeline that ships an impossible value, or turns a real zero into a missing value, without any test failing is not assurance. By the end of the week you have written tests against a real defect in the Hub, watched the Hub's continuous integration run them, and practiced the engineering habit of reviewing an incident without blame.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-10/` both days (copy your Week 9 pipeline in, or work in `piece-3/` directly).
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work on a branch in your fork of the Hub (`CUPIDS-Lab/co-water-data`), named as `CONTRIBUTING.md` asks (for example, `fix/rise-zero-test`). Keep your notes and the review in `labs/week-10/` in your portfolio repository.
 
-## Part 1 (Tuesday, March 9): tests and a deliberate bug
+**The incident.** The Hub's QA audit of June 22, 2026 (`audits/qa/2026-06-22-qa-audit.md`) found that the reservoir pipeline (`pipelines/reservoir-storage/`) was not ready to publish. Its reconciliation was stubbed while its documentation called it done. Its output had impossible values: an elevation of 70,235 ft, negative elevations, and negative releases. And its Reclamation RISE parser turned a real storage of 0.0 into a missing value. The Hub tracks these as issues #38, #40, and #39 in `docs/planning/ROADMAP.md`. This week you test for them.
 
-Seminar that day: engineering's duty to the public.
+## Part 1 (Tuesday, March 9): tests, impossible values, and a deliberate bug
+
+Seminar that day: engineering's duty to the public. Cases: the Flint water crisis; Walkerton, Ontario.
 
 ### Before part 1
 
-- Read Book Ch 10 (engineering), through its tutorial on testing an audit pipeline.
-- Have last week's audit running. Install `pytest` if you have not: `pip install pytest`.
+- Read Book Ch 10 (engineering), and selections from Petroski (1992) or Vaughan (1996) (framing).
+- Read Hanna-Attisha et al. (2016) and the summary of O'Connor (2002) (cases). Keegan (2026), Case 2, is supplementary.
+- Read `audits/qa/2026-06-22-qa-audit.md`, section 1, and the three ROADMAP rows for #38, #39, and #40.
+- Set up the pipeline at home and confirm the tests pass:
+
+  ```bash
+  cd pipelines/reservoir-storage
+  uv sync --extra dev
+  uv run pytest
+  ```
+
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 10 tutorial)
+### Steps (Hub: `pipelines/reservoir-storage/`)
 
-1. **Make a fixture.** Build a small synthetic file with the same columns as your evaluation set, as the tutorial describes, so that every intersectional cell has both positive and negative labels. It can be committed and runs in under a second with no network.
-2. **Shape tests** (`tests/test_shape.py`): the audit output has the groups and columns you expect.
-3. **Range tests** (`tests/test_ranges.py`): rates are between 0 and 1; group sizes are positive; nothing is `NaN` where it should not be.
-4. **A regression test** (`tests/test_regression.py`): the audit on the fixture reproduces a saved snapshot of results.
-5. **Run `pytest`** and get everything passing.
-6. **Introduce a bug on purpose,** as the tutorial does (for example, flip a label or drop a group). Confirm that a test catches it. If none does, write the test that would have. Keep notes on what happened: you write them up on Thursday.
+1. **Read the tests that exist.** Open `tests/test_reclamation_rise.py` and its fixture `tests/fixtures/reclamation_rise_storage_sample.json`. Each test parses a small, committed file and checks the result. No network is needed.
+2. **Zeros versus missing.** In `src/reservoir/parsers/reclamation_rise.py`, find the line that reads the value: `attrs.get("result") or attrs.get("value")`. Explain in your notes why `or` turns `0.0` into a missing value. Then write a test with a small fixture that holds one record with `"result": 0.0` and one record with no result. Assert that the first value is `0.0` and the second is missing. Run `uv run pytest`: the test should fail. That failure is the bug. (The ROADMAP's definition of done for #39 asks for exactly this test. If #39 is already fixed when you do this lab, find the test that closed it and explain how it works.)
+3. **Range tests for impossible values.** Write a test file (for example, `tests/test_ranges.py`) that builds a small frame in the pipeline's long shape (`source`, `reservoir_id`, `datetime`, `variable`, `value`, `unit`; see `src/reservoir/schema.py`) with an elevation of 70,235 ft, a negative elevation, and a negative `release_cfs`. Write the screen that should catch them, with a bound for each variable and a one-line reason for each bound. Decide what the screen does with a bad row: drop it, set it to missing, or flag it.
+4. **A regression test.** Pick a value in a committed fixture that you checked by hand, and assert it, as `test_known_value` does. A regression test fails when a change moves a number that should not move.
+5. **Introduce a bug on purpose.** For example, flip a sign in a parser or drop a variable. Confirm that a test fails. If none does, write the test that would have. Then undo the bug. Keep notes on what happened.
+6. **Mind the documentation check.** The Hub's CI fails if a pipeline's `README.md` states a test count (`30 tests`) that does not match the number of `def test_` lines in `tests/`. If you add tests, update the count in the README.
 
-Commit and push the fixture and tests before you leave.
+Commit and push your branch to your fork before you leave.
 
 ## Part 2 (Thursday, March 11): continuous integration and a post-incident review
 
-Seminar that day: procurement as governance.
+Seminar that day: counter-records and civic technoscience. Cases: Public Lab after the Gulf oil spill; Safecast after Fukushima; tap-water testing in Cañon City.
 
 ### Before part 2
 
-- Read the Book Ch 10 tutorial section on continuous integration, and Book Ch 12 (GovTech and civic tech).
-- Read Miceli, Posada, and Yang (2022), "Studying up machine learning data."
+- Read Book Ch 12 (GovTech and civic tech), Miceli, Posada, and Yang (2022) (critical), and Bharosa (2022). Taylor (2021) is supplementary.
+- Read Wylie et al. (2014), Brown et al. (2016), and The Colorado Sun, "Who's testing the tap water in Cañon City?" (cases).
+- Read `.github/workflows/pipelines-ci.yml` and `.github/workflows/README.md` in the Hub.
 
-### Steps (Book Ch 10 tutorial)
+### Steps
 
-7. **Add continuous integration.** Create a GitHub Actions workflow in your portfolio repository's `.github/workflows/` folder that installs your dependencies and runs `pytest` on every push. Push and watch it run on GitHub's **Actions** tab. Get it green.
-8. **Write a post-incident review** of Tuesday's deliberate bug in `labs/week-10/post-incident-review.md`: what happened, how it was detected, what the impact would have been, and what you changed. No blame, only mechanisms.
-9. **Add a changelog entry** for the tests and the workflow.
+7. **Run CI's steps yourself.** The `test` job in `pipelines-ci.yml` runs, in the pipeline folder: `uv sync --extra dev`, `uv run pytest -q`, the README test-count check, `uv run python -m reservoir.pipeline --mode demo --fresh`, and a dry run of the Dataverse deposit kit (`DRY_RUN=1 uv run python dataverse/deposit_dataverse.py --no-publish`). Run each one locally and record which pass.
+8. **Run CI in the Hub.** Open a **draft** pull request from your branch to `CUPIDS-Lab/co-water-data`, using the Hub's pull request template. The workflow runs on pull requests that touch `pipelines/**`. A maintainer may need to approve the first run for a new contributor. Watch the **Checks** tab. A red check on a test that exposes #39 is the expected result: say so in the pull request description, and link the issue. Disclose any AI use in the description. See [Hub contributions](../common/hub-contributions.qmd) before you mark it ready for review.
+9. **Write a post-incident review** in `labs/week-10/post-incident-review.md` of one of the Hub's QA audits in `audits/qa/` (the 2026-06-22 audit is the richest). Use the audit, `CHANGELOG.md`, `docs/planning/ROADMAP.md`, and `pipelines/reservoir-storage/docs/survey-notes.md`. Cover: what happened, a timeline, how it was detected, what the impact was or would have been (what publication it blocked), the mechanisms that let it happen (for example, a commented-out check and a document that said "done"), and what changed or is still open. No blame, only mechanisms. The Hub's after-action reviews in `audits/after-action/` show one format.
+10. **Compare it with Tuesday's bug.** In one paragraph, say what your deliberate bug and the Hub's incident have in common.
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- the fixture and the three test files (part 1)
-- the workflow file, `labs/week-10/post-incident-review.md`, and an updated `CHANGELOG.md` (part 2)
+- in your Hub fork: the branch with your zero-versus-missing test, range tests, and regression test (part 1), and the link to your draft pull request (part 2)
+- in your portfolio repository: `labs/week-10/notes.md` with what you found and the deliberate bug (part 1), and `labs/week-10/post-incident-review.md` (part 2)
 
-A green check on your latest commit on GitHub is part of the deliverable. Labs are graded complete or incomplete.
+Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: `pytest` passes locally.
+- [ ] Part 1: your zero-versus-missing test fails on the current parser, and you can explain why.
+- [ ] Part 1: your range screen catches all three kinds of impossible value, with a reason for each bound.
 - [ ] Part 1: your deliberate bug made at least one test fail.
-- [ ] Part 2: the Actions workflow ran on GitHub and passed.
-- [ ] Part 2: the post-incident review names a mechanism, not a person.
+- [ ] Part 2: the Hub's CI ran on your draft pull request, and you can explain each check.
+- [ ] Part 2: the post-incident review names mechanisms, not people.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance.qmd). Tests and continuous integration are lab work, not required parts of the piece, but they make your audit easier to trust. If you want to substitute another Colorado dataset or system for the `folktables` task, clear it with the instructor by Thursday. Spring Break follows. After it come the audit seminar and workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due Fri Mar 26.
+[Piece 3](../piece-3-assurance.qmd). Tests and CI are lab work, not required parts of the piece, but they make your audit easier to trust, and the Hub's QA audits are models for its form. Spring Break follows. After it come the audit seminar and workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due Fri Mar 26.

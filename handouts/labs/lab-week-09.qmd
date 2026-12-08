@@ -1,78 +1,118 @@
 ---
 title: "Lab, Week 9: A disaggregated audit"
 subtitle: "Part 1: Tuesday, March 2 · Part 2: Thursday, March 4, 2027 · Module 3: Assurance · Book Ch 8"
-description: "Run a disaggregated, intersectional audit of a model trained on Colorado ACS data with fairlearn and scikit-learn (part 1), and wrap it in an audit manifest, thresholds, and a changelog (part 2)."
+description: "Reconcile a Hub pipeline against its agency source and break the differences down by basin, network, and decade (part 1), then wrap the audit in a manifest, thresholds, and a changelog (part 2)."
 ---
 
 ## Goal
 
-Run an audit that refuses the single accuracy number, and make it verifiable: an outsider should be able to see what you audited, what you would have counted as a finding before you looked, and every change you made. This is the core of Piece 3's technical artifact.
+Run an audit that refuses the single headline number, and make it verifiable. You check a Hub pipeline against the agency that publishes the same figure, then ask where the two disagree: in which basins, in which measurement network, and in which decades. An outsider should be able to see what you audited, what you would have counted as a finding before you looked, and every change you made. This is the core of Piece 3's technical artifact.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-09/` both days, structured as the Book Ch 8 tutorial structures it.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Run the pipeline in your clone of the Hub (`CUPIDS-Lab/co-water-data`). Keep your own audit files in `labs/week-09/` in your portfolio repository.
 
-**One rule spans both parts: set your thresholds before you see the evaluation results.** In part 1 you build and check the disaggregation on a development split carved from the training data, and you keep the held-out evaluation set untouched. In part 2 you commit your thresholds first, and only then run the audit on the evaluation set.
+**The pipeline.** Use the snowpack pipeline (`pipelines/snowpack/`). It pulls NRCS SNOTEL and snow-course data from the NRCS AWDB API, which needs no key, and its headline product is basin snow water equivalent (SWE) as a percent of normal, the figure NRCS publishes in its basin reports. If you want to audit another pipeline (for example, `streamflow`, which pairs USGS and CO DWR gages), clear it with the instructor first. Keyless CDSS pulls are throttled.
 
-<!-- TODO: verify with the book. The syllabus puts metrics by group in part 1
-and thresholds in part 2. This handout keeps thresholds ahead of the evaluation results by holding the evaluation set back until part 2. Confirm this matches the Ch 8 tutorial. -->
+**One rule spans both parts: set your thresholds before you see the audit results.** In part 1 you build and check the reconciliation on a *practice date*. In part 2 you commit your thresholds first, and only then run the audit on your *audit date*, the report your Piece 3 audits. The instructor will post the NRCS reports you may use for each.
 
-## Part 1 (Tuesday, March 2): metrics by intersectional group
+## Part 1 (Tuesday, March 2): reconcile, then disaggregate
 
 Seminar that day: accounting's public interest mandate, and audit-washing.
 
 ### Before part 1
 
-- Read Book Ch 8 (accounting and auditing), including its tutorial.
-- Install the audit libraries in your course environment:
+- Read Book Ch 8 (accounting and auditing), Raji et al. (2020), and Buolamwini and Gebru (2018), which models a disaggregated audit. Baker (2005) is supplementary.
+- Read The Water Desk, "Scientists clash over how to track the West's vital snowpack" (the Hub case).
+- Set up the pipeline at home, and confirm the offline tests and the demo pass:
 
   ```bash
-  pip install folktables fairlearn scikit-learn joblib
+  cd pipelines/snowpack
+  uv sync --extra dev
+  uv run pytest
+  uv run python -m snowpack.pipeline --mode demo --fresh
   ```
 
-- Run the tutorial's first cell at home, because it **downloads ACS data** for Colorado. Do not leave the download for the classroom network.
+- Read the caveats in `pipelines/snowpack/README.md` and `data/lookups/concepts.yaml`. Two matter today: SNOTEL and snow courses are nearby sites, not identical ones; and missing is not zero.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 8 tutorial)
+### Steps (Hub: `pipelines/snowpack/`)
 
-1. **Load the task.** Use `folktables` to load the `ACSIncome` task for Colorado (`states=["CO"]`), with the survey year the tutorial uses. Split into training and evaluation sets with a fixed random seed, then split a development set off the training data. Set the evaluation set aside.
-2. **Train a simple model** with `scikit-learn`, as in the tutorial. The model is deliberately ordinary; the audit is the point.
-3. **Disaggregate on the development set.** Use `fairlearn`'s `MetricFrame` to compute, by group: `n`, selection rate, accuracy, false positive rate, and false negative rate. Do it by race, by sex, and by **race and sex together** (intersectional). Keep the `n` column: it tells your reader which numbers mean anything.
-4. **Check the code, not the conclusions.** Confirm the groups and columns are what you expect and the group sizes add up. Write in a Markdown cell which cells are too small to say anything about.
+1. **Choose a sample.** List the stations by basin and network (`SNTL` or `SNOW`), and list the co-located SNOTEL and snow-course pairs:
 
-Commit and push `audit.py` (or the notebook) before you leave.
+   ```bash
+   uv run python -c "import pandas as pd; s=pd.read_csv('data/lookups/sites.csv'); print(s.groupby(['basin','network']).size())"
+   uv run python -c "from snowpack import audit; print(audit.colocated_pairs().to_string())"
+   ```
+
+   Pick stations in at least three basins, from both networks, with at least two co-located pairs. Write the list in `labs/week-09/sample.md` with one sentence on why.
+2. **Pull them live** (comma-separated station triplets, no spaces):
+
+   ```bash
+   uv run python -m snowpack.pipeline --mode live --fresh --sites 680:CO:SNTL,06L02:CO:SNOW,...
+   ```
+
+   The output is `data/processed/snowpack.csv`; the provenance sidecar is `data/processed/provenance.csv` (`source_url`, `retrieved_at`, `sha256`). Copy the provenance file to `labs/week-09/`.
+3. **Reconcile by basin.** Compute basin percent of normal for your practice date with `audit.basin_percent_normal(target_date="YYYY-MM-DD")`, and put each basin's figure next to the figure in the NRCS report for the same date. NRCS's basin names may not match the `basin` column in `sites.csv`: write down your crosswalk. Note that `audit.reconcile_basin_pct_normal` always uses the latest date in the data and a default tolerance of 10 points; read its docstring in `src/snowpack/audit.py` and say whether that suits your audit.
+4. **Disaggregate by network and decade.** `audit.reconcile_cross_source()` compares each co-located pair on shared dates. Break that comparison down by decade. A starting point for `labs/week-09/disaggregate.py`, run from `pipelines/snowpack/` with `uv run python <path-to-your-file>`:
+
+   ```python
+   import pandas as pd
+   from snowpack import audit, config
+
+   df = pd.read_csv(config.CANONICAL_CSV, parse_dates=["datetime"])
+   swe = df[df["variable"] == "swe_in"]
+   rows = []
+   for _, p in audit.colocated_pairs().iterrows():
+       a = swe[swe["site_id"] == p["snotel_site_id"]][["datetime", "value"]]
+       b = swe[swe["site_id"] == p["snowcourse_site_id"]][["datetime", "value"]]
+       m = a.merge(b, on="datetime", suffixes=("_snotel", "_course")).dropna()
+       m["decade"] = (m["datetime"].dt.year // 10) * 10
+       m["pair"] = p["snotel_name"]
+       rows.append(m)
+   both = pd.concat(rows)
+   both["diff_in"] = both["value_snotel"] - both["value_course"]
+   print(both.groupby(["pair", "decade"])["diff_in"].agg(["size", "median"]))
+   ```
+
+5. **Keep the counts.** Every cell (basin, pair, decade) needs its `n`: the number of stations or shared dates behind it. Write in `labs/week-09/notes.md` which cells are too small to say anything about. Check the code, not the conclusions: do the station counts add up to your sample?
+
+Commit and push your files before you leave. Do not look at the audit-date report yet.
 
 ## Part 2 (Thursday, March 4): manifest, thresholds, and changelog
 
-Seminar that day: critique: audit-washing.
+Seminar that day: critique: audit-washing. Cases: Volkswagen's diesel emissions; rainforest carbon offsets; Colorado's public health laboratory.
 
 ### Before part 2
 
-- Read Goodman and Trehu (2023), "AI audit-washing and accountability."
+- Read Goodman and Tréhu (2022), "AI audit-washing and accountability" (critical).
+- Read the executive summary of Thompson et al. (2014), West et al. (2023), and CPR News, "How the Colorado public health lab unraveled" (cases). Greenfield (2023) in *The Guardian* is supplementary.
+- Skim the Hub's own audit record in `audits/qa/` and its checklist in `docs/responsible-data/data-bulletproofing-checklist.md`. That is the standard you hold your audit to.
 
-### Steps (Book Ch 8 tutorial)
+### Steps
 
-5. **Write `thresholds.yaml` and commit it before anything else.** State which metric gaps would count as a finding (for example, a difference in false positive rates between groups larger than a value you choose), and give a one-line reason for each. Set the minimum group size below which you will report "too few cases to say."
-6. **Run the audit on the evaluation set** and compare each group and metric to your thresholds: pass, fail, or "too few cases to say." Save the by-group results as CSV.
-7. **Write `manifest.yaml`:** data source and vintage, task, model and parameters, random seed, library versions, date.
-8. **Start `CHANGELOG.md`** with a dated entry for this run. Every later change to data, code, or thresholds gets a new entry.
+6. **Write `thresholds.yaml` and commit it before anything else.** For each check, state what would count as a finding and give a one-line reason: for example, the largest gap in percentage points between your basin figure and NRCS's, or the lowest agreement rate you accept for a co-located pair in one decade. Set the minimum `n` below which you report "too few to say."
+7. **Run the audit on your audit date.** Compare each basin, pair, and decade to your thresholds: pass, fail, or "too few to say." Save the results as CSV.
+8. **Write `manifest.yaml`:** the Hub commit you ran (`git rev-parse HEAD`), the pipeline, the exact `--sites` list, `retrieved_at` and `sha256` from `provenance.csv`, the NRCS report you compared against and its date, your basin crosswalk, and the date you ran it. The pinned versions are in `pipelines/snowpack/uv.lock`; record its commit, not a copy.
+9. **Start `CHANGELOG.md`** with a dated entry for this run, in the style of the Hub's own `CHANGELOG.md`. Every later change to data, code, or thresholds gets a new entry.
+10. **Optional Hub contribution.** If you find a gap that looks like a problem in the Hub's data or its documentation, not a difference in method, open an issue with the Hub's **Data issue** template (`.github/ISSUE_TEMPLATE/data-issue.yml`). It asks for a source-of-truth check against the publisher's own figure, which is the work you just did. See [Hub contributions](../common/hub-contributions.qmd).
 
 ## Deliverable
 
-Commit and push by the end of the day on Thursday:
+Commit and push to your portfolio repository by the end of the day on Thursday:
 
-- `labs/week-09/audit.py` (or a notebook) that reruns the whole audit (part 1, extended in part 2)
+- `labs/week-09/sample.md`, `provenance.csv`, `disaggregate.py`, and `notes.md` (part 1)
 - `labs/week-09/thresholds.yaml`, `manifest.yaml`, and `CHANGELOG.md` (part 2)
-- the by-group results on the evaluation set as CSV (part 2)
+- the audit results for your audit date as CSV (part 2)
 
 Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: results on the development set include an intersectional breakdown with group sizes.
-- [ ] Part 1: the evaluation set has not been scored yet.
-- [ ] Part 2: `git log` shows `thresholds.yaml` committed before the evaluation results file.
-- [ ] Part 2: the manifest records library versions and the seed.
-- [ ] Rerunning the audit from a fresh clone produces the same numbers.
+- [ ] Part 1: your basin figures sit next to NRCS's for the practice date, with your basin crosswalk.
+- [ ] Part 1: the breakdown by pair and decade shows `n` for every cell.
+- [ ] Part 2: `git log` shows `thresholds.yaml` committed before the audit-date results file.
+- [ ] Part 2: the manifest records the Hub commit, the `--sites` list, and the NRCS report.
+- [ ] Rerunning your steps from a fresh clone of the Hub at that commit gives the same numbers, or you can say why not (NRCS revises provisional values).
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance.qmd). Next week you test this pipeline and run the tests in continuous integration. Begin noting which body that can act should receive your audit.
+[Piece 3](../piece-3-assurance.qmd). Next week you test the Hub's pipelines and run the tests in continuous integration. Begin noting which body that can act should receive your audit.
