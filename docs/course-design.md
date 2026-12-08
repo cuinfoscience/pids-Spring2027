@@ -1,6 +1,7 @@
 ---
 title: "Course Design Specification"
 subtitle: "INFO 4871/5871 Public Interest Data Science, Spring 2027"
+bibliography: ../references.bib
 ---
 
 This document expands the syllabus into a working design for the course. The syllabus (`syllabus/syllabus.tex`) is canonical: where this file, the slide outlines (`slides/`), the handouts (`handouts/`), or the site pages disagree with it, the syllabus wins. Change the syllabus first, then update this file, then propagate to the slides, handouts, and site. The companion textbook ([Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)) is organized thematically and is assigned out of order (Section 8).
@@ -29,6 +30,8 @@ Dates come from the CU Boulder Spring 2027 Main Campus Academic Calendar (Regist
 # 2. Design in one paragraph
 
 The course is built on the framework in Keegan (2026), "Public interest data infrastructuring." Three **pressures** (enclosure, exemption, erosion) narrow the public's capacity to observe and govern data-intensive systems. Three **values** (openness, oversight, ownership) push back, and they last only when they are built into an **installed base** of identifiers, records, access tiers, retention rules, and pathways to remedy. The course teaches this through four **professional lineages** that have already solved versions of the problem: journalism, law, assurance (accounting and engineering, taught together), and planning. Each lineage is a three-week module. Each module ends in one **portfolio piece**: a technical artifact plus a public text written in the genre that the lineage uses to reach the public (an op-ed, testimony, an audit, and a proposal). The final project takes one piece deeper and recasts it in a new genre.
+
+The course takes up these questions in one domain: the **environment**. Every reading, case, and lab is about environmental data (water, air, snow, climate, and land). The opening adds two first moves of public interest data work next to the framework: **data rescue** (copying public data before it disappears) and **data liberation** (turning data that is technically public into data that people can use). Scholarly framing and critical readings stay where no environmental reading teaches the same idea; every case, supplementary reading, and other framing reading is environmental.
 
 One real project runs through the term: the **Colorado Environmental Data Hub** (the `co-water-data` repository, Section 4). Each module adds one kind of work on it: students **collect** in journalism, **document** in law, **verify** in assurance, and **sustain** in planning, and the final project **applies** it. Every piece uses the Hub's data, and students contribute to the Hub through pull requests.
 
@@ -92,7 +95,7 @@ Every meeting is a hybrid of two parts:
 
 Before each Tuesday, students post a **reading response** (about 150 words) that the seminar draws on. Reading responses are graded complete/incomplete within participation (Section 6).
 
-In the last week of each module, Tuesday's lab becomes a **workshop** on the module's genre, and the meeting before the piece is due is a full **studio** (75 minutes) for the portfolio piece. In Week 8, the studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day.
+In the last week of each module, Tuesday's seminar is a **guest lecture** by a practitioner of the module's genre: a Colorado environmental journalist or editor (Week 5), a water lawyer or advocate who testifies (Week 8), a public auditor or environmental data journalist (Week 12), and a data steward, program officer, or planner (Week 15). Candidate guests are listed as leads in `docs/environmental-materials.md`; nobody has been contacted. Tuesday's lab becomes a **workshop** on the module's genre, and the meeting before the piece is due is a full **studio** (75 minutes) for the portfolio piece. In Week 8, the studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day.
 
 ## Case design
 
@@ -102,251 +105,381 @@ Every module has three kinds of case:
 - a **non-US counter-case** that tests the framework somewhere else; and
 - a **Hub case**: the part of the Hub that the portfolio piece uses.
 
-The anchors and counter-cases give range across the term; the Hub cases give depth in one place. Some anchors and counter-cases are water cases, added in December 2026 to support the through-line: Chile's Water Code (Module 2); the Flint water crisis and Walkerton, Ontario (Module 3); the Colorado River, Cape Town's "Day Zero," and the Te Awa Tupua (Whanganui River) settlement (Module 4). These are proposals for the instructor to confirm (Section 9).
+All cases are environmental. The anchors and counter-cases give range across the term; the Hub cases give depth in one place. Some modules also add a **local case** from Colorado news coverage (for example, Colorado's public health laboratory in Module 3). The December 2026 environmental cases replaced earlier non-environmental ones:
+
+| Module | Earlier cases | Environmental cases |
+|---|---|---|
+| Opening | Robert Moses; Aadhaar; GetCalFresh; Ushahidi | Hetch Hetchy; the Narmada dams; EDGI, DataRefuge, and the 2025 screening-tool rescue; Canada's science library closures; Boulder's federal climate labs |
+| M1 Journalism | "Machine Bias" and its rejoinder; the Pegasus Project; Reddit and Pushshift; DSA Article 40 | "Sacrifice Zones" and the limits of industry self-reports; "Green Blood"; PurpleAir's API pricing; US embassy air-quality feeds and China |
+| M2 Law | *Sandvig v. Barr*; Allegheny; SyRI; Haugen testimony; EU AI Act submissions | the 2005 fracking exemption; Colorado's lawsuit over air pollution records; *Urgenda*; Chile's Water Code; a Boulder County wildfire records story; LeeAnne Walters's Flint testimony; the Inuit petition |
+| M3 Assurance | NYC Local Law 144; the EU AI Act; the Colorado AI Act; Canada's Directive; worker observatories | Volkswagen diesel emissions; rainforest carbon offsets; Colorado's public health lab; Flint; Walkerton; Public Lab; Safecast; Cañon City tap-water testing |
+| M4 Planning | EDGI and DataRefuge; Stop LAPD Spying | the Colorado River's post-2026 guidelines; Boulder's federal research infrastructure; Cape Town's "Day Zero"; Te Awa Tupua; Standing Rock; tribal water access in Colorado |
 
 The three speculative cases in Keegan (2026) are read across the modules: *mining municipal archives* (Case 1) in Module 1; *supporting worker observatories* (Case 2) in Module 3; *sustaining archives in the Anthropocene* (Case 3) in Module 4.
 
 # 5. Week-by-week schedule
 
-"Ch" refers to chapters of the companion textbook (Section 8). The book is thematic, so chapters are assigned out of order. Each meeting lists its seminar (about 30 minutes), its lab, workshop, or studio (about 45 minutes, or the full 75 minutes for a studio), its readings, and anything due. A reading response (about 150 words) is due before every Tuesday class.
+"Ch" refers to chapters of the companion textbook (Section 8). The book is thematic, so chapters are assigned out of order. Other readings are cited from the course bibliography, `references.bib` at the root of the repository (the syllabus prints the same entries in full with biblatex). Each meeting lists its seminar (about 30 minutes), its lab, workshop, or studio (about 45 minutes, or the full 75 minutes for a studio), its readings, and anything due. A reading response (about 150 words) is due before every Tuesday class. Readings marked "case" are short case materials for the seminar, often news stories; candidate replacements and extras are in `docs/environmental-materials.md`. "Selections" means the instructor chooses the pages.
 
-## Opening: the contested public interest
+## Opening: The Contested Public Interest, Rescue, and Liberation
 
 ### Week 1
 
-**Thu Jan 7: What is "the public interest," and who gets to say?**
+**Thu, Jan 7: What is "the public interest," and who gets to say?**
 
-- *Seminar (30 min):* course overview; the portfolio and final project; the term's emancipatory and exclusionary histories. Cases: Robert Moses and urban renewal (US); Aadhaar (India, non-US).
-- *Lab (45 min):* start the setup handout: Python, `uv`, Jupyter, git, GitHub, and Quarto; clone the Hub and run one pipeline in demo mode (`uv run python -m snowpack.pipeline --mode demo --fresh`, which runs offline).
-- *Read:* Ch 1 (Introduction). Washington and Cheung (2024), "Towards defining the public interest in technology" (framing); Stapleton et al. (2022), "Who has an interest in 'public interest technology'?" (critical).
+- *Seminar (30 min):* course overview; the portfolio, the Hub, and the final project; the term's emancipatory and exclusionary histories. **Cases:** the Hetch Hetchy dam (US); the Narmada dams (India).
+- *Lab (45 min):* start the setup handout: Python, `uv`, Jupyter, git, GitHub, and Quarto; clone the Hub and run one pipeline in demo mode.
+- *Read:*
+    - Ch 1
+    - [@washington2024defining] (framing)
+    - [@stapleton2022who] (critical)
+    - [@righter2005battle], selections (case)
+    - [@roy1999greater] (case)
 - *Due before Week 2:* complete the setup handout.
 
 ### Week 2
 
-**Tue Jan 12: Public interest data infrastructuring.**
+**Tue, Jan 12: Public interest data infrastructuring.**
 
-- *Seminar (30 min):* the three pressures, the three values, the installed base, and the five lineages.
-- *Lab (45 min), part 1:* first request. Load the Hub's source catalog; find a source's enclosure and erosion flags; make a first request to one source's API (the NRCS AWDB API needs no key).
-- *Read:* Ch 2 (The Installed Base). Hub: `README.md` and `docs/responsible-data/INSTALLED-BASE.md`. Keegan (2026), "Public interest data infrastructuring," introduction through the framework (framing); Plantin, Lagoze, Edwards, and Sandvig (2016), "Infrastructure studies meet platform studies" (supplementary).
-- *Due:* reading response, before class.
+- *Seminar (30 min):* three pressures, three values, the installed base, and five lineages; environmental data as infrastructure.
+- *Lab (45 min):* part 1: first request. Load the Hub's source catalog; find a source's enclosure and erosion flags; make a first request to one source's API.
+- *Read:*
+    - Ch 2
+    - [@keegan2026public], introduction through the framework (framing)
+    - [@edwards2010vast], selections (supplementary)
+    - [@waterdesk2020colorado] (Hub case)
+    - Hub: `README.md` and `docs/responsible-data/INSTALLED-BASE.md`
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Jan 14: Public interest technology and data for good.**
+**Thu, Jan 14: Data rescue and data liberation.**
 
-- *Seminar (30 min):* public interest technology and data for good, briefly. Cases: GetCalFresh (US); Ushahidi (Kenya, non-US).
-- *Lab (45 min), part 2:* a minimum viable installed base. Read the Hub's `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `docs/governance/ROLES.md`; claim a first issue and open a first pull request to the Hub.
-- *Read:* Ch 11 (PIT and Data for Good). McGuinness and Schank (2021), *Power to the Public*, selections (framing); Aula and Bowles (2023), "Stepping back from data and AI for good" (critical); Gray and Suri (2019), *Ghost Work*, introduction (supplementary).
+- *Seminar (30 min):* two opening moves. *Rescue*: copying public data before it disappears. *Liberation*: turning data that is technically public into data that people can use. Who does this work, for whom, and what it leaves out. **Cases:** EDGI and DataRefuge, and the rescue of federal environmental screening tools after their removal in 2025 (US); the closure of Canada's federal science libraries (non-US); the threat to Boulder's federal climate labs (local).
+- *Lab (45 min):* part 2: rescue and liberate. Capture an at-risk source from the Hub's catalog with the Wayback Machine. Read the Hub's contributing guide, code of conduct, and roles; claim a first issue and open a first pull request to the Hub.
+- *Read:*
+    - [@walker2018practicing] (framing)
+    - [@dillon2017environmental]
+    - [@aula2023stepping] (critical)
+    - [@vera2019when] (supplementary)
+    - [@edgi2025climate] and [@pedp2025data] (case)
+    - [@dudley2014federal] (case)
+    - [@stephenson2025noaa] (case)
 
 ## Module 1: Journalism
 
-*Hub work:* collect. *Pressure → value:* enclosure → openness. *Anchor:* ProPublica, "Machine Bias" (US). *Counter-cases:* the Pegasus Project and Forbidden Stories' cross-border collaborations; EU Digital Services Act Article 40 researcher access (non-US). *Enclosure case:* Reddit's API pricing and the end of Pushshift (US). *Hub case:* Colorado water stories that cite sources in the Hub's catalog (the instructor's shortlist), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request).
+- *Hub work:* collect.
+- *Pressure → value:* Enclosure → openness.
+- *Anchor:* ProPublica, "Sacrifice Zones" (US).
+- *Counter-cases:* Forbidden Stories' "Green Blood" cross-border collaboration on mining; US embassy air-quality feeds and China's PM2.5 monitoring.
+- *Enclosure case:* PurpleAir's API pricing (US).
+- *Hub case:* Colorado water stories that cite sources in the Hub's catalog (the instructor's shortlist), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request).
 
 ### Week 3
 
-**Tue Jan 19: Enclosure and the watchdog.**
+**Tue, Jan 19: Enclosure and the watchdog.**
 
 - *Seminar (30 min):* who can observe? API shutdowns, paywalls, retired datasets, and when *not* collecting is legitimate. Journalism's watchdog role, verification, and provenance.
 - *Lab (45 min):* reproduce a Colorado water story, part 1: choose a story from the shortlist; pull its data with a Hub pipeline and reproduce its headline number.
-- *Read:* Ch 3 (enclosure), Ch 6 (Journalism). Bruns (2019), "After the APIcalypse" (framing); Angwin et al. (2016), "Machine Bias" and methods note (framing).
-- *Due:* reading response, before class.
+- *Read:*
+    - Ch 3 (enclosure), Ch 6
+    - [@bruns2019apicalypse] (framing)
+    - [@younes2021poison] and [@younes2021how] (framing)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Jan 21: Critique: the rejoinder and data refusal.**
+**Thu, Jan 21: Critique: self-reported data and data refusal.**
 
-- *Seminar (30 min):* the rejoinder to "Machine Bias" and data refusal from below. Case: the Pegasus Project and Forbidden Stories' cross-border collaborations (non-US).
-- *Lab (45 min):* reproduce a Colorado water story, part 2: as the Flores, Bechtel, and Lowenkamp rejoinder did for "Machine Bias," document where your numbers diverge and why (definitions, stations, periods, units, revisions).
-- *Read:* Zong and Matias (2024), "Data refusal from below" (critical); Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses" (critical).
+- *Seminar (30 min):* the limits of the industry self-reports that "Sacrifice Zones" rests on, and data refusal from below. **Case:** Forbidden Stories' "Green Blood" (non-US).
+- *Lab (45 min):* reproduce a Colorado water story, part 2: document where your numbers diverge from the story's and why.
+- *Read:*
+    - [@zong2024data] (critical)
+    - [@demarchi2006assessing] (critical)
+    - [@forbiddenstories2019green] (case)
+    - [@mullane2026colorado] (Hub case)
 
 ### Week 4
 
-**Tue Jan 26: Openness: posting is not publishing.**
+**Tue, Jan 26: Openness: posting is not publishing.**
 
 - *Seminar (30 min):* licensing as governance; what makes a public dataset reusable; agency data portals versus records available only by request.
-- *Lab (45 min):* a responsible collector, part 1: `robots.txt`, terms of service, API keys, and rate limiting, on a source from the Hub's catalog (for example, the CDSS API, which throttles pulls without a key).
-- *Read:* Ch 3 (openness). Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
-- *Due:* reading response, before class.
+- *Lab (45 min):* a responsible collector, part 1: `robots.txt`, terms of service, API keys, and rate limiting, on a source from the Hub's catalog.
+- *Read:*
+    - Ch 3 (openness)
+    - [@keegan2026public], "Openness" and Case 1, "Mining municipal archives"
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Jan 28: Enclosure cases.**
+**Thu, Jan 28: Enclosure cases.**
 
-- *Seminar (30 min):* Cases: Reddit's API pricing and the end of Pushshift (US); EU Digital Services Act Article 40 researcher access (non-US).
-- *Lab (45 min):* a responsible collector, part 2: collect a second catalog source to extend your Piece 1 finding, with a provenance file modeled on the Hub's. Preview Module 2: draft the class's CORA requests to water bodies.
-- *Due:* **class CORA requests filed, Fri Jan 29**, so responses arrive before Week 7.
+- *Seminar (30 min):* **Cases:** PurpleAir's API pricing (US); US embassy air-quality feeds and China's PM2.5 monitoring (non-US).
+- *Lab (45 min):* a responsible collector, part 2: collect a second catalog source to extend your Piece 1 finding, with a provenance file. Preview Module 2: draft the class's CORA requests to water bodies.
+- *Read:*
+    - [@purpleair2023api] (case)
+    - [@jha2022us] (case)
+- *Due:* **class CORA requests filed, Fri, Jan 29**, so responses arrive before Week 7.
 
 ### Week 5
 
-**Tue Feb 2: The op-ed.**
+**Tue, Feb 2: The op-ed, with a guest.**
 
-- *Seminar (30 min):* hook, nut graf, argument, and ask; pitching; the local outlet ecosystem (for example, Boulder Reporting Lab, Daily Camera, Denverite, The Colorado Sun) and who covers water; who gets published where. Cases: op-eds by Emily Bender, Meredith Broussard, or Deborah Raji (US); an op-ed from *The Continent* or *Rest of World* (non-US).
+- *Seminar (30 min):* **guest lecture** by a Colorado environmental journalist or editor. Hook, nut graf, argument, and ask; pitching; local outlets and who covers water; who gets published where. **Cases:** an op-ed by a Colorado air-quality scientist (US); an op-ed on Africa's air-pollution data gap (non-US).
 - *Workshop (45 min):* outline and pitch your Piece 1 op-ed.
-- *Read:* Ch 14 (Op-Eds). The OpEd Project handbook, selections (framing); Tressie McMillan Cottom, *Thick*, selections (critical).
-- *Due:* reading response, before class.
+- *Read:*
+    - Ch 14
+    - [@opedprojectndoped] (framing)
+    - [@mcmillancottom2019thick], selections (critical)
+    - [@shearston2025colorado] (case)
+    - [@wichmann2016africa] (case)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Feb 4: Studio: Piece 1.**
+**Thu, Feb 4: Studio: Piece 1.**
 
 - *Studio (75 min):* finish Piece 1.
-- *Due:* **Piece 1, Fri Feb 5, 11:59 pm.**
+- *Due:* **Piece 1, Fri, Feb 5, 11:59 p.m.**
 
 ## Module 2: Law
 
-*Hub work:* document. *Pressure → value:* exemption → oversight (as rights, duties, and remedy). *Anchors:* *Sandvig v. Barr* and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system). *Counter-cases:* *NJCM v. the Netherlands* (SyRI); Chile's Water Code, which made water rights private property, and its 2022 reform (non-US). *Hub case:* Colorado water law as data: water rights, decrees, and administrative calls in Colorado's Decision Support Systems (CDSS and HydroBase, a source in the Hub's catalog), plus the responses to the class's CORA requests (Section 4).
-
-Records logistics: students do not file individual CORA requests in Module 2. They use the water-rights records in CDSS and the responses to the class's shared requests, filed in Week 4. The request and response metadata (dates, outcomes, exemptions cited, fees) is data in its own right. Filing an individual CORA request is an option for the final project (Section 6).
+- *Hub work:* document.
+- *Pressure → value:* Exemption → oversight as rights, duties, and remedy.
+- *Anchors:* the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act (US); Colorado's lawsuit against the EPA over public access to air pollution records (US).
+- *Counter-cases:* *Urgenda v. the Netherlands*; Chile's Water Code, which made water rights private property, and its 2022 reform.
+- *Hub case:* Colorado water law as data: water rights, decrees, and administrative calls in Colorado's Decision Support Systems (CDSS and HydroBase), plus the responses to the class's CORA requests. The request and response metadata (dates, outcomes, exemptions cited, fees) is data too.
 
 ### Week 6
 
-**Tue Feb 9: Exemption: who must answer?**
+**Tue, Feb 9: Exemption: who must answer?**
 
-- *Seminar (30 min):* legal carve-outs, trade secrecy, terms of service as regulation, and the CFAA's chilling effect; public interest lawyering and its two tiers.
-- *Lab (45 min), part 1:* a water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures.
-- *Read:* Ch 4 (exemption), Ch 7 (Law). Pasquale (2016), *The Black Box Society*, selections (framing); Albiston (2017), "Public interest law organizations and the two-tier system of access to justice" (supplementary).
-- *Due:* reading response, before class.
+- *Seminar (30 min):* legal carve-outs, trade secrecy, and self-reporting regimes; the public trust doctrine; public interest lawyering and its two tiers.
+- *Lab (45 min):* part 1: a water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures.
+- *Read:*
+    - Ch 4 (exemption), Ch 7
+    - [@pasquale2015black], selections (framing)
+    - [@sax1970public] (supplementary)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Feb 11: Critique: automating inequality.**
+**Thu, Feb 11: Critique: who bears the harm?**
 
-- *Seminar (30 min):* Cases: the Allegheny Family Screening Tool; *Sandvig v. Barr* and the CFAA (US).
-- *Lab (45 min), part 2:* an evidence ledger for one water right or administrative call (what you know, from where, and what you cannot learn).
-- *Read:* Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter (critical); Warren et al. (2025), "RequestAtlas" (supplementary).
+- *Seminar (30 min):* environmental racism and the data that exposed it. **Cases:** the 2005 fracking exemption; Colorado's lawsuit over air pollution records (US).
+- *Lab (45 min):* part 2: an evidence ledger for one water right or administrative call: what you know, from where, and what you cannot learn.
+- *Read:*
+    - [@ucc1987toxic] (critical)
+    - [@congress2005energy], section 322, and [@wiseman2009untested] (case)
+    - [@coloradosun2023colorado] (case)
+    - [@warren2025requestatlas] (supplementary)
 
 ### Week 7
 
-**Tue Feb 16: Oversight as remedy.**
+**Tue, Feb 16: Oversight as remedy.**
 
-- *Seminar (30 min):* routine auditability versus episodic audits; escalation pathways; discovery; the state as adversary.
-- *Lab (45 min), part 1:* extract tables and text from the responses to the class's CORA requests.
-- *Read:* Ch 4 (oversight). SyRI judgment, selections; Amnesty International (2021), "Xenophobic Machines" (supplementary).
-- *Due:* reading response, before class.
+- *Seminar (30 min):* routine auditability versus episodic audits; escalation pathways; discovery; courts as overseers of the state.
+- *Lab (45 min):* part 1: extract tables and text from the responses to the class's CORA requests.
+- *Read:*
+    - Ch 4 (oversight)
+    - [@urgenda2019], selections (case)
+    - [@bauer2004siren], selections (supplementary)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Feb 18: Critique: who practices public interest law.**
+**Thu, Feb 18: Critique: who practices public interest law.**
 
-- *Seminar (30 min):* Cases: *NJCM v. the Netherlands* (SyRI); Chile's Water Code and its 2022 reform (non-US).
-- *Lab (45 min), part 2:* a data dictionary and a provenance file for your table, modeled on the Hub's `DATA-DICTIONARY.md`; log which CORA exemptions were cited and draft a remedy and escalation ledger. (The lab teaches the ledger; Piece 2 does not require one.)
-- *Read:* Nielsen and Albiston (2006), "The organization of public interest practice" (critical).
+- *Seminar (30 min):* **Cases:** *Urgenda v. the Netherlands*; Chile's Water Code and its 2022 reform (non-US); records-based reporting on a Boulder County wildfire (local).
+- *Lab (45 min):* part 2: a data dictionary and a provenance file for your table, modeled on the Hub's; log the CORA exemptions cited.
+- *Read:*
+    - [@nielsen2006organization] (critical)
+    - [@herrick2026boulder] (case)
 
 ### Week 8
 
-**Tue Feb 23: Testimony, and studio for Piece 2.**
+**Tue, Feb 23: Testimony, with a guest, and studio for Piece 2.**
 
-- *Seminar (30 min):* written and oral testimony; the timed statement and the written addendum; anticipating questions; the format of a public hearing. Cases: Frances Haugen's 2021 Senate testimony (US); civil society submissions during the EU AI Act negotiations (non-US).
+- *Seminar (30 min):* **guest lecture** by a water lawyer or advocate who testifies. Written and oral testimony; the timed statement and the written addendum; anticipating questions; the format of a public hearing. **Cases:** LeeAnne Walters's 2016 House testimony on Flint (US); the Inuit petition to the Inter-American Commission on Human Rights (non-US).
 - *Studio (45 min):* Piece 2. Practice delivery in small groups.
-- *Read:* Ch 17 (Testimony). Haugen (2021), Senate Commerce Committee testimony (framing); a reading on the limits of whistleblower testimony (critical).
-- *Due:* reading response, before class.
+- *Read:*
+    - Ch 17
+    - [@house2016examining], testimony of LeeAnne Walters (framing)
+    - [@nixon2011slow], selections (critical)
+    - [@wattcloutier2005petition], summary (case)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Feb 25: No class (Midsemester Reading Day).** Use the day to finish Piece 2.
+**Thu, Feb 25: No class: Midsemester Reading Day.**
 
-- *Due:* **Piece 2, Fri Feb 26, 11:59 pm.**
+- *Due:* **Piece 2, Fri, Feb 26, 11:59 p.m.**
 
 ## Module 3: Assurance
 
-*Hub work:* verify. *Pressure → value:* exemption through audit-washing → oversight through independent verification, testing, and incident learning. *Anchors:* NYC Local Law 144 bias audits (US); the Flint water crisis and its compliance sampling (US); the Colorado AI Act and Colorado's procurement of automated decision systems. SB 24-205 was repealed and reenacted as **SB 26-189** (signed May 14, 2026; effective January 1, 2027), a narrower disclosure law for automated decision-making technology. *Counter-cases:* the EU AI Act's conformity assessments; the Walkerton, Ontario, water contamination and its public inquiry; Canada's Directive on Automated Decision-Making and its Algorithmic Impact Assessment (non-US); worker observatories such as Worker Info Exchange (UK) (Keegan 2026, Case 2). *Hub case:* an agency's data product (for example, a basin snowpack report or a drought declaration), audited with Hub data. The Hub's own quality audits (`audits/qa/`) are the model, including the finding that a reconciliation its documentation called done was stubbed.
+- *Hub work:* verify.
+- *Pressure → value:* Exemption through audit-washing → oversight through independent verification, testing, and incident learning.
+- *Anchors:* Volkswagen's diesel emissions and the independent road tests that exposed them (US); the Flint water crisis (US); Public Lab and civic monitoring after the 2010 Gulf oil spill (US).
+- *Counter-cases:* the verification of rainforest carbon offsets; the Walkerton, Ontario, water contamination and its public inquiry (Canada); Safecast's radiation monitoring after Fukushima (Japan).
+- *Local cases:* data manipulation at Colorado's public health laboratory; residents' own tap-water testing in Cañon City.
+- *Hub case:* an agency's data product (for example, a basin snowpack report or a drought declaration), audited with Hub data. The Hub's own quality audits, which found a reconciliation that its documentation called done but that was stubbed, are the model.
 
 ### Week 9
 
-**Tue Mar 2: Accounting's public interest mandate, and audit-washing.**
+**Tue, Mar 2: Accounting's public interest mandate, and audit-washing.**
 
-- *Seminar (30 min):* independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater.
-- *Lab (45 min):* a disaggregated audit, part 1: reconcile a Hub pipeline against its agency source (the streamflow pipeline's USGS and DWR overlap is a built-in check); break the differences down by basin, network, and decade.
-- *Read:* Ch 8 (Accounting and Auditing). Raji et al. (2020), "Closing the AI accountability gap" (framing); Buolamwini and Gebru (2018), "Gender Shades"; Baker (2005), "What is the meaning of 'the public interest'?" (supplementary).
-- *Due:* reading response, before class.
+- *Seminar (30 min):* independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater; disputes over how to measure snowpack.
+- *Lab (45 min):* a disaggregated audit, part 1: reconcile a Hub pipeline against its agency source; break the differences down by basin, network, and decade.
+- *Read:*
+    - Ch 8
+    - [@raji2020closing] (framing)
+    - [@buolamwini2018gender]
+    - [@baker2005what] (supplementary)
+    - [@waterdesk2025scientists] (Hub case)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Mar 4: Critique: audit-washing.**
+**Thu, Mar 4: Critique: audit-washing.**
 
-- *Seminar (30 min):* Cases: NYC Local Law 144 bias audits (US); the EU AI Act's conformity assessments (non-US).
+- *Seminar (30 min):* **Cases:** Volkswagen's diesel emissions (US); rainforest carbon offsets (non-US); Colorado's public health laboratory (local).
 - *Lab (45 min):* a disaggregated audit, part 2: an audit manifest, thresholds, and a changelog.
-- *Read:* Goodman and Trehu (2023), "AI audit-washing and accountability" (critical).
+- *Read:*
+    - [@goodman2022ai] (critical)
+    - [@thompson2014inuse], executive summary (case)
+    - [@west2023action] (case)
+    - [@greenfield2023revealed] (supplementary)
+    - [@cpr2025culture] (case)
 
 ### Week 10
 
-**Tue Mar 9: Engineering's duty to the public.**
+**Tue, Mar 9: Engineering's duty to the public.**
 
-- *Seminar (30 min):* safety codes, normalization of deviance, and incident review; worker observatories as counter-records. Cases: the Flint water crisis (US); Walkerton, Ontario (non-US).
-- *Lab (45 min):* test the audit, part 1: shape, range, and regression tests on a fixture; screen impossible values (the Hub's reservoir audit found negative elevations and releases); deliberately introduce a bug (for example, a parser that turns a real 0.0 into a missing value).
-- *Read:* Ch 10 (Engineering). Petroski (1992), *To Engineer Is Human*, selections, or Vaughan (1996) on normalization of deviance (framing); Keegan (2026), Case 2 (supplementary).
-- *Due:* reading response, before class.
+- *Seminar (30 min):* safety codes, normalization of deviance, and incident review. **Cases:** the Flint water crisis (US); Walkerton, Ontario (non-US).
+- *Lab (45 min):* test the audit, part 1: shape, range, and regression tests; screen impossible values; a deliberate bug.
+- *Read:*
+    - Ch 10
+    - [@petroski1992engineer], selections, or [@vaughan1996challenger], selections (framing)
+    - [@hannaattisha2016elevated] (case)
+    - [@oconnor2002report], summary (case)
+    - [@keegan2026public], Case 2 (supplementary)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Mar 11: Procurement as governance.**
+**Thu, Mar 11: Counter-records and civic technoscience.**
 
-- *Seminar (30 min):* GovTech, civic tech, and procurement clauses. Cases: the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems; Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK).
-- *Lab (45 min):* test the audit, part 2: continuous integration in the Hub; a post-incident review of one of the Hub's quality audits. (The lab teaches tests and continuous integration; Piece 3 does not require them.)
-- *Read:* Ch 12 (GovTech and Civic Tech). Miceli, Posada, and Yang (2022), "Studying up machine learning data" (critical); Bharosa (2022), "The rise of GovTech"; Taylor (2021), "Public actors without public values" (supplementary).
+- *Seminar (30 min):* GovTech, civic tech, and community monitoring; who gets to produce official data, and what happens when residents produce their own. **Cases:** Public Lab after the Gulf oil spill (US); Safecast after Fukushima (non-US); tap-water testing in Cañon City (local).
+- *Lab (45 min):* test the audit, part 2: continuous integration in the Hub; a post-incident review of one of the Hub's quality audits.
+- *Read:*
+    - Ch 12
+    - [@miceli2022studying] (critical)
+    - [@bharosa2022rise]
+    - [@taylor2021public] (supplementary)
+    - [@wylie2014institutions] (case)
+    - [@brown2016safecast] (case)
+    - [@coloradosun2026whos] (case)
 
-### Week 11: Spring Break (no class, March 16 and 18)
+### Week 11
+
+**Mar 16 and 18: Spring Break: no class.**
 
 ### Week 12
 
-**Tue Mar 23: The audit.**
+**Tue, Mar 23: The audit, with a guest.**
 
-- *Seminar (30 min):* the audit as a public document: scope, criteria, evidence, findings, an overall opinion, and the response of the audited party; independence; audits that verify versus audits that wash; naming the body that can act. Cases: a published GAO or inspector general audit, or an NYC Local Law 144 bias audit summary (US); an EU AI Act conformity assessment or a Canadian Algorithmic Impact Assessment (non-US); the Hub's own 2026-06-22 quality audit.
-- *Workshop (45 min):* draft the scope, criteria, and opinion of your Piece 3 audit.
-- *Read:* Ch 8 (the audit), Ch 15 (writing for a named body). TBD: A published audit report, for example from the GAO or an inspector general (framing); TBD: a reading on audits as accountability theater (critical).
-- *Due:* reading response, before class.
+- *Seminar (30 min):* **guest lecture** by a public auditor or an environmental data journalist. The audit as a public document: scope, criteria, evidence, findings, an overall opinion, and the response of the audited party; independence; audits that verify versus audits that wash; naming the body that can act. **Cases:** a GAO audit of state drinking-water data (US); a European Court of Auditors audit of water use in agriculture (non-US).
+- *Workshop (45 min):* draft the scope, criteria, and opinion of your Piece 3 audit. Practice on a local claim: Boulder's reported cut in greenhouse gas emissions.
+- *Read:*
+    - Ch 8 (the audit), Ch 15 (writing for a named body)
+    - [@gao2011drinking] (framing)
+    - [@eca2021sustainable] (case)
+    - a reading on audits as accountability theater (critical; to be decided)
+    - [@testa2025boulder] (case)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Mar 25: Studio: Piece 3.**
+**Thu, Mar 25: Studio: Piece 3.**
 
 - *Studio (75 min):* finish Piece 3.
-- *Due:* **Piece 3, Fri Mar 26, 11:59 pm.**
+- *Due:* **Piece 3, Fri, Mar 26, 11:59 p.m.**
 
 ## Module 4: Planning
 
-*Hub work:* sustain. *Pressure → value:* erosion → ownership (stewardship, collective governance, sovereignty, and refusal). *Anchors:* federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors) (US); federal research infrastructure in Boulder (NOAA, NIST, NCAR); the Colorado River and the negotiations over its post-2026 operating guidelines (US). *Counter-cases:* Cape Town's 2018 "Day Zero" water crisis (South Africa); Māori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles (non-US). *Refusal case:* the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US). *Hub case:* each student's choice of a catalog source that is eroding (for example, USGS's retirement of its legacy NWIS web pages and APIs, which the catalog flags), a catalog source that has no Hub pipeline yet, or the Hub itself and how it survives semesters, grants, and turnover (Keegan 2026, Case 3).
+- *Hub work:* sustain.
+- *Pressure → value:* Erosion → ownership: stewardship, collective governance, sovereignty, and refusal.
+- *Anchors:* the Colorado River and its post-2026 operating guidelines (US); federal research infrastructure in Boulder (NOAA, NIST, NCAR) and the threats to it (US).
+- *Counter-cases:* Cape Town's 2018 "Day Zero" water crisis (South Africa); Māori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles.
+- *Refusal case:* the Standing Rock water protectors and the Dakota Access Pipeline (US).
+- *Hub case:* your choice of a catalog source that is eroding (for example, USGS's retirement of its legacy NWIS web pages and APIs), a catalog source that has no Hub pipeline yet, or the Hub itself.
 
 ### Week 13
 
-**Tue Mar 30: Erosion and the planner's conscience.**
+**Tue, Mar 30: Erosion and the planner's conscience.**
 
-- *Seminar (30 min):* link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room. Case: the Colorado River (US).
+- *Seminar (30 min):* link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room. **Case:** the Colorado River (US).
 - *Lab (45 min):* an erosion audit of the Hub's catalog, part 1: a link-rot audit of the catalog's links; recovery with the Wayback Machine.
-- *Read:* Ch 5 (erosion), Ch 9 (Planning). Davidoff (1965), "Advocacy and pluralism in planning" (framing); Gebru et al. (2021), "Datasheets for datasets"; Gaffney and Matias (2018), "Caveat emptor"; Keegan (2026), Case 3 (supplementary).
-- *Due:* reading response, before class.
+- *Read:*
+    - Ch 5 (erosion), Ch 9
+    - [@davidoff1965advocacy] (framing)
+    - [@gebru2021datasheets]
+    - [@nost2021visualizing]
+    - [@reclamation2026post], executive summary, and [@mullane2026antiquated] (case)
+    - [@kuhn2019science], selections (supplementary)
+    - [@keegan2026public], Case 3 (supplementary)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Apr 1: Critique: the genealogy of datasets.**
+**Thu, Apr 1: Critique: the genealogy of datasets.**
 
-- *Seminar (30 min):* Cases: federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors) (US); Cape Town's "Day Zero" (non-US).
-- *Lab (45 min), part 2:* a datasheet for your Piece 4 choice, modeled on the Hub's `data-card.md`; a stakeholder map.
-- *Read:* Denton et al. (2021), "On the genealogy of machine learning datasets" (critical).
+- *Seminar (30 min):* **Cases:** the threats to Boulder's federal research infrastructure (US); Cape Town's "Day Zero" (non-US).
+- *Lab (45 min):* part 2: a datasheet for your Piece 4 choice, modeled on the Hub's data card; a stakeholder map.
+- *Read:*
+    - [@denton2021genealogy] (critical)
+    - [@stephenson2026nsf] (case)
+    - [@millington2021day] (case)
 
 ### Week 14
 
-**Tue Apr 6: Ownership, sovereignty, and refusal.**
+**Tue, Apr 6: Ownership, sovereignty, and refusal.**
 
 - *Seminar (30 min):* data trusts and stewardship obligations; Indigenous data sovereignty as a foundational challenge to the installed base; refusal as design; data justice.
-- *Lab (45 min), part 1:* a category audit of the catalog's themes and its enclosure and erosion flags; tiered access with a threat model, using the access tiers in the Hub's `GOVERNANCE.md`.
-- *Read:* Ch 5 (ownership), Ch 13 (Critical Data Studies, Data Justice, and Refusal). D'Ignazio and Klein (2020), *Data Feminism*, selections (framing); Taylor (2017), "What is data justice?"
-- *Due:* reading response, before class.
+- *Lab (45 min):* part 1: a category audit of the catalog's themes and enclosure and erosion flags; tiered access with a threat model, using the Hub's governance tiers.
+- *Read:*
+    - Ch 5 (ownership), Ch 13
+    - [@dignazio2020data], selections (framing)
+    - [@taylor2017what]
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Apr 8: Critique: Indigenous data governance and refusal.**
+**Thu, Apr 8: Critique: Indigenous data governance and refusal.**
 
-- *Seminar (30 min):* Cases: Māori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles (non-US); the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US).
-- *Lab (45 min), part 2:* a stewardship plan (retention, custody, and wind-down) or a refusal specification for your Piece 4 choice, modeled on the Hub's `data-management-plan.md`.
-- *Read:* Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance" (critical); Garcia et al. (2022), "No!" (supplementary).
+- *Seminar (30 min):* **Cases:** Māori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles (non-US); the Standing Rock water protectors (US); tribal water access in Colorado (local).
+- *Lab (45 min):* part 2: a stewardship plan (retention, custody, and wind-down) or a refusal specification for your Piece 4 choice.
+- *Read:*
+    - [@carroll2020care] (critical)
+    - [@garcia2020no] (supplementary)
+    - [@odonnell2018creating] (case)
+    - [@estes2019our], selections (case)
+    - [@mullane2026lawmakers] (case)
 
 ### Week 15
 
-**Tue Apr 13: The proposal.**
+**Tue, Apr 13: The proposal, with a guest.**
 
-- *Seminar (30 min):* the proposal as a planning genre: aims, approach, budget, and a data management plan; who funds stewardship, and who decides what gets funded.
+- *Seminar (30 min):* **guest lecture** by a data steward, a program officer, or a planner who funds or writes proposals. The proposal as a planning genre: aims, approach, budget, and a data management plan; who funds stewardship, and who decides what gets funded.
 - *Workshop (45 min):* outline your Piece 4 proposal: aims, approach, and budget.
-- *Read:* Ch 16 (Research Proposals). TBD: A guide to writing grant proposals (framing); TBD: a reading on the political economy of what gets funded (critical).
-- *Due:* reading response, before class.
+- *Read:*
+    - Ch 16
+    - [@michener2015ten] (framing)
+    - [@frickel2010undone] (critical)
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Apr 15: Studio: Piece 4.**
+**Thu, Apr 15: Studio: Piece 4.**
 
 - *Studio (75 min):* finish Piece 4.
-- *Due:* **Piece 4, Fri Apr 16, 11:59 pm.**
+- *Due:* **Piece 4, Fri, Apr 16, 11:59 p.m.**
 
-## Closing: apply
+## Closing: Apply
 
 ### Week 16
 
-**Tue Apr 20: The limits of the framework.**
+**Tue, Apr 20: The limits of the framework.**
 
-- *Seminar (30 min):* realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring; US-centrism; records over refusal; labor; the state as partner and threat; what the Hub leaves out.
+- *Seminar (30 min):* realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat; what the Hub leaves out.
 - *Studio (45 min):* plan your final project.
-- *Read:* Ch 20 (The Limits of the Framework). Keegan (2026), "Anticipating critiques" and "Discussion" (framing); one critical reading the class selects in Week 15.
-- *Due:* reading response, before class.
+- *Read:*
+    - Ch 20
+    - [@keegan2026public], "Anticipating critiques" and "Discussion" (framing)
+    - one critical reading the class selects in Week 15
+- *Due:* reading response (about 150 words), before class.
 
-**Thu Apr 22: Hub showcase and final studio.**
+**Thu, Apr 22: Hub showcase and final studio.**
 
-- *Studio (75 min):* each student presents their contributions to the Hub: what they changed, why, and what the Hub still gets wrong. Graduate students also present their major chapter revision.
+- *Studio (75 min):* present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. Graduate students also present their chapter revision.
 
-**Final project due Thu Apr 29, 11:59 pm.** One piece, deepened and recast in a new genre: the Hub applied to a public interest task.
+### Finals
+
+- *Due:* **Final project, Thu, Apr 29, 11:59 p.m.** One piece, deepened and recast in a new genre: the Hub applied to a public interest task.
 
 # 6. Assessment
 
@@ -417,7 +550,7 @@ The textbook is thematic, with 20 chapters in five parts. The course assigns cha
 | Module | Week | Chapters assigned |
 |---|---|---|
 | Opening | 1 | Thu: Ch 1 |
-| Opening | 2 | Tue: Ch 2; Thu: Ch 11 |
+| Opening | 2 | Tue: Ch 2 |
 | M1 Journalism | 3 | Tue: Ch 3 (enclosure), Ch 6 |
 | M1 Journalism | 4 | Tue: Ch 3 (openness) |
 | M1 Journalism | 5 | Tue: Ch 14 |
@@ -432,17 +565,18 @@ The textbook is thematic, with 20 chapters in five parts. The course assigns cha
 | M4 Planning | 15 | Tue: Ch 16 |
 | Closing | 16 | Tue: Ch 20 |
 
-Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its module: the pressure first, the value later. Ch 8 is also read twice: in Week 9 for accounting and auditing, and again in Week 12 for the audit as a genre. Ch 18 (Public Comments) and Ch 19 (Archival Deposits) are not assigned in the schedule.
+Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its module: the pressure first, the value later. Ch 8 is also read twice: in Week 9 for accounting and auditing, and again in Week 12 for the audit as a genre. Ch 11 (PIT and Data for Good), Ch 18 (Public Comments), and Ch 19 (Archival Deposits) are not assigned in the schedule. Ch 11 was dropped from Week 2 when that Thursday became data rescue and liberation; its critique of data for good survives in Aula and Bowles (2023).
 
 # 9. Open items to verify before the term
 
 - [ ] Re-check the academic calendar dates.
-- [ ] Re-check SB 26-189 (the Colorado AI Act's 2026 replacement for SB 24-205) and any court challenge before the term.
 - [ ] Decide the class CORA requests: how many, which water bodies (confirm each is subject to CORA), who files them by Fri Jan 29, and who pays fees.
 - [ ] Decide the rules for optional individual final-project CORA requests (approval, filing deadline, who pays fees).
-- [ ] Confirm the water cases added in December 2026: Chile's Water Code and its 2022 reform (Module 2); the Flint water crisis and Walkerton, Ontario (Module 3); the Colorado River's post-2026 guidelines, Cape Town's "Day Zero," and the Te Awa Tupua (Whanganui River) settlement (Module 4). Choose a reading for each, or drop it.
-- [ ] Choose the critical reading marked "a reading on…" in Week 8.
-- [ ] Choose the framing and critical readings for the audit (Week 12) and proposal (Week 15) genres.
+- [ ] Review the environmental readings and cases (December 2026). Entries in `references.bib` marked `% UNVERIFIED` have fields that could not be confirmed, for example the date of EDGI's "Climate of Suppression," the first appearance of Roy's essay, and the Water Desk bylines. Several news readings list the outlet instead of the reporter because the byline was not confirmed.
+- [ ] Choose page ranges for every reading marked "selections."
+- [ ] Choose the critical reading on audits as accountability theater (Week 12).
+- [ ] Invite the four guest lecturers (Weeks 5, 8, 12, 15). Leads are in `docs/environmental-materials.md`; nobody has been contacted.
+- [ ] Replace news case readings that go stale before the term; the full reviews of four Colorado outlets are in `docs/research/`.
 - [ ] Choose the shortlist of 5 to 10 Colorado water stories for Piece 1. Each must cite a source that a Hub pipeline covers, so its headline number can be reproduced.
 - [ ] Choose the agency data products students may audit for Piece 3 (for example, NRCS basin snowpack reports or a state drought declaration), and confirm that the Hub's data can check them.
 - [ ] Decide what the required Hub contributions consist of (how many pull requests, what size, what counts when a pull request is not merged). Coordinate the review load with the Hub's `ROLES.md` and `CODEOWNERS`, and seed enough good first issues for the class (as of December 2026, open examples include verifying the catalog's `needs_followup` sources, normalizing licenses, and defining acronyms).
@@ -454,3 +588,8 @@ Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its 
 - [ ] Decide the INFO 5871 major chapter revision: what it must include, when it is due, and how it is graded within participation.
 - [ ] Resolve the syllabus's AI policy point (4), which still refers to "the memo accompanying the final project" although the final project no longer has a reflection memo.
 - [ ] Decide the handout rules that the design does not yet state: asking before submitting an op-ed or testifying for real; no requests to the Sheriff or District Attorney.
+
+# 10. References
+
+::: {#refs}
+:::

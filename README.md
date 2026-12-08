@@ -40,7 +40,7 @@ Grading: participation including reading responses (due before each Tuesday), la
 
 ## Building locally
 
-Syllabus (needs TeX Live with `memoir`, `fbb`, `latexmk`):
+Syllabus (needs TeX Live with `memoir`, `fbb`, `biblatex`, `biber`, and `latexmk`; readings come from [`references.bib`](references.bib)):
 
 ```bash
 cd syllabus && latexmk -pdf syllabus.tex

@@ -14,7 +14,7 @@ title: "Maintaining the course materials"
 | `handouts/` | Piece sheets, final project, labs, guides |
 | Textbook (`Public-Interest-Data-Science-Book`) | Not derived: the book is thematic (20 chapters), and the course assigns its chapters out of order (reading map in `course-design.md`, Section 8) |
 
-When something changes (a date, a case, a weight, a reading), edit `syllabus/syllabus.tex` first, then `course-design.md`, then search the repository for the old value and update each artifact.
+When something changes (a date, a case, a weight, a reading), edit `syllabus/syllabus.tex` first (for a reading, add or fix its entry in `references.bib`, which both the syllabus and `course-design.md` cite), then `course-design.md`, then search the repository for the old value and update each artifact.
 
 ## Pre-term checklist
 

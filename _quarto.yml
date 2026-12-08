@@ -33,6 +33,8 @@ website:
     right:
       - href: docs/course-design.md
         text: Course design
+      - href: docs/environmental-materials.md
+        text: Environmental materials
   page-footer:
     left: "INFO 4871/5871 · Spring 2027 · University of Colorado Boulder"
     right: "Text CC BY 4.0 · Code MIT"
