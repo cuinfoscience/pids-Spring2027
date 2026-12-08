@@ -7,21 +7,21 @@ subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Planning"
 
 By the end of class you can:
 
-1. Describe the volunteer preservation response to federal dataset removals, and its limits.
-2. Use Denton et al. (2021) to ask how a dataset came to be, and what was not written down.
-3. Write a seven-section datasheet for a federal dataset, plus what is now missing.
-4. Build a stakeholder map that records who was in the room and who was not.
+1. Describe the threats to Boulder's federal research infrastructure, and say what happens to data when an institution is restructured.
+2. Use Cape Town's "Day Zero" to ask who carries the cost when a shared resource runs short.
+3. Use Denton et al. (2021) to ask how a dataset came to be, and what was not written down.
+4. Write a datasheet for your Piece 4 choice, modeled on the Hub's data card, and a stakeholder map that records who was missing from the room.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: federal dataset removals and volunteer preservation (EDGI, DataRefuge, and successors) |
-| 5 | The local face of federal memory: NOAA, NIST, NCAR in Boulder |
-| 15 | Discussion: Denton et al. (2021) |
+| 10 | US case: Boulder's federal research infrastructure (NOAA, NIST, NCAR) |
+| 10 | Non-US case: Cape Town's "Day Zero" |
+| 10 | Discussion: Denton et al. (2021) |
 |  | **Lab, part 2 (45 min): a datasheet; a stakeholder map** |
-| 20 | The datasheet, with "what is now missing" |
+| 20 | The datasheet, modeled on the Hub's data card |
 | 20 | The stakeholder map and "who was missing" |
 | 5 | Commit your work and exit ticket |
 | **75** | |
@@ -29,105 +29,117 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Policy case:** a federal dataset at risk
+- **Hub work:** **sustain**
+- **Cases today:** Boulder's federal research labs (US); Cape Town's "Day Zero" (South Africa)
+- **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** **Erosion** → Ownership
-- **Genre:** proposal (workshop in Week 15)
-- **Piece 4 due:** **Fri Apr 16**; this week builds the evaluation of your federal dataset's erosion
+- **Genre:** proposal (guest and workshop in Week 15)
+- **Piece 4 due:** **Fri Apr 16**; this week builds the evaluation of your choice's erosion
 
-## US anchor: federal dataset removals and volunteer preservation
+## US anchor: Boulder's federal research infrastructure
 
 ::: {.case-us}
-- Federal environmental and public health data have been removed, reorganized, or left to decay across administrations.
-- Volunteers responded: **EDGI**, **DataRefuge**, and successors archived pages and datasets and monitored changes.
-- Volunteer preservation is vital and fragile: it runs on project time.
-- Prompt: **Should preservation of federal data depend on volunteers? If not, on whom, and who would pay?**
+- Boulder hosts federal research infrastructure: **NOAA**, **NIST**, and **NCAR**. You met the NOAA budget threat in Week 2.
+- Stephenson (2026), Boulder Reporting Lab: the NSF asked for input on how to restructure NCAR, including public or private ownership of the Mesa Lab, after Congress rejected protections.
+- When an institution is divested, who owns its data records, its model outputs, and its code? Who keeps them findable?
+- Prompt: **Which Boulder data source would your community miss first? Is it in the Hub's catalog?**
 :::
 
 ::: {.notes}
-TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors. The "who would pay" question sets up the Week 15 proposal: a funder or public body that could steward or recover the dataset.
+From the course's review of the story (docs/research/news-brl-waterdesk.md): an NSF Dear Colleague Letter sought input on restructuring NCAR (about 830 employees) and on public or private ownership of the Mesa Lab, with feedback due March 13, 2026. NCAR is federally funded and operated by UCAR; state the relationship accurately. TODO: check what has happened since (the Sun reported on June 1, 2026 that a federal judge blocked the breakup; confirm before class). Students can search the catalog's `agency` field for NOAA, NIST, and NCAR sources.
 :::
 
-## Local anchor: the local face of federal memory
+## Non-US counter-case: Cape Town's "Day Zero"
 
-::: {.case-local}
-- Boulder hosts federal research infrastructure: **NOAA**, **NIST**, and **NCAR**.
-- Federal data stewardship decisions land here as jobs, programs, and datasets that local governments and researchers rely on.
-- Prompt: **Which federal dataset produced or used in Boulder would your community miss first?**
+::: {.case-nonus}
+- In 2018, Cape Town announced a "Day Zero": the date when the city would turn off most household taps. The city avoided it by cutting demand.
+- Millington and Scheba (2021): the crisis was about infrastructure and inequality, not only rainfall. Who was asked to cut, how the cuts were enforced, and who could buy their way out differed by neighborhood.
+- A countdown is a planning tool and a data product. Its numbers shaped behavior.
+- Prompt: **Who decided what the "Day Zero" number meant, and who carried the cost of avoiding it?**
 :::
 
 ::: {.notes}
-TODO: identify two or three datasets associated with these institutions that students could audit, and check their current landing pages. NCAR is federally funded and operated by UCAR; state the relationship accurately.
+TODO: pick two specific examples from Millington and Scheba (2021) with page numbers (for example, how restrictions and devices were applied in different neighborhoods) and check them before stating them. Link to the Colorado River on Tuesday: a shortage plan is a plan about who cuts first.
 :::
 
 ## Discussion: the critical reading
 
 **Critical:** Denton et al. (2021), "On the genealogy of machine learning datasets"
 
-1. Denton et al. reconstruct how a dataset was made after the fact. What would have to be written down at creation time so that genealogy was not archaeology?
-2. Volunteer mirrors preserve the file. Do they preserve its genealogy?
+1. Denton et al. reconstruct how a dataset was made, after the fact. What would have to be written down when a catalog source is made, so that its genealogy is not archaeology?
+2. A Wayback capture preserves the page. Does it preserve the genealogy?
 3. Tuesday's link-rot audit showed what is gone. Whose decisions, and whose absence, does that loss record?
 
 ::: {.notes}
-Pairs on prompt 1 (5 min), whole class on 2 and 3.
+Pairs on prompt 1 (4 min), whole class on 2 and 3.
 :::
 
 ## Lab goal, part 2
 
-- **Part 1 (Tuesday):** a link-rot audit and Wayback recovery for your federal dataset.
-- **Part 2 (today):** a datasheet (Gebru et al. 2021; Book Ch 5) and a stakeholder map (Book Ch 9).
+- **Part 1 (Tuesday):** a link-rot audit of the catalog's links and Wayback recovery.
+- **Part 2 (today):** a datasheet for your Piece 4 choice, modeled on the Hub's data card (Gebru et al. 2021; Book Ch 5), and a stakeholder map (Book Ch 9).
+- Handout: [Lab, Week 13](../../handouts/labs/lab-week-13.qmd).
 - **Checkpoint 0:** Tuesday's `linkrot.csv` and `recovered.csv` are pushed.
 
-## The datasheet (Gebru et al. 2021; Book Ch 5) {.smaller .scrollable}
+## The datasheet, modeled on the Hub's data card {.smaller .scrollable}
 
-Fill the seven sections for your federal dataset in `labs/week-13/datasheet.md`:
+The Hub's `docs/responsible-data/data-card.md` has these sections. Write `labs/week-13/datasheet.md` for your Piece 4 choice with the same headings:
 
-1. **Motivation**: who made it, for what, funded by whom
-2. **Composition**: what an instance is, how many, labels, known imbalances
-3. **Collection process**: source, period, mechanism, consent, review
-4. **Preprocessing**: what was done between raw and released; is raw available?
-5. **Uses**: prior uses; inappropriate uses
-6. **Distribution**: license, channel, restrictions, expected lifetime
-7. **Maintenance**: maintainer, errata channel, versioning, next review
+1. **Overview**: what it is, who maintains it, its license
+2. **Motivation & intended use**: who made it, for what, funded by whom
+3. **Provenance & collection**: where the data come from and how
+4. **Composition**: what one record is, how many, what they cover
+5. **Recommended & out-of-scope uses**
+6. **Sensitive attributes & fairness**
+7. **Known limitations & caveats**
+8. **Maintenance & governance**: maintainer, refresh, how to report a problem
+9. **Citation**
 
-- Add a section the original authors did not have to write: **what is now missing**, from Tuesday's audit.
-- **Checkpoint 1:** every section filled or explicitly marked "unknown, because…".
+- Add a section the original makers did not have to write: **what is now missing**, from Tuesday's audit.
+- **Checkpoint 1:** every section filled, or marked "unknown, because…".
 
 ::: {.notes}
-Blank maintenance fields are a finding: no named maintainer means no plan for erosion.
+Start from the catalog entry: `agency`, `license`, `update_cadence`, `temporal_coverage`, `links`, and the flag notes give the first draft of several sections. For "the Hub itself," the data card already exists: students write what it leaves out (for example, it records "funding via CU (no external grant recorded)"). A blank maintenance section is a finding: no named maintainer means no plan for erosion.
 :::
 
 ## The stakeholder map (Book Ch 9) {.smaller .scrollable}
 
-1. In `labs/week-13/stakeholders.yaml`, list who produces the dataset, who uses it, who is described by it, who funds it, who decides its future, and volunteer mirrors.
-2. For each: `interests` (including in whether the dataset survives), `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
+1. In `labs/week-13/stakeholders.yaml`, list who produces the source, who uses it, who is described by it, who funds it, who decides its future, and who mirrors it.
+2. For each: `interests` (including in whether the source survives), `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
 3. Name **who was missing from the room**, and why.
 4. **Checkpoint 2:** at least eight stakeholders, at least one missing from the room.
 
 ```yaml
 stakeholders:
-  - id: program_office
-    name: TODO agency program office
+  - id: usgs_program_office
+    name: TODO program office that runs the source
     role: producer
-    interests: [maintain series, meet statutory mandate]
+    interests: [modernize the API, meet the agency mandate]
     power: {formal: high, informal: medium}
-    access: {in_the_room: yes, documents_produced: [documentation, notices]}
+    access: {in_the_room: yes, documents_produced: [retirement notices]}
+  - id: hub_maintainers
+    name: CUPIDS Lab (see the Hub's docs/governance/ROLES.md)
+    role: downstream user and mirror
+    interests: [keep the streamflow pipeline working]
+    power: {formal: low, informal: low}
+    access: {in_the_room: no, documents_produced: [catalog erosion note]}
 ```
 
 ::: {.notes}
-The funders and deciders students list here are candidates for the body their Piece 4 proposal addresses.
+The example uses the NWIS case; students replace it with their own choice. For "the Hub itself," `ROLES.md` (its roles table and GAP-CHECK) and `.github/CODEOWNERS` are the starting point. The funders and deciders listed here are candidates for the body the Piece 4 proposal addresses.
 :::
 
 ## Common pitfalls
 
-- Datasheets that copy agency marketing text instead of answering the questions.
-- Stakeholder maps that only list agencies.
+- A datasheet that copies agency marketing text instead of answering the questions.
+- A stakeholder map that lists only agencies.
 - Speaking *for* the people described instead of recording whether they were in the room.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
 git add labs/week-13/
-git commit -m "week 13: datasheet; stakeholder map"
+git commit -m "week 13: datasheet for my Piece 4 choice; stakeholder map"
 git push
 ```
 
@@ -141,4 +153,4 @@ git push
 - **Read (framing):** D'Ignazio and Klein (2020), *Data Feminism*, selections.
 - **Read:** Taylor (2017), "What is data justice?"
 - **Post your reading response** (about 150 words) before class.
-- Bring your federal dataset (or a documented sample) with its categorical fields identified.
+- Skim the Hub's `docs/governance/GOVERNANCE.md` (its access tiers) and `docs/reference/DATA-DICTIONARY.md` (the catalog's controlled vocabularies).

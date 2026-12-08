@@ -21,14 +21,15 @@ By the end of studio you have:
 | 10 | Piece 4 checklist |
 | 25 | Peer review: the proposal, then the artifact |
 | 25 | Work time with the help queue |
-| 5 | Submission logistics; preview of the book showcase |
+| 5 | Submission logistics; preview of the Hub showcase |
 | 5 | Exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M4, Planning, final session
-- **Policy case:** a federal dataset at risk
+- **Hub work:** **sustain**
+- **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** Erosion → Ownership
 - **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm**
@@ -37,8 +38,8 @@ By the end of studio you have:
 
 Piece 4 is a **technical artifact** plus a **public text**:
 
-1. **Technical artifact**: an evaluation of the erosion of a federal dataset, **plus** either a stewardship plan **or** a refusal specification.
-2. **Public text**: a **proposal** of 1,000–2,000 words to a **named funder or public body** to steward or recover the dataset, with:
+1. **Technical artifact**: choose one: an eroding catalog source, a catalog source with no Hub pipeline yet, or the Hub itself. **Evaluate its erosion**, **plus** either a **stewardship plan** or a **refusal specification**.
+2. **Public text**: a **proposal** of 1,000–2,000 words to a **named funder or public body** to steward, recover, or build it, with:
    - [ ] **aims**
    - [ ] **approach**
    - [ ] **budget**
@@ -48,7 +49,7 @@ Piece 4 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required. Counter-cases for M4 (Te Mana Raraunga, CARE, OCAP) and the refusal case (the Algorithmic Ecology) are useful for the plan or specification but are not a separate requirement. If a student wrote a refusal specification, the proposal still asks to steward or recover the dataset, and the refusal governs its aims and data management plan.
+The syllabus's piece description is the checklist; nothing beyond it is required. The M4 cases (the Colorado River, Boulder's federal labs, Cape Town, Te Awa Tupua with CARE and OCAP, Standing Rock, tribal water access in Colorado) are useful for the plan or specification but are not a separate requirement. If a student wrote a refusal specification, the proposal still asks to steward, recover, or build, and the refusal governs its aims and data management plan.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -56,25 +57,31 @@ The syllabus's piece description is the checklist; nothing beyond it is required
 **Round 1, the program-officer test (12 min):** the reviewer is a program officer or staff member at the named funder or public body.
 
 1. What problem does the proposal solve, and what evidence shows the problem is real?
-2. Are the aims specific? Would you know at the end whether they were met?
-3. Does every budget line follow from a step in the approach, with a justification?
+2. Are the aims specific? Would you know at the end whether each one was met?
+3. Does every budget line follow from a step in the approach, with a reason?
 4. Does the data management plan say who holds custody, who may access what, how long it is kept, and what happens at wind-down?
-5. Why this funder or body? Does the proposal fit what it says it funds or holds?
+5. Why this funder or body? Does the proposal fit what it says it funds or requires?
 
-**Round 2, the artifact (13 min):** reviewer runs the link-rot audit on a five-URL subset from the README, opens two Wayback captures, reads the datasheet's "what is now missing" section, and reads the stewardship plan's custody and wind-down (or the refusal spec's decision process). Note anything that breaks or any section left blank without explanation.
+**Round 2, the artifact (13 min):** the reviewer follows the README:
+
+- reruns the link-rot audit on a five-URL subset and opens two Wayback captures;
+- reads the datasheet's "what is now missing" section;
+- reads the stewardship plan's custody and wind-down, or the refusal spec's decision process.
+
+Note anything that breaks, and any section left blank without a reason.
 
 ::: {.notes}
-TODO: confirm with Book Ch 16 whether it offers a reviewer checklist for proposals, and align the Round 1 questions with it.
+TODO: check whether Book Ch 16 has a reviewer checklist for proposals, and align the Round 1 questions with it. Students who chose "a new pipeline" may also show a sketch of the pipeline's `data/lookups/sources.yaml`, following the four existing Hub pipelines.
 :::
 
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **funder** (who, what they fund, fit), **aims and approach**, **budget** (lines, estimates, justifications), **data management plan** (custody, access, wind-down), **artifact** (audit, plan or spec), **README** (provenance, AI-use disclosure).
-- Peers who have solved the same problem are encouraged to help.
+- Categories: **funder** (who, what they fund, fit), **aims and approach**, **budget** (lines, estimates, reasons), **data management plan** (custody, access, wind-down), **artifact** (erosion evaluation, plan or spec), **README** (provenance, AI-use disclosure).
+- If you have solved the same problem, help a classmate.
 
 ::: {.notes}
-TODO: set up the help-queue doc. Remind students that submitting the proposal is not required; if they want to submit, they talk with the instructor first and follow the funder's own instructions.
+TODO: set up the help-queue doc. Remind students that submitting the proposal to the funder is not required. If they want to submit it, they talk with the instructor first and follow the funder's own instructions.
 :::
 
 ## Submission logistics
@@ -82,10 +89,10 @@ TODO: set up the help-queue doc. Remind students that submitting the proposal is
 - Submit by **Fri Apr 16, 11:59 pm**.
 - Repository at a tagged commit; proposal submitted through Canvas, with everything also in your portfolio repository.
 - Name the funder or public body at the top of the proposal.
-- **Thu Apr 22:** the book showcase, where you present your contributions to the textbook.
+- **Thu Apr 22: the Hub showcase.** You present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. INFO 5871: also your chapter revision.
 
 ::: {.notes}
-TODO: confirm the file-naming convention.
+TODO: confirm the file-naming convention. Remind students to collect the links to their Hub pull requests and issues for the showcase.
 :::
 
 ## Exit ticket
@@ -99,4 +106,4 @@ TODO: confirm the file-naming convention.
 - **Read (framing):** Keegan (2026), "Anticipating critiques" and "Discussion."
 - **Read (critical):** the reading the class chose on Tuesday.
 - **Post your reading response** (about 150 words) before class.
-- Decide which piece you will take forward for the final project; Tuesday includes a planning studio.
+- Decide which piece you will take forward for the final project. Tuesday includes a planning studio.

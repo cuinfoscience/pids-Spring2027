@@ -7,23 +7,23 @@ subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Planning"
 
 By the end of class you can:
 
-1. Explain erosion as the slow loss of evidence: link rot, dataset deprecation, and **project time** vs. **infrastructure time**.
+1. Explain erosion as the slow loss of evidence: link rot, dataset deprecation, and **project time** versus **infrastructure time**.
 2. Apply Davidoff's advocacy planning to a data decision: whose interests, which room, who is missing.
-3. Classify a list of URLs as live, redirected, broken, or unreachable, and explain why "200" can lie.
-4. Recover broken links with the Wayback Machine, and say what could not be recovered.
+3. Use the Colorado River's post-2026 guidelines to ask who plans for a shared resource, and on whose evidence.
+4. Run a link-rot audit of the Hub's catalog, recover broken links with the Wayback Machine, and say what could not be recovered.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | Module 4 launch: what Piece 4 asks of you |
-| 10 | Erosion: link rot, dataset deprecation, infrastructure time |
+| 5 | Module 4 launch: **sustain**, and what Piece 4 asks of you |
+| 7 | Erosion: link rot, dataset deprecation, infrastructure time |
 | 5 | The planner's conscience: advocacy planning |
-| 5 | Who was missing from the room |
-| 5 | Discussion: Davidoff (1965) |
-|  | **Lab, part 1 (45 min): an erosion audit of a federal dataset** |
-| 5 | Confirm your dataset and URL list |
+| 8 | Case: the Colorado River and its post-2026 guidelines |
+| 5 | Discussion: who was missing from the room? |
+|  | **Lab, part 1 (45 min): an erosion audit of the Hub's catalog** |
+| 5 | Pull the Hub; load the catalog's links |
 | 20 | The link-rot audit |
 | 15 | Wayback recovery |
 | 5 | Commit your work and exit ticket |
@@ -32,103 +32,184 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Policy case:** a federal dataset at risk
+- **Hub work:** **sustain**
+- **Anchors:** the Colorado River's post-2026 guidelines (today); Boulder's federal research labs (Thursday)
+- **Hub case:** your choice: an eroding catalog source (for example, USGS's retirement of its legacy NWIS web pages and APIs), a catalog source with no Hub pipeline yet, or the Hub itself
 - **Pressure → value:** **Erosion → Ownership** (stewardship, collective governance, sovereignty, refusal)
-- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward or recover a federal dataset (aims, approach, budget, a data management plan)
-- **Piece 4 due:** **Fri Apr 16, 11:59 pm**: evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification, plus the proposal
+- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan
+- **Piece 4 due:** **Fri Apr 16, 11:59 pm**
 
 ::: {.notes}
-Module 4 cases: anchors federal dataset removals and the volunteer preservation response, and federal research infrastructure in Boulder (Thursday); counter-cases Te Mana Raraunga, CARE, and OCAP, and the refusal case the Algorithmic Ecology (Week 14 Thursday).
+Module 4 cases: anchors the Colorado River (today) and Boulder's federal research infrastructure (Thursday); counter-cases Cape Town's "Day Zero" (Thursday) and Te Awa Tupua with Te Mana Raraunga, CARE, and OCAP (Week 14 Thursday); refusal case Standing Rock (Week 14 Thursday); local case tribal water access in Colorado (Week 14 Thursday).
 :::
 
-## Erosion: what can be remembered?
+## Piece 4: sustain one thing
 
-- A public record that cannot be found is not a public record; a footnote whose link returns 404 is a claim without a witness.
-- Erosion is rarely dramatic: reorganized websites, migrated publishers, defunded dashboards, deprecated and withdrawn datasets.
-- **Project time vs. infrastructure time** (Karasti and Blomberg): projects end; infrastructures are supposed not to. When the public record lives inside projects, it ends with them.
-- Silent loss: Gaffney and Matias (2018) on gaps in a widely used Reddit corpus.
-- Question to pose: **Whose job description includes keeping this dataset alive in ten years?**
+Choose **one**:
+
+1. **An eroding catalog source:** a source whose `erosion_flag` says it is at risk (for example, USGS NWIS).
+2. **A catalog source with no Hub pipeline yet:** what would it take to liberate and keep it?
+3. **The Hub itself:** a one-maintainer project with an MIT license, a catalog, four pipelines, and a roadmap.
+
+Then: evaluate its erosion, write a **stewardship plan** or a **refusal specification**, and write a **proposal** to a named funder or public body to steward, recover, or build it.
 
 ::: {.notes}
-Source: Book Ch 5 (erosion). TODO: show one concrete before/after of a federal web page (Wayback capture vs. today), verified the morning of class. Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today.
+The labs in Weeks 13 and 14 build the technical artifact step by step: link-rot audit and recovery (today), datasheet and stakeholder map (Thursday), category audit and tiered access (Week 14 Tuesday), stewardship plan or refusal specification (Week 14 Thursday).
+:::
+
+## Erosion: what can still be found?
+
+- A public record that cannot be found is not a public record. A footnote whose link returns 404 is a claim without a witness.
+- Erosion is rarely dramatic: reorganized websites, retired APIs, defunded dashboards, deprecated datasets.
+- Nost et al. (2021) measured changes to federal environmental agency websites from 2016 to 2020, using the kind of website monitoring you met in Week 2.
+- **Project time versus infrastructure time** (Karasti and Blomberg): projects end; infrastructures are supposed not to. When the public record lives inside projects, it ends with them.
+- Question to pose: **Whose job description includes keeping this source alive in ten years?**
+
+::: {.notes}
+Source: Book Ch 5 (erosion). Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today. TODO: pick one figure from Nost et al. (2021) to show, with its caption.
+:::
+
+## Hub case: erosion inside the Hub
+
+::: {.case-local}
+- The catalog flags USGS NWIS with `erosion_flag: yes`. Its note: legacy NWISWeb pages retired by March 2026, and the legacy WaterServices `/iv` and `/dv` APIs "slated for retirement late 2026/early 2027."
+- The Hub's own **streamflow pipeline** pulls from that legacy service: `pipelines/streamflow/data/lookups/sources.yaml` sets `base_url: "https://waterservices.usgs.gov/nwis"` with the `dv/` endpoint.
+- The data persist in the new Water Data for the Nation APIs. The old URLs and the pipeline's endpoint break.
+- Prompt: **Is the data eroding, or only the path to it? Who has to do the work when the path breaks?**
+:::
+
+::: {.notes}
+Verified in the Hub clone (December 2026). TODO: re-check the status of USGS's retirement of its legacy NWIS pages and APIs before this class (open item in course-design.md Section 9), and check whether the streamflow pipeline has moved to the new API. If it has, the case becomes "what it took to move it."
 :::
 
 ## The planner's conscience
 
-- Robert Moses (Week 1) computed the public interest as an expert and imposed it.
-- **Davidoff (1965):** there is no single neutral public interest; there are many publics with conflicting interests. Planners should make conflicts legible and advocate for under-served communities.
+- **Davidoff (1965):** there is no single, neutral public interest. There are many publics with conflicting interests. Planners should make the conflicts visible and advocate for publics that are not served.
 - Arnstein's ladder of participation: from manipulation to citizen control (Book Ch 9).
-- For data work: a choropleth, a category, a stakeholder list are each a **theory** of whose interests count. Name it and defend it.
+- For data work: a catalog, a category, and a stakeholder list are each a **theory** of whose interests count. Name it and defend it.
+- Question to pose: **What would an advocate data steward do differently from a neutral one?**
 
-::: {.notes}
-Callback to Week 1's Moses case closes the loop on "who gets to say."
+## US anchor: the Colorado River after 2026
+
+::: {.case-us}
+- U.S. Bureau of Reclamation (2026), *Post-2026 Operational Guidelines and Strategies for Lake Powell and Lake Mead*, Final EIS: the rules for operating the two largest reservoirs on the river after the 2007 guidelines expire.
+- Mullane (2026), The Colorado Sun: a report by six longtime river experts says aging dams now make shortages worse, through evaporation and lost hydropower, and calls for an independent study of the options.
+- Kuhn and Fleck (2019): the river's planners ignored inconvenient science about how much water the river carries.
+- Prompt: **Whose evidence counted in the plan? Whose evidence will be there in 2050?**
 :::
 
-## Who was missing from the room
-
-- A **stakeholder map** records who each party is, what it wants, its formal and informal power, and whether it was in the room (Book Ch 9).
-- For a federal dataset: producers, funders, mandates, downstream users (other public agencies, journalists, researchers), the people described, volunteer mirrors.
-- When a series is retired, usually only the program and budget offices were in the room.
-- **Geographic imagination:** every map argues about what counts as "the area."
-
 ::: {.notes}
-Thursday's lab builds a stakeholder map for your federal dataset.
+From the bib entry: Notice of Availability of the Final EIS published July 31, 2026; Record of Decision August 21, 2026; Draft EIS January 2026. From the course's review of the Sun story: Lake Powell was at 25% of capacity on Nov. 1, 2026; the report appears to be hosted by CU Boulder's Getches-Wilkinson Center. TODO: confirm both against the story, and pick one page of the executive summary to show. The reservoir-storage pipeline pulls Powell and Mead storage from Reclamation RISE, so students can check the storage figure themselves.
 :::
 
-## Discussion: the readings
+## Discussion: who was missing from the room?
 
-**Framing:** Davidoff (1965), "Advocacy and pluralism in planning" **Read:** Gebru et al. (2021), "Datasheets for datasets" · Gaffney and Matias (2018), "Caveat emptor" **Supplementary:** Keegan (2026), Case 3
+**Framing:** Davidoff (1965) **Read:** Gebru et al. (2021); Nost et al. (2021) **Case:** U.S. Bureau of Reclamation (2026); Mullane (2026)
 
-1. Davidoff wants planners to advocate for under-served publics. What would an *advocate data steward* do differently from a neutral one?
-2. Is preserving a dataset always good? When might erosion be a form of justice?
-
-::: {.notes}
-Draw on reading responses. Prompt 2 sets up Week 14's refusal material.
-:::
-
-## Lab goal: an erosion audit of a federal dataset
-
-How much of a federal dataset's public record is still intact, and what can be recovered?
-
-- **Part 1 (today):** a link-rot audit; recovery with the Wayback Machine (Book Ch 5).
-- **Part 2 (Thursday):** a datasheet; a stakeholder map.
-- Setup: `requests`, `pandas`; branch `week-13`; `labs/week-13/urls.csv` with at least 20 URLs about your dataset and a column saying what each one is; a `User-Agent` naming you and the course.
-- **Checkpoint 0:** `urls.csv` loads.
+1. Who was in the room for the post-2026 guidelines? Who was consulted, and who was missing?
+2. Davidoff wants planners to advocate. Who advocates for a data source that nobody owns?
+3. Is preserving a source always good? When might erosion be a form of justice?
 
 ::: {.notes}
-Good candidates have a landing page, documentation, and download links: an environmental or public health dataset, or one published by a federal research agency with a presence in Boulder (NOAA, NIST, NCAR). TODO: have two or three fallback datasets ready for students whose choice does not work.
+TODO: list the parties to the post-2026 process from the Final EIS (states, tribes, Mexico, water users) before class; do not guess. Prompt 3 sets up Week 14's refusal material. Draw on reading responses.
 :::
 
-## Step 1: link-rot audit (Book Ch 5) {.smaller .scrollable}
+## Lab goal: an erosion audit of the Hub's catalog
 
-1. Use `classify_url()` to fetch each URL (timeout, redirects allowed, a pause between requests); record status, final URL, category, and the **date and time** of the check.
-2. Categories: `ok`, `redirect_same_host`, `redirect_offsite`, `client_error`, `server_error`, `timeout`, `dns_fail`.
-3. Look harder at redirects and "ok" rows: soft 404s, generic landing pages, block pages, empty JavaScript shells.
-4. **Checkpoint 1:** `linkrot.csv` and a category count; a sentence on how much of the public record is intact.
+How much of the catalog's public record still works, and what can be recovered?
 
-```python
-def audit(urls):
-    return pd.DataFrame([classify_url(u) for u in urls])
+- **Part 1 (today):** a link-rot audit of the catalog's links; recovery with the Wayback Machine (Book Ch 5).
+- **Part 2 (Thursday):** a datasheet for your Piece 4 choice, modeled on the Hub's data card; a stakeholder map.
+- Handout: [Lab, Week 13](../../handouts/labs/lab-week-13.qmd). Work in `labs/week-13/` in your portfolio repository.
+- **Checkpoint 0:** your Hub clone is up to date and the catalog loads.
 
-report = audit(urls)
-report.groupby("category").size()
+```bash
+cd co-water-data          # your clone of the Hub
+git switch main && git pull
+python3 -m json.tool docs/planning/colorado_environmental_data_sources.json | head -40
+grep -n "base_url" pipelines/*/data/lookups/sources.yaml
 ```
 
 ::: {.notes}
-`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing. Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
+The catalog has 56 sources and 93 non-empty links (86 distinct URLs) as of December 2026; two sources have empty `links` objects (a finding of the Hub's 2026-06-22 QA audit, tracked as issue #42). The `grep` line shows the endpoints the four pipelines depend on; students on the "new pipeline" or "the Hub itself" path should audit those too.
 :::
 
-## Step 2: Wayback recovery {.smaller .scrollable}
+## Step 1: load the catalog's links {.smaller .scrollable}
 
-1. For each rotted URL, query the Availability API for the closest capture.
-2. Record `wayback_url` and `captured_at`; check whether the capture contains what the original did (a page shell without the data is not a recovery).
+```python
+import json
+from pathlib import Path
+import pandas as pd
+
+HUB = Path("co-water-data")   # path to your clone of the Hub
+catalog = json.loads(
+    (HUB / "docs/planning/colorado_environmental_data_sources.json").read_text()
+)
+urls = pd.DataFrame([
+    {"source_id": s["id"], "tier": s["tier"],
+     "erosion_flag": s["erosion_flag"]["status"],
+     "link_type": kind, "url": url}
+    for s in catalog["sources"]
+    for kind, url in s["links"].items() if url
+])
+urls["link_type"].value_counts()   # landing_page, download, notes_url, documentation, api
+urls.to_csv("labs/week-13/urls.csv", index=False)
+```
+
+- Note which sources have **no** links at all, and whether your Piece 4 choice is among them.
+
+## Step 2: the link-rot audit (Book Ch 5) {.smaller .scrollable}
+
+```python
+import time
+from datetime import datetime, timezone
+from urllib.parse import urlparse
+import requests
+
+HEADERS = {"User-Agent": "INFO 4871 link-rot audit (student lab)"}
+
+def classify_url(url):
+    checked = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=20, allow_redirects=True)
+    except requests.exceptions.Timeout:
+        return {"url": url, "status": None, "category": "timeout", "checked_at": checked}
+    except requests.exceptions.ConnectionError:
+        return {"url": url, "status": None, "category": "dns_or_connection", "checked_at": checked}
+    if r.status_code >= 500:   cat = "server_error"
+    elif r.status_code >= 400: cat = "client_error"
+    elif r.history and urlparse(r.url).netloc != urlparse(url).netloc: cat = "redirect_offsite"
+    elif r.history:            cat = "redirect_same_host"
+    else:                      cat = "ok"
+    return {"url": url, "status": r.status_code, "final_url": r.url,
+            "category": cat, "checked_at": checked}
+
+results = []
+for u in urls["url"].drop_duplicates():
+    results.append(classify_url(u))
+    time.sleep(1)                      # be polite: one request per second
+report = urls.merge(pd.DataFrame(results), on="url")
+report.groupby(["erosion_flag", "category"]).size()
+```
+
+- Look harder at redirects and "ok" rows: soft 404s, generic landing pages, block pages, empty JavaScript shells.
+- **Checkpoint 1:** `linkrot.csv` and a count by category and `erosion_flag`. Does the flag predict the rot?
+
+::: {.notes}
+Code tested on the Hub catalog in December 2026. `redirect_offsite` deserves attention first: the link works, but it goes to something else. Some agency sites block scripted requests; a 403 is a finding about access, not proof the page is gone.
+:::
+
+## Step 3: Wayback recovery {.smaller .scrollable}
+
+1. For each rotted URL, ask the Wayback Machine's Availability API for the closest capture.
+2. Record `wayback_url` and `captured_at`. Check whether the capture holds what the original did. A page shell without the data is not a recovery.
 3. List what could **not** be recovered.
 4. **Checkpoint 2:** `recovered.csv` with a result for every rotted URL, including "not recoverable."
 
 ```python
 def find_capture(url, timestamp=None):
     params = {"url": url, **({"timestamp": timestamp} if timestamp else {})}
-    r = requests.get("http://archive.org/wayback/available",
+    r = requests.get("https://archive.org/wayback/available",
                      params=params, headers=HEADERS, timeout=30)
     r.raise_for_status()
     snap = r.json().get("archived_snapshots", {}).get("closest")
@@ -136,29 +217,33 @@ def find_capture(url, timestamp=None):
 ```
 
 ::: {.notes}
-TODO: confirm the Availability API endpoint and Save Page Now behavior (rate limits, login requirement) the week of class.
+The Availability API answered in December 2026. TODO: re-check it and Save Page Now's limits the week of class. Students captured an at-risk catalog source with the Wayback Machine in Week 2; today they check what that kind of capture can and cannot recover.
 :::
 
 ## Common pitfalls
 
-- Trusting status codes; always check a sample by eye.
-- Hammering a server with no delay; you are auditing a public resource, not stress-testing it.
-- Treating a Wayback capture as complete; images, scripts, and linked files may have been captured at other times or not at all.
-- Forgetting the check date; link rot is a claim about a moment.
+- Trusting status codes. Check a sample by eye.
+- Hammering a server with no delay. You are auditing a public resource, not stress-testing it.
+- Treating a Wayback capture as complete. Images, scripts, data files, and API responses may not have been captured.
+- Forgetting the check date. Link rot is a claim about a moment.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
 git add labs/week-13/
-git commit -m "week 13: link-rot audit; Wayback recovery"
+git commit -m "week 13: link-rot audit of the Hub catalog; Wayback recovery"
 git push
 ```
 
+- Found a broken catalog link? That is a candidate Hub issue or pull request (see the Hub contributions handout and the Hub's `CONTRIBUTING.md`).
+
 ## Exit ticket
 
-> Name your federal dataset, paste your link-rot category counts, and name one reason the dataset might be at risk.
+> Name your Piece 4 choice, paste your link-rot counts by category, and name one reason your choice is at risk.
 
 ## Before next time (Thu Apr 1)
 
 - **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
-- Skim the Book Ch 5 tutorial on datasheets and the Book Ch 9 tutorial on stakeholder maps.
+- **Read (case):** Stephenson (2026), Boulder Reporting Lab, "NSF asks how to dismantle Boulder's NCAR."
+- **Read (case):** Millington and Scheba (2021), "Day Zero and the infrastructures of climate change."
+- Skim the Hub's `docs/responsible-data/data-card.md` and the Book Ch 9 tutorial on stakeholder maps.

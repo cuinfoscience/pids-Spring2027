@@ -9,7 +9,7 @@ By the end of studio you have:
 
 1. Checked Piece 3 against the checklist.
 2. Run the skeleton test on your audit with a classmate.
-3. Had a classmate clone your audit and run it.
+3. Had a classmate clone your audit and run it against the same Hub data.
 4. A revision plan for the next 36 hours.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -28,6 +28,8 @@ By the end of studio you have:
 ## Where we are
 
 - **Module:** M3, Assurance, final session
+- **Hub work:** **verify**
+- **Hub case:** an agency's data product, audited with Hub data
 - **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
 - **Genre:** **Audit**: 1,000–2,000 words for a named body that can act
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**
@@ -36,19 +38,19 @@ By the end of studio you have:
 
 Piece 3 is a **technical artifact** plus a **public text**:
 
-1. **Technical artifact**: a disaggregated audit with a **manifest** and **thresholds**.
+1. **Technical artifact**: an audit of an agency's data product (for example, a basin snowpack report or a drought declaration) with **Hub data**: a disaggregated audit with a **manifest** and **thresholds**.
 2. **Public text**: an **audit** of 1,000–2,000 words for a **named body that can act**, with:
    - [ ] **scope and criteria**
    - [ ] **methods**
    - [ ] **findings**
    - [ ] an **overall opinion**
    - [ ] **recommendations**
-3. **README**: how to run the audit, and a disclosure of any AI use (which tool, for what purpose).
+3. **README**: how to run the audit, which Hub pipeline and commit it uses, and a disclosure of any AI use (which tool, for what purpose).
 
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required. Tests, CI, and a changelog from the Week 9 and 10 labs strengthen the audit but are not piece requirements. Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the audit.
+The syllabus's piece description is the checklist; nothing beyond it is required. Tests, CI, and a changelog from the Week 9 and 10 labs make the audit stronger, but they are not piece requirements. The M3 cases (Volkswagen, rainforest carbon offsets, Colorado's public health lab, Flint, Walkerton, the GAO and ECA audits) are useful comparisons for the audit text.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -62,20 +64,25 @@ The syllabus's piece description is the checklist; nothing beyond it is required
 
 Then the author shows the full draft: where was the missing answer hiding?
 
-**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs the audit as the README says, and reads the manifest and thresholds. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count; whether the findings in the text match the numbers the code produces.
+**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, and runs the audit as the README says. Check:
+
+- Does the README name the Hub pipeline, the Hub commit, and the date of the data pull?
+- Does the manifest list each input file and where it came from (for example, the pipeline's `data/processed/provenance.csv`)?
+- Does every threshold have a stated reason, and was it set before the results?
+- Do the numbers in the text match the numbers the code produces?
 
 ::: {.notes}
-The skeleton test is adapted from Book Ch 15 (writing for a named body). TODO: confirm the skeleton test's wording against Book Ch 15 after its revision for the audit genre.
+The skeleton test is adapted from Book Ch 15 (writing for a named body). TODO: confirm the skeleton test's wording against Book Ch 15. Live pulls from CDSS are throttled without a key; reviewers may need to use the author's committed extract or a pipeline's demo mode (for example, `uv run python -m snowpack.pipeline --mode demo --fresh` in `pipelines/snowpack/`). The README should say which.
 :::
 
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **runs?** (environment, paths), **audit method** (metrics, small cells, recoding), **audit text** (scope, criteria, opinion, recommendations, audience), **README** (provenance, AI-use disclosure).
-- Instructor works in order; peers who have solved the same issue are encouraged to help.
+- Categories: **runs?** (environment, paths, `uv sync`), **audit method** (reconciliation, thresholds, small cells, missing versus zero), **audit text** (scope, criteria, opinion, recommendations, audience), **README** (provenance, AI-use disclosure).
+- The instructor works in order. If you have solved the same problem, help a classmate.
 
 ::: {.notes}
-TODO: set up the help-queue doc. Have a known-good `requirements.txt` ready to share.
+TODO: set up the help-queue doc. Common issue from the Hub's own audit: a value that is missing is not a zero (the reservoir pipeline's zeros-versus-missing bug, `audits/qa/2026-06-22-qa-audit.md`). Watch for the same mistake in student audits.
 :::
 
 ## Submission logistics
@@ -99,7 +106,8 @@ TODO: confirm the file-naming convention.
 - **Read:** Book Ch 5 (erosion) and Ch 9.
 - **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
 - **Read:** Gebru et al. (2021), "Datasheets for datasets."
-- **Read:** Gaffney and Matias (2018), "Caveat emptor."
-- **Supplementary:** Keegan (2026), Case 3.
+- **Read:** Nost et al. (2021), "Visualizing changes to US federal environmental agency websites, 2016–2020."
+- **Read (case):** U.S. Bureau of Reclamation (2026), *Post-2026 Operational Guidelines and Strategies for Lake Powell and Lake Mead*, Final EIS, executive summary; and Mullane (2026), The Colorado Sun, "Antiquated dams are compounding the Colorado River crisis."
+- **Supplementary:** Kuhn and Fleck (2019), *Science Be Dammed*, selections; Keegan (2026), Case 3.
 - **Post your reading response** (about 150 words) before class.
-- Choose a federal dataset you might audit, and start collecting **20–30 URLs** related to it (landing pages, documentation, download links, citations to it).
+- Pull the latest Hub `main` in your clone before Tuesday's lab.

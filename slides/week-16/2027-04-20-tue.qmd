@@ -1,6 +1,6 @@
 ---
 title: "The limits of the framework"
-subtitle: "Week 16 · Tue April 20, 2027 · Closing"
+subtitle: "Week 16 · Tue April 20, 2027 · Closing: Apply"
 ---
 
 ## Today's goals
@@ -8,18 +8,19 @@ subtitle: "Week 16 · Tue April 20, 2027 · Closing"
 By the end of class you can:
 
 1. State the realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring, and apply one to your own work.
-2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, the state as partner and threat.
-3. Use one critique or blind spot to sharpen the piece you will take forward.
-4. Sketch your final-project plan: which piece, how you will deepen it, and which genre you will recast it in.
+2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, and the state as partner and threat.
+3. Say what the Hub leaves out, and why that matters for your final project.
+4. Sketch your final-project plan: which piece, how you will deepen it with the Hub, and which genre you will recast it in.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 15 | Five critiques (Keegan 2026, "Anticipating critiques") |
+| 12 | Five critiques (Keegan 2026, "Anticipating critiques") |
 | 5 | Four blind spots of this course |
-| 10 | Discussion: Keegan (2026) and the class-chosen critical reading |
+| 5 | What the Hub leaves out |
+| 8 | Discussion: Keegan (2026) and the class-chosen critical reading |
 |  | **Studio (45 min): plan your final project** |
 | 5 | Final project, in one slide |
 | 10 | Write your plan: the piece, the deepening, the recast |
@@ -31,9 +32,11 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** Closing (Week 16)
+- **Hub work:** **apply**: the final project applies the Hub to a public interest task
 - **Pressure → value:** the limits of the framework itself
 - **Genre:** your recast genre for the final project
-- **Next:** book showcase and final studio on Thursday
+- **Next:** the Hub showcase and final studio on Thursday
+- **Final project due:** **Thu Apr 29, 11:59 pm**
 
 ## Five critiques {.smaller .scrollable}
 
@@ -43,22 +46,34 @@ By the end of class you can:
 | **Critical** | "How is this different from existing reformist projects?" | A testable design stance: if a project cannot name its identifiers, provenance, retention, access tiers, and escalation pathways, it is another pilot. Critique is an internal guardrail on *whose* installed base |
 | **Libertarian** | "Oversight will kill innovation." | Oversight as minimal, standardized accountability affordances (provenance, logging, versioning, audit interfaces) that lower friction and let firms compete on robustness, not secrecy |
 | **Positivist** | "Data science should not be political." | Infrastructuring strengthens verification: documented assumptions, reproducible outputs, retention to detect drift; value disputes go to structured review |
-| **Pessimist** | "These systems are too complex to oversee." | "Auditable complexity": change logs, lineage, retention, role-based access, and routinized incident response; otherwise "too complex to oversee" becomes a self-fulfilling exemption |
+| **Pessimist** | "These systems are too complex to oversee." | "Auditable complexity": change logs, lineage, retention, role-based access, and routine incident response; otherwise "too complex to oversee" becomes a self-fulfilling exemption |
 
 ::: {.notes}
-Quotations and responses follow Keegan (2026), "Anticipating critiques." The paper's framing: critiques are treated "as design constraints on the installed base," each naming a failure mode (missing identifiers, absent provenance, weak retention, unsafe access, ineffective escalation). Run as a quick jigsaw: five groups, one critique each, 5 minutes to prepare, 2 minutes each to report: the critique, the strongest example from our cases, the best response.
+Quotations and responses follow Keegan (2026), "Anticipating critiques." The paper treats critiques "as design constraints on the installed base," each naming a failure mode (missing identifiers, absent provenance, weak retention, unsafe access, ineffective escalation). Run a quick jigsaw: five groups, one critique each, 4 minutes to prepare, about 1.5 minutes each to report: the critique, the strongest example from our cases, the best response. Ask each group to test its critique on the Hub: does the Hub pass the "critical" test (identifiers, provenance, retention, access tiers, escalation)?
 :::
 
 ## Four blind spots of this course
 
-- **US-centrism:** the framework was built in US institutions; every non-US counter-case tested whether it travels.
-- **Records over refusal:** we mostly treated more and better records as the remedy (Week 14 pressed on this).
-- **Thin treatment of labor:** data work, moderation, and maintenance labor (Gray and Suri; Miceli et al.; worker observatories).
-- **The state as partner and threat:** CORA, testimony, audits, and proposals assume a state that answers; SyRI and records-law misuse show a state that harms.
+- **US-centrism:** the framework was built in US institutions. Each non-US counter-case (the Narmada dams, Chile's Water Code, Walkerton, Cape Town, Te Awa Tupua) tested whether it travels.
+- **Records over refusal:** we mostly treated more and better records as the remedy. Week 14 pressed on this.
+- **Thin treatment of labor:** volunteer data rescue (Week 2), hand-measured snow courses, and one maintainer holding most of the Hub's roles (`ROLES.md`, "GAP-CHECK").
+- **The state as partner and threat:** CORA, testimony, audits, and proposals assume a state that answers. The NOAA and NCAR cases, the EJScreen removal, and Standing Rock show a state that withdraws or harms.
 - Prompt: **Which blind spot most affects the piece you are taking forward?**
 
 ::: {.notes}
-Ask students to keep one blind spot in view as they plan the final project.
+Ask students to keep one blind spot in view as they plan the final project. TODO: check the list of counter-cases against the final schedule in course-design.md Section 5.
+:::
+
+## What the Hub leaves out
+
+- **Scope:** the catalog is "curated, not exhaustive" (the Hub's data card). It has 56 sources; the four pipelines draw on four of them (USGS NWIS, CDSS, Reclamation RISE, and NRCS SNOTEL).
+- **Who is absent:** no catalog source is run by a tribal government (your Week 14 category audit).
+- **What we chose not to touch:** the Hub's planned news corpus stayed out of scope; its ROADMAP blocks ingesting article text or journalist records until its review gates are met.
+- **What is still broken:** the reservoir pipeline's first Dataverse deposit is blocked by the 2026-06-22 QA audit's findings, until they are fixed.
+- Prompt: **What would you add to this list after a term of work on the Hub?**
+
+::: {.notes}
+TODO: update this slide the week of class from the Hub's current ROADMAP and audits (issues may have closed during the term, some through student pull requests). Thursday's showcase asks each student what the Hub still gets wrong.
 :::
 
 ## Discussion: framing and critical readings
@@ -66,22 +81,22 @@ Ask students to keep one blind spot in view as they plan the final project.
 **Framing:** Keegan (2026), "Anticipating critiques" and "Discussion" **Critical:** the reading the class chose in Week 15 (TODO: insert title)
 
 1. Which of the five critiques does the class-chosen reading make most forcefully? Does Keegan's response hold?
-2. Across the four modules, where did the framework help you see something you would otherwise have missed? Where did it get in the way?
-3. If you rewrote one chapter of the book after this term, which critique would shape the rewrite?
+2. Across the four modules (collect, document, verify, sustain), where did the framework help you see something you would otherwise have missed? Where did it get in the way?
+3. If you could change one thing about the Hub after this term, which critique would shape the change?
 
 ::: {.notes}
-Whole-class discussion, about 10 minutes; draw on reading responses. Prompt 3 connects to Thursday's book showcase. The question of which blind spot most affects each student's piece carries into the studio.
+Whole-class discussion; draw on reading responses. Prompt 3 connects to Thursday's Hub showcase.
 :::
 
 ## Final project, in one slide
 
-Choose one of your four pieces and take it further:
+**Apply** the Hub: choose one of your four pieces and take it further.
 
 - **Deepen** the analysis: new data, a second jurisdiction, a comparison with the counter-case, or a fix for gaps you found.
-- **Recast** it in a different genre from the one you used (for example, the Piece 3 audit as an op-ed).
-- **Optional:** with the instructor's approval, file a new CORA request. File early: agencies typically have 3 working days to respond and can extend by up to 7 more.
+- **Recast** it in a different genre from the one you used (for example, the Piece 3 audit as an op-ed, or the Piece 2 testimony as a proposal).
+- **Optional:** with the instructor's approval, file your own CORA request. File early: agencies typically have 3 working days to respond and can extend by up to 7 more.
 - Disclose any AI use in the project's README.
-- **Rubric:** to be decided.
+- **Due:** **Thu Apr 29, 11:59 pm**. **Rubric:** to be decided.
 
 ::: {.notes}
 TODO: the final-project rubric is still to be decided; update this slide once it is. TODO: the rules for optional final-project CORA requests (approval, filing deadline, who pays fees) are still to be decided.
@@ -89,23 +104,23 @@ TODO: the final-project rubric is still to be decided; update this slide once it
 
 ## Studio: plan your deepening and recast
 
-**Individually (10 min),** write three sentences:
+**On your own (10 min),** write three sentences:
 
 1. The piece you will take forward, and what you found in it.
-2. How you will deepen it: new data, a second jurisdiction, a counter-case comparison, or a fix for a gap.
+2. How you will deepen it with the Hub: a second pipeline or catalog source, a longer record, a second basin, a counter-case comparison, or a fix for a gap.
 3. The new genre, and who its audience is.
 
-**Pairs (15 min):** swap plans. Reviewer asks: Is the deepening feasible by Apr 29? What can the new audience do with it? Which critique or blind spot from today should the project answer?
+**Pairs (15 min):** swap plans. The reviewer asks: Is the deepening feasible by Apr 29? Can the Hub data you need be pulled in time (a CDSS key, or demo mode)? What can the new audience do with it? Which critique or blind spot from today should the project answer?
 
 ::: {.notes}
-Students who are considering a new CORA request should talk to the instructor today; approval comes first, and agency response times are short but can be extended.
+Students thinking about a new CORA request should talk to the instructor today; approval comes first, and agency response times are short but can be extended. TODO: confirm how students get CDSS API keys, or which pulls must run in demo mode (open item in course-design.md Section 9).
 :::
 
 ## Studio: a timeline to Apr 29
 
-- List the steps between today and **Thu Apr 29, 11:59 pm**: new data to collect, analysis to redo, the recast text to draft, the README to update.
+- List the steps between today and **Thu Apr 29, 11:59 pm**: data to pull, analysis to redo, the recast text to draft, the README to update.
 - Put a date on each step. Mark the one most likely to slip.
-- If you are considering a new CORA request, it needs the instructor's approval first: talk to the instructor today.
+- If your project needs a new CORA request, it needs the instructor's approval first: talk to the instructor today.
 
 ::: {.notes}
 Circulate; flag plans whose deepening depends on data that may not arrive in time.
@@ -113,9 +128,10 @@ Circulate; flag plans whose deepening depends on data that may not arrive in tim
 
 ## Exit ticket
 
-> Name the piece you will take forward, how you will deepen it, and the genre you will recast it in. Then name the critique you most want your final project to answer.
+> Name the piece you will take forward, how you will deepen it with the Hub, and the genre you will recast it in. Then name the critique you most want your final project to answer.
 
 ## Before next time (Thu Apr 22)
 
-- **Book showcase:** prepare a short presentation of your contributions to the textbook: what you changed, why, and what the book still gets wrong (TODO: time limit per student). INFO 5871: present your chapter revision.
-- Bring your final-project plan (deepen and recast) for the final studio.
+- **Hub showcase:** prepare a short presentation of your contributions to the Hub (your pull requests and issues): what you changed, why, and what the Hub still gets wrong (TODO: time limit per student). INFO 5871: also present your chapter revision.
+- Have the links to your pull requests ready.
+- Bring your final-project plan for the final studio.

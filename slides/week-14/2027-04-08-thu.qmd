@@ -7,19 +7,20 @@ subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Planning"
 
 By the end of class you can:
 
-1. Explain Te Mana Raraunga, the CARE Principles, and First Nations OCAP principles, and what each would require of a federal dataset.
-2. Describe the Stop LAPD Spying Coalition's "Algorithmic Ecology" as refusal that is generative, not only negative.
-3. Write **either** a stewardship plan (retention, custody, and wind-down) **or** a refusal specification.
-4. Defend your design to a classmate playing a skeptical agency reviewer.
+1. Explain Te Awa Tupua, Te Mana Raraunga, the CARE Principles, and First Nations OCAP principles, and what each would require of a water catalog.
+2. Describe the Standing Rock water protectors' refusal of the Dakota Access Pipeline, and what refusal can build as well as stop.
+3. Write **either** a stewardship plan (retention, custody, and wind-down) **or** a refusal specification for your Piece 4 choice.
+4. Defend your design to a classmate playing a skeptical reviewer.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: Te Mana Raraunga, CARE, and OCAP (non-US) |
-| 10 | Case: the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US) |
-| 10 | Discussion: Carroll et al. (2020) and Garcia et al. (2022) |
+| 8 | Non-US case: Te Awa Tupua, Te Mana Raraunga, CARE, and OCAP |
+| 7 | Refusal case: the Standing Rock water protectors |
+| 5 | Local case: tribal water access in Colorado |
+| 10 | Discussion: Carroll et al. (2020) and Garcia et al. (2020) |
 |  | **Lab, part 2 (45 min): a stewardship plan or a refusal specification** |
 | 5 | Choose your path; write the decision and reasons |
 | 25 | Path A (stewardship) or Path B (refusal) |
@@ -30,45 +31,59 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15)
-- **Policy case:** a federal dataset at risk
+- **Hub work:** **sustain**
+- **Cases today:** Te Awa Tupua with CARE and OCAP (non-US); Standing Rock (US, refusal); tribal water access (Colorado)
+- **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** Erosion → **Ownership**
-- **Genre:** proposal (seminar and workshop Tuesday)
+- **Genre:** proposal (guest and workshop Tuesday)
 - **Piece 4 due:** **Fri Apr 16**; today builds the "stewardship plan or refusal specification"
 
-## Non-US case: Indigenous data sovereignty
+## Non-US case: rivers, rights, and Indigenous data
 
 ::: {.case-nonus}
-- **Te Mana Raraunga** (the Māori Data Sovereignty Network, Aotearoa New Zealand): Māori authority over data about Māori people, lands, and resources.
-- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics: people- and purpose-oriented, complementing the data-oriented FAIR principles.
+- **Te Awa Tupua** (Aotearoa New Zealand): the 2017 settlement with Whanganui iwi recognized the Whanganui River as a legal person, with guardians appointed by the iwi and by the Crown. O'Donnell and Talbot-Jones (2018) compare it with rivers given rights in Australia and India.
+- **Te Mana Raraunga** (the Māori Data Sovereignty Network): Māori authority over data about Māori people, lands, waters, and resources.
+- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics. People- and purpose-oriented, alongside the data-oriented FAIR principles.
 - **OCAP** (First Nations in Canada): **O**wnership, **C**ontrol, **A**ccess, **P**ossession.
-- Prompt: **What would CARE require of the federal dataset you audited?**
+- Prompt: **If a river can hold rights, who holds the authority over data about it?**
 :::
 
 ::: {.notes}
-TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly. TODO: add one concrete Te Mana Raraunga example with a source.
+TODO: verify the current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite it that way. TODO: check the details of the Te Awa Tupua settlement (the 2017 Act and the guardian role) against O'Donnell and Talbot-Jones (2018) before class.
 :::
 
-## US refusal case: the "Algorithmic Ecology"
+## US refusal case: Standing Rock
 
 ::: {.case-us}
-- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 13).
-- Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
-- Organizing preceded and accompanied the end of programs it targeted.
-- Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
+- In 2016 and 2017, the Standing Rock Sioux Tribe and water protectors opposed the Dakota Access Pipeline's crossing under the Missouri River, upstream of the reservation. "Mni Wiconi": water is life.
+- Estes (2019) places the protest in a long tradition of Indigenous resistance: refusal as a claim to authority, not only a "no."
+- The fight was also over evidence: whose assessment of risk to the water counted, and who was consulted.
 - Prompt: **What is the difference between refusing a dataset and failing to build one?**
 :::
 
 ::: {.notes}
-TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 13 references before stating them.
+TODO: choose the Estes (2019) selections and check any dates, agency decisions, and court rulings against them before stating them. Keep the focus on refusal as design: who refused, with what authority, and what they built.
+:::
+
+## Local case: tribal water access in Colorado
+
+::: {.case-local}
+- Mullane (2026), The Colorado Sun: the Colorado House passed a nonbinding resolution urging federal agencies to release frozen funds and repair failing water systems for the Ute Mountain Ute and Southern Ute tribes.
+- The Hub's reservoir pipeline tracks **Lake Nighthorse** (CDSS station `BASRESCO`, Ridges Basin Dam, in `pipelines/reservoir-storage/data/lookups/reservoirs.csv`). It can show how much water is stored. It cannot show who can reach it.
+- Prompt: **Should the Hub try to show tribal water deliveries? Who should decide?**
+:::
+
+::: {.notes}
+From the course's review of the story (docs/research/news-cpr-sun.md): the resolution is HJR26-1017, passed unanimously on Ute Day; examples include the Towaoc water line, the Southern Ute irrigation network, and access to Lake Nighthorse. TODO: confirm against the story. Treat tribal deliveries as a data-sovereignty design question, not a scraping target.
 :::
 
 ## Discussion: critical and supplementary readings
 
-**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance" **Supplementary:** Garcia et al. (2022), "No!"
+**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance" **Supplementary:** Garcia et al. (2020), "No: Critical refusal as feminist data practice"
 
-1. *Data Feminism* (Tuesday) asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
-2. Garcia et al. treat refusal as a practice. What does the Algorithmic Ecology add to that: who refused, with what power?
-3. For Piece 4: is your federal dataset one to steward or one to refuse (in part)? Defend the choice in one sentence.
+1. *Data Feminism* (Tuesday) asks us to count what is missing. CARE asks who has the authority to count at all. Where do they agree, and where does CARE go further?
+2. The Hub says CARE applies "if any source in scope changes that." Apply CARE to the catalog now. What would change first?
+3. For Piece 4: is your choice one to steward or one to refuse (in part)? Defend it in one sentence.
 
 ::: {.notes}
 Prompt 3 feeds the path choice that opens the lab.
@@ -76,8 +91,9 @@ Prompt 3 feeds the path choice that opens the lab.
 
 ## Lab goal, part 2
 
-- **Part 1 (Tuesday):** category audit; tiered access; threat model.
-- **Part 2 (today):** choose a path, then write a stewardship plan **or** a refusal specification, grounded in your own audit, threat model, and stakeholder map.
+- **Part 1 (Tuesday):** category audit of the catalog; tiered access; threat model.
+- **Part 2 (today):** choose a path, then write a stewardship plan **or** a refusal specification for your Piece 4 choice, grounded in your own audit, threat model, and stakeholder map.
+- Handout: [Lab, Week 14](../../handouts/labs/lab-week-14.qmd).
 - **Checkpoint 0:** write your decision and one paragraph of reasons in `labs/week-14/README.md`.
 
 ::: {.notes}
@@ -86,15 +102,15 @@ Push students to justify the decision with their own evidence, not only in gener
 
 ## Path A: stewardship plan {.smaller .scrollable}
 
-Write `labs/week-14/stewardship-plan.md`. It builds on Tuesday's tiered access and threat model, and adds:
+Write `labs/week-14/stewardship-plan.md`. Use the Hub's `docs/responsible-data/data-management-plan.md` and the "Retention schedule" in `docs/governance/GOVERNANCE.md` as models. It builds on Tuesday's tiers and threat model, and adds:
 
-1. **Retention:** what is kept, for how long, and why, including what happens when formats, platforms, or hosts change.
-2. **Custody:** who holds the data and who holds them accountable.
-3. **Wind-down:** what happens when the steward can no longer continue.
+1. **Retention:** what is kept, for how long, and why, including what happens when formats, APIs, or hosts change (the NWIS case).
+2. **Custody:** who holds the data, who holds them accountable, and who takes over (see `ROLES.md`, "GAP-CHECK").
+3. **Wind-down:** what happens when the steward can no longer continue, and where the copy goes (for example, a Dataverse deposit with a DOI).
 4. **Checkpoint 1A:** a plan concrete enough for someone else to carry out.
 
 ::: {.notes}
-Book Ch 5 supplies the stewardship plan; Book Ch 19 (archiving) has a preservation plan tutorial students may borrow from.
+Book Ch 5 supplies the stewardship plan. The Hub's data management plan names a custodian ("the project manager") and a canonical archived copy (Harvard Dataverse). Its first deposit is still blocked by the QA audit findings, so "the archive exists" is not yet true for the Hub; students who choose the Hub should say so.
 :::
 
 ## Path B: refusal specification {.smaller .scrollable}
@@ -104,24 +120,24 @@ Write `labs/week-14/refusal-spec.md` in the Book Ch 13 structure:
 1. **What is refused:** which fields, linkages, releases, or uses.
 2. **For whom and by whom:** whose interests the refusal protects, and who decided.
 3. **Why:** grounded in your category audit, threat model, and stakeholder map.
-4. **Enforcement:** how the refusal is implemented and checked.
+4. **Enforcement:** how the refusal is put in place and checked (for example, a rule in `CONTRIBUTING.md` or a test in CI).
 5. **Revisiting:** when and by whom the refusal is reconsidered.
-6. Compare your specification with the "Algorithmic Ecology" in a short paragraph.
+6. Compare your specification with Standing Rock or Te Awa Tupua in a short paragraph.
 7. **Checkpoint 1B:** all sections, including who decides and how the refusal is revisited.
 
 ::: {.notes}
-Book Ch 13 uses Denver HMIS for its refusal specification; the structure transfers. Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
+The Hub already contains one refusal: its ROADMAP blocks ingesting news article text or journalist records until its codebook, fair-use review, and privacy gates are met. Show it as a model of a refusal with a decision process. Push students to name a real or plausible governance body and how its authority is established, rather than inventing a community voice.
 :::
 
 ## Skeptical-reviewer swap
 
 - Swap with someone on the **other** path.
-- Reviewer plays an agency official: "Why can't we just collect it?" / "Who pays for the steward?" / "What if the community board never meets?"
-- Author answers in three sentences each (testimony habit from Week 8).
-- Record the hardest question in your README; it is a likely objection for your proposal.
+- The reviewer plays an agency official or a funder: "Why can't we just collect it?" / "Who pays for the steward?" / "What if the community board never meets?"
+- The author answers in three sentences each (the testimony habit from Week 8).
+- Record the hardest question in your README. It is a likely objection to your proposal.
 
 ::: {.notes}
-Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa. "Who pays for the steward?" leads directly into Tuesday's proposal seminar.
+Pair students across paths on purpose; the strongest objections to a stewardship plan come from refusal, and the other way round. "Who pays for the steward?" leads straight into Tuesday's proposal seminar.
 :::
 
 ## Common pitfalls
@@ -145,12 +161,8 @@ git push
 ## Before next time (Tue Apr 13)
 
 - **Read:** Book Ch 16.
-- **Read (framing):** a guide to writing grant proposals (TBD).
-- **Read (critical):** a reading on the political economy of what gets funded (TBD).
+- **Read (framing):** Michener (2015), "Ten simple rules for creating a good data management plan."
+- **Read (critical):** Frickel et al. (2010), "Undone science."
 - **Post your reading response** (about 150 words) before class.
 - Pick a candidate **funder or public body** for your Piece 4 proposal (your stakeholder map is a good place to start) and read what it says it funds.
 - Come ready to **vote on the critical reading** for Week 16.
-
-::: {.notes}
-TODO: choose the framing guide to grant proposals and the critical reading on the political economy of funding (both TBD in the syllabus) and post them before Tuesday.
-:::
