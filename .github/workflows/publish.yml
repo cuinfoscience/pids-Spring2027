@@ -30,7 +30,8 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra \
-            texlive-fonts-recommended texlive-fonts-extra latexmk
+            texlive-fonts-recommended texlive-fonts-extra texlive-bibtex-extra \
+            biber latexmk
 
       - name: Build syllabus PDF
         working-directory: syllabus
