@@ -75,6 +75,7 @@
 \def\siteurl{https://cuinfoscience.github.io/pids-Spring2027/}
 \def\repourl{https://github.com/cuinfoscience/pids-Spring2027}
 \def\bookurl{https://github.com/cuinfoscience/Public-Interest-Data-Science-Book}
+\def\huburl{https://github.com/CUPIDS-Lab/co-water-data}
 \def\meetingdays{Tuesdays and Thursdays}
 \def\starttime{12:30 pm}
 \def\endtime{1:45 pm}
@@ -131,23 +132,25 @@ We treat ``the public interest'' as a contested and partial project, not a settl
 
 We learn this work from the professions that already solved versions of the problem. The course has four three-week modules, each built on one professional lineage: \textbf{journalism}, \textbf{law}, \textbf{assurance} (accounting and engineering), and \textbf{planning}. Each module ends with a \textbf{portfolio piece}: a technical artifact plus a public text in the genre the lineage uses to reach the public (an op-ed, testimony, an audit, and a proposal). The final project takes one of these pieces deeper.
 
+One real project runs through the whole term: the \textbf{Colorado Environmental Data Hub}, an open-source \href{\huburl}{CUPIDS Lab repository} named \texttt{co-water-data}. The Hub keeps a catalog of Colorado environmental data sources, each flagged for enclosure and erosion, and pipelines that liberate four Colorado water datasets: reservoir storage, streamflow, snowpack, and climate stations. Each module adds one kind of work on the Hub: you \textbf{collect} in journalism, \textbf{document} in law, \textbf{verify} in assurance, and \textbf{sustain} in planning. The final project \textbf{applies} the Hub to a public interest task. Every portfolio piece uses the Hub's data, and you contribute to the Hub through pull requests.
+
 \subsection{Learning objectives}
 By the end of the course, you will be able to:
 \begin{itemize}[itemsep=0em]
     \item \textbf{Diagnose} a data-governance problem in terms of enclosure, exemption, and erosion, and identify which elements of the installed base (linkability, interpretability, continuity, safe scrutiny, authority, remedy) are missing.
     \item \textbf{Borrow} the methods of a public interest profession (journalism, law, accounting, engineering, planning) and name the limits of that borrowing.
-    \item \textbf{Execute} the technical work of public interest data science: reproducing a published analysis, scraping responsibly, requesting and extracting public records, etc.
+    \item \textbf{Execute} the technical work of public interest data science on a shared, real data project: collecting data responsibly, documenting it, verifying it against its sources, and sustaining it.
     \item \textbf{Write} for non-academic audiences in four genres: op-ed, testimony, audit, and proposal.
     \item \textbf{Critique} your own interventions: whose interests they serve, whom they could harm, which communities were not consulted, and where the framework itself fails.
 \end{itemize}
 
 \subsection{Course Design}
-Class meets twice a week on \meetingdays~from \starttime~to \endtime. Every meeting is a hybrid of two parts. The first is about 30 minutes of \textbf{seminar}: we discuss the readings and the cases. The second is about 45 minutes of \textbf{lab}: you apply the ideas hands-on, following a tutorial in the course textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: you start it on Tuesday and finish it on Thursday. Before each Tuesday, post a short \textbf{reading response} (about 150 words) that the seminar draws on. In the last week of each module, Tuesday's lab becomes a workshop on the module's genre, and the meeting before the piece is due is a full \textbf{studio} for the portfolio piece (in Week 8, the studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day). Table~\ref{tab:course_outline} shows the week-by-week outline.
+Class meets twice a week on \meetingdays~from \starttime~to \endtime. Every meeting is a hybrid of two parts. The first is about 30 minutes of \textbf{seminar}: we discuss the readings and the cases. The second is about 45 minutes of \textbf{lab}: you apply the ideas hands-on to the Hub, following a tutorial in the course textbook or the Hub's documentation. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: you start it on Tuesday and finish it on Thursday. Before each Tuesday, post a short \textbf{reading response} (about 150 words) that the seminar draws on. In the last week of each module, Tuesday's lab becomes a workshop on the module's genre, and the meeting before the piece is due is a full \textbf{studio} for the portfolio piece (in Week 8, the studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day). Table~\ref{tab:course_outline} shows the week-by-week outline.
 
-Each module uses three kinds of case: a national \textit{anchor} case that teaches the method on well-documented public data, a non-US \textit{counter-case} that tests the framework somewhere else, and a \textit{local} case, which your portfolio piece uses. Each module brings a new case, so you build range across the term; the final project lets you go deep on one.
+Each module uses three kinds of case: a national \textit{anchor} case that teaches the method on well-documented public data, a non-US \textit{counter-case} that tests the framework somewhere else, and a \textit{Hub case}: the part of the Hub that your portfolio piece uses. The anchors and counter-cases give you range across the term, and some of them are about water; the Hub cases give you depth in one place.
 
 \subsection{Prerequisites}
-Prior coursework in data science, statistics, or an information or media studies methods course. Comfort with Python and pandas is expected. We use git, GitHub, Jupyter, Quarto, and SQLite throughout. If you have questions about these prerequisites, please \href{mailto:\instructoremail}{email the instructor}.
+Prior coursework in data science, statistics, or an information or media studies methods course. Comfort with Python and pandas is expected. We use git, GitHub, Jupyter, Quarto, SQLite, and \texttt{uv} throughout. If you have questions about these prerequisites, please \href{mailto:\instructoremail}{email the instructor}.
 
 \subsection{Course Website and Materials}
 The course website hosts the schedule, slides, and handouts; Canvas hosts submissions and grades:
@@ -157,12 +160,12 @@ The course website hosts the schedule, slides, and handouts; Canvas hosts submis
     \large{\href{\canvasurl}{\canvasurl}}
     \end{center}
 \vspace{-8pt}
-The required textbook is the free, open-source companion book \textit{Public Interest Data Science} (\href{\bookurl}{\bookurl}), which we read and revise together. It is organized by theme, and the course assigns its chapters out of order. Other required readings are on Canvas.
+The required textbook is the free, open-source companion book \textit{Public Interest Data Science} (\href{\bookurl}{\bookurl}). It is organized by theme, and the course assigns its chapters out of order. Other required readings are on Canvas. The \href{\huburl}{Hub's documentation} is the lab manual: its README, data dictionaries, governance files, and audits are assigned in the labs.
 
 This syllabus is a work in progress and will be revised infrequently after the semester begins. Revised requirements will be posted as announcements and as an updated schedule on Canvas and the course website. The instructor reserves the right to change the schedule, evaluation criteria, and policies through announcements in class and on Canvas. If the syllabus and Canvas disagree, follow Canvas. \href{mailto:\instructoremail}{Email the instructor} with any questions.
 
 \subsection{Computing}
-Lectures include hands-on exercises, and you are expected to participate with your own laptop. If you cannot bring a laptop to class, email the instructor as early as possible so we can arrange an alternative. We use \href{http://jupyter.org/}{Jupyter notebooks} in Python 3.11 or above, \href{https://git-scm.com/}{git} and \href{https://github.com/}{GitHub} for version control and peer review, \href{https://quarto.org/}{Quarto} for documents and for the textbook, and \href{https://www.sqlite.org/}{SQLite} for lightweight databases. Libraries include \texttt{requests}, \texttt{beautifulsoup4}, \texttt{pandas}, \texttt{pdfplumber}, \texttt{scikit-learn}, \texttt{fairlearn}, \texttt{folktables}, \texttt{pytest}, and the \texttt{internetarchive} client. You will keep your portfolio in your own GitHub repository and submit links through Canvas.
+Lectures include hands-on exercises, and you are expected to participate with your own laptop. If you cannot bring a laptop to class, email the instructor as early as possible so we can arrange an alternative. We use \href{http://jupyter.org/}{Jupyter notebooks} in Python 3.11 or above, \href{https://git-scm.com/}{git} and \href{https://github.com/}{GitHub} for version control and peer review, \href{https://quarto.org/}{Quarto} for documents and for the textbook, and \href{https://www.sqlite.org/}{SQLite} for lightweight databases. We use \href{https://docs.astral.sh/uv/}{\texttt{uv}} to run the Hub's pipelines. Libraries include \texttt{requests}, \texttt{beautifulsoup4}, \texttt{pandas}, \texttt{pdfplumber}, \texttt{pytest}, the \texttt{internetarchive} client, and the Hub's shared pipeline library. You will keep your portfolio in your own GitHub repository and submit links through Canvas; your contributions to the Hub go to the Hub's repository as pull requests.
 
 \subsection{Evaluation}
 You are evaluated through three components. There is no midterm and no final exam.
@@ -172,7 +175,7 @@ You are evaluated through three components. There is no midterm and no final exa
 \toprule
 \textbf{Component} & \textbf{Weight} & \textbf{Due} \\
 \midrule
-Participation (including book contributions) & 15\% & Throughout \\
+Participation (including Hub contributions) & 15\% & Throughout \\
 Piece 1: Journalism / Op-ed & 15\% & Fri, Feb 5 \\
 Piece 2: Law / Testimony & 15\% & Fri, Feb 26 \\
 Piece 3: Assurance / Audit & 15\% & Fri, Mar 26 \\
@@ -186,17 +189,17 @@ All deadlines are 11:59 p.m.\ Mountain Time.
 
 \begin{description}[itemsep=2pt,labelsep=0pt,leftmargin=1em]
 
-\item[Participation]~(15\%). Attendance is required because the course depends on cumulative, hands-on practice in labs, case discussions, and writing workshops. Participation includes reading responses posted before each Tuesday (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and \textbf{required contributions to the course textbook}. Graduate students (INFO 5871) also submit a \textbf{major revision of a chapter} of the textbook. If you will miss class, notify the instructor by e-mail so we can make a plan.
+\item[Participation]~(15\%). Attendance is required because the course depends on cumulative, hands-on practice in labs, case discussions, and writing workshops. Participation includes reading responses posted before each Tuesday (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and \textbf{required contributions to the Hub}: pull requests to the Hub's repository, reviewed under its contributing and review rules. Graduate students (INFO 5871) also submit a \textbf{major revision of a chapter} of the textbook. If you will miss class, notify the instructor by e-mail so we can make a plan.
 
-\item[Portfolio Pieces]~(4 $\times$ 15\% = 60\%). Each module ends in one piece.
+\item[Portfolio Pieces]~(4 $\times$ 15\% = 60\%). Each module ends in one piece, and each piece uses the Hub.
 \begin{itemize}
-    \item \textbf{Piece 1 (Journalism).} Reproduce one published finding and extend it with responsibly collected open data and a provenance file; write a 750-word op-ed for a named local outlet, with a pitch.
-    \item \textbf{Piece 2 (Law).} Choose records from an open records request; turn them into a table; write testimony of about 1,000 words for a public hearing.
-    \item \textbf{Piece 3 (Assurance).} Run a disaggregated audit with a manifest and thresholds; write it up as an audit of 1,000--2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations.
-    \item \textbf{Piece 4 (Planning).} Evaluate the erosion of a federal dataset and write a stewardship plan or a refusal specification; write a proposal of 1,000--2,000 words to a named funder or public body to steward or recover the dataset: aims, approach, budget, and a data management plan.
+    \item \textbf{Piece 1 (Journalism: collect).} Reproduce one finding from a Colorado water story on the instructor's shortlist with data from a Hub pipeline; extend it with responsibly collected data from another source in the Hub's catalog and a provenance file; write a 750-word op-ed for a named local outlet, with a pitch.
+    \item \textbf{Piece 2 (Law: document).} Combine Colorado water-rights records (rights, decrees, and administrative calls) with records from the class's open records requests; turn them into a documented table with a data dictionary and a provenance file; write testimony of about 1,000 words for a public hearing.
+    \item \textbf{Piece 3 (Assurance: verify).} Audit an agency's data product (for example, a basin snowpack report or a drought declaration) with Hub data: a disaggregated audit with a manifest and thresholds; write it up as an audit of 1,000--2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations.
+    \item \textbf{Piece 4 (Planning: sustain).} Choose one: a source in the Hub's catalog that is eroding, a source the Hub does not yet have a pipeline for, or the Hub itself. Evaluate its erosion and write a stewardship plan or a refusal specification; write a proposal of 1,000--2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan.
 \end{itemize}
 
-\item[Final Project]~(25\%). Choose one of your four pieces and take it further. \textbf{Deepen} the analysis (new data, a second jurisdiction, a comparison with the counter-case, or a fix for gaps you found); \textbf{recast} it in a different genre from the one you used. With the instructor's approval, you may also file a new CORA request for your final project; file early, because agencies typically have 3 working days to respond and can extend by up to 7 more. Due \textbf{Thu, Apr 29}.
+\item[Final Project]~(25\%). \textbf{Apply} the Hub: choose one of your four pieces and take it further. \textbf{Deepen} the analysis (new data, a second jurisdiction, a comparison with the counter-case, or a fix for gaps you found); \textbf{recast} it in a different genre from the one you used. With the instructor's approval, you may also file a new CORA request for your final project; file early, because agencies typically have 3 working days to respond and can extend by up to 7 more. Due \textbf{Thu, Apr 29}.
 
 \end{description}
 
@@ -207,10 +210,10 @@ In the absence of an approved excuse, late portfolio pieces and final projects l
 \subsection{In-Class Confidentiality}
 The success of this class depends on students feeling comfortable sharing questions, ideas, concerns, and confusions about assignments, work-in-progress, and their personal experiences. Students may read, comment, and run classmates' writing, code, and other class-related content for use within this class. However, students may not use, run, copy, perform, display, distribute, modify, translate, or create derivative works of another student's work outside of this class without that student's expressed written consent or formal license. Students may not create any audio, video, or other records of lectures without the instructor's permission nor may students share comments made in class attributable to another person's identity without permission.
 
-Textbook contributions are different: pull requests to the \textit{Public Interest Data Science} book are made to a \textit{public} open-source repository under an open license, and accepted contributions are visible to anyone. Public texts you choose to submit to outlets, hearings, oversight bodies, or funders are also public. If you prefer to contribute under a pseudonym or have concerns about public attribution, email the instructor and we will work out an alternative.
+Hub contributions are different: pull requests to the Colorado Environmental Data Hub are made to a \textit{public} open-source repository under the MIT License, and your pull requests, comments, and accepted contributions are visible to anyone. The same is true of graduate chapter revisions to the \textit{Public Interest Data Science} book. Public texts you choose to submit to outlets, hearings, oversight bodies, or funders are also public. If you prefer to contribute under a pseudonym or have concerns about public attribution, email the instructor and we will work out an alternative.
 
 \subsection{Generative AI Tools}
-This course includes critical engagement with generative AI systems as objects of study. You may use generative AI tools (ChatGPT, Claude, Gemini, Copilot, \textit{etc.}) for exploratory purposes, such as brainstorming, understanding unfamiliar library documentation, or getting unstuck on syntax, with the following expectations: (1) you must disclose any AI use in the piece or deliverable where it occurred, including which tool was used and for what purpose (the piece's README is the place for this); (2) you may not use AI to produce the primary analytical, argumentative, or content submitted for credit; (3) technical artifacts must include code you wrote and can explain; and (4) the memo accompanying the final project must be entirely your own work. The course emphasizes hands-on practice, judgment calls in data documentation and accountability design, and honest self-assessment. Undisclosed AI use in submitted work will be considered academic misconduct and reported for investigation. The instructor reserves the right to conduct a code review with you on any submitted work. Please contact the instructor to discuss questions or edge cases.
+This course includes critical engagement with generative AI systems as objects of study. You may use generative AI tools (ChatGPT, Claude, Gemini, Copilot, \textit{etc.}) for exploratory purposes, such as brainstorming, understanding unfamiliar library documentation, or getting unstuck on syntax, with the following expectations: (1) you must disclose any AI use in the piece or deliverable where it occurred, including which tool was used and for what purpose (the piece's README is the place for this; for a Hub pull request, its description); (2) you may not use AI to produce the primary analytical, argumentative, or content submitted for credit; (3) technical artifacts must include code you wrote and can explain; and (4) the memo accompanying the final project must be entirely your own work. The course emphasizes hands-on practice, judgment calls in data documentation and accountability design, and honest self-assessment. Undisclosed AI use in submitted work will be considered academic misconduct and reported for investigation. The instructor reserves the right to conduct a code review with you on any submitted work. Please contact the instructor to discuss questions or edge cases.
 
 \subsection{Classroom Behavior}
 Students and faculty are responsible for maintaining an appropriate learning environment in all instructional settings, whether in person, remote, or online. Failure to adhere to such behavioral standards may be subject to discipline. Professional courtesy and sensitivity are especially important with respect to individuals and topics dealing with race, color, national origin, sex, pregnancy, age, disability, creed, religion, sexual orientation, gender identity, gender expression, veteran status, marital status, political affiliation, or political philosophy. For more information, see the policies on \href{http://www.colorado.edu/policies/student-classroom-and-course-related-behavior}{class behavior}, the \href{http://www.colorado.edu/osc/\#student_code}{Student Code of Conduct}, and the \href{https://www.colorado.edu/oiec/}{Office of Institutional Equity and Compliance}.
@@ -263,33 +266,33 @@ This is a week-by-week outline of the semester, with every deadline. Each meetin
 \midrule
 \multirow{2}{2.4cm}{\textit{Opening}}
   & 1 & Jan 7 & The contested public interest; setup & \\
-  & 2 & Jan 12, 14 & Public interest data infrastructuring; first request, first pull request & \\
+  & 2 & Jan 12, 14 & Public interest data infrastructuring; the Hub's catalog, first Hub pull request & \\
 \midrule
-\multirow{3}{2.4cm}{\textbf{Journalism}\newline{\footnotesize Enclosure $\rightarrow$ openness; op-ed}}
-  & 3 & Jan 19, 21 & Enclosure and the watchdog; reproduce ``Machine Bias'' & \\
-  & 4 & Jan 26, 28 & Openness; a responsible scraper and a city dataset & \\
+\multirow{3}{2.4cm}{\textbf{Journalism}\newline{\footnotesize Collect; enclosure $\rightarrow$ openness; op-ed}}
+  & 3 & Jan 19, 21 & Enclosure and the watchdog; reproduce a Colorado water story & \\
+  & 4 & Jan 26, 28 & Openness; a responsible collector; draft the class CORA requests & CORA requests filed (Fri, Jan 29) \\
   & 5 & Feb 2, 4 & The op-ed; \textit{studio} & Piece 1 (Fri, Feb 5) \\
 \midrule
-\multirow{3}{2.4cm}{\textbf{Law}\newline{\footnotesize Exemption $\rightarrow$ oversight; testimony}}
-  & 6 & Feb 9, 11 & Exemption; the records tracker and the evidence ledger & \\
-  & 7 & Feb 16, 18 & Oversight as remedy; from released PDFs to a table & \\
+\multirow{3}{2.4cm}{\textbf{Law}\newline{\footnotesize Document; exemption $\rightarrow$ oversight; testimony}}
+  & 6 & Feb 9, 11 & Exemption; a water-rights table and an evidence ledger & \\
+  & 7 & Feb 16, 18 & Oversight as remedy; from CORA responses to a documented table & \\
   & 8 & Feb 23 & Testimony; \textit{studio} (no class Thu, Feb 25) & Piece 2 (Fri, Feb 26) \\
 \midrule
-\multirow{4}{2.4cm}{\textbf{Assurance}\newline{\footnotesize Audit-washing $\rightarrow$ oversight; audit}}
-  & 9 & Mar 2, 4 & Accounting and audit-washing; a disaggregated audit & \\
+\multirow{4}{2.4cm}{\textbf{Assurance}\newline{\footnotesize Verify; audit-washing $\rightarrow$ oversight; audit}}
+  & 9 & Mar 2, 4 & Accounting and audit-washing; reconcile a Hub pipeline against its source & \\
   & 10 & Mar 9, 11 & Engineering and procurement; test the audit & \\
   & 11 & Mar 16, 18 & \textbf{No class: Spring Break} & \\
   & 12 & Mar 23, 25 & The audit; \textit{studio} & Piece 3 (Fri, Mar 26) \\
 \midrule
-\multirow{3}{2.4cm}{\textbf{Planning}\newline{\footnotesize Erosion $\rightarrow$ ownership; proposal}}
-  & 13 & Mar 30, Apr 1 & Erosion and planning; an erosion audit of a federal dataset & \\
+\multirow{3}{2.4cm}{\textbf{Planning}\newline{\footnotesize Sustain; erosion $\rightarrow$ ownership; proposal}}
+  & 13 & Mar 30, Apr 1 & Erosion and planning; an erosion audit of the Hub's catalog & \\
   & 14 & Apr 6, 8 & Ownership, sovereignty, and refusal; stewardship plan or refusal specification & \\
   & 15 & Apr 13, 15 & The proposal; \textit{studio} & Piece 4 (Fri, Apr 16) \\
 \midrule
-\textit{Closing}
-  & 16 & Apr 20, 22 & The limits of the framework; book showcase and final studio & \\
+\textit{Closing}\newline{\footnotesize Apply}
+  & 16 & Apr 20, 22 & The limits of the framework; Hub showcase and final studio & \\
 \midrule
-\textit{Finals} & & Apr 29 & & Final project (Thu, Apr 29) \\
+\textit{Finals} & & Apr 29 & Apply the Hub & Final project (Thu, Apr 29) \\
 \bottomrule
 \end{tabularx}
 \caption{Course outline by week. Deadlines are 11:59 p.m.\ Mountain Time; submit pieces and the final project on Canvas and in your portfolio repository.}
@@ -299,7 +302,7 @@ This is a week-by-week outline of the semester, with every deadline. Each meetin
 \clearpage
 \section{Course Schedule}
 
-The schedule will evolve during the semester; consult the course website and Canvas for the current version. ``Ch'' refers to chapters of the course textbook. Each module names a US anchor case, a non-US counter-case, and a local case.
+The schedule will evolve during the semester; consult the course website and Canvas for the current version. ``Ch'' refers to chapters of the course textbook. Each module names a US anchor case, a non-US counter-case, and a Hub case. ``Hub'' refers to the Colorado Environmental Data Hub repository (\href{\huburl}{\huburl}).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Opening: The Contested Public Interest (Weeks 1--2)}
@@ -308,7 +311,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Thu, Jan 7}{What is ``the public interest,'' and who gets to say?}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} course overview; the portfolio and final project; the term's emancipatory and exclusionary histories. \textbf{Cases:} Robert Moses and urban renewal (US); Aadhaar (India).
-    \item \textbf{Lab (45 min):} start the setup handout: Python, Jupyter, git, GitHub, and Quarto.
+    \item \textbf{Lab (45 min):} start the setup handout: Python, \texttt{uv}, Jupyter, git, GitHub, and Quarto; clone the Hub and run one pipeline in demo mode.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 1
@@ -323,10 +326,11 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Tue, Jan 12}{Public interest data infrastructuring}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} three pressures, three values, the installed base, and five lineages.
-    \item \textbf{Lab (45 min):} part 1: first request. Git, GitHub, and Quarto; the Wikimedia pageviews API.
+    \item \textbf{Lab (45 min):} part 1: first request. Load the Hub's source catalog; find a source's enclosure and erosion flags; make a first request to one source's API.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 2
+        \item Hub: \texttt{README.md} and \texttt{docs/responsible-data/INSTALLED-BASE.md}
         \item Keegan (2026), ``Public interest data infrastructuring,'' introduction through the framework (framing)
         \item Plantin, Lagoze, Edwards \& Sandvig (2016), ``Infrastructure studies meet platform studies'' (supplementary)
     \end{itemize}
@@ -336,7 +340,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Thu, Jan 14}{Public interest technology and data for good}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} public interest technology and data for good, briefly. \textbf{Cases:} GetCalFresh (US); Ushahidi (Kenya).
-    \item \textbf{Lab (45 min):} part 2: a minimum viable installed base; an introduction pull request.
+    \item \textbf{Lab (45 min):} part 2: a minimum viable installed base. Read the Hub's contributing guide, code of conduct, and roles; claim a first issue and open a first pull request to the Hub.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 11
@@ -349,18 +353,19 @@ The schedule will evolve during the semester; consult the course website and Can
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Module 1: Journalism (Weeks 3--5)}
 \begin{itemize}
+    \item \textbf{Hub work:} collect.
     \item \textbf{Pressure $\rightarrow$ value:} Enclosure $\rightarrow$ openness.
     \item \textbf{Anchor:} ProPublica, ``Machine Bias'' (US).
     \item \textbf{Counter-cases:} the Pegasus Project and Forbidden Stories' cross-border collaborations; EU Digital Services Act Article 40 researcher access.
     \item \textbf{Enclosure case:} Reddit's API pricing and the end of Pushshift (US).
-    \item \textbf{Local case:} City of Boulder and City and County of Denver open data and council records.
+    \item \textbf{Hub case:} Colorado water stories that cite sources in the Hub's catalog (the instructor's shortlist), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request).
 \end{itemize}
 
 \subsection*{Week 3}
 \meeting{Tue, Jan 19}{Enclosure and the watchdog}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} who can observe? API shutdowns, paywalls, retired datasets, and when \textit{not} collecting is legitimate. Journalism's watchdog role, verification, and provenance.
-    \item \textbf{Lab (45 min):} reproduce ``Machine Bias,'' part 1: reproduce the false positive and false negative rates from ProPublica's COMPAS data.
+    \item \textbf{Lab (45 min):} reproduce a Colorado water story, part 1: choose a story from the shortlist; pull its data with a Hub pipeline and reproduce its headline number.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 3 (enclosure), Ch 6
@@ -373,7 +378,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Thu, Jan 21}{Critique: the rejoinder and data refusal}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} the rejoinder to ``Machine Bias'' and data refusal from below. \textbf{Case:} the Pegasus Project and Forbidden Stories' cross-border collaborations (non-US).
-    \item \textbf{Lab (45 min):} reproduce ``Machine Bias,'' part 2: apply the rejoinder and document where your numbers diverge.
+    \item \textbf{Lab (45 min):} reproduce a Colorado water story, part 2: as the rejoinder did for ``Machine Bias,'' document where your numbers diverge and why.
     \item \textbf{Read:}
     \begin{itemize}
         \item Zong \& Matias (2024), ``Data refusal from below'' (critical)
@@ -385,8 +390,8 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 4}
 \meeting{Tue, Jan 26}{Openness: posting is not publishing}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} licensing as governance; what makes a city dataset reusable; city data portals versus city meeting records.
-    \item \textbf{Lab (45 min):} a responsible scraper, part 1: \texttt{robots.txt}, terms of service, and rate limiting.
+    \item \textbf{Seminar (30 min):} licensing as governance; what makes a public dataset reusable; agency data portals versus records available only by request.
+    \item \textbf{Lab (45 min):} a responsible collector, part 1: \texttt{robots.txt}, terms of service, API keys, and rate limiting, on a source from the Hub's catalog.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 3 (openness)
@@ -398,7 +403,8 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Thu, Jan 28}{Enclosure cases}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} \textbf{Cases:} Reddit's API pricing and the end of Pushshift (US); EU Digital Services Act Article 40 researcher access (non-US).
-    \item \textbf{Lab (45 min):} a city dataset, part 2: ingest, clean, and document a city dataset. Preview Module 2: browse Boulder County's Public Records Archive and shortlist released requests.
+    \item \textbf{Lab (45 min):} a responsible collector, part 2: collect a second catalog source to extend your Piece 1 finding, with a provenance file. Preview Module 2: draft the class's CORA requests to water bodies.
+    \item \textbf{Due:} \due{class CORA requests filed, Fri, Jan 29}, so responses arrive before Week 7.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -425,17 +431,18 @@ The schedule will evolve during the semester; consult the course website and Can
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Module 2: Law (Weeks 6--8)}
 \begin{itemize}
+    \item \textbf{Hub work:} document.
     \item \textbf{Pressure $\rightarrow$ value:} Exemption $\rightarrow$ oversight as rights, duties, and remedy.
     \item \textbf{Anchors:} \textit{Sandvig v.\ Barr} and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system).
-    \item \textbf{Counter-case:} \textit{NJCM v.\ the Netherlands} (SyRI).
-    \item \textbf{Local case:} records that Boulder County has already released under CORA, from the Public Records Archive of its Open Records Center. You will not file new requests in this module; the archive's request and response metadata (dates, offices, outcomes, exemptions cited, fees) is data too. Board of County Commissioners agendas, minutes, and packets and county budget documents can supplement it.
+    \item \textbf{Counter-cases:} \textit{NJCM v.\ the Netherlands} (SyRI); Chile's Water Code, which made water rights private property, and its 2022 reform.
+    \item \textbf{Hub case:} Colorado water law as data: water rights, decrees, and administrative calls in Colorado's Decision Support Systems (CDSS and HydroBase), plus the responses to the class's CORA requests. The request and response metadata (dates, outcomes, exemptions cited, fees) is data too.
 \end{itemize}
 
 \subsection*{Week 6}
 \meeting{Tue, Feb 9}{Exemption: who must answer?}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} legal carve-outs, trade secrecy, terms of service as regulation, and the CFAA's chilling effect; public interest lawyering and its two tiers.
-    \item \textbf{Lab (45 min):} part 1: a records tracker in SQLite built from the county's Public Records Archive.
+    \item \textbf{Lab (45 min):} part 1: a water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 4 (exemption), Ch 7
@@ -448,7 +455,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Thu, Feb 11}{Critique: automating inequality}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} \textbf{Cases:} the Allegheny Family Screening Tool; \textit{Sandvig v.\ Barr} and the CFAA (US).
-    \item \textbf{Lab (45 min):} part 2: an evidence ledger for a deployed system.
+    \item \textbf{Lab (45 min):} part 2: an evidence ledger for one water right or administrative call: what you know, from where, and what you cannot learn.
     \item \textbf{Read:}
     \begin{itemize}
         \item Eubanks (2018), \textit{Automating Inequality}, introduction and Allegheny chapter (critical)
@@ -461,7 +468,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Tue, Feb 16}{Oversight as remedy}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} routine auditability versus episodic audits; escalation pathways; discovery; the state as adversary.
-    \item \textbf{Lab (45 min):} part 1: extract tables and text from released county records.
+    \item \textbf{Lab (45 min):} part 1: extract tables and text from the responses to the class's CORA requests.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 4 (oversight)
@@ -473,8 +480,8 @@ The schedule will evolve during the semester; consult the course website and Can
 
 \meeting{Thu, Feb 18}{Critique: who practices public interest law}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Case:} \textit{NJCM v.\ the Netherlands} (SyRI) (non-US).
-    \item \textbf{Lab (45 min):} part 2: log the CORA exemptions cited; draft a remedy and escalation ledger.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} \textit{NJCM v.\ the Netherlands} (SyRI); Chile's Water Code and its 2022 reform (non-US).
+    \item \textbf{Lab (45 min):} part 2: a data dictionary and a provenance file for your table, modeled on the Hub's; log the CORA exemptions cited.
     \item \textbf{Read:}
     \begin{itemize}
         \item Nielsen \& Albiston (2006), ``The organization of public interest practice'' (critical)
@@ -504,17 +511,18 @@ The schedule will evolve during the semester; consult the course website and Can
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Module 3: Assurance (Weeks 9--10, 12)}
 \begin{itemize}
+    \item \textbf{Hub work:} verify.
     \item \textbf{Pressure $\rightarrow$ value:} Exemption through audit-washing $\rightarrow$ oversight through independent verification, testing, and incident learning.
-    \item \textbf{Anchors:} NYC Local Law 144 bias audits (US); a disaggregated audit of a model trained on Colorado data from the American Community Survey.
-    \item \textbf{Counter-cases:} the EU AI Act's conformity assessments; Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK).
-    \item \textbf{Local case:} the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems.
+    \item \textbf{Anchors:} NYC Local Law 144 bias audits (US); the Flint water crisis and its compliance sampling (US); the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems.
+    \item \textbf{Counter-cases:} the EU AI Act's conformity assessments; the Walkerton, Ontario, water contamination and its public inquiry (Canada); Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK).
+    \item \textbf{Hub case:} an agency's data product (for example, a basin snowpack report or a drought declaration), audited with Hub data. The Hub's own quality audits, which found a reconciliation that its documentation called done but that was stubbed, are the model.
 \end{itemize}
 
 \subsection*{Week 9}
 \meeting{Tue, Mar 2}{Accounting's public interest mandate, and audit-washing}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater.
-    \item \textbf{Lab (45 min):} a disaggregated audit, part 1: \texttt{fairlearn} on a Colorado \texttt{folktables} task; metrics by intersectional group.
+    \item \textbf{Lab (45 min):} a disaggregated audit, part 1: reconcile a Hub pipeline against its agency source; break the differences down by basin, network, and decade.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 8
@@ -539,8 +547,8 @@ The schedule will evolve during the semester; consult the course website and Can
 \subsection*{Week 10}
 \meeting{Tue, Mar 9}{Engineering's duty to the public}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} safety codes, normalization of deviance, and incident review; worker observatories as counter-records.
-    \item \textbf{Lab (45 min):} test the audit, part 1: shape, range, and regression tests; a deliberate bug.
+    \item \textbf{Seminar (30 min):} safety codes, normalization of deviance, and incident review; worker observatories as counter-records. \textbf{Cases:} the Flint water crisis (US); Walkerton, Ontario (non-US).
+    \item \textbf{Lab (45 min):} test the audit, part 1: shape, range, and regression tests; screen impossible values; a deliberate bug.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 10
@@ -553,7 +561,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Thu, Mar 11}{Procurement as governance}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} GovTech, civic tech, and procurement clauses. \textbf{Cases:} the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems; Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK).
-    \item \textbf{Lab (45 min):} test the audit, part 2: continuous integration; a post-incident review.
+    \item \textbf{Lab (45 min):} test the audit, part 2: continuous integration in the Hub; a post-incident review of one of the Hub's quality audits.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 12
@@ -590,18 +598,19 @@ The schedule will evolve during the semester; consult the course website and Can
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Module 4: Planning (Weeks 13--15)}
 \begin{itemize}
+    \item \textbf{Hub work:} sustain.
     \item \textbf{Pressure $\rightarrow$ value:} Erosion $\rightarrow$ ownership: stewardship, collective governance, sovereignty, and refusal.
-    \item \textbf{Anchors:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors); federal research infrastructure in Boulder (NOAA, NIST, NCAR).
-    \item \textbf{Counter-cases:} M\={a}ori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles.
+    \item \textbf{Anchors:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors); federal research infrastructure in Boulder (NOAA, NIST, NCAR); the Colorado River and the negotiations over its post-2026 operating guidelines.
+    \item \textbf{Counter-cases:} the ``Day Zero'' water crisis in Cape Town in 2018 (South Africa); M\={a}ori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles.
     \item \textbf{Refusal case:} the Stop LAPD Spying Coalition's ``Algorithmic Ecology.''
-    \item \textbf{Policy case:} a federal dataset at risk.
+    \item \textbf{Hub case:} your choice of a catalog source that is eroding (for example, USGS's retirement of its legacy NWIS web pages and APIs), a catalog source that has no Hub pipeline yet, or the Hub itself.
 \end{itemize}
 
 \subsection*{Week 13}
 \meeting{Tue, Mar 30}{Erosion and the planner's conscience}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room.
-    \item \textbf{Lab (45 min):} an erosion audit of a federal dataset, part 1: a link-rot audit; recovery with the Wayback Machine.
+    \item \textbf{Seminar (30 min):} link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room. \textbf{Case:} the Colorado River (US).
+    \item \textbf{Lab (45 min):} an erosion audit of the Hub's catalog, part 1: a link-rot audit of the catalog's links; recovery with the Wayback Machine.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 5 (erosion), Ch 9
@@ -615,8 +624,8 @@ The schedule will evolve during the semester; consult the course website and Can
 
 \meeting{Thu, Apr 1}{Critique: the genealogy of datasets}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors).
-    \item \textbf{Lab (45 min):} part 2: a datasheet; a stakeholder map.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors) (US); Cape Town's ``Day Zero'' (non-US).
+    \item \textbf{Lab (45 min):} part 2: a datasheet for your Piece 4 choice, modeled on the Hub's data card; a stakeholder map.
     \item \textbf{Read:}
     \begin{itemize}
         \item Denton et al.\ (2021), ``On the genealogy of machine learning datasets'' (critical)
@@ -628,7 +637,7 @@ The schedule will evolve during the semester; consult the course website and Can
 \meeting{Tue, Apr 6}{Ownership, sovereignty, and refusal}
 \begin{itemize}
     \item \textbf{Seminar (30 min):} data trusts and stewardship obligations; Indigenous data sovereignty as a foundational challenge to the installed base; refusal as design; data justice.
-    \item \textbf{Lab (45 min):} part 1: a category audit of a classification schema; tiered access with a threat model.
+    \item \textbf{Lab (45 min):} part 1: a category audit of the catalog's themes and enclosure and erosion flags; tiered access with a threat model, using the Hub's governance tiers.
     \item \textbf{Read:}
     \begin{itemize}
         \item Ch 5 (ownership), Ch 13
@@ -640,8 +649,8 @@ The schedule will evolve during the semester; consult the course website and Can
 
 \meeting{Thu, Apr 8}{Critique: Indigenous data governance and refusal}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} M\={a}ori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles (non-US); the Stop LAPD Spying Coalition's ``Algorithmic Ecology'' (US).
-    \item \textbf{Lab (45 min):} part 2: a stewardship plan (retention, custody, and wind-down) or a refusal specification.
+    \item \textbf{Seminar (30 min):} \textbf{Cases:} M\={a}ori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles (non-US); the Stop LAPD Spying Coalition's ``Algorithmic Ecology'' (US).
+    \item \textbf{Lab (45 min):} part 2: a stewardship plan (retention, custody, and wind-down) or a refusal specification for your Piece 4 choice.
     \item \textbf{Read:}
     \begin{itemize}
         \item Carroll et al.\ (2020), ``The CARE Principles for Indigenous Data Governance'' (critical)
@@ -671,12 +680,12 @@ The schedule will evolve during the semester; consult the course website and Can
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Closing (Week 16 and Finals)}
+\section{Closing: Apply (Week 16 and Finals)}
 
 \subsection*{Week 16}
 \meeting{Tue, Apr 20}{The limits of the framework}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat.
+    \item \textbf{Seminar (30 min):} realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat; what the Hub leaves out.
     \item \textbf{Studio (45 min):} plan your final project.
     \item \textbf{Read:}
     \begin{itemize}
@@ -687,14 +696,14 @@ The schedule will evolve during the semester; consult the course website and Can
     \item \textbf{Due:} reading response (about 150 words), before class.
 \end{itemize}
 
-\meeting{Thu, Apr 22}{Book showcase and final studio}
+\meeting{Thu, Apr 22}{Hub showcase and final studio}
 \begin{itemize}
-    \item \textbf{Studio (75 min):} present your contributions to the textbook: what you changed, why, and what the book still gets wrong.
+    \item \textbf{Studio (75 min):} present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. Graduate students also present their chapter revision.
 \end{itemize}
 
 \subsection*{Finals}
 \begin{itemize}
-    \item \textbf{Due:} \due{Final project, Thu, Apr 29, 11:59 p.m.} One piece, deepened and recast in a new genre.
+    \item \textbf{Due:} \due{Final project, Thu, Apr 29, 11:59 p.m.} One piece, deepened and recast in a new genre: the Hub applied to a public interest task.
 \end{itemize}
 
 \end{document}
