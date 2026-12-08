@@ -6,15 +6,9 @@ description: "Audit a classification schema and design tiered access with a thre
 
 ## Goal
 
-Decide what your federal dataset needs: someone to keep it well, or a decision
-that parts of it should not be kept, linked, or released at all. Then write that
-decision down precisely enough that someone else could carry it out. This is
-the last part of Piece 4's technical artifact, and it becomes the data
-management plan in your Piece 4 proposal.
+Decide what your federal dataset needs: someone to keep it well, or a decision that parts of it should not be kept, linked, or released at all. Then write that decision down precisely enough that someone else could carry it out. This is the last part of Piece 4's technical artifact, and it becomes the data management plan in your Piece 4 proposal.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining
-45 minutes. Work in `labs/week-14/` both days, and bring last week's datasheet
-and stakeholder map.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-14/` both days, and bring last week's datasheet and stakeholder map.
 
 ## Part 1 (Tuesday, April 6): a category audit, and tiered access with a threat model
 
@@ -22,9 +16,7 @@ Seminar that day: ownership, sovereignty, and refusal.
 
 ### Before part 1
 
-- Read Book Ch 5 (erosion and ownership), through its tutorial on tiered
-  access and a threat model, and Book Ch 13 (critical data studies, data
-  justice, and refusal), through its tutorial on the category audit.
+- Read Book Ch 5 (erosion and ownership), through its tutorial on tiered access and a threat model, and Book Ch 13 (critical data studies, data justice, and refusal), through its tutorial on the category audit.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### 1. A category audit (Book Ch 13 tutorial)
@@ -32,21 +24,16 @@ Seminar that day: ownership, sovereignty, and refusal.
 Audit your dataset's classification schema in `labs/week-14/category-audit.ipynb`:
 
 1. List each categorical field and its categories.
-2. For each, ask: who defined it, whom does it describe, who is merged into
-   "other" or left out, and what does the category make easy or hard to see?
+2. For each, ask: who defined it, whom does it describe, who is merged into "other" or left out, and what does the category make easy or hard to see?
 3. Count how many records fall into residual or unknown categories, by field.
-4. Note where the people described had any say in the categories (CARE's
-   "authority to control").
+4. Note where the people described had any say in the categories (CARE's "authority to control").
 
 ### 2. Tiered access with a threat model (Book Ch 5 tutorial)
 
-Everyone does this step, whichever path you take on Thursday: a refusal
-specification needs to know what it is protecting, too.
+Everyone does this step, whichever path you take on Thursday: a refusal specification needs to know what it is protecting, too.
 
-5. **Tiered access:** who may see what, at what level of detail, as in the
-   tutorial's views and `access_policy.yaml`.
-6. **A threat model** in `labs/week-14/threat-model.md`: assets, actors and
-   motivations, attack paths, current mitigations, and gaps.
+5. **Tiered access:** who may see what, at what level of detail, as in the tutorial's views and `access_policy.yaml`.
+6. **A threat model** in `labs/week-14/threat-model.md`: assets, actors and motivations, attack paths, current mitigations, and gaps.
 
 Commit and push before you leave.
 
@@ -56,24 +43,19 @@ Seminar that day: critique: Indigenous data governance and refusal.
 
 ### Before part 2
 
-- Read Carroll et al. (2020), "The CARE Principles for Indigenous Data
-  Governance."
+- Read Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
 - Read the Book Ch 13 tutorial on the refusal specification.
 - Optional: Garcia et al. (2022), "No!"
 
 ### 3. Choose your path
 
-Use the category audit, the threat model, your stakeholder map, and the CARE
-Principles to decide. Write the decision and one paragraph of reasons in
-`labs/week-14/README.md`.
+Use the category audit, the threat model, your stakeholder map, and the CARE Principles to decide. Write the decision and one paragraph of reasons in `labs/week-14/README.md`.
 
 ### 4a. If you choose a stewardship plan (Book Ch 5 tutorial)
 
-Write `labs/week-14/stewardship-plan.md`. It builds on Tuesday's tiered access
-and threat model, and adds:
+Write `labs/week-14/stewardship-plan.md`. It builds on Tuesday's tiered access and threat model, and adds:
 
-- **Retention:** what is kept, for how long, and why, including what happens
-  when formats, platforms, or hosts change.
+- **Retention:** what is kept, for how long, and why, including what happens when formats, platforms, or hosts change.
 - **Custody:** who holds the data and who holds them accountable.
 - **Wind-down:** what happens when the steward can no longer continue.
 
@@ -82,21 +64,18 @@ and threat model, and adds:
 Write `labs/week-14/refusal-spec.md` in the tutorial's structure:
 
 - **What is refused:** which fields, linkages, releases, or uses.
-- **For whom and by whom:** whose interests the refusal protects, and who
-  decided.
+- **For whom and by whom:** whose interests the refusal protects, and who decided.
 - **Why:** grounded in your category audit, threat model, and stakeholder map.
 - **Enforcement:** how the refusal is implemented and checked.
 - **Revisiting:** when and by whom the refusal is reconsidered.
 
-Compare your specification with the Stop LAPD Spying Coalition's "Algorithmic
-Ecology" in a short paragraph.
+Compare your specification with the Stop LAPD Spying Coalition's "Algorithmic Ecology" in a short paragraph.
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-14/category-audit.ipynb`, `access_policy.yaml`, and
-  `threat-model.md` (part 1)
+- `labs/week-14/category-audit.ipynb`, `access_policy.yaml`, and `threat-model.md` (part 1)
 - `labs/week-14/README.md` with your decision and reasons (part 2)
 - `stewardship-plan.md` **or** `refusal-spec.md` (part 2)
 
@@ -111,7 +90,4 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning.qmd). Next Tuesday (April 13) is the proposal
-seminar and workshop, where you outline your aims, approach, and budget. Before
-then, pick a candidate funder or public body (your stakeholder map is a good
-place to start) and read what it says it funds.
+[Piece 4](../piece-4-planning.qmd). Next Tuesday (April 13) is the proposal seminar and workshop, where you outline your aims, approach, and budget. Before then, pick a candidate funder or public body (your stakeholder map is a good place to start) and read what it says it funds.

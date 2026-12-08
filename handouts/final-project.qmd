@@ -13,52 +13,31 @@ description: "Choose one of your four portfolio pieces and take it further: deep
 
 ## The idea
 
-Each portfolio piece was built in three weeks. The final project asks what one
-of them becomes with more time and a different audience. You choose **one** of
-your four pieces, **deepen** the analysis, and **recast** it in a different
-genre from the one you used.
+Each portfolio piece was built in three weeks. The final project asks what one of them becomes with more time and a different audience. You choose **one** of your four pieces, **deepen** the analysis, and **recast** it in a different genre from the one you used.
 
 ## Deepen
 
 Take the analysis further in at least one of these ways:
 
-- **New data:** a second source, a longer time span, or more released requests
-  from Boulder County's Public Records Archive (or records from a new CORA
-  request; see below).
-- **A second jurisdiction:** run the same method, or test the same claim, in
-  another city, county, state, or country.
-- **A comparison with the counter-case:** set your case against the module's
-  non-US counter-case.
-- **A fix for gaps you found:** build something your piece showed was
-  missing.
+- **New data:** a second source, a longer time span, or more released requests from Boulder County's Public Records Archive (or records from a new CORA request; see below).
+- **A second jurisdiction:** run the same method, or test the same claim, in another city, county, state, or country.
+- **A comparison with the counter-case:** set your case against the module's non-US counter-case.
+- **A fix for gaps you found:** build something your piece showed was missing.
 
 Your final README says which you chose and points to the new work.
 
 ### Optional: file a new CORA request
 
-With the **instructor's approval**, you may file a new CORA request for your
-final project. Colorado agencies typically have 3 working days to respond,
-extendable by up to 7 more, so **file early** enough for the records to arrive
-before the deadline. The [guide to Boulder County's released CORA
-records](module-2/cora-boulder-county.qmd#filing-your-own-request-final-project-only)
-covers the county's rules, scoping, and a letter template.
+With the **instructor's approval**, you may file a new CORA request for your final project. Colorado agencies typically have 3 working days to respond, extendable by up to 7 more, so **file early** enough for the records to arrive before the deadline. The [guide to Boulder County's released CORA records](module-2/cora-boulder-county.qmd#filing-your-own-request-final-project-only) covers the county's rules, scoping, and a letter template.
 
 <!-- TODO: instructor decision pending. Decide the rules for optional
-final-project CORA requests: approval, latest filing date, and who pays fees
-(course design, Section 9). -->
+final-project CORA requests: approval, latest filing date, and who pays fees (course design, Section 9). -->
 
 ## Recast
 
-Rewrite the piece in **one of the course's other genres**: any of the four
-except the one the piece was first written in. For example, turn the Piece 3
-audit into an op-ed, or the Piece 4 proposal into testimony. The genres are
-op-ed (Book Ch 14), testimony (Ch 17), audit (Ch 8 and Ch 15), and proposal
-(Ch 16).
+Rewrite the piece in **one of the course's other genres**: any of the four except the one the piece was first written in. For example, turn the Piece 3 audit into an op-ed, or the Piece 4 proposal into testimony. The genres are op-ed (Book Ch 14), testimony (Ch 17), audit (Ch 8 and Ch 15), and proposal (Ch 16).
 
-The recast text must be written for a **named audience** that fits the new
-genre, and it must follow the length and form conventions taught for that
-genre. A recast is not a trimmed copy of the original: the audience, the ask,
-and the evidence you foreground should all change.
+The recast text must be written for a **named audience** that fits the new genre, and it must follow the length and form conventions taught for that genre. A recast is not a trimmed copy of the original: the audience, the ask, and the evidence you foreground should all change.
 
 ## What goes in the folder
 
@@ -69,11 +48,7 @@ final-project/
 └── recast-text.md   the new-genre text, naming its audience
 ```
 
-The README ends with your AI-use disclosure for the artifact and the recast
-text (see the [portfolio
-guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
-If you redistribute data, check each source's license or terms first, and keep
-personal information about private individuals out of the repository.
+The README ends with your AI-use disclosure for the artifact and the recast text (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)). If you redistribute data, check each source's license or terms first, and keep personal information about private individuals out of the repository.
 
 ## Milestones
 
@@ -96,6 +71,4 @@ personal information about private individuals out of the repository.
 
 Rubric: to be decided.
 
-Late work loses one letter grade for each day after the deadline without an
-approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for the
-AI policy.
+Late work loses one letter grade for each day after the deadline without an approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for the AI policy.

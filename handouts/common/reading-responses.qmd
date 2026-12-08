@@ -4,38 +4,25 @@ subtitle: "About 150 words, before each Tuesday's class"
 description: "What a reading response is, when it is due, how it is graded, and what a good one does."
 ---
 
-Before each Tuesday's class, post a short **reading response** of about 150
-words on the week's framing reading. Tuesday's seminar (the first 30 minutes
-of the meeting) takes up the framing reading and draws on what you wrote, so a
-response posted after class has started cannot do its job.
+Before each Tuesday's class, post a short **reading response** of about 150 words on the week's framing reading. Tuesday's seminar (the first 30 minutes of the meeting) takes up the framing reading and draws on what you wrote, so a response posted after class has started cannot do its job.
 
 <!-- TODO: verify with instructor. Say where responses are posted (for
 example, a Canvas discussion) and whether a late response can still count. -->
 
 ## How it is graded
 
-Reading responses are graded **complete or incomplete** as part of
-participation (15% of the course grade), alongside discussion, lab work, and
-book contributions. A response is complete when it does the two things below.
+Reading responses are graded **complete or incomplete** as part of participation (15% of the course grade), alongside discussion, lab work, and book contributions. A response is complete when it does the two things below.
 
 ## What a good response does
 
-1. **Engages the framing reading.** Pick one claim, concept, or case from the
-   reading and do something with it: test it against this week's case or your
-   own lab work, push on an assumption, or connect it to an earlier week. Do
-   not summarize; everyone has read it.
-2. **Poses one question for the seminar.** Ask something the group could
-   argue about for ten minutes, one the reading raises but does not settle.
-   "What did the author mean by X?" is a weaker question than "If X is right,
-   what follows for Y?"
+1. **Engages the framing reading.** Pick one claim, concept, or case from the reading and do something with it: test it against this week's case or your own lab work, push on an assumption, or connect it to an earlier week. Do not summarize; everyone has read it.
+2. **Poses one question for the seminar.** Ask something the group could argue about for ten minutes, one the reading raises but does not settle. "What did the author mean by X?" is a weaker question than "If X is right, what follows for Y?"
 
 Keep it to about 150 words. Quote briefly and cite the page or section.
 
 ## When they are due
 
-A response is due before class (12:30 pm) on every Tuesday the class meets.
-The syllabus names the framing reading for each week; where a week's readings
-are not marked, respond to that Tuesday's assigned reading.
+A response is due before class (12:30 pm) on every Tuesday the class meets. The syllabus names the framing reading for each week; where a week's readings are not marked, respond to that Tuesday's assigned reading.
 
 | Tuesday | Seminar |
 |---|---|
@@ -54,5 +41,4 @@ are not marked, respond to that Tuesday's assigned reading.
 | Apr 13 | The proposal |
 | Apr 20 | The limits of the framework |
 
-There is no response in Week 1 (class meets only on Thursday, January 7) or
-during Spring Break (March 16).
+There is no response in Week 1 (class meets only on Thursday, January 7) or during Spring Break (March 16).

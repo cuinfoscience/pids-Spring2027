@@ -3,21 +3,9 @@ title: "Schedule"
 subtitle: "Spring 2027 · Every meeting: about 30 minutes of seminar, then about 45 minutes of lab"
 ---
 
-Chapters ("Ch") refer to the course textbook, which is organized by theme and
-assigned out of order. Deadlines are 11:59 pm Mountain Time. The
-[syllabus](syllabus/syllabus.pdf) is canonical; the
-[course design specification](docs/course-design.md) has the full readings and
-cases for each meeting; [slides](slides/index.qmd) and
-[handouts](handouts/index.qmd) follow the same numbering.
+Chapters ("Ch") refer to the course textbook, which is organized by theme and assigned out of order. Deadlines are 11:59 pm Mountain Time. The [syllabus](syllabus/syllabus.pdf) is canonical; the [course design specification](docs/course-design.md) has the full readings and cases for each meeting; [slides](slides/index.qmd) and [handouts](handouts/index.qmd) follow the same numbering.
 
-Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and
-cases, then about 45 minutes of **lab** that follows a tutorial in the
-textbook. Tuesday's seminar takes up the week's framing reading; Thursday's
-takes up the critical reading and the week's cases. Each lab runs in two
-parts: start it on Tuesday, finish it on Thursday. A **reading response**
-(about 150 words) is due before every Tuesday class. In the last week of each
-module, Tuesday's lab is a **workshop** on the module's genre, and the meeting
-before the piece is due is a full **studio**.
+Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and cases, then about 45 minutes of **lab** that follows a tutorial in the textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: start it on Tuesday, finish it on Thursday. A **reading response** (about 150 words) is due before every Tuesday class. In the last week of each module, Tuesday's lab is a **workshop** on the module's genre, and the meeting before the piece is due is a full **studio**.
 
 ## Opening: the contested public interest
 

@@ -4,44 +4,23 @@ subtitle: "Your required contributions to the companion textbook"
 description: "Why and how to contribute to the course textbook: kinds of contribution, issue and pull request skeletons, click-by-click pull request mechanics, and peer review."
 ---
 
-The companion textbook,
-[*Public Interest Data Science*](https://cuinfoscience.github.io/Public-Interest-Data-Science-Book/),
-is open source and lives at
-[cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book).
-This term we read it and revise it together. **Contributions to the textbook
-are required** and count toward participation. This page explains how to
-propose, open, and review a contribution.
+The companion textbook, [*Public Interest Data Science*](https://cuinfoscience.github.io/Public-Interest-Data-Science-Book/), is open source and lives at [cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book). This term we read it and revise it together. **Contributions to the textbook are required** and count toward participation. This page explains how to propose, open, and review a contribution.
 
-Graduate students (INFO 5871) also submit a **major revision of a chapter**;
-see the [graduate chapter revision](graduate-chapter-revision.qmd) handout.
-The mechanics on this page apply to it too.
+Graduate students (INFO 5871) also submit a **major revision of a chapter**; see the [graduate chapter revision](graduate-chapter-revision.qmd) handout. The mechanics on this page apply to it too.
 
 ## Why you, and why now
 
-The book's first draft was written with the help of a large language model and
-then reviewed and revised by the instructor (the book's AI disclosure appendix
-says exactly how). That process is fast, and it produces predictable
-weaknesses:
+The book's first draft was written with the help of a large language model and then reviewed and revised by the instructor (the book's AI disclosure appendix says exactly how). That process is fast, and it produces predictable weaknesses:
 
-- **Confident text that is subtly wrong:** an API parameter that does not
-  exist, a statute summarized from memory, a claim no source supports.
-- **Explanations written from the far side of understanding:** correct, but
-  skipping the step where a first-time reader gets stuck.
-- **Examples that decay:** a portal moves, an endpoint changes, a dataset is
-  retired. (Module 4 is about exactly this.)
+- **Confident text that is subtly wrong:** an API parameter that does not exist, a statute summarized from memory, a claim no source supports.
+- **Explanations written from the far side of understanding:** correct, but skipping the step where a first-time reader gets stuck.
+- **Examples that decay:** a portal moves, an endpoint changes, a dataset is retired. (Module 4 is about exactly this.)
 
-You are reading the material for the first time, and you are doing the labs
-against live public data. That makes you the book's best reviewer for the
-failures a fluent draft hides. The question that starts every good
-contribution is: **where did this chapter fail me, or fail the case I was
-working on?**
+You are reading the material for the first time, and you are doing the labs against live public data. That makes you the book's best reviewer for the failures a fluent draft hides. The question that starts every good contribution is: **where did this chapter fail me, or fail the case I was working on?**
 
 ## How the book is organized
 
-The book is thematic, with 20 chapters in five parts, and the course assigns
-them out of order. Chapter numbers in the course materials refer to this
-order. Before you propose a change, check that the section you want to change
-still exists on the book's `main` branch.
+The book is thematic, with 20 chapters in five parts, and the course assigns them out of order. Chapter numbers in the course materials refer to this order. Before you propose a change, check that the section you want to change still exists on the book's `main` branch.
 
 | Part | Chapters |
 |---|---|
@@ -53,45 +32,20 @@ still exists on the book's `main` branch.
 
 ## The book's conventions
 
-Every contribution follows the book's contribution contract,
-[`claude.md`](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/blob/main/claude.md).
-Read it in full before you write your first issue. The parts that matter most
-for contributors:
+Every contribution follows the book's contribution contract, [`claude.md`](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/blob/main/claude.md). Read it in full before you write your first issue. The parts that matter most for contributors:
 
-- **Voice.** Second person, formal but approachable, dry humor sparingly,
-  concrete over abstract: anchor each idea to a named dataset, a dated filing,
-  or a specific endpoint.
-- **Runnable code.** Python using the book's default toolkit (`pandas`,
-  `requests`, `sqlite3`, `geopandas`, `fairlearn`, `internetarchive`, the
-  Zenodo REST API), with expected output as comments (`# => 42`). The book does
-  not execute code at build time, so **you** must run every block yourself
-  against real data before you submit.
-- **Verified references.** Every claim that needs a source has one. Every
-  citation key resolves against `references.bib`. Every reference is one you
-  have opened and checked. A reference you cannot verify goes in
-  `references.bib` with a `TODO:` note, never silently.
-- **Curated resources.** Additions to a chapter's "Further Reading and
-  Resources" list are working links you have opened.
-- **Callouts.** Every chapter has at least one "Missing Manual" callout
-  (`::: {.callout-tip title="The Missing Manual"}`) and at least one "In the
-  Public Interest" callout (`::: {.callout-note title="In the Public Interest"}`)
-  that names openness, oversight, or ownership and makes a specific claim. A
-  contribution must not leave a chapter with fewer.
-- **No em-dashes.** Use commas, colons, periods, or parentheses. `claude.md`
-  is emphatic about this, and reviewers will check.
-- **Length that fits.** Most chapters are about 3,000 words (2,700–3,300);
-  `claude.md` gives the exceptions. A contribution should leave its chapter
-  inside its range, or say in the issue why the chapter should grow and what
-  you would cut. "Do not add decorative prose to pad word count. Cut a
-  paragraph before adding one."
-- **Part IV artifacts.** Genre chapters (14–19) end with a real artifact the
-  reader has produced. A contribution to one of those chapters should keep
-  that promise or strengthen it.
+- **Voice.** Second person, formal but approachable, dry humor sparingly, concrete over abstract: anchor each idea to a named dataset, a dated filing, or a specific endpoint.
+- **Runnable code.** Python using the book's default toolkit (`pandas`, `requests`, `sqlite3`, `geopandas`, `fairlearn`, `internetarchive`, the Zenodo REST API), with expected output as comments (`# => 42`). The book does not execute code at build time, so **you** must run every block yourself against real data before you submit.
+- **Verified references.** Every claim that needs a source has one. Every citation key resolves against `references.bib`. Every reference is one you have opened and checked. A reference you cannot verify goes in `references.bib` with a `TODO:` note, never silently.
+- **Curated resources.** Additions to a chapter's "Further Reading and Resources" list are working links you have opened.
+- **Callouts.** Every chapter has at least one "Missing Manual" callout (`::: {.callout-tip title="The Missing Manual"}`) and at least one "In the Public Interest" callout (`::: {.callout-note title="In the Public Interest"}`) that names openness, oversight, or ownership and makes a specific claim. A contribution must not leave a chapter with fewer.
+- **No em-dashes.** Use commas, colons, periods, or parentheses. `claude.md` is emphatic about this, and reviewers will check.
+- **Length that fits.** Most chapters are about 3,000 words (2,700–3,300); `claude.md` gives the exceptions. A contribution should leave its chapter inside its range, or say in the issue why the chapter should grow and what you would cut. "Do not add decorative prose to pad word count. Cut a paragraph before adding one."
+- **Part IV artifacts.** Genre chapters (14–19) end with a real artifact the reader has produced. A contribution to one of those chapters should keep that promise or strengthen it.
 
 ## Kinds of contribution
 
-Most good contributions come from something that happened to you in a lab or
-a piece.
+Most good contributions come from something that happened to you in a lab or a piece.
 
 | Kind | You noticed... | Your contribution |
 |---|---|---|
@@ -110,18 +64,13 @@ a piece.
 `claude.md` sets three paths:
 
 - **Typos and small fixes:** open a pull request directly. No issue required.
-- **Rewriting a section or replacing an example:** open an issue first,
-  explain the change, and wait for a maintainer response before drafting.
-- **A new chapter or a substantial reorganization:** open an issue with a
-  one-page proposal, and do not draft until it is accepted.
+- **Rewriting a section or replacing an example:** open an issue first, explain the change, and wait for a maintainer response before drafting.
+- **A new chapter or a substantial reorganization:** open an issue with a one-page proposal, and do not draft until it is accepted.
 
 To open an issue:
 
-1. Search the [open issues](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/issues)
-   and pull requests first. If someone already proposed your idea, comment on
-   theirs and pick a different one, or propose to divide the work.
-2. Click **New issue**. Title it with the chapter and the change, for example
-   `Ch 7: rewrite the CORA tracker tutorial around a released Boulder County corpus`.
+1. Search the [open issues](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/issues) and pull requests first. If someone already proposed your idea, comment on theirs and pick a different one, or propose to divide the work.
+2. Click **New issue**. Title it with the chapter and the change, for example `Ch 7: rewrite the CORA tracker tutorial around a released Boulder County corpus`.
 3. Paste the skeleton below and replace each bracketed prompt.
 
 ```markdown
@@ -150,13 +99,11 @@ book can redistribute it]
 **AI assistance:** [none, or the tool and what it did]
 ```
 
-4. The instructor responds on the issue. Expect a request to narrow the scope;
-   that is normal. Start drafting once the instructor approves.
+4. The instructor responds on the issue. Expect a request to narrow the scope; that is normal. Start drafting once the instructor approves.
 
 ## Drafting on a branch
 
-Draft on a branch of your fork. Your fork's `main` falls behind the book as
-the book is revised, so start each work session from the latest version.
+Draft on a branch of your fork. Your fork's `main` falls behind the book as the book is revised, so start each work session from the latest version.
 
 With `gh` (in your clone of the fork from the [setup handout](setup.qmd)):
 
@@ -166,18 +113,14 @@ git fetch upstream                         # gh set up "upstream" when you forke
 git switch -c ch07-cora-corpus upstream/main   # one branch per contribution
 ```
 
-If `git fetch upstream` fails, add the remote once:
-`git remote add upstream https://github.com/cuinfoscience/Public-Interest-Data-Science-Book.git`.
+If `git fetch upstream` fails, add the remote once: `git remote add upstream https://github.com/cuinfoscience/Public-Interest-Data-Science-Book.git`.
 
-With GitHub Desktop: on GitHub, open your fork and click **Sync fork → Update
-branch**. In Desktop, click **Fetch origin**, then **Current branch → New
-branch**, and base it on `main`.
+With GitHub Desktop: on GitHub, open your fork and click **Sync fork → Update branch**. In Desktop, click **Fetch origin**, then **Current branch → New branch**, and base it on `main`.
 
 While you draft:
 
 - **Edit only the chapter's `.qmd` file** and, if needed, `references.bib`.
-- **Run every code block yourself** in a notebook, and paste the real output
-  into the `# =>` comments.
+- **Run every code block yourself** in a notebook, and paste the real output into the `# =>` comments.
 - **Preview as you go** with `quarto preview` from the book's folder.
 - **Commit small and often** with messages that say what changed.
 
@@ -197,11 +140,7 @@ grep -n 'callout-tip title="The Missing Manual"' ch-07-law.qmd
 grep -n 'callout-note title="In the Public Interest"' ch-07-law.qmd
 ```
 
-Render the whole book, not only your chapter: a chapter rendered alone shows
-cross-reference warnings that are not real, and a whole-book render catches a
-cross-reference (`@sec-ch-...`) you broke somewhere else. The book does not
-currently run an automatic render check on pull requests, so your local render
-is the check.
+Render the whole book, not only your chapter: a chapter rendered alone shows cross-reference warnings that are not real, and a whole-book render catches a cross-reference (`@sec-ch-...`) you broke somewhere else. The book does not currently run an automatic render check on pull requests, so your local render is the check.
 
 <!-- TODO: verify with instructor. If a render check on pull requests is added
 to the book repository before the term, describe it here. -->
@@ -215,13 +154,9 @@ git push -u origin ch07-cora-corpus
 gh pr create --repo cuinfoscience/Public-Interest-Data-Science-Book --base main --web
 ```
 
-The `--web` flag opens the form in your browser so you can paste the
-description below.
+The `--web` flag opens the form in your browser so you can paste the description below.
 
-With GitHub Desktop: click **Push origin**, then **Create Pull Request**.
-GitHub opens the form in your browser. Check that the **base repository** is
-`cuinfoscience/Public-Interest-Data-Science-Book` and the base branch is
-`main`, not your own fork.
+With GitHub Desktop: click **Push origin**, then **Create Pull Request**. GitHub opens the form in your browser. Check that the **base repository** is `cuinfoscience/Public-Interest-Data-Science-Book` and the base branch is `main`, not your own fork.
 
 Give the pull request a title that names the change, not the fact of a change:
 
@@ -259,44 +194,30 @@ benefits]
 - [ ] No em-dashes.
 ```
 
-**Closes** links your issue: GitHub closes it automatically when the pull
-request merges.
+**Closes** links your issue: GitHub closes it automatically when the pull request merges.
 
 ### Respond to review
 
-Reviewers (classmates and the instructor) leave comments on the **Files
-changed** tab. For each comment, either push a commit that addresses it or
-reply with your reasoning. Push follow-up commits to the **same branch**; the
-pull request updates itself. Do not open a new pull request for revisions, and
-do not merge your own pull request even if GitHub offers you the button. The
-instructor merges approved contributions.
+Reviewers (classmates and the instructor) leave comments on the **Files changed** tab. For each comment, either push a commit that addresses it or reply with your reasoning. Push follow-up commits to the **same branch**; the pull request updates itself. Do not open a new pull request for revisions, and do not merge your own pull request even if GitHub offers you the button. The instructor merges approved contributions.
 
 ## The book showcase
 
-At the book showcase and final studio (Thursday, April 22) you present your
-contributions to the textbook: **what you changed, why, and what the book
-still gets wrong.** The last part is not optional. A contributor who has spent
-time inside a chapter knows its remaining weaknesses better than anyone.
+At the book showcase and final studio (Thursday, April 22) you present your contributions to the textbook: **what you changed, why, and what the book still gets wrong.** The last part is not optional. A contributor who has spent time inside a chapter knows its remaining weaknesses better than anyone.
 
 <!-- TODO: verify with instructor. Set the presentation length and format for
 the April 22 showcase. -->
 
 ## Reviewing classmates' pull requests
 
-Review is half of the work of an open-source book, and it is how you learn the
-book's conventions fastest. Find open pull requests from classmates on the
-book's [pull requests page](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/pulls).
+Review is half of the work of an open-source book, and it is how you learn the book's conventions fastest. Find open pull requests from classmates on the book's [pull requests page](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/pulls).
 
 ### Mechanics
 
 1. Open the pull request and click **Files changed**.
-2. Hover over a line and click the **+** to comment on it. Comment on specific
-   lines whenever you can.
+2. Hover over a line and click the **+** to comment on it. Comment on specific lines whenever you can.
 3. Check out the branch and **run the tutorial** if you can (`gh pr checkout
-   <number>`, then run the code in a notebook). A review that says "I ran it and
-   got X instead of the commented output" is worth more than ten style notes.
-4. Click **Review changes**, write a summary, choose **Comment**, **Approve**,
-   or **Request changes**, and submit.
+   <number>`, then run the code in a notebook). A review that says "I ran it and got X instead of the commented output" is worth more than ten style notes.
+4. Click **Review changes**, write a summary, choose **Comment**, **Approve**, or **Request changes**, and submit.
 
 ### What makes a review substantive
 
@@ -304,10 +225,8 @@ A substantive review:
 
 - **checks the tutorial** by running it, or says why you could not;
 - **checks references** by opening them;
-- **checks the conventions** in `claude.md`: voice, callouts, word count, no
-  em-dashes;
-- **separates must-fix from nice-to-have**, so the author knows what blocks a
-  merge; and
+- **checks the conventions** in `claude.md`: voice, callouts, word count, no em-dashes;
+- **separates must-fix from nice-to-have**, so the author knows what blocks a merge; and
 - **ends with a clear verdict** and is kind about it.
 
 A review skeleton you can paste into the summary:
@@ -330,25 +249,15 @@ A review skeleton you can paste into the summary:
 
 ## How contributions count
 
-Book contributions are part of **participation (15% of your grade)**, along
-with reading responses, discussion, and labs. You are assessed on the quality
-of what you contribute, not on how many lines you changed. A tightly scoped
-change that runs, cites correctly, and names its own limits is the target.
+Book contributions are part of **participation (15% of your grade)**, along with reading responses, discussion, and labs. You are assessed on the quality of what you contribute, not on how many lines you changed. A tightly scoped change that runs, cites correctly, and names its own limits is the target.
 
 <!-- TODO: verify with instructor. Post on Canvas how the components of
-participation (attendance, reading responses, discussion, labs, book
-contributions, and the INFO 5871 chapter revision) are weighted, and what
-minimum counts as meeting the contribution requirement. -->
+participation (attendance, reading responses, discussion, labs, book contributions, and the INFO 5871 chapter revision) are weighted, and what minimum counts as meeting the contribution requirement. -->
 
 Things that earn little or no credit:
 
-- **Code you did not run.** If the `# =>` comments are not real output, say so
-  in the pull request; better, run it.
-- **Unverified or invented references.** Every reference must be one you have
-  opened.
-- **Undisclosed AI text.** Using a tool is allowed under the course AI policy
-  when you disclose it on the **AI assistance** line. Passing off generated
-  prose or code as your own is an Honor Code matter.
-- **Scope sprawl.** A pull request that rewrites three sections at once gets
-  sent back to be split.
+- **Code you did not run.** If the `# =>` comments are not real output, say so in the pull request; better, run it.
+- **Unverified or invented references.** Every reference must be one you have opened.
+- **Undisclosed AI text.** Using a tool is allowed under the course AI policy when you disclose it on the **AI assistance** line. Passing off generated prose or code as your own is an Honor Code matter.
+- **Scope sprawl.** A pull request that rewrites three sections at once gets sent back to be split.
 - **Duplicates.** Check open issues and pull requests before you start.

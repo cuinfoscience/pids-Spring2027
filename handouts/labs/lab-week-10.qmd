@@ -6,14 +6,9 @@ description: "Add shape, range, and regression tests to the audit and catch a de
 
 ## Goal
 
-Make the audit fail loudly when something goes wrong. An audit that silently
-produces different numbers after a library update is not assurance. By the end
-of the week your Piece 3 pipeline is tested, the tests run on every push, and
-you have practiced the engineering habit of reviewing an incident without blame.
+Make the audit fail loudly when something goes wrong. An audit that silently produces different numbers after a library update is not assurance. By the end of the week your Piece 3 pipeline is tested, the tests run on every push, and you have practiced the engineering habit of reviewing an incident without blame.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining
-45 minutes. Work in `labs/week-10/` both days (copy your Week 9 pipeline in,
-or work in `piece-3/` directly).
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-10/` both days (copy your Week 9 pipeline in, or work in `piece-3/` directly).
 
 ## Part 1 (Tuesday, March 9): tests and a deliberate bug
 
@@ -21,29 +16,18 @@ Seminar that day: engineering's duty to the public.
 
 ### Before part 1
 
-- Read Book Ch 10 (engineering), through its tutorial on testing an audit
-  pipeline.
-- Have last week's audit running. Install `pytest` if you have not:
-  `pip install pytest`.
+- Read Book Ch 10 (engineering), through its tutorial on testing an audit pipeline.
+- Have last week's audit running. Install `pytest` if you have not: `pip install pytest`.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### Steps (Book Ch 10 tutorial)
 
-1. **Make a fixture.** Build a small synthetic file with the same columns as
-   your evaluation set, as the tutorial describes, so that every intersectional
-   cell has both positive and negative labels. It can be committed and runs in
-   under a second with no network.
-2. **Shape tests** (`tests/test_shape.py`): the audit output has the groups and
-   columns you expect.
-3. **Range tests** (`tests/test_ranges.py`): rates are between 0 and 1; group
-   sizes are positive; nothing is `NaN` where it should not be.
-4. **A regression test** (`tests/test_regression.py`): the audit on the fixture
-   reproduces a saved snapshot of results.
+1. **Make a fixture.** Build a small synthetic file with the same columns as your evaluation set, as the tutorial describes, so that every intersectional cell has both positive and negative labels. It can be committed and runs in under a second with no network.
+2. **Shape tests** (`tests/test_shape.py`): the audit output has the groups and columns you expect.
+3. **Range tests** (`tests/test_ranges.py`): rates are between 0 and 1; group sizes are positive; nothing is `NaN` where it should not be.
+4. **A regression test** (`tests/test_regression.py`): the audit on the fixture reproduces a saved snapshot of results.
 5. **Run `pytest`** and get everything passing.
-6. **Introduce a bug on purpose,** as the tutorial does (for example, flip a
-   label or drop a group). Confirm that a test catches it. If none does, write
-   the test that would have. Keep notes on what happened: you write them up on
-   Thursday.
+6. **Introduce a bug on purpose,** as the tutorial does (for example, flip a label or drop a group). Confirm that a test catches it. If none does, write the test that would have. Keep notes on what happened: you write them up on Thursday.
 
 Commit and push the fixture and tests before you leave.
 
@@ -53,20 +37,13 @@ Seminar that day: procurement as governance.
 
 ### Before part 2
 
-- Read the Book Ch 10 tutorial section on continuous integration, and Book
-  Ch 12 (GovTech and civic tech).
+- Read the Book Ch 10 tutorial section on continuous integration, and Book Ch 12 (GovTech and civic tech).
 - Read Miceli, Posada, and Yang (2022), "Studying up machine learning data."
 
 ### Steps (Book Ch 10 tutorial)
 
-7. **Add continuous integration.** Create a GitHub Actions workflow in your
-   portfolio repository's `.github/workflows/` folder that installs your
-   dependencies and runs `pytest` on every push. Push and watch it run on
-   GitHub's **Actions** tab. Get it green.
-8. **Write a post-incident review** of Tuesday's deliberate bug in
-   `labs/week-10/post-incident-review.md`: what happened, how it was detected,
-   what the impact would have been, and what you changed. No blame, only
-   mechanisms.
+7. **Add continuous integration.** Create a GitHub Actions workflow in your portfolio repository's `.github/workflows/` folder that installs your dependencies and runs `pytest` on every push. Push and watch it run on GitHub's **Actions** tab. Get it green.
+8. **Write a post-incident review** of Tuesday's deliberate bug in `labs/week-10/post-incident-review.md`: what happened, how it was detected, what the impact would have been, and what you changed. No blame, only mechanisms.
 9. **Add a changelog entry** for the tests and the workflow.
 
 ## Deliverable
@@ -74,11 +51,9 @@ Seminar that day: procurement as governance.
 Commit and push by the end of the day on Thursday:
 
 - the fixture and the three test files (part 1)
-- the workflow file, `labs/week-10/post-incident-review.md`, and an updated
-  `CHANGELOG.md` (part 2)
+- the workflow file, `labs/week-10/post-incident-review.md`, and an updated `CHANGELOG.md` (part 2)
 
-A green check on your latest commit on GitHub is part of the deliverable. Labs
-are graded complete or incomplete.
+A green check on your latest commit on GitHub is part of the deliverable. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
@@ -89,9 +64,4 @@ are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance.qmd). Tests and continuous integration are lab
-work, not required parts of the piece, but they make your audit easier to
-trust. If you want to substitute another Colorado dataset or system for the
-`folktables` task, clear it with the instructor by Thursday. Spring Break
-follows. After it come the audit seminar and workshop (Tue Mar 23) and the
-studio (Thu Mar 25), with Piece 3 due Fri Mar 26.
+[Piece 3](../piece-3-assurance.qmd). Tests and continuous integration are lab work, not required parts of the piece, but they make your audit easier to trust. If you want to substitute another Colorado dataset or system for the `folktables` task, clear it with the instructor by Thursday. Spring Break follows. After it come the audit seminar and workshop (Tue Mar 23) and the studio (Thu Mar 25), with Piece 3 due Fri Mar 26.

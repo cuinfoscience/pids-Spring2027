@@ -4,8 +4,7 @@ subtitle: "How the four pieces and the final project work"
 description: "What every portfolio piece contains, submission mechanics, the late policy, and AI-use disclosure."
 ---
 
-Your grade in this course comes from a portfolio you build across the term,
-plus participation. There is no midterm and no final exam.
+Your grade in this course comes from a portfolio you build across the term, plus participation. There is no midterm and no final exam.
 
 | Component | Weight | Due |
 |---|---|---|
@@ -18,65 +17,34 @@ plus participation. There is no midterm and no final exam.
 
 All deadlines are 11:59 p.m. Mountain Time.
 
-Participation includes [reading responses](reading-responses.qmd) posted
-before each Tuesday's class (graded complete or incomplete), substantive
-discussion, lab work committed to your repository (graded complete or
-incomplete), and required contributions to the course textbook (see [Book
-contributions](book-contributions.qmd)).
-Graduate students (INFO 5871) also submit a [major revision of a
-chapter](graduate-chapter-revision.qmd) of the textbook.
+Participation includes [reading responses](reading-responses.qmd) posted before each Tuesday's class (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and required contributions to the course textbook (see [Book contributions](book-contributions.qmd)). Graduate students (INFO 5871) also submit a [major revision of a chapter](graduate-chapter-revision.qmd) of the textbook.
 
 ## The logic of the portfolio
 
-Each three-week module borrows one profession's methods (journalism, law,
-assurance, planning), and each module ends in a portfolio piece that does two
-things a working professional in that lineage would do: build evidence that
-someone else can check, and carry that evidence to a named audience in the
-genre that audience reads. Each module brings a new case, so you build range
-across the term; the final project lets you go deep on one.
+Each three-week module borrows one profession's methods (journalism, law, assurance, planning), and each module ends in a portfolio piece that does two things a working professional in that lineage would do: build evidence that someone else can check, and carry that evidence to a named audience in the genre that audience reads. Each module brings a new case, so you build range across the term; the final project lets you go deep on one.
 
 ## The weekly rhythm
 
-Every class meeting is a hybrid: about 30 minutes of **seminar**, then about
-45 minutes of **lab**. Tuesday's seminar takes up the week's framing reading,
-and your [reading response](reading-responses.qmd) is due before it;
-Thursday's seminar takes up the critical reading and the week's cases. Each
-lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs
-build most of each piece's technical artifact.
+Every class meeting is a hybrid: about 30 minutes of **seminar**, then about 45 minutes of **lab**. Tuesday's seminar takes up the week's framing reading, and your [reading response](reading-responses.qmd) is due before it; Thursday's seminar takes up the critical reading and the week's cases. Each lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs build most of each piece's technical artifact.
 
-The last week of each module turns to the piece. Tuesday's lab time becomes a
-workshop on the module's genre, and the meeting before the piece is due is a
-full studio for it. In Week 8 the Piece 2 studio follows Tuesday's seminar,
-because Thursday is the Midsemester Reading Day. Each piece is due on the
-Friday of that week.
+The last week of each module turns to the piece. Tuesday's lab time becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for it. In Week 8 the Piece 2 studio follows Tuesday's seminar, because Thursday is the Midsemester Reading Day. Each piece is due on the Friday of that week.
 
 ## What every piece contains
 
-Every piece is a **technical artifact** plus a **public text**. The assignment
-sheet for each piece says what each looks like in that module.
+Every piece is a **technical artifact** plus a **public text**. The assignment sheet for each piece says what each looks like in that module.
 
 ### Technical artifact
 
-A reproducible notebook or small repository that a classmate can clone and run.
-"Reproducible" means:
+A reproducible notebook or small repository that a classmate can clone and run. "Reproducible" means:
 
-- A `README.md` in the piece folder says, in order, what to install, what to
-  run, and what the reader should see.
-- Data that you are allowed to redistribute is committed (or fetched by code
-  that is committed). Data you are not allowed to redistribute is described,
-  with instructions for getting it.
-- The raw data is never edited by hand. Every change from raw to analysis-ready
-  happens in code.
+- A `README.md` in the piece folder says, in order, what to install, what to run, and what the reader should see.
+- Data that you are allowed to redistribute is committed (or fetched by code that is committed). Data you are not allowed to redistribute is described, with instructions for getting it.
+- The raw data is never edited by hand. Every change from raw to analysis-ready happens in code.
 - A classmate starting from a fresh clone gets your numbers.
 
 ### Public text
 
-A text in the module's genre, written for a **named audience**. "Named" means
-a specific outlet, body, or funder: the Boulder Reporting Lab opinion page, a
-named board or committee holding a public hearing, a named oversight body that
-can act on an audit, a named funder or public body that could pay for
-stewardship.
-"Policymakers" is not a named audience.
+A text in the module's genre, written for a **named audience**. "Named" means a specific outlet, body, or funder: the Boulder Reporting Lab opinion page, a named board or committee holding a public hearing, a named oversight body that can act on an audit, a named funder or public body that could pay for stewardship. "Policymakers" is not a named audience.
 
 | Piece | Genre | Length | Audience |
 |---|---|---|---|
@@ -94,8 +62,7 @@ piece-N/
 └── public-text.md   the op-ed, testimony, audit, or proposal
 ```
 
-You may write the public text in `.qmd` instead of `.md` if you want to render
-figures into it. Name the files as above so the instructor can find them.
+You may write the public text in `.qmd` instead of `.md` if you want to render figures into it. Name the files as above so the instructor can find them.
 
 ## Rubric
 
@@ -103,59 +70,32 @@ Rubric: to be decided.
 
 ## Submitting a piece
 
-A piece is submitted when **both** of these are true before 11:59 pm on the due
-date:
+A piece is submitted when **both** of these are true before 11:59 pm on the due date:
 
-1. **Your work is committed and pushed** to the `piece-N/` folder of your
-   `pids-portfolio` repository.
+1. **Your work is committed and pushed** to the `piece-N/` folder of your `pids-portfolio` repository.
 2. **You submit a link on Canvas** to that folder at your final commit.
 
-To get a link that points at your final commit (not at whatever you push
-later): open the `piece-N/` folder on GitHub, press <kbd>y</kbd>, and copy the
-URL from the address bar. It now contains the commit's identifier. Paste that
-URL into the Canvas assignment.
+To get a link that points at your final commit (not at whatever you push later): open the `piece-N/` folder on GitHub, press <kbd>y</kbd>, and copy the URL from the address bar. It now contains the commit's identifier. Paste that URL into the Canvas assignment.
 
-Before you submit, clone your own repository into a temporary folder and run
-your artifact from the README instructions. If it does not run for you from a
-fresh clone, it will not run for the instructor.
+Before you submit, clone your own repository into a temporary folder and run your artifact from the README instructions. If it does not run for you from a fresh clone, it will not run for the instructor.
 
 ## Late work
 
-Without an approved excuse, a late portfolio piece or final project loses one
-letter grade for each day after the deadline. If you need an extension, ask the
-instructor **before** the deadline, and ask early. The instructor grades the
-commit your Canvas link points to, so a link to a commit made after the
-deadline makes the piece late.
+Without an approved excuse, a late portfolio piece or final project loses one letter grade for each day after the deadline. If you need an extension, ask the instructor **before** the deadline, and ask early. The instructor grades the commit your Canvas link points to, so a link to a commit made after the deadline makes the piece late.
 
 ## Generative AI: what is allowed and what you must disclose
 
-Generative AI tools are part of contemporary data science practice. You may use
-them in this course for exploratory purposes, such as brainstorming,
-understanding unfamiliar library documentation, or getting unstuck on syntax,
-within these limits:
+Generative AI tools are part of contemporary data science practice. You may use them in this course for exploratory purposes, such as brainstorming, understanding unfamiliar library documentation, or getting unstuck on syntax, within these limits:
 
-- **Disclose every use in the piece's README.** End each piece's README with
-  an AI-use disclosure that names the tool and what you used it for (for
-  example, "Claude, to explain a `pandas` error message"; "GitHub Copilot, to
-  autocomplete plotting code"). If you used no tool, say "None."
-- **Do not use AI for the primary analytical or argumentative content.** The
-  finding, the argument of your public text, and your reasoning must be your
-  own. Using a tool to fix grammar in a sentence you wrote is different from
-  using it to write the sentence.
-- **Submit only code you wrote and can explain.** You are responsible for every
-  line. The instructor may ask you to walk through any part of your artifact
-  and say why it is correct.
+- **Disclose every use in the piece's README.** End each piece's README with an AI-use disclosure that names the tool and what you used it for (for example, "Claude, to explain a `pandas` error message"; "GitHub Copilot, to autocomplete plotting code"). If you used no tool, say "None."
+- **Do not use AI for the primary analytical or argumentative content.** The finding, the argument of your public text, and your reasoning must be your own. Using a tool to fix grammar in a sentence you wrote is different from using it to write the sentence.
+- **Submit only code you wrote and can explain.** You are responsible for every line. The instructor may ask you to walk through any part of your artifact and say why it is correct.
 
-Undisclosed AI use in submitted work is academic misconduct. Never cite a
-source you have not opened and read: AI tools invent plausible references, and
-an invented citation in a public text is a professional failure as well as an
-academic one. When in doubt, disclose and ask.
+Undisclosed AI use in submitted work is academic misconduct. Never cite a source you have not opened and read: AI tools invent plausible references, and an invented citation in a public text is a professional failure as well as an academic one. When in doubt, disclose and ask.
 
 ## The final project
 
-The final project takes one of your four pieces further: you **deepen** the
-analysis and **recast** it in a different genre. Its rubric is to be decided.
-See the [final project handout](../final-project.qmd).
+The final project takes one of your four pieces further: you **deepen** the analysis and **recast** it in a different genre. Its rubric is to be decided. See the [final project handout](../final-project.qmd).
 
 ## Where to find each piece's sheet
 

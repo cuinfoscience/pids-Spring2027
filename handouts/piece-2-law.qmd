@@ -14,98 +14,52 @@ description: "Assignment sheet for Portfolio Piece 2: choose records from an ope
 
 ## The question
 
-Some systems are exempt from scrutiny by design: trade secrecy, legal
-carve-outs, terms of service that make research a violation, statutes that
-chill testing. Public interest law answers exemption with procedure: rights to
-records, duties to answer, and remedies when the answer is no. The Colorado
-Open Records Act (CORA) is one such procedure.
+Some systems are exempt from scrutiny by design: trade secrecy, legal carve-outs, terms of service that make research a violation, statutes that chill testing. Public interest law answers exemption with procedure: rights to records, duties to answer, and remedies when the answer is no. The Colorado Open Records Act (CORA) is one such procedure.
 
-In this piece you work like a public interest lawyer. You **choose records
-from an open records request**, **turn them into a table**, and **testify** at
-a public hearing about what the records show, or about what was withheld.
+In this piece you work like a public interest lawyer. You **choose records from an open records request**, **turn them into a table**, and **testify** at a public hearing about what the records show, or about what was withheld.
 
 ## Cases
 
-- **Anchors:** *Sandvig v. Barr* and the Computer Fraud and Abuse Act (US);
-  the Allegheny Family Screening Tool (a US county system).
+- **Anchors:** *Sandvig v. Barr* and the Computer Fraud and Abuse Act (US); the Allegheny Family Screening Tool (a US county system).
 - **Counter-case:** *NJCM v. the Netherlands* (SyRI).
-- **Local case:** records that Boulder County has already released under
-  CORA, as posted in the Public Records Archive of the county's Open Records
-  Center.
+- **Local case:** records that Boulder County has already released under CORA, as posted in the Public Records Archive of the county's Open Records Center.
 
 ## Where the records come from
 
-You **do not file new CORA requests** for this piece. The suggested source is
-Boulder County's **Public Records Archive**, in the county's [Open Records
-Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx): you
-choose **one or more requests** that someone else already filed and the
-county already answered, and you work with the released records. The
-archive's request and response metadata (office, dates requested and closed,
-outcome, redactions, exemptions cited, fees) is **data in its own right**.
-Board of County Commissioners agendas, minutes, and packets and county budget
-documents can supplement the archive. What was redacted or withheld is
-evidence too.
+You **do not file new CORA requests** for this piece. The suggested source is Boulder County's **Public Records Archive**, in the county's [Open Records Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx): you choose **one or more requests** that someone else already filed and the county already answered, and you work with the released records. The archive's request and response metadata (office, dates requested and closed, outcome, redactions, exemptions cited, fees) is **data in its own right**. Board of County Commissioners agendas, minutes, and packets and county budget documents can supplement the archive. What was redacted or withheld is evidence too.
 
-You shortlist candidate requests in part 2 of the Week 4 lab (Thursday,
-January 28) and commit to your choice by part 1 of the Week 6 lab (Tuesday,
-February 9). How to find and choose requests, what
-metadata to record, how to read exemptions, and the ethics of reusing records
-that name people are in the [guide to Boulder County's released CORA
-records](module-2/cora-boulder-county.qmd). Read it before the Week 4 lab.
+You shortlist candidate requests in part 2 of the Week 4 lab (Thursday, January 28) and commit to your choice by part 1 of the Week 6 lab (Tuesday, February 9). How to find and choose requests, what metadata to record, how to read exemptions, and the ethics of reusing records that name people are in the [guide to Boulder County's released CORA records](module-2/cora-boulder-county.qmd). Read it before the Week 4 lab.
 
-Filing a new CORA request is an option only for the [final
-project](final-project.qmd), with the instructor's approval.
+Filing a new CORA request is an option only for the [final project](final-project.qmd), with the instructor's approval.
 
 ## What you submit
 
-A piece is a **technical artifact** plus a **public text**. Both go in
-`piece-2/` in your portfolio repository.
+A piece is a **technical artifact** plus a **public text**. Both go in `piece-2/` in your portfolio repository.
 
 ### Technical artifact
 
-1. **A record of the request(s) you chose**, from your SQLite records tracker
-   (exported to CSV or shown as a query in your notebook): office, dates
-   requested and closed, outcome, redactions, exemptions cited (verbatim), and
-   fees, with the archive URL and retrieval date.
-2. **An extraction notebook** that turns the released records (and any
-   supplementary county records you used) into a table. Raw files stay
-   untouched in `data/raw/`; every step to the table is in code; each row
-   keeps a link back to the source document and page.
+1. **A record of the request(s) you chose**, from your SQLite records tracker (exported to CSV or shown as a query in your notebook): office, dates requested and closed, outcome, redactions, exemptions cited (verbatim), and fees, with the archive URL and retrieval date.
+2. **An extraction notebook** that turns the released records (and any supplementary county records you used) into a table. Raw files stay untouched in `data/raw/`; every step to the table is in code; each row keeps a link back to the source document and page.
 
-The labs also build an evidence ledger, an exemptions log, and a remedy and
-escalation ledger. Use them if they help your testimony; they are not
-required parts of the piece.
+The labs also build an evidence ledger, an exemptions log, and a remedy and escalation ledger. Use them if they help your testimony; they are not required parts of the piece.
 
-Do not commit personal information about private individuals that appears in
-released records, including requesters' names. Say what you removed and why
-in your README.
+Do not commit personal information about private individuals that appears in released records, including requesters' names. Say what you removed and why in your README.
 
 ### Public text: testimony
 
-**Written testimony of about 1,000 words** for a **public hearing** before a
-body that can act on what you found: for example, the Boulder County Board of
-County Commissioners, a city council, or a legislative committee. Name the
-body and the hearing (or the kind of hearing) you are writing for, and follow
-the format of written testimony (Book Ch 17, testimony): who you are, what you
-are asking for, the evidence, and the specific action the body can take.
+**Written testimony of about 1,000 words** for a **public hearing** before a body that can act on what you found: for example, the Boulder County Board of County Commissioners, a city council, or a legislative committee. Name the body and the hearing (or the kind of hearing) you are writing for, and follow the format of written testimony (Book Ch 17, testimony): who you are, what you are asking for, the evidence, and the specific action the body can take.
 
-You are not required to testify at a real hearing. If you want to, talk with
-the instructor first.
+You are not required to testify at a real hearing. If you want to, talk with the instructor first.
 <!-- TODO: instructor decision pending. The rule to ask before testifying for
 real is not yet in the course design. -->
 
 ### README and AI-use disclosure
 
-`piece-2/README.md` says what to install, what to run, and what the reader
-will see; how you handled personal information; and ends with your AI-use
-disclosure (see the [portfolio
-guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+`piece-2/README.md` says what to install, what to run, and what the reader will see; how you handled personal information; and ends with your AI-use disclosure (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
 
 ## Milestones
 
-Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and
-each lab runs in two parts, Tuesday and Thursday. Post a [reading
-response](common/reading-responses.qmd) before each Tuesday's class.
+Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
@@ -132,6 +86,4 @@ response](common/reading-responses.qmd) before each Tuesday's class.
 
 Rubric: to be decided.
 
-Late work loses one letter grade for each day after the deadline without an
-approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
-submission mechanics and the AI policy.
+Late work loses one letter grade for each day after the deadline without an approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for submission mechanics and the AI policy.

@@ -1,7 +1,6 @@
 # INFO 4871/5871: Public Interest Data Science (Spring 2027)
 
-Course materials for **INFO 4871 / INFO 5871: Public Interest Data Science**,
-University of Colorado Boulder, Spring 2027.
+Course materials for **INFO 4871 / INFO 5871: Public Interest Data Science**, University of Colorado Boulder, Spring 2027.
 
 - **Meets:** Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027), in [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824)
 - **Instructor:** Brian Keegan, Ph.D. · <brian.keegan@colorado.edu>
@@ -11,12 +10,7 @@ University of Colorado Boulder, Spring 2027.
 
 ## Design at a glance
 
-Four three-week modules. Each borrows one public interest lineage and ends in
-one portfolio piece: a technical artifact plus a public text in the lineage's
-genre. The final project deepens one piece and recasts it in a new genre.
-Every meeting pairs about 30 minutes of seminar (Tuesday: the framing reading;
-Thursday: the critical reading and the week's cases) with about 45 minutes of
-lab, and each lab runs in two parts (start Tuesday, finish Thursday).
+Four three-week modules. Each borrows one public interest lineage and ends in one portfolio piece: a technical artifact plus a public text in the lineage's genre. The final project deepens one piece and recasts it in a new genre. Every meeting pairs about 30 minutes of seminar (Tuesday: the framing reading; Thursday: the critical reading and the week's cases) with about 45 minutes of lab, and each lab runs in two parts (start Tuesday, finish Thursday).
 
 | Module | Weeks | Lineage | Pressure → value | Genre |
 |---|---|---|---|---|
@@ -27,18 +21,11 @@ lab, and each lab runs in two parts (start Tuesday, finish Thursday).
 | M4 | 13–15 | Planning | Erosion → ownership | Proposal |
 | Closing | 16 | | Limits of the framework | |
 
-The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. The
-framing and critical readings for the audit (Week 12) and proposal (Week 15)
-genres are placeholders, still TBD.
+The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. The framing and critical readings for the audit (Week 12) and proposal (Week 15) genres are placeholders, still TBD.
 
-Grading: participation including reading responses (due before each
-Tuesday), lab work, and required contributions to the course textbook (15%;
-INFO 5871 students also submit a major revision of a textbook chapter), four
-pieces (4 × 15%), final project (25%).
+Grading: participation including reading responses (due before each Tuesday), lab work, and required contributions to the course textbook (15%; INFO 5871 students also submit a major revision of a textbook chapter), four pieces (4 × 15%), final project (25%).
 
-**[`syllabus/syllabus.tex`](syllabus/syllabus.tex) is canonical.** Change it
-first, then [`docs/course-design.md`](docs/course-design.md) (the expanded
-design), then the slides, handouts, and site pages.
+**[`syllabus/syllabus.tex`](syllabus/syllabus.tex) is canonical.** Change it first, then [`docs/course-design.md`](docs/course-design.md) (the expanded design), then the slides, handouts, and site pages.
 
 ## Layout
 
@@ -67,8 +54,7 @@ quarto render           # full build into _site/
 quarto render slides/   # just the slides
 ```
 
-See [`docs/maintaining.md`](docs/maintaining.md) for the pre-term checklist and
-how to publish.
+See [`docs/maintaining.md`](docs/maintaining.md) for the pre-term checklist and how to publish.
 
 ## License
 

@@ -5,11 +5,7 @@ description: "Every student-facing handout for the course, with what each is for
 toc: false
 ---
 
-Handouts are the reference pages for the course: how to set up, what each
-portfolio piece asks for, how reading responses and book contributions work,
-and what to do in each lab. The syllabus (linked as "Syllabus (PDF)" in the navigation
-bar) is the authoritative source for dates and requirements; if a handout
-disagrees with it, tell the instructor.
+Handouts are the reference pages for the course: how to set up, what each portfolio piece asks for, how reading responses and book contributions work, and what to do in each lab. The syllabus (linked as "Syllabus (PDF)" in the navigation bar) is the authoritative source for dates and requirements; if a handout disagrees with it, tell the instructor.
 
 ## Start here
 
@@ -39,10 +35,7 @@ disagrees with it, tell the instructor.
 
 ## Labs
 
-Every class meeting is a hybrid: about 30 minutes of seminar, then about 45
-minutes of lab. Tuesday's seminar takes up the week's framing reading;
-Thursday's takes up the critical reading and the week's cases. Each lab runs
-in two parts: part 1 on Tuesday, part 2 on Thursday.
+Every class meeting is a hybrid: about 30 minutes of seminar, then about 45 minutes of lab. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday.
 
 | Lab | Part 1 | Part 2 | Purpose |
 |---|---|---|---|
@@ -56,12 +49,4 @@ in two parts: part 1 on Tuesday, part 2 on Thursday.
 | [Week 13: An erosion audit of a federal dataset](labs/lab-week-13.qmd) | Tue Mar 30 | Thu Apr 1 | Link rot and Wayback recovery; then a datasheet and a stakeholder map. |
 | [Week 14: Stewardship plan or refusal specification](labs/lab-week-14.qmd) | Tue Apr 6 | Thu Apr 8 | A category audit and tiered access with a threat model; then a stewardship plan or a refusal specification. |
 
-The other meetings follow the same seminar-then-work pattern. In Week 1 (Thu
-Jan 7) the lab time starts the [setup handout](common/setup.qmd). In the last
-week of each module, Tuesday's lab time becomes a workshop on the module's
-genre and Thursday is a full studio for the piece (Feb 2 and 4, Mar 23 and 25,
-Apr 13 and 15). In Week 8, a studio for Piece 2 follows Tuesday's seminar (Feb
-23), and Thursday, Feb 25, is the Midsemester Reading Day (no class). Week 16
-pairs a seminar with final-project planning (Apr 20), then the book showcase
-and final studio (Apr 22). Labs are graded complete or incomplete as part of
-participation; commit and push your work at the end of each part.
+The other meetings follow the same seminar-then-work pattern. In Week 1 (Thu Jan 7) the lab time starts the [setup handout](common/setup.qmd). In the last week of each module, Tuesday's lab time becomes a workshop on the module's genre and Thursday is a full studio for the piece (Feb 2 and 4, Mar 23 and 25, Apr 13 and 15). In Week 8, a studio for Piece 2 follows Tuesday's seminar (Feb 23), and Thursday, Feb 25, is the Midsemester Reading Day (no class). Week 16 pairs a seminar with final-project planning (Apr 20), then the book showcase and final studio (Apr 22). Labs are graded complete or incomplete as part of participation; commit and push your work at the end of each part.

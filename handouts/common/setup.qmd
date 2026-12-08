@@ -4,19 +4,9 @@ subtitle: "Do this before Tuesday, January 12, 2027"
 description: "Install Python, Jupyter, git, and Quarto; make a GitHub account; clone the book and course repositories; create your portfolio repository."
 ---
 
-You start this handout in the lab time of our first meeting (Thursday,
-January 7) and finish it on your own. Six things must work on your laptop
-before part 1 of the Week 2 lab on Tuesday, January 12. Allow about an hour.
-If a step fails and you cannot fix it with the troubleshooting notes at the
-end, e-mail the instructor before Tuesday, January 12, at
-[brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the
-error message to class. Do not arrive at the Week 2 lab with an environment
-that does not work.
+You start this handout in the lab time of our first meeting (Thursday, January 7) and finish it on your own. Six things must work on your laptop before part 1 of the Week 2 lab on Tuesday, January 12. Allow about an hour. If a step fails and you cannot fix it with the troubleshooting notes at the end, e-mail the instructor before Tuesday, January 12, at [brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the error message to class. Do not arrive at the Week 2 lab with an environment that does not work.
 
-Every class meeting is about 30 minutes of seminar and about 45 minutes of
-lab. From Week 2 on, each lab runs in two parts: part 1 on Tuesday, part 2 on
-Thursday. Every lab assumes the tools below work. Before each Tuesday's class
-you also post a short [reading response](reading-responses.qmd).
+Every class meeting is about 30 minutes of seminar and about 45 minutes of lab. From Week 2 on, each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday. Every lab assumes the tools below work. Before each Tuesday's class you also post a short [reading response](reading-responses.qmd).
 
 | | What | Why |
 |---|---|---|
@@ -35,9 +25,7 @@ Pick **one** of the two options. Both work for every assignment this term.
 
 ### Option A: Anaconda (pick this if you are new to Python)
 
-Install Anaconda from [anaconda.com/download](https://www.anaconda.com/download).
-Then open a terminal (on Windows, the "Anaconda Prompt" application) and make a
-separate environment for this course:
+Install Anaconda from [anaconda.com/download](https://www.anaconda.com/download). Then open a terminal (on Windows, the "Anaconda Prompt" application) and make a separate environment for this course:
 
 ```bash
 conda create -n pids python=3.12
@@ -49,8 +37,7 @@ Run `conda activate pids` each time you open a new terminal.
 
 ### Option B: `uv` (pick this if you already use a terminal)
 
-Install `uv` by following [its documentation](https://docs.astral.sh/uv/). Then,
-in the folder where you keep course work:
+Install `uv` by following [its documentation](https://docs.astral.sh/uv/). Then, in the folder where you keep course work:
 
 ```bash
 uv venv --python 3.12 .venv
@@ -62,12 +49,7 @@ Activate the environment each time you open a new terminal.
 
 ### Why a separate environment
 
-An environment records which version of each library your analysis used. That
-is part of what makes your technical artifacts reproducible, and every
-portfolio piece starts with a technical artifact. It also keeps this course from breaking the libraries of
-another project. Later labs add a few libraries (for example `fairlearn`,
-`scikit-learn`, and `folktables` in Week 9). Each lab handout gives the install
-line when you need it.
+An environment records which version of each library your analysis used. That is part of what makes your technical artifacts reproducible, and every portfolio piece starts with a technical artifact. It also keeps this course from breaking the libraries of another project. Later labs add a few libraries (for example `fairlearn`, `scikit-learn`, and `folktables` in Week 9). Each lab handout gives the install line when you need it.
 
 > **Note:** do all coursework in Python and plain text. Do not use spreadsheet
 > software to clean or analyze data for assignments. A spreadsheet silently
@@ -76,16 +58,13 @@ line when you need it.
 
 ## 2. Jupyter
 
-You installed it with the `notebook` package above. Start it from the folder
-that holds your course work:
+You installed it with the `notebook` package above. Start it from the folder that holds your course work:
 
 ```bash
 jupyter notebook
 ```
 
-Jupyter opens in your browser. Make a new notebook with **New → Python 3
-(ipykernel)** and run this cell. It is the first request of Book Chapter 1
-(introduction):
+Jupyter opens in your browser. Make a new notebook with **New → Python 3 (ipykernel)** and run this cell. It is the first request of Book Chapter 1 (introduction):
 
 ```python
 import requests
@@ -102,28 +81,19 @@ df = pd.DataFrame(data["items"])
 df[["timestamp", "views"]].head()
 ```
 
-Your setup works if you see a small table of months and view counts. Put your
-own e-mail address in the `User-Agent` header. Identifying yourself to the
-servers you query is the first habit of responsible collection, and Week 3
-explains why.
+Your setup works if you see a small table of months and view counts. Put your own e-mail address in the `User-Agent` header. Identifying yourself to the servers you query is the first habit of responsible collection, and Week 3 explains why.
 
 ## 3. git, plus GitHub Desktop or `gh`
 
-You will use git all term: every lab, every piece, and your book contribution
-live in git repositories. Pick one way to drive it.
+You will use git all term: every lab, every piece, and your book contribution live in git repositories. Pick one way to drive it.
 
 ### Option A: GitHub Desktop (pick this if git is new to you)
 
-Download [GitHub Desktop](https://desktop.github.com) and sign in with your
-GitHub account (step 4). Desktop includes git. It gives you a button for each
-task in this course: **Clone**, **Fork**, make a **branch**, **Commit**,
-**Push**, and **Create Pull Request**.
+Download [GitHub Desktop](https://desktop.github.com) and sign in with your GitHub account (step 4). Desktop includes git. It gives you a button for each task in this course: **Clone**, **Fork**, make a **branch**, **Commit**, **Push**, and **Create Pull Request**.
 
 ### Option B: the `gh` CLI (pick this if you use a terminal)
 
-Install [`gh`](https://cli.github.com). macOS and Linux usually include git; on
-Windows, also install [Git for Windows](https://git-scm.com/downloads). Then
-sign in once:
+Install [`gh`](https://cli.github.com). macOS and Linux usually include git; on Windows, also install [Git for Windows](https://git-scm.com/downloads). Then sign in once:
 
 ```bash
 gh auth login        # follow the prompts; browser sign-in is easiest
@@ -140,35 +110,26 @@ git config --global user.email "you@colorado.edu"
 
 ## 4. A free GitHub account
 
-Make an account at [github.com](https://github.com) if you do not have one.
-Adding your `colorado.edu` address to the account makes you eligible for the
-[GitHub Student Developer Pack](https://education.github.com/pack). Pick a
-username you are comfortable having on a public contribution list: your book
-pull requests will be public, and so will your name in the book's history.
+Make an account at [github.com](https://github.com) if you do not have one. Adding your `colorado.edu` address to the account makes you eligible for the [GitHub Student Developer Pack](https://education.github.com/pack). Pick a username you are comfortable having on a public contribution list: your book pull requests will be public, and so will your name in the book's history.
 
 ## 5. Quarto 1.4 or newer
 
-Install Quarto from [quarto.org/docs/get-started](https://quarto.org/docs/get-started/).
-Then check it:
+Install Quarto from [quarto.org/docs/get-started](https://quarto.org/docs/get-started/). Then check it:
 
 ```bash
 quarto --version     # should print 1.4 or higher
 quarto check         # confirms Quarto can find your Python and Jupyter
 ```
 
-If `quarto check` cannot find Python, run it again from a terminal where your
-`pids` environment is active.
+If `quarto check` cannot find Python, run it again from a terminal where your `pids` environment is active.
 
 ## 6. Three repositories on your laptop
 
-Make one folder for the course (for example `~/pids`) and put all three
-repositories inside it.
+Make one folder for the course (for example `~/pids`) and put all three repositories inside it.
 
 ### 6a. The textbook, as your own fork
 
-You will contribute to the book this term (see
-[Book contributions](book-contributions.qmd)), so make your own copy (a
-**fork**) now and clone it.
+You will contribute to the book this term (see [Book contributions](book-contributions.qmd)), so make your own copy (a **fork**) now and clone it.
 
 With `gh`:
 
@@ -177,10 +138,7 @@ cd ~/pids
 gh repo fork cuinfoscience/Public-Interest-Data-Science-Book --clone
 ```
 
-With GitHub Desktop: open
-[cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book),
-click **Fork**, then in Desktop choose **File → Clone repository** and pick your
-fork.
+With GitHub Desktop: open [cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book), click **Fork**, then in Desktop choose **File → Clone repository** and pick your fork.
 
 Check that the book builds. This takes a few minutes the first time:
 
@@ -191,11 +149,7 @@ quarto render --to html
 
 ### 6b. The course repository
 
-The course site (this page, the schedule, the slides, every handout) lives in
-[cuinfoscience/pids-Spring2027](https://github.com/cuinfoscience/pids-Spring2027).
-In part 2 of the Week 2 lab (Thursday, January 14) you open your first pull
-request to it. Fork and clone it the
-same way:
+The course site (this page, the schedule, the slides, every handout) lives in [cuinfoscience/pids-Spring2027](https://github.com/cuinfoscience/pids-Spring2027). In part 2 of the Week 2 lab (Thursday, January 14) you open your first pull request to it. Fork and clone it the same way:
 
 ```bash
 cd ~/pids
@@ -204,12 +158,10 @@ gh repo fork cuinfoscience/pids-Spring2027 --clone
 
 ### 6c. Your portfolio repository
 
-Every lab, every portfolio piece, and your final project go in **one private
-repository of your own**. Make it now.
+Every lab, every portfolio piece, and your final project go in **one private repository of your own**. Make it now.
 
 <!-- TODO: verify with instructor. Confirm whether portfolio repositories are
-created by students (as below) or through a GitHub Classroom invitation posted
-on Canvas, and post the instructor's GitHub username for the collaborator step. -->
+created by students (as below) or through a GitHub Classroom invitation posted on Canvas, and post the instructor's GitHub username for the collaborator step. -->
 
 With `gh`:
 
@@ -218,12 +170,9 @@ cd ~/pids
 gh repo create pids-portfolio --private --add-readme --clone
 ```
 
-With the website: on GitHub, click **+ → New repository**, name it
-`pids-portfolio`, choose **Private**, tick **Add a README file**, create it, and
-clone it with GitHub Desktop.
+With the website: on GitHub, click **+ → New repository**, name it `pids-portfolio`, choose **Private**, tick **Add a README file**, create it, and clone it with GitHub Desktop.
 
-Then give the instructor access: on the repository page, open **Settings →
-Collaborators → Add people**, and add the GitHub username posted on Canvas.
+Then give the instructor access: on the repository page, open **Settings → Collaborators → Add people**, and add the GitHub username posted on Canvas.
 
 Set up the folders you will fill this term:
 
@@ -238,8 +187,7 @@ pids-portfolio/
 └── final-project/
 ```
 
-Git does not track empty folders, so the folders appear on GitHub once you
-commit a file in each. Commit and push the README now:
+Git does not track empty folders, so the folders appear on GitHub once you commit a file in each. Commit and push the README now:
 
 ```bash
 cd pids-portfolio
@@ -248,8 +196,7 @@ git commit -m "Set up portfolio README"
 git push
 ```
 
-The [Portfolio guide](portfolio-guide.qmd) explains what goes inside each
-piece folder.
+The [Portfolio guide](portfolio-guide.qmd) explains what goes inside each piece folder.
 
 ---
 
@@ -267,34 +214,16 @@ Before Tuesday, January 12, you can tick every line:
 
 ## Troubleshooting
 
-**`conda: command not found`.** The installer did not add conda to your `PATH`.
-On macOS and Linux, close and reopen the terminal, or run `conda init` and
-restart. On Windows, use the "Anaconda Prompt" application.
+**`conda: command not found`.** The installer did not add conda to your `PATH`. On macOS and Linux, close and reopen the terminal, or run `conda init` and restart. On Windows, use the "Anaconda Prompt" application.
 
-**`jupyter: command not found`** (or "not recognized" on Windows). Jupyter is not
-installed in the active environment. Activate the environment, install
-`notebook`, and try again.
+**`jupyter: command not found`** (or "not recognized" on Windows). Jupyter is not installed in the active environment. Activate the environment, install `notebook`, and try again.
 
-**`ModuleNotFoundError` for a library you installed.** Your notebook is using a
-different Python from your environment. Run `import sys; print(sys.executable)`
-in the notebook and check that the path points inside your `pids` environment
-(or `.venv`). If it does not, start Jupyter again from a terminal where the
-environment is active.
+**`ModuleNotFoundError` for a library you installed.** Your notebook is using a different Python from your environment. Run `import sys; print(sys.executable)` in the notebook and check that the path points inside your `pids` environment (or `.venv`). If it does not, start Jupyter again from a terminal where the environment is active.
 
-**A 403 or `ConnectionError` from the pageviews API.** Check your network
-connection, and check that you sent the `User-Agent` header with your e-mail
-address in it.
+**A 403 or `ConnectionError` from the pageviews API.** Check your network connection, and check that you sent the `User-Agent` header with your e-mail address in it.
 
-**`quarto render` fails in the book.** Read the last twenty lines of the output:
-the failing file and line are usually named. If the error is about Python or
-Jupyter, run `quarto check` from an active environment. If it is about a file
-you did not touch, tell the instructor, because the book is being revised and
-the error may not be yours.
+**`quarto render` fails in the book.** Read the last twenty lines of the output: the failing file and line are usually named. If the error is about Python or Jupyter, run `quarto check` from an active environment. If it is about a file you did not touch, tell the instructor, because the book is being revised and the error may not be yours.
 
-**Permission denied when you push.** You are probably pushing to
-`cuinfoscience/...` instead of your fork. Run `git remote -v`: `origin` should
-point at your username.
+**Permission denied when you push.** You are probably pushing to `cuinfoscience/...` instead of your fork. Run `git remote -v`: `origin` should point at your username.
 
-**No laptop, or you cannot install software?** Tell the instructor right away.
-An accommodation is easy to arrange in Week 1 and hard to arrange the night a
-piece is due.
+**No laptop, or you cannot install software?** Tell the instructor right away. An accommodation is easy to arrange in Week 1 and hard to arrange the night a piece is due.

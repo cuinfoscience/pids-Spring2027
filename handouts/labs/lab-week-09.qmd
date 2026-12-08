@@ -6,25 +6,14 @@ description: "Run a disaggregated, intersectional audit of a model trained on Co
 
 ## Goal
 
-Run an audit that refuses the single accuracy number, and make it verifiable:
-an outsider should be able to see what you audited, what you would have counted
-as a finding before you looked, and every change you made. This is the core of
-Piece 3's technical artifact.
+Run an audit that refuses the single accuracy number, and make it verifiable: an outsider should be able to see what you audited, what you would have counted as a finding before you looked, and every change you made. This is the core of Piece 3's technical artifact.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining
-45 minutes. Work in `labs/week-09/` both days, structured as the Book Ch 8
-tutorial structures it.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-09/` both days, structured as the Book Ch 8 tutorial structures it.
 
-**One rule spans both parts: set your thresholds before you see the
-evaluation results.** In part 1 you build and check the disaggregation on a
-development split carved from the training data, and you keep the held-out
-evaluation set untouched. In part 2 you commit your thresholds first, and only
-then run the audit on the evaluation set.
+**One rule spans both parts: set your thresholds before you see the evaluation results.** In part 1 you build and check the disaggregation on a development split carved from the training data, and you keep the held-out evaluation set untouched. In part 2 you commit your thresholds first, and only then run the audit on the evaluation set.
 
 <!-- TODO: verify with the book. The syllabus puts metrics by group in part 1
-and thresholds in part 2. This handout keeps thresholds ahead of the
-evaluation results by holding the evaluation set back until part 2. Confirm
-this matches the Ch 8 tutorial. -->
+and thresholds in part 2. This handout keeps thresholds ahead of the evaluation results by holding the evaluation set back until part 2. Confirm this matches the Ch 8 tutorial. -->
 
 ## Part 1 (Tuesday, March 2): metrics by intersectional group
 
@@ -39,26 +28,15 @@ Seminar that day: accounting's public interest mandate, and audit-washing.
   pip install folktables fairlearn scikit-learn joblib
   ```
 
-- Run the tutorial's first cell at home, because it **downloads ACS data** for
-  Colorado. Do not leave the download for the classroom network.
+- Run the tutorial's first cell at home, because it **downloads ACS data** for Colorado. Do not leave the download for the classroom network.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### Steps (Book Ch 8 tutorial)
 
-1. **Load the task.** Use `folktables` to load the `ACSIncome` task for
-   Colorado (`states=["CO"]`), with the survey year the tutorial uses. Split
-   into training and evaluation sets with a fixed random seed, then split a
-   development set off the training data. Set the evaluation set aside.
-2. **Train a simple model** with `scikit-learn`, as in the tutorial. The model is
-   deliberately ordinary; the audit is the point.
-3. **Disaggregate on the development set.** Use `fairlearn`'s `MetricFrame` to
-   compute, by group: `n`, selection rate, accuracy, false positive rate, and
-   false negative rate. Do it by race, by sex, and by **race and sex together**
-   (intersectional). Keep the `n` column: it tells your reader which numbers
-   mean anything.
-4. **Check the code, not the conclusions.** Confirm the groups and columns are
-   what you expect and the group sizes add up. Write in a Markdown cell which
-   cells are too small to say anything about.
+1. **Load the task.** Use `folktables` to load the `ACSIncome` task for Colorado (`states=["CO"]`), with the survey year the tutorial uses. Split into training and evaluation sets with a fixed random seed, then split a development set off the training data. Set the evaluation set aside.
+2. **Train a simple model** with `scikit-learn`, as in the tutorial. The model is deliberately ordinary; the audit is the point.
+3. **Disaggregate on the development set.** Use `fairlearn`'s `MetricFrame` to compute, by group: `n`, selection rate, accuracy, false positive rate, and false negative rate. Do it by race, by sex, and by **race and sex together** (intersectional). Keep the `n` column: it tells your reader which numbers mean anything.
+4. **Check the code, not the conclusions.** Confirm the groups and columns are what you expect and the group sizes add up. Write in a Markdown cell which cells are too small to say anything about.
 
 Commit and push `audit.py` (or the notebook) before you leave.
 
@@ -72,25 +50,16 @@ Seminar that day: critique: audit-washing.
 
 ### Steps (Book Ch 8 tutorial)
 
-5. **Write `thresholds.yaml` and commit it before anything else.** State which
-   metric gaps would count as a finding (for example, a difference in false
-   positive rates between groups larger than a value you choose), and give a
-   one-line reason for each. Set the minimum group size below which you will
-   report "too few cases to say."
-6. **Run the audit on the evaluation set** and compare each group and metric
-   to your thresholds: pass, fail, or "too few cases to say." Save the
-   by-group results as CSV.
-7. **Write `manifest.yaml`:** data source and vintage, task, model and
-   parameters, random seed, library versions, date.
-8. **Start `CHANGELOG.md`** with a dated entry for this run. Every later change
-   to data, code, or thresholds gets a new entry.
+5. **Write `thresholds.yaml` and commit it before anything else.** State which metric gaps would count as a finding (for example, a difference in false positive rates between groups larger than a value you choose), and give a one-line reason for each. Set the minimum group size below which you will report "too few cases to say."
+6. **Run the audit on the evaluation set** and compare each group and metric to your thresholds: pass, fail, or "too few cases to say." Save the by-group results as CSV.
+7. **Write `manifest.yaml`:** data source and vintage, task, model and parameters, random seed, library versions, date.
+8. **Start `CHANGELOG.md`** with a dated entry for this run. Every later change to data, code, or thresholds gets a new entry.
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-09/audit.py` (or a notebook) that reruns the whole audit (part 1,
-  extended in part 2)
+- `labs/week-09/audit.py` (or a notebook) that reruns the whole audit (part 1, extended in part 2)
 - `labs/week-09/thresholds.yaml`, `manifest.yaml`, and `CHANGELOG.md` (part 2)
 - the by-group results on the evaluation set as CSV (part 2)
 
@@ -106,6 +75,4 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance.qmd). Next week you test this pipeline and
-run the tests in continuous integration. Begin noting which body that can act
-should receive your audit.
+[Piece 3](../piece-3-assurance.qmd). Next week you test this pipeline and run the tests in continuous integration. Begin noting which body that can act should receive your audit.

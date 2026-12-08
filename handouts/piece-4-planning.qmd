@@ -14,109 +14,57 @@ description: "Assignment sheet for Portfolio Piece 4: evaluate the erosion of a 
 
 ## The question
 
-Public knowledge erodes quietly: links rot, datasets are deprecated, a page is
-"temporarily unavailable" for years. Planning, at its best, is the profession
-that thinks in infrastructure time, asks who was missing from the room, and
-plans for the people a project will outlast. Ownership answers erosion, but it
-has more than one meaning: stewardship by an institution, collective governance
-by a community, sovereignty for peoples whose data was taken, and sometimes
-refusal, the decision that some data should not be collected or kept at all.
+Public knowledge erodes quietly: links rot, datasets are deprecated, a page is "temporarily unavailable" for years. Planning, at its best, is the profession that thinks in infrastructure time, asks who was missing from the room, and plans for the people a project will outlast. Ownership answers erosion, but it has more than one meaning: stewardship by an institution, collective governance by a community, sovereignty for peoples whose data was taken, and sometimes refusal, the decision that some data should not be collected or kept at all.
 
-Stewardship also has to be paid for. Someone has to decide that keeping a
-dataset alive is worth money and staff time, and the proposal is the genre in
-which that case gets made.
+Stewardship also has to be paid for. Someone has to decide that keeping a dataset alive is worth money and staff time, and the proposal is the genre in which that case gets made.
 
-In this piece you work like an advocacy planner. You **evaluate the erosion**
-of a federal dataset, write a **stewardship plan** or a **refusal
-specification** for it, and write a **proposal** to a named funder or public
-body to steward or recover the dataset.
+In this piece you work like an advocacy planner. You **evaluate the erosion** of a federal dataset, write a **stewardship plan** or a **refusal specification** for it, and write a **proposal** to a named funder or public body to steward or recover the dataset.
 
 ## Cases
 
-- **Anchors:** federal environmental and public health dataset removals and the
-  volunteer preservation response (EDGI, DataRefuge, and successors) (US);
-  federal research infrastructure in Boulder (NOAA, NIST, NCAR).
-- **Counter-cases:** Māori data sovereignty (Te Mana Raraunga), the CARE
-  Principles, and First Nations OCAP principles.
+- **Anchors:** federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors) (US); federal research infrastructure in Boulder (NOAA, NIST, NCAR).
+- **Counter-cases:** Māori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles.
 - **Refusal case:** the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US).
 - **Policy case:** a federal dataset at risk.
 
 ## What you submit
 
-A piece is a **technical artifact** plus a **public text**. Both go in
-`piece-4/` in your portfolio repository.
+A piece is a **technical artifact** plus a **public text**. Both go in `piece-4/` in your portfolio repository.
 
 ### Technical artifact
 
-1. **An evaluation of the dataset's erosion** (Book Ch 5, erosion and
-   ownership): for example, a link-rot audit of the dataset's landing pages,
-   documentation, and download links, dated, with what can and cannot be
-   recovered from the Wayback Machine. The Week 13 lab walks through this,
-   along with a datasheet and a stakeholder map you may use as evidence.
-2. **Either a stewardship plan or a refusal specification** (Book Ch 5 and
-   Ch 13, critical data studies, data justice, and refusal):
-   - A **stewardship plan** covers tiered access with a threat model,
-     retention, custody, and wind-down: who keeps this, how, for how long, and
-     what happens when they stop.
-   - A **refusal specification** states what should not be collected, kept,
-     linked, or released, for whom, why, and how the refusal is enforced and
-     revisited.
+1. **An evaluation of the dataset's erosion** (Book Ch 5, erosion and ownership): for example, a link-rot audit of the dataset's landing pages, documentation, and download links, dated, with what can and cannot be recovered from the Wayback Machine. The Week 13 lab walks through this, along with a datasheet and a stakeholder map you may use as evidence.
+2. **Either a stewardship plan or a refusal specification** (Book Ch 5 and Ch 13, critical data studies, data justice, and refusal):
+   - A **stewardship plan** covers tiered access with a threat model, retention, custody, and wind-down: who keeps this, how, for how long, and what happens when they stop.
+   - A **refusal specification** states what should not be collected, kept, linked, or released, for whom, why, and how the refusal is enforced and revisited.
 
    Say in your README which you chose and why.
 
 ### Public text: proposal
 
-A **proposal of 1,000–2,000 words** to a **named funder or public body** to
-**steward or recover** the dataset (Book Ch 16). Name the funder or body and
-say why it is the right one: what it funds or holds, and why this dataset
-falls within its mission or authority. Examples of the kind of body that fits
-include a federal or state agency, a state archive or library, a university
-library or data repository, or a private foundation; choose a real one and
-read what it says it funds.
+A **proposal of 1,000–2,000 words** to a **named funder or public body** to **steward or recover** the dataset (Book Ch 16). Name the funder or body and say why it is the right one: what it funds or holds, and why this dataset falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
 
 The proposal has four parts:
 
-1. **Aims.** What the work will achieve, in two to four specific aims: for
-   example, recover what can be recovered, document what is lost, and set up
-   stewardship for what remains. Open with the problem your erosion evaluation
-   shows.
-2. **Approach.** How you will meet each aim, drawing on your erosion
-   evaluation, datasheet, and stakeholder map. Say who does the work, who is
-   consulted, and who decides, including anyone your stakeholder map found
-   missing from the room.
-3. **Budget.** What the work costs and for how long: people, storage,
-   computing, and anything else, with a one-line justification for each line.
-   Show how you estimated each figure.
-4. **Data management plan.** What data the project keeps and produces, in what
-   formats and with what documentation; who may access what (your tiered
-   access and threat model); how long it is kept; who holds custody; and what
-   happens at wind-down. This is where your stewardship plan does its work.
+1. **Aims.** What the work will achieve, in two to four specific aims: for example, recover what can be recovered, document what is lost, and set up stewardship for what remains. Open with the problem your erosion evaluation shows.
+2. **Approach.** How you will meet each aim, drawing on your erosion evaluation, datasheet, and stakeholder map. Say who does the work, who is consulted, and who decides, including anyone your stakeholder map found missing from the room.
+3. **Budget.** What the work costs and for how long: people, storage, computing, and anything else, with a one-line justification for each line. Show how you estimated each figure.
+4. **Data management plan.** What data the project keeps and produces, in what formats and with what documentation; who may access what (your tiered access and threat model); how long it is kept; who holds custody; and what happens at wind-down. This is where your stewardship plan does its work.
 
-If you wrote a **refusal specification**, the proposal still asks to steward or
-recover the dataset, and the refusal governs it: the aims and the data
-management plan say what the project will not collect, keep, link, or
-release, and how that refusal is enforced and revisited.
+If you wrote a **refusal specification**, the proposal still asks to steward or recover the dataset, and the refusal governs it: the aims and the data management plan say what the project will not collect, keep, link, or release, and how that refusal is enforced and revisited.
 
-You are not required to submit the proposal. If you decide to, talk with the
-instructor first, follow the funder's own instructions, and say in your README
-that you submitted.
+You are not required to submit the proposal. If you decide to, talk with the instructor first, follow the funder's own instructions, and say in your README that you submitted.
 
 <!-- TODO: verify with instructor. Decide whether to post a list of candidate
-funders or public bodies, a budget template or ceiling, and whether real
-submission needs the instructor's approval. -->
+funders or public bodies, a budget template or ceiling, and whether real submission needs the instructor's approval. -->
 
 ### README and AI-use disclosure
 
-`piece-4/README.md` says what to install, what to run, what the reader will
-see, and whether you chose a stewardship plan or a refusal specification. It
-ends with your AI-use disclosure (see the [portfolio
-guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+`piece-4/README.md` says what to install, what to run, what the reader will see, and whether you chose a stewardship plan or a refusal specification. It ends with your AI-use disclosure (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
 
 ## Milestones
 
-Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and
-each lab runs in two parts, Tuesday and Thursday. Post a [reading
-response](common/reading-responses.qmd) before each Tuesday's class.
+Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
@@ -142,6 +90,4 @@ response](common/reading-responses.qmd) before each Tuesday's class.
 
 Rubric: to be decided.
 
-Late work loses one letter grade for each day after the deadline without an
-approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for
-submission mechanics and the AI policy.
+Late work loses one letter grade for each day after the deadline without an approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for submission mechanics and the AI policy.

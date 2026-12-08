@@ -6,14 +6,9 @@ description: "Extract tables and text from records Boulder County released throu
 
 ## Goal
 
-Turn records the county released through its Public Records Archive into a
-table you can analyze, and turn the county's redactions and withholdings into
-evidence. By the end of the week you have Piece 2's extraction notebook, plus
-an exemptions log and a first draft of a remedy and escalation ledger you can
-draw on in your testimony.
+Turn records the county released through its Public Records Archive into a table you can analyze, and turn the county's redactions and withholdings into evidence. By the end of the week you have Piece 2's extraction notebook, plus an exemptions log and a first draft of a remedy and escalation ledger you can draw on in your testimony.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining
-45 minutes.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes.
 
 ## Part 1 (Tuesday, February 16): extract tables and text
 
@@ -22,21 +17,16 @@ Seminar that day: oversight as remedy.
 ### Before part 1
 
 - Read the Book Ch 7 (law) tutorial on going from a county PDF to a table.
-- Put the released records you chose (and any supplementary county records)
-  in `labs/week-07/data/raw/`. Do not edit them.
+- Put the released records you chose (and any supplementary county records) in `labs/week-07/data/raw/`. Do not edit them.
 - Install the PDF library the tutorial uses: `pip install pdfplumber`.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### Steps (Book Ch 7 tutorial)
 
-1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can
-   confirm they have the same documents.
-2. **Try the text layer first.** Born-digital PDFs have one; open them with
-   `pdfplumber` and extract text and tables.
-3. **Only if a file is a scan,** use OCR as the tutorial describes, and note in
-   your table which rows came from OCR.
-4. **Build one table** in which every row records its source file and page.
-   Parse dates and amounts in code.
+1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can confirm they have the same documents.
+2. **Try the text layer first.** Born-digital PDFs have one; open them with `pdfplumber` and extract text and tables.
+3. **Only if a file is a scan,** use OCR as the tutorial describes, and note in your table which rows came from OCR.
+4. **Build one table** in which every row records its source file and page. Parse dates and amounts in code.
 5. **Spot-check ten rows** against the PDFs by hand, and record the result.
 
 Commit and push the notebook, the table, and the hashes before you leave.
@@ -48,25 +38,18 @@ Seminar that day: critique: who practices public interest law.
 ### Before part 2
 
 - Read Book Ch 4 (exemption and oversight) on remedy and escalation.
-- Read Nielsen and Albiston (2006), "The organization of public interest
-  practice."
+- Read Nielsen and Albiston (2006), "The organization of public interest practice."
 
 ### 6. Log the CORA exemptions cited
 
-Make `exemptions.csv` with one row per redaction or withholding: document,
-page (if any), the ground cited **verbatim**, and the kind of record. Then count:
-which grounds are cited most, for which kinds of records? Use your tracker to
-compare across the archived requests you logged. If a request was closed
-without records, log that as a row too, with dates.
+Make `exemptions.csv` with one row per redaction or withholding: document, page (if any), the ground cited **verbatim**, and the kind of record. Then count: which grounds are cited most, for which kinds of records? Use your tracker to compare across the archived requests you logged. If a request was closed without records, log that as a row too, with dates.
 
 ### 7. Draft the remedy and escalation ledger (Book Ch 4)
 
 For each gap (each thing withheld, redacted, or never answered), record:
 
 - what you could not learn;
-- the remedy or escalation path that exists (a new request to the custodian,
-  review by a court, a question to the Board of County Commissioners in public
-  comment, a request to another office);
+- the remedy or escalation path that exists (a new request to the custodian, review by a court, a question to the Board of County Commissioners in public comment, a request to another office);
 - **who holds it** (a named office or body); and
 - what it would cost in time and money.
 
@@ -76,13 +59,11 @@ You document these paths; you do not pursue them.
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-07/extract.ipynb`, the output table in `data/clean/`, and a file of
-  hashes (part 1)
+- `labs/week-07/extract.ipynb`, the output table in `data/clean/`, and a file of hashes (part 1)
 - `labs/week-07/exemptions.csv` (part 2)
 - `labs/week-07/remedy-ledger.csv` (or `.yaml`) (part 2)
 
-Do not commit personal information about private individuals that appears in
-released records. Labs are graded complete or incomplete.
+Do not commit personal information about private individuals that appears in released records. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
@@ -93,7 +74,4 @@ released records. Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 2](../piece-2-law.qmd). Next Tuesday (February 23) is the testimony
-seminar followed by the studio for Piece 2; Thursday, February 25, is the
-Midsemester Reading Day, so that Tuesday studio is your only one. Bring a
-one-paragraph draft of what you will ask the hearing body to do.
+[Piece 2](../piece-2-law.qmd). Next Tuesday (February 23) is the testimony seminar followed by the studio for Piece 2; Thursday, February 25, is the Midsemester Reading Day, so that Tuesday studio is your only one. Bring a one-paragraph draft of what you will ask the hearing body to do.

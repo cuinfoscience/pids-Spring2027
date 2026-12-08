@@ -4,11 +4,7 @@ subtitle: "INFO 4871 / INFO 5871 · Spring 2027 · University of Colorado Boulde
 toc: false
 ---
 
-Data-driven systems increasingly govern housing, labor, policing, public health,
-elections, and the environment, yet access to the data needed to scrutinize them
-is narrowing. This course asks how democratic societies can observe, audit, and
-hold accountable the data-intensive systems that now mediate public life, and
-what data scientists can do about it.
+Data-driven systems increasingly govern housing, labor, policing, public health, elections, and the environment, yet access to the data needed to scrutinize them is narrowing. This course asks how democratic societies can observe, audit, and hold accountable the data-intensive systems that now mediate public life, and what data scientists can do about it.
 
 |  |  |
 |---|---|
@@ -22,10 +18,7 @@ what data scientists can do about it.
 
 ## How the course works
 
-The course has four three-week modules. Each module borrows the methods of one
-public interest profession and ends with one portfolio piece: a technical
-artifact plus a public text in the genre that profession uses to reach the
-public. The final project takes one piece deeper and recasts it in a new genre.
+The course has four three-week modules. Each module borrows the methods of one public interest profession and ends with one portfolio piece: a technical artifact plus a public text in the genre that profession uses to reach the public. The final project takes one piece deeper and recasts it in a new genre.
 
 | Module | Weeks | Lineage | Pressure → value | Genre | Piece due |
 |---|---|---|---|---|---|
@@ -36,14 +29,7 @@ public. The final project takes one piece deeper and recasts it in a new genre.
 | M4 | 13–15 | Planning | Erosion → ownership | Proposal | Fri Apr 16 |
 | Closing | 16 | | Limits of the framework | | Final project Thu Apr 29 |
 
-Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and
-cases, then about 45 minutes of **lab** that follows a tutorial in the
-textbook. Tuesday's seminar takes up the week's framing reading; Thursday's
-takes up the critical reading and the week's cases. Each lab runs in two
-parts, started on Tuesday and finished on Thursday. Post a short **reading
-response** (about 150 words) before each Tuesday. In the last week of each
-module, Tuesday's lab is a workshop on the module's genre, and the meeting
-before the piece is due is a full **studio** for the piece.
+Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and cases, then about 45 minutes of **lab** that follows a tutorial in the textbook. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts, started on Tuesday and finished on Thursday. Post a short **reading response** (about 150 words) before each Tuesday. In the last week of each module, Tuesday's lab is a workshop on the module's genre, and the meeting before the piece is due is a full **studio** for the piece.
 
 ## Grading
 
@@ -53,6 +39,4 @@ before the piece is due is a full **studio** for the piece.
 | Four portfolio pieces (15% each) | 60% |
 | Final project | 25% |
 
-See the [syllabus](syllabus/syllabus.pdf) (canonical), the
-[schedule](schedule.qmd), the [handouts](handouts/index.qmd), and the
-[course design specification](docs/course-design.md) for details.
+See the [syllabus](syllabus/syllabus.pdf) (canonical), the [schedule](schedule.qmd), the [handouts](handouts/index.qmd), and the [course design specification](docs/course-design.md) for details.

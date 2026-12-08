@@ -6,14 +6,9 @@ description: "Build a scraper that respects robots.txt, terms of service, and ra
 
 ## Goal
 
-Collect the open data for Piece 1 the responsible way and document it. Then
-preview Module 2: browse the **Public Records Archive** in Boulder County's
-Open Records Center, where the county posts records it has already released
-under CORA, and shortlist requests you might analyze for Piece 2. You do not
-file any requests.
+Collect the open data for Piece 1 the responsible way and document it. Then preview Module 2: browse the **Public Records Archive** in Boulder County's Open Records Center, where the county posts records it has already released under CORA, and shortlist requests you might analyze for Piece 2. You do not file any requests.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining
-45 minutes. Work in `labs/week-04/` both days.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-04/` both days.
 
 ## Part 1 (Tuesday, January 26): a responsible scraper
 
@@ -21,29 +16,20 @@ Seminar that day: openness: posting is not publishing.
 
 ### Before part 1
 
-- Read the Book Ch 3 (enclosure and openness) tutorial on building a
-  responsible scraper.
-- Pick your city dataset: Boulder campaign finance, or a Denver open data table.
-  Find its license or terms of use.
+- Read the Book Ch 3 (enclosure and openness) tutorial on building a responsible scraper.
+- Pick your city dataset: Boulder campaign finance, or a Denver open data table. Find its license or terms of use.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### Steps (Book Ch 3 tutorial)
 
-1. **Check before you collect.** For your source, read `robots.txt` and the
-   terms of service. Write down what they allow, in `labs/week-04/provenance.yaml`.
-   If there is a download or an API, use it instead of scraping.
-2. **Build the scraper or downloader** from the tutorial: it sends a
-   `User-Agent` that identifies you, checks `robots.txt`, waits between
-   requests (rate limiting), retries transient errors, and fails loudly on
-   permanent ones.
-3. **Test it on a small request** before you collect everything, and confirm
-   in its output that the pause between requests is happening.
+1. **Check before you collect.** For your source, read `robots.txt` and the terms of service. Write down what they allow, in `labs/week-04/provenance.yaml`. If there is a download or an API, use it instead of scraping.
+2. **Build the scraper or downloader** from the tutorial: it sends a `User-Agent` that identifies you, checks `robots.txt`, waits between requests (rate limiting), retries transient errors, and fails loudly on permanent ones.
+3. **Test it on a small request** before you collect everything, and confirm in its output that the pause between requests is happening.
 
 Commit and push the code and `provenance.yaml` before you leave.
 
 <!-- TODO: verify before the lab. The Ch 3 tutorial collects Boulder election
-contributions from the city's live query API; confirm it still responds and
-that the portal location has not moved. -->
+contributions from the city's live query API; confirm it still responds and that the portal location has not moved. -->
 
 ## Part 2 (Thursday, January 28): a city dataset, and a preview of Module 2
 
@@ -51,52 +37,32 @@ Seminar that day: enclosure cases.
 
 ### Before part 2
 
-- Read the Book Ch 3 tutorial on cleaning Boulder campaign finance data, and
-  skim Ch 7 (law) on open records.
-- Read the [guide to Boulder County's released CORA
-  records](../module-2/cora-boulder-county.qmd).
+- Read the Book Ch 3 tutorial on cleaning Boulder campaign finance data, and skim Ch 7 (law) on open records.
+- Read the [guide to Boulder County's released CORA records](../module-2/cora-boulder-county.qmd).
 
 ### A city dataset: ingest, clean, and document (Book Ch 3 tutorial)
 
-4. **Ingest.** Run your scraper or downloader and save the raw file untouched
-   in `data/raw/`, with the retrieval date in the provenance file.
-5. **Clean it in code:** read everything as strings first; parse dates to ISO
-   8601; strip currency symbols; normalize names; flag, do not drop, malformed
-   rows. Write the cleaned table to `data/clean/`.
-6. **Document it:** a `README.md` for the dataset with columns, units, known
-   problems, and license. Note anything the portal does not tell you (no
-   versioning, no changelog, undocumented codes). That gap is evidence for your
-   op-ed.
+4. **Ingest.** Run your scraper or downloader and save the raw file untouched in `data/raw/`, with the retrieval date in the provenance file.
+5. **Clean it in code:** read everything as strings first; parse dates to ISO 8601; strip currency symbols; normalize names; flag, do not drop, malformed rows. Write the cleaned table to `data/clean/`.
+6. **Document it:** a `README.md` for the dataset with columns, units, known problems, and license. Note anything the portal does not tell you (no versioning, no changelog, undocumented codes). That gap is evidence for your op-ed.
 
 ### Preview Module 2: browse the Public Records Archive
 
 Leave time for this; if you run short, finish the shortlist after class.
 
-7. **Open the Public Records Archive** in the [Boulder County Open Records
-   Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx).
-8. **Search and browse** for requests that concern a data system, a vendor, a
-   policy, or a program the county runs or buys. Use the
-   [guide's criteria](../module-2/cora-boulder-county.qmd#finding-and-choosing-released-requests):
-   a system you could testify about at a public hearing, released records
-   you can turn into a table, and some trace of process (an extension, a fee,
-   a redaction).
-9. **Shortlist two or three requests.** For each, record what the archive shows:
-   the request identifier, office, dates requested and closed, outcome, any
-   exemptions cited, any fees, and the URL.
+7. **Open the Public Records Archive** in the [Boulder County Open Records Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx).
+8. **Search and browse** for requests that concern a data system, a vendor, a policy, or a program the county runs or buys. Use the [guide's criteria](../module-2/cora-boulder-county.qmd#finding-and-choosing-released-requests): a system you could testify about at a public hearing, released records you can turn into a table, and some trace of process (an extension, a fee, a redaction).
+9. **Shortlist two or three requests.** For each, record what the archive shows: the request identifier, office, dates requested and closed, outcome, any exemptions cited, any fees, and the URL.
 10. **Note what the archive does not show.** A missing field is a finding.
 
-You do not file any CORA requests in this lab or in Module 2. You commit to
-your request(s) by part 1 of the Week 6 lab (Tuesday, February 9).
+You do not file any CORA requests in this lab or in Module 2. You commit to your request(s) by part 1 of the Week 6 lab (Tuesday, February 9).
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-04/` with your scraper or downloader (part 1), `data/raw/`,
-  `data/clean/`, `provenance.yaml`, and the dataset `README.md` (part 2)
-- `labs/week-04/records-shortlist.md`: your two or three candidate requests
-  from the Public Records Archive, with the metadata above and one sentence
-  each on why it might work for Piece 2
+- `labs/week-04/` with your scraper or downloader (part 1), `data/raw/`, `data/clean/`, `provenance.yaml`, and the dataset `README.md` (part 2)
+- `labs/week-04/records-shortlist.md`: your two or three candidate requests from the Public Records Archive, with the metadata above and one sentence each on why it might work for Piece 2
 
 Labs are graded complete or incomplete.
 
@@ -110,5 +76,4 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 1](../piece-1-journalism.qmd) (this is your open data) and
-[Piece 2](../piece-2-law.qmd) (your shortlist of released records).
+[Piece 1](../piece-1-journalism.qmd) (this is your open data) and [Piece 2](../piece-2-law.qmd) (your shortlist of released records).
