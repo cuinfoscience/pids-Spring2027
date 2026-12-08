@@ -1,6 +1,6 @@
 ---
 title: "What is \"the public interest,\" and who gets to say?"
-subtitle: "Week 1 · Thu January 7, 2027 · Opening: the contested public interest"
+subtitle: "Week 1 · Thu January 7, 2027 · Opening: the contested public interest, rescue, and liberation"
 ---
 
 ## Today's goals
@@ -8,9 +8,9 @@ subtitle: "Week 1 · Thu January 7, 2027 · Opening: the contested public intere
 By the end of class you can:
 
 1. State two competing definitions of "the public interest" and name who benefits from each.
-2. Use one US case (Robert Moses) and one non-US case (Aadhaar) to show how "the public interest" can include and exclude.
-3. Describe the course design: hybrid meetings (seminar, then lab), four modules, four genres, one final project.
-4. Start the setup handout: Python, Jupyter, git, GitHub, and Quarto.
+2. Use one US case (the Hetch Hetchy dam) and one non-US case (the Narmada dams) to show how "the public interest" can include and exclude.
+3. Describe the course design: hybrid meetings (seminar, then lab), four modules, four genres, one shared project (the Colorado Environmental Data Hub), and one final project.
+4. Start the setup handout, clone the Hub, and run one Hub pipeline in demo mode.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -19,31 +19,34 @@ By the end of class you can:
 |  | **Seminar (30 min)** |
 | 5 | Welcome, names, and why you are here |
 | 5 | "The public interest" as a contested term: emancipatory and exclusionary histories |
-| 10 | Case pair: Robert Moses (US) and Aadhaar (India); Washington and Cheung (2024), Stapleton et al. (2022) |
-| 10 | Course overview: modules, hybrid meetings, reading responses, the portfolio, the final project |
-|  | **Lab (45 min): start the setup handout** |
+| 10 | Case pair: Hetch Hetchy (US) and the Narmada dams (India); Washington and Cheung (2024), Stapleton et al. (2022) |
+| 10 | Course overview: modules, the Hub, hybrid meetings, reading responses, the portfolio, the final project |
+|  | **Lab (45 min): start the setup handout; join the Hub** |
 | 5 | What the setup handout installs, and why |
-| 30 | Work through the setup handout with the help queue |
-| 5 | Checkpoint: every tool prints a version |
-| 5 | Exit ticket and before next time |
+| 25 | Work through the setup handout with the help queue |
+| 10 | Clone the Hub and run one pipeline in demo mode |
+| 5 | Checkpoint, exit ticket, and before next time |
 | **75** | |
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2): the contested public interest
+- **Module:** Opening (Weeks 1–2): the contested public interest, rescue, and liberation
+- **Hub work:** **join** (clone the Hub today; your first pull request next Thursday)
+- **Cases:** the Hetch Hetchy dam (US); the Narmada dams (India)
 - **Pressure → value:** all six introduced next week (enclosure, exemption, erosion → openness, oversight, ownership)
 - **Genre:** none yet; four genres ahead (op-ed, testimony, audit, proposal)
-- **Due next:** complete the setup handout and post your first **reading response** (about 150 words) before Tue Jan 12; Piece 1 due Fri Feb 5
+- **Due next:** complete the setup handout and post your first **reading response** (about 150 words) before Tue Jan 12; Piece 1 due **Fri Feb 5**
 
 ## Why this course exists
 
-- Public institutions increasingly act through data systems that the public cannot easily observe or govern.
-- Data science training mostly prepares people to build those systems, not to scrutinize them.
+- Public institutions decide about water, air, snow, climate, and land through data systems that the public cannot easily observe or govern.
+- Data science training mostly prepares people to build those systems, not to scrutinize or sustain them.
 - This course borrows from professions that already serve a public: **journalism, law, assurance (accounting and engineering), planning**.
 - Each borrowing comes with limits; naming them is part of the work.
+- We practice all of it on **one real project**: Colorado's environmental data.
 
 ::: {.notes}
-Open with a short personal story about why the instructor teaches this course. TODO: add an image or headline that shows a public data system people rely on but cannot inspect (choose a Boulder or Colorado example).
+Open with a short personal story about why the instructor teaches this course. TODO: add an image or headline that shows a Colorado environmental data system people rely on but cannot inspect (for example, a streamflow gauge page or a snowpack report). Use an image you can source and license.
 :::
 
 ## "The public interest" is contested
@@ -52,45 +55,46 @@ Open with a short personal story about why the instructor teaches this course. T
 - **Unitary / common-good** view: some interests belong to the public as a whole (who speaks for it?).
 - **Procedural** view: the public interest is whatever comes out of a fair process (fair to whom?).
 - Emancipatory history: used to win regulation, disclosure, and access for people without market power.
-- Exclusionary history: used to justify displacement, surveillance, and decisions made *for* communities rather than *with* them.
+- Exclusionary history: used to justify displacement and decisions made *for* communities rather than *with* them.
 - Question to pose: **Who gets to say what the public interest is, and who gets to say no?**
 
 ::: {.notes}
 Keep this brisk (5 minutes); the readings carry the detail. TODO: verify that the three-way typology matches how Washington and Cheung (2024) and Book Ch 1 frame definitions; adjust labels if the readings use different terms.
 :::
 
-## US case: Robert Moses and urban renewal
+## US case: the Hetch Hetchy dam
 
 ::: {.case-us}
-- Highways, bridges, parks, and housing built in the name of the public.
-- Neighborhoods cleared, and the costs fell on people with the least say in the decision.
-- The planning profession later reformed itself partly in response (we return to this in Module 4, advocacy planning).
-- Prompt: **Which public was served? Which public paid?**
+- San Francisco wanted the Hetch Hetchy Valley, inside Yosemite National Park, for a dam and a city water supply.
+- Both sides claimed the public interest: a growing city's water against a national park held for everyone.
+- Righter (2005) calls the fight the birth of modern environmentalism.
+- Prompt: **Which public was served? Which public paid? Who was not in the room at all?**
 :::
 
 ::: {.notes}
-TODO: add one image (for example, a map or photo of a Moses-era project) with a source and license. TODO: verify any specific figures (people displaced, miles of highway) before putting numbers on the slide; leave them off if not verified. Connect forward: Week 13 Davidoff (1965) reading.
+Use Righter (2005), selections. TODO: confirm the dates (Congress approved the project in 1913; the dam was finished later) and any figures against Righter before putting them on the slide; leave them off if not verified. Ask who lived in and used the valley before the park and the dam: neither side of the famous debate spoke for them. Connect forward: water supply and water rights return in Module 2 (Colorado water law as data) and Module 4 (the Colorado River).
 :::
 
-## Non-US case: Aadhaar (India)
+## Non-US case: the Narmada dams (India)
 
 ::: {.case-nonus}
-- A national biometric identity system justified by inclusion: reaching people the state had failed to reach.
-- Critics documented exclusion: people denied benefits when authentication failed, and concerns about surveillance and linkage.
-- Courts became a site where "the public interest" was argued on both sides.
-- Prompt: **Can the same system be inclusive and exclusionary at once? For whom?**
+- A large dam program on the Narmada River, justified by water and power for millions of people.
+- The costs fell on people whose land and homes were flooded, many of them Adivasi (Indigenous) communities.
+- Roy (1999), "The Greater Common Good," attacks the phrase itself: whose good, and who counts as "common"?
+- Courts, lenders, and a mass movement all argued about the public interest, on both sides.
+- Prompt: **Can the same project be inclusive and exclusionary at once? Who counted the displaced, and how?**
 :::
 
 ::: {.notes}
-TODO: add a short, sourced timeline (launch, major court rulings). Verify dates and holdings against Book Ch 1 and its references before presenting. Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
+TODO: add a short, sourced timeline (the Narmada Bachao Andolan, the World Bank's role, the Supreme Court of India's rulings). Verify dates and figures against Roy (1999) and a second source before presenting; Roy's numbers on displacement are contested, which is itself a point about who counts. Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
 :::
 
 ## Discussion: framing and critical readings
 
-**Read:** Book Ch 1 **Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology" **Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?"
+**Read:** Book Ch 1 **Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology" **Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?" **Cases:** Righter (2005), selections; Roy (1999)
 
 1. Washington and Cheung try to define the term. What does a definition make possible, and what does it close off?
-2. Stapleton et al. ask whose interests the label serves. Apply their question to Moses or to Aadhaar.
+2. Stapleton et al. ask whose interests the label serves. Apply their question to Hetch Hetchy or to the Narmada dams.
 3. Is "public interest data science" a field, a profession, a movement, or a marketing term? What evidence would settle it?
 
 ::: {.notes}
@@ -99,48 +103,63 @@ Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then 
 
 ## Course architecture {.smaller .scrollable}
 
-| Module | Weeks | Lineage | Pressure → value | Genre |
-|---|---|---|---|---|
-| M1 | 3–5 | Journalism | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Law | Exemption → oversight (remedy) | Testimony |
-| M3 | 9–10, 12 | Assurance | Audit-washing → oversight (verification) | Audit |
-| M4 | 13–15 | Planning | Erosion → ownership | Proposal |
-| Closing | 16 | Limits of the framework | n/a | n/a |
+| Module | Weeks | Lineage | Hub work | Pressure → value | Genre |
+|---|---|---|---|---|---|
+| Opening | 1–2 | All | Join | All six, introduced | n/a |
+| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed |
+| M2 | 6–8 | Law | Document | Exemption → oversight (remedy) | Testimony |
+| M3 | 9–10, 12 | Assurance | Verify | Audit-washing → oversight (verification) | Audit |
+| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal |
+| Closing | 16 | Limits of the framework | Apply | n/a | n/a |
 
-- **Every meeting is a hybrid:** about 30 minutes of **seminar** (readings and cases), then about 45 minutes of **lab** (a hands-on tutorial from the course textbook).
+- **Every meeting is a hybrid:** about 30 minutes of **seminar** (readings and cases), then about 45 minutes of **lab** (hands-on work on the Hub).
 - **Tuesday's seminar** takes up the week's framing reading; **Thursday's** takes up the critical reading and the week's cases. Each lab runs in **two parts**: start Tuesday, finish Thursday.
-- Last week of each module: Tuesday's lab becomes a **genre workshop**, and the meeting before the piece is due is a full **studio**.
-- Each module: a national anchor case, a non-US counter-case, and a local case that your portfolio piece uses.
+- Last week of each module: Tuesday's seminar is a **guest practitioner**, Tuesday's lab becomes a **genre workshop**, and the meeting before the piece is due is a full **studio**.
+- Each module: a national anchor case, a non-US counter-case, and a Hub case that your portfolio piece uses. All cases are environmental.
 
 ::: {.notes}
-Emphasize range: each module brings a new case, so students build range across the term; the final project lets them go deep on one. Note: Module 3 straddles spring break (labs before; the audit workshop and studio after). Week 8 is the exception: the Piece 2 studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day.
+Emphasize range and depth: the anchors and counter-cases give range across the term; the Hub gives depth in one place. Module 3 straddles spring break (labs before; the audit workshop and studio after). Week 8 is the exception: the Piece 2 studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day. Guests are not yet confirmed; say "a practitioner of the genre."
+:::
+
+## The Hub: one real project all term {.smaller .scrollable}
+
+The **Colorado Environmental Data Hub** (`CUPIDS-Lab/co-water-data`), an open-source CUPIDS Lab repository under the MIT License:
+
+- A **catalog** of 56 Colorado environmental data sources (water, fire, wind, minerals, pollution, land use), each flagged for **enclosure** and **erosion** and marked with a **verification status**.
+- Four **pipelines** that liberate Colorado water data into tidy, day-level CSV files with provenance: `reservoir-storage`, `streamflow`, `snowpack`, and `climate-stations`.
+- A **governance and responsible-data layer**: contributing guide, code of conduct, roles, a data card, a data management plan.
+- Dated **quality audits**, including one that found a pipeline's documentation said "done" when its check was not.
+- You **collect** (M1), **document** (M2), **verify** (M3), and **sustain** (M4) with it, and **apply** it in the final project.
+
+::: {.notes}
+Show the repository on screen: README, `docs/planning/colorado_environmental_data_sources.json`, `pipelines/`, `docs/governance/`, `docs/responsible-data/`, `audits/qa/`. Scope: students work with the catalog and the four pipelines. The Hub's planned news corpus is out of scope (its ROADMAP blocks ingesting article text or journalist records until its gates are met). TODO: parts of the Hub's README still link to `CUPIDS-Lab/co-environmental-data`; confirm the canonical repository name before class (course-design.md section 9).
 :::
 
 ## The portfolio and the final project {.smaller .scrollable}
 
-Each piece is a **technical artifact** plus a **public text** in the module's genre:
+Each piece is a **technical artifact** plus a **public text** in the module's genre, and **each piece uses the Hub**:
 
-1. **Journalism:** reproduce and extend a published finding with open data and a provenance file; 750-word op-ed for a named local outlet, with a pitch.
-2. **Law:** records from an open records request, turned into a table; about 1,000 words of testimony for a public hearing.
-3. **Assurance:** a disaggregated audit with a manifest and thresholds; an **audit** of 1,000–2,000 words for a named body that can act (scope and criteria, methods, findings, an overall opinion, recommendations).
-4. **Planning:** an erosion evaluation of a federal dataset and a stewardship plan or refusal specification; a **proposal** of 1,000–2,000 words to a named funder or public body to steward or recover the dataset (aims, approach, budget, a data management plan).
+1. **Journalism (collect):** reproduce one finding from a Colorado water story on the instructor's shortlist with Hub pipeline data; extend it with a second catalog source and a provenance file; a 750-word op-ed for a named local outlet, with a pitch.
+2. **Law (document):** water-rights records from Colorado's Decision Support Systems plus the responses to the class's CORA requests, as a documented table; about 1,000 words of testimony for a public hearing.
+3. **Assurance (verify):** audit an agency's data product with Hub data; an **audit** of 1,000–2,000 words for a named body that can act.
+4. **Planning (sustain):** an eroding catalog source, a new pipeline for a catalog source, or the Hub itself: an erosion evaluation and a stewardship plan or refusal specification; a **proposal** of 1,000–2,000 words to a named funder or public body.
 
-**Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre. Due **Thu Apr 29, 11:59 pm**.
+**Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre, applying the Hub. Due **Thu Apr 29, 11:59 pm**.
 
 ::: {.notes}
-Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam. Late work: one letter grade per day without an approved excuse. Ask early. AI use: disclose it in the piece's README (tool and purpose). Final project: optionally, with instructor approval, file a new CORA request (agencies typically have 3 working days to respond, extendable by up to 7). Rubric: to be decided.
+Grading: participation 15%, four pieces at 15% each, final project 25%. No midterm, no final exam. Late work: one letter grade per day without an approved excuse. Ask early. AI use: disclose it in the piece's README (tool and purpose), and in the pull request description for a Hub contribution. Final project: optionally, with instructor approval, file an individual CORA request (agencies typically have 3 working days to respond and can extend by up to 7 more). Rubric: to be decided.
 :::
 
-## Reading responses and book contributions (participation)
+## Reading responses and Hub contributions (participation)
 
 - **Reading responses:** before **each Tuesday**, post a short response (about 150 words) to the week's readings. Tuesday's seminar draws on them. Graded complete/incomplete.
 - **Lab work** committed to your repository is also graded complete/incomplete.
-- The companion textbook is open; we read it and revise it together. Participation includes **required contributions to the course textbook**.
-- **INFO 5871:** graduate students also submit a **major revision of a chapter** of the textbook.
-- In Week 16 you present your contributions at the **book showcase**.
+- **Hub contributions:** participation includes **required pull requests to the Hub**, reviewed under its contributing guide, code of conduct, roles, and code owners.
+- Hub pull requests are **public** (MIT License). If you have concerns about public attribution, email the instructor.
+- **INFO 5871:** graduate students also submit a **major revision of a chapter** of the course textbook.
 
 ::: {.notes}
-TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here. TODO: show the book's repository and its contribution conventions (the book's `claude.md`) on screen. TODO: confirm how contributions will be tracked before class.
+Details of what counts as a Hub contribution (how many, what size, unmerged pull requests) are still to be decided; say the instructor will announce them, and do not state a policy. Point to the Hub contributions handout (handouts/common/hub-contributions.qmd) and the graduate chapter revision handout (handouts/common/graduate-chapter-revision.qmd). TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here.
 :::
 
 ## Logistics
@@ -156,26 +175,48 @@ TODO: confirm the communication channel (Canvas announcements, email, or another
 
 ## Lab: start the setup handout
 
-**Goal:** by Tuesday, every tool the course uses runs on your laptop.
+**Goal:** by Tuesday, every tool the course uses runs on your laptop, and you have run one Hub pipeline.
 
-1. **Python 3.11 or newer** in its own environment (Anaconda or `uv`; the handout explains both).
-2. **Jupyter**, with a first request that identifies itself.
+1. **Python 3.11 or newer** (the Hub's pipelines require it) and **`uv`**, which the Hub uses for pinned environments.
+2. **Jupyter**.
 3. **git**, plus GitHub Desktop or the `gh` CLI; tell git who you are.
 4. A free **GitHub account**.
 5. **Quarto 1.4 or newer**.
-6. Three repositories on your laptop: the textbook (your fork), the course repository, and your portfolio repository.
+6. Your **portfolio repository** and a **clone of the Hub**.
+
+[Setup handout](../../handouts/common/setup.qmd)
 
 ::: {.notes}
-Follow the order of the setup handout (handouts/common/setup.qmd); do not improvise a different order. Work the help queue: PATH and authentication problems first, because nothing else works until git does. Students who finish early help a neighbor, then start on section 6.
+Follow the order of the setup handout; do not improvise a different order. Work the help queue: PATH and authentication problems first, because nothing else works until git does. Students who finish early help a neighbor, then move to the Hub demo run.
+:::
+
+## Lab: run a Hub pipeline in demo mode {.smaller .scrollable}
+
+Demo mode runs offline: it seeds one site from a test fixture and runs all five stages.
+
+```bash
+git clone https://github.com/CUPIDS-Lab/co-water-data.git
+cd co-water-data/pipelines/snowpack
+uv sync                                            # pinned environment from uv.lock
+uv run python -m snowpack.pipeline --mode demo --fresh
+```
+
+- You should see five stages: `[1/5] retrieve` … `[5/5] publish`.
+- The output is `data/processed/snowpack.csv` (one row per site, date, and variable) and `data/processed/provenance.csv`.
+- **Checkpoint:** open the CSV; name its columns and one row's `site_name`, `variable`, and `unit`.
+
+::: {.notes}
+Verified in December 2026: the demo run writes a 12-row CSV for one SNOTEL site (Park Cone). The same pattern works for the other pipelines (`streamflow.pipeline`, `reservoir.pipeline`, `climate_stations.pipeline`). Do not commit anything to the Hub today. After a run, `git status` in the Hub may show a modified `uv.lock` and a deleted `data/original/.gitkeep`: these are side effects of `uv sync` and `--fresh`, not your changes. Leave them out of any pull request.
 :::
 
 ## Lab checkpoint
 
-- [ ] `python3 --version` prints 3.11 or newer
+- [ ] `python3 --version` prints 3.11 or newer, and `uv --version` prints a version
 - [ ] `jupyter lab` (or `jupyter notebook`) opens
 - [ ] `git --version` prints a version, and `git config user.name` is set
 - [ ] You can sign in to GitHub
 - [ ] `quarto --version` prints 1.4 or newer
+- [ ] The snowpack demo run finished all five stages
 
 Anything left unchecked: finish it before Tuesday, using the handout's troubleshooting section, or bring it to office hours.
 
@@ -185,12 +226,14 @@ TODO: confirm how students report setup problems before Tuesday (office hours, a
 
 ## Exit ticket
 
-> In one or two sentences: name one decision made "in the public interest" that affected you or your community. Who made it, and who was not asked? Then list any setup step still failing.
+> In one or two sentences: name one decision about water, air, or land made "in the public interest" that affected you or your community. Who made it, and who was not asked? Then list any setup step still failing.
 
 ## Before next time (Tue Jan 12)
 
-- **Complete the setup handout.** Tuesday's lab starts with git, GitHub, Quarto, and a first API request.
+- **Complete the setup handout**, including the Hub demo run.
 - **Read:** Book Ch 2.
 - **Read (framing):** Keegan (2026), "Public interest data infrastructuring," introduction through the framework.
-- **Supplementary:** Plantin, Lagoze, Edwards, and Sandvig (2016), "Infrastructure studies meet platform studies."
+- **Supplementary:** Edwards (2010), *A Vast Machine*, selections.
+- **Hub case:** The Water Desk (2020), "The Colorado River is awash in data vital to its management, but making sense of it all is a challenge."
+- **Hub:** skim `README.md` and `docs/responsible-data/INSTALLED-BASE.md`.
 - **Post your reading response** (about 150 words) before class.

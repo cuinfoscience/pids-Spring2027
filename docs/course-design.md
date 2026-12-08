@@ -582,6 +582,10 @@ Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its 
 - [ ] Decide what the required Hub contributions consist of (how many pull requests, what size, what counts when a pull request is not merged). Coordinate the review load with the Hub's `ROLES.md` and `CODEOWNERS`, and seed enough good first issues for the class (as of December 2026, open examples include verifying the catalog's `needs_followup` sources, normalizing licenses, and defining acronyms).
 - [ ] Decide how students get API keys (the climate-stations pipeline effectively needs a CDSS key; keyless CDSS pulls are throttled), or which labs run in demo mode.
 - [ ] Re-check the status of USGS's retirement of its legacy NWIS web pages and APIs before Module 4.
+- [ ] Before Week 3, check whether the Hub's streamflow pipeline still calls the legacy USGS `waterservices` API. If USGS has retired it, the Week 3 lab needs a fallback source.
+- [ ] The Palisade gauge in the Week 3 Hub case (USGS 09106150) is not in the streamflow pipeline's site seed. Add it to the Hub, or use it as a student's first pull request.
+- [ ] In the Hub, `uv sync` rewrites the committed `uv.lock` files and `--fresh` deletes tracked `.gitkeep` files. Fix this in the Hub before the term, or keep the warning in the labs that tells students not to commit these files.
+- [ ] Post the reference NRCS basin reports and dates for the Week 9 audit lab.
 - [ ] Confirm the Hub's canonical repository name and URL; parts of its README still link to `CUPIDS-Lab/co-environmental-data`.
 - [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created).
 - [ ] Decide the final-project rubric.

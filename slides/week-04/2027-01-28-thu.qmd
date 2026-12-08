@@ -7,153 +7,161 @@ subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism"
 
 By the end of class you can:
 
-1. Explain enclosure as a shift in *who can observe*, using the Reddit and Pushshift timeline.
-2. Contrast that US platform-access story with the EU Digital Services Act's Article 40 researcher-access regime.
-3. Ingest, clean, and document a city dataset without destroying the original (Book Ch 3).
-4. **Browse Boulder County's Public Records Archive** and shortlist released CORA requests for Piece 2.
+1. Explain enclosure as a shift in *who can observe*, using PurpleAir's 2023 API pricing.
+2. Contrast it with the US embassy air-quality feeds in China (#BeijingAir), where publishing data changed what a government measured.
+3. Collect a second catalog source to extend your Piece 1 finding, with a provenance file.
+4. Draft the class's CORA requests to water bodies, to be filed by **Fri Jan 29**.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: Reddit's API pricing and the end of Pushshift (US) |
-| 10 | Case: EU Digital Services Act Article 40 researcher access (non-US) |
-| 10 | Discussion: does a legal right of access fix enclosure? |
-|  | **Lab, part 2 (45 min): a city dataset; preview Module 2** |
-| 20 | Ingest, clean, and document a city dataset (Ch 3) |
-| 5 | Preview Module 2: Boulder County's Public Records Archive |
-| 15 | Browse the archive and shortlist released requests |
+| 10 | Case: PurpleAir's API pricing (US) |
+| 10 | Case: US embassy air-quality feeds and China's PM2.5 monitoring (non-US) |
+| 10 | Discussion: who owns what a sensor sees? |
+|  | **Lab, part 2 (45 min): collect a second source; draft the CORA requests** |
+| 20 | Collect your second catalog source, with a provenance file |
+| 5 | Preview Module 2: records requests, and request metadata as data |
+| 15 | Draft the class's CORA requests to water bodies |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5), with a hand-off to M2
-- **Cases:** Reddit and Pushshift (US); DSA Article 40 (EU); a Boulder or Denver dataset (Piece 1); Boulder County's Public Records Archive (preview of Module 2)
-- **Pressure → value:** **Enclosure** → Openness; the archive previews Exemption → Oversight
-- **Genre:** op-ed (Piece 1); today finishes the "responsibly collected open data, with a provenance file" half
-- **Piece 1 due:** **Fri Feb 5, 11:59 pm** · **Piece 2 due:** Fri Feb 26
+- **Hub work:** **collect**; the CORA requests preview Module 2's **document**
+- **Cases:** PurpleAir's API pricing (US enclosure case); US embassy feeds and #BeijingAir (non-US counter-case); your second catalog source (Hub case)
+- **Pressure → value:** **Enclosure** → Openness; the CORA requests preview Exemption → Oversight
+- **Genre:** op-ed (Piece 1); today finishes the "extend with a second catalog source, with a provenance file" half
+- **Due:** **class CORA requests filed Fri Jan 29** · **Piece 1 due Fri Feb 5** · Piece 2 due Fri Feb 26
 
-## US case: Reddit API pricing and the end of Pushshift
+## US case: PurpleAir's API pricing
 
 ::: {.case-us}
-- Pushshift archived Reddit from 2015 and served it to researchers for free.
-- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (Book Ch 3 timeline).
-- Loss of *new* and *old* data at once: the archive lost the credential it needed to keep serving what it had collected.
-- The same year, Reddit licensed data for model training to a large firm.
-- Prompt: **Is this a business decision or an openness failure? Who decides which description sticks?**
+- PurpleAir sells low-cost air-quality sensors; owners host them, and the readings appear on a public map.
+- In May 2023, PurpleAir announced points-based billing for its API (PurpleAir 2023).
+- Data that many people collected became data that researchers and newsrooms pay to read in bulk.
+- Prompt: **Who owns the readings from a sensor you bought and host on your porch? Is pricing an openness failure, or the cost of keeping the service alive?**
 :::
 
 ::: {.notes}
-TODO: verify month-level dates and the licensing deal against Book Ch 3 references before class. Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing (a Week 13 reading).
+Source: PurpleAir (2023), "API Pricing," PurpleAir Community forum, May 24, 2023. TODO: confirm the current terms (free allowances, pricing for researchers) before class; do not state prices until verified. PurpleAir is not in the Hub's catalog; ask whether it should be, and how its enclosure flag would read. Connect to Bruns (2019): the same APIcalypse pattern, in environmental data.
 :::
 
-## Non-US case: EU Digital Services Act, Article 40
+## Non-US case: US embassy feeds and #BeijingAir
 
 ::: {.case-nonus}
-- A legal route for vetted researchers to request data from very large online platforms for research on systemic risks.
-- Turns researcher access from goodwill into a regulated obligation, with vetting and conditions.
-- Questions it raises: who counts as a "vetted researcher"? Who is left out (journalists, community groups, researchers outside the EU)?
-- Prompt: **Does a legal right of access fix enclosure, or reallocate it to credentialed insiders?**
+- The US Embassy in Beijing posted hourly fine-particle (PM2.5) readings from its own monitor on Twitter (#BeijingAir).
+- The readings often disagreed with official descriptions of the air; China later expanded its own PM2.5 monitoring and publication.
+- Jha and La Nauze (2022) link US embassy air-quality monitoring to later health benefits in host cities.
+- Prompt: **Here, publishing data opened what a government had kept narrow. When does one independent sensor have that power, and when does it not?**
 :::
 
 ::: {.notes}
-TODO: verify the current implementation status of Article 40 (delegated act, data access portal) as of January 2027 and update this slide. TODO: if possible, show one sentence of the article's text on screen with citation.
+Source: Jha and La Nauze (2022), PNAS. TODO: verify the start date of #BeijingAir and the timing of China's PM2.5 expansion from a cited source, and confirm the paper's design and main estimate before putting any number on the slide. Contrast with PurpleAir: one case closes access to community data; the other opens access through a single foreign monitor.
 :::
 
 ## Discussion: the enclosure cases
 
-1. Bruns (2019) described the APIcalypse. Is Reddit's 2023 change the same story, or a new one?
-2. If the DSA gives vetted researchers access, should journalists get the same? Who vets them?
-3. Your Piece 1 data come from a city, not a platform. What would enclosure of your source look like, and how would you notice?
+1. Bruns (2019) described the APIcalypse for social media. Is PurpleAir's pricing the same story in environmental data, or a different one?
+2. The embassy feed worked because it was public and simple. What would it take for a Colorado community's sensors to have the same effect?
+3. Your Piece 1 data come from a public agency. What would enclosure of your source look like, and how would you notice? (Check its `enclosure_flag` and `erosion_flag`.)
 
 ::: {.notes}
-No new reading this Thursday; the discussion draws on Bruns (2019) and Zong and Matias (2024) from last week. Small groups, one prompt each, 5 minutes; 5 minutes report-out.
+No new framing reading this Thursday; the discussion draws on Bruns (2019) and Zong and Matias (2024). Small groups, one prompt each, 5 minutes; 5 minutes report-out.
 :::
 
 ## Lab goal, part 2
 
-- **Part 1 (Tuesday):** `robots.txt`, terms of service, and a tested `polite_get()` scraper.
-- **Part 2 (today):** ingest, clean, and document the city dataset; then preview Module 2 in the Public Records Archive.
-- **Checkpoint 0:** your raw city file is in `data/raw/` and loads with `dtype=str`.
+- **Part 1 (Tuesday):** license, `robots.txt`, terms, keys, and a tested polite fetch for your second catalog source.
+- **Part 2 (today):** collect it, save the raw response untouched, and write its provenance; then draft the class's CORA requests.
+- **Checkpoint 0:** Tuesday's notes on license, `robots.txt`, terms, and key are committed.
 
-::: {.notes}
-TODO: link the handout on Boulder County's released CORA records (handouts/module-2/cora-boulder-county.qmd) from the course site before class.
-:::
+[Lab handout, Week 4](../../handouts/labs/lab-week-04.qmd)
 
-## Ingest, clean, document (Book Ch 3) {.smaller .scrollable}
+## Collect with provenance {.smaller .scrollable}
 
-1. **Ingest:** run your scraper or downloader; save the raw file untouched in `data/raw/`, with the retrieval date in the provenance file.
-2. Read everything as strings first (`dtype=str`, `keep_default_na=False`).
-3. Snake-case column names; parse dates with `errors="coerce"` and **count** the failures.
-4. Clean currency into a new column; keep `amount_raw`. Normalize names into `contributor_clean`; keep `contributor`.
-5. Save the cleaned table to `data/clean/`.
-6. **Checkpoint 1:** README with the six sections (what, provenance, what was done, columns, license, citation); note anything the portal does not tell you.
+1. Fetch with Tuesday's polite session; save the **raw** response untouched in `data/original/`.
+2. Write a provenance row with the Hub's own format (`co_pipeline_core.provenance`): source, URL, retrieval time, sha256, license, parser.
+3. Parse and tidy into a new file; never edit the raw file.
+4. **Checkpoint 1:** raw file, tidy file, and `data/provenance.csv` committed; the tidy data joins to your Piece 1 number by place and date.
 
 ```python
-df["amount_raw"] = df["amount"]
-df["amount"] = (df["amount"].str.replace(r"[\$,]", "", regex=True)
-                .replace("", pd.NA).astype("Float64"))
-df["date"] = pd.to_datetime(df["date"], format="%m/%d/%Y", errors="coerce")
-df["date"].isna().sum()   # report this number in your README
+# Path, url, and r come from Tuesday's polite fetch
+from datetime import datetime, timezone
+from co_pipeline_core.provenance import ProvenanceRecord, sha256_file, write
+
+raw = Path("data/original/cdss_station.json")
+raw.parent.mkdir(parents=True, exist_ok=True)
+raw.write_bytes(r.content)
+rec = ProvenanceRecord(
+    source="dwr_cdss", vintage="current", source_url=url,
+    retrieved_at=datetime.now(timezone.utc).isoformat(),
+    sha256=sha256_file(raw), extraction_quality="clean", extraction_notes="",
+    parser_module="labs/week-04/collect.py", source_license="Public/as-is (see catalog)")
+write([rec], Path("data/provenance.csv"))
 ```
 
 ::: {.notes}
-Three habits from Ch 3: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice inline. A gap in the portal's documentation (no versioning, no changelog, undocumented codes) is evidence for the op-ed.
+Verified in December 2026 inside `pipelines/streamflow` with `uv run python`. The columns match the Hub's own `provenance.csv`, so a classmate can read both the same way. Habits from Book Ch 3: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice. A gap in the source's documentation is evidence for the op-ed.
 :::
 
-## Preview Module 2: the Public Records Archive
+## Preview Module 2: records by request
 
-- Boulder County posts records it has **already released** under CORA in the **Public Records Archive** of its Open Records Center.
-- **We do not file new CORA requests** today or in Module 2. For Piece 2, the suggested source is one or more requests someone else filed and the county already answered.
-- The archive's request and response metadata (office, dates requested and closed, outcome, redactions, exemptions cited, fees) is **data in its own right**.
-- Board of County Commissioners agendas, minutes, and packets, and budget documents, can supplement the archive.
+- Some Colorado water records are not online at all; the catalog flags them "records-request only" or "partial."
+- The **Colorado Open Records Act (CORA)** lets anyone request public records.
+- The class files a small number of **shared CORA requests** to water bodies by **Fri Jan 29**; every student uses the responses in Module 2 and Piece 2.
+- The request and response **metadata** (dates, outcome, exemptions cited, fees) is data too.
+
+[Class CORA requests handout](../../handouts/module-2/cora-requests.qmd)
 
 ::: {.notes}
-Portal: https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx (county CORA page: https://bouldercounty.gov/records/colorado-open-records-act/). TODO: before class, confirm the Public Records Archive is still public and has enough released requests for the class, and shortlist candidate requests (course-design.md section 9). TODO: verify how the archive is searched and what each archived entry displays, and demo it live. Filing a new CORA request is only an optional final-project activity, with instructor approval.
+Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses should arrive by about Feb 12, before the Week 7 lab. TODO: decide the targets (confirm each is subject to CORA), who files, and who pays fees before class (course-design.md section 9); announce them here.
 :::
 
-## Browse and shortlist {.smaller .scrollable}
+## Draft the class's CORA requests {.smaller .scrollable}
 
-1. Open the Public Records Archive in the Boulder County Open Records Center.
-2. Search and browse for requests about a data system, a vendor, a policy, or a program the county runs or buys.
-3. Prefer requests with released records you can turn into a table, and some trace of process (an extension, a fee, a redaction).
-4. Shortlist **two or three** requests. For each, record: request identifier, office, dates requested and closed, outcome, exemptions cited, fees, URL.
-5. Note what the archive does **not** show; a missing field is a finding.
-6. **Checkpoint 2:** `labs/week-04/records-shortlist.md` lists your candidates with their metadata.
+In groups, draft one request each. For each draft:
+
+1. **Who:** the water body and its records custodian (from its CORA page).
+2. **What:** the records, described as specifically as you can (subject, office, date range).
+3. **Form:** ask for electronic, machine-readable copies where they exist.
+4. **Why it matters:** which Hub source or catalog gap it fills, and which Piece 2 question it serves.
+5. **Fees and timing:** what you will ask about fees; when you expect a response.
+6. **Checkpoint 2:** your group's draft posted where the instructor says; the class picks the requests to file.
 
 ::: {.notes}
-Steer students away from requests about a private individual's personal matter; Piece 2 is about how the county governs. Students commit to their request(s) by part 1 of the Week 6 lab (Tue Feb 9), where the metadata goes into the SQLite tracker from Book Ch 7. If time runs short, students finish the shortlist as homework before Week 6.
+Steer away from records about a private individual; Piece 2 is about how water is governed. Keep drafts short: a specific request is answered faster and costs less. The instructor (or the agreed filers) files the final requests by Fri Jan 29 and shares the request text, dates, and any reference numbers with the class.
 :::
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-04/
-git commit -m "week 04: cleaned city dataset, README; records shortlist"
+git add labs/week-04/ data/original/ data/provenance.csv
+git commit -m "week 04: collect <source id> with provenance"
 git push
 ```
 
-- Push by end of day. Do **not** commit secrets, tokens, or personal data you did not need.
-- Commit your records shortlist without requesters' names or other personal information.
+- Push by end of day. Do **not** commit secrets, tokens, cache files, or personal data you did not need.
 
 ## Common pitfalls
 
-- Editing the raw file in a spreadsheet program; overwriting `amount` without keeping `amount_raw`.
-- Dropping rows with bad dates instead of flagging them.
-- Shortlisting a request with nothing tabular in it; check the released files, not only the request text.
-- Forgetting to record the archive URL and the retrieval date.
+- Overwriting the raw response when you clean it; keep the original untouched.
+- A provenance row written by hand, with no sha256 or retrieval time.
+- A second source that cannot be joined to your first (different place, different dates); check before you write the op-ed.
+- A CORA draft so broad that it invites a large fee or a long extension.
 
 ## Exit ticket
 
-> Paste one shortlisted request's metadata (office, dates, outcome, one-line description) and the URL or file path of your cleaned city dataset.
+> Paste your provenance row for the second source, and one sentence on what your group's CORA request asks for.
 
 ## Before next time (Tue Feb 2)
 
 - **Read:** Book Ch 14.
-- **Read (framing):** The OpEd Project handbook, selections.
-- **Read (critical):** Tressie McMillan Cottom, *Thick*, selections.
+- **Read (framing):** The OpEd Project, "Op-ed writing: the basics."
+- **Read (critical):** McMillan Cottom (2019), *Thick*, selections.
+- **Cases:** Shearston (2025), The Conversation, "Colorado is tackling air pollution in vulnerable neighborhoods by regulating 5 air toxics"; Wichmann (2016), The Conversation, "Africa has an air pollution problem but lacks the data to tackle it."
 - **Post your reading response** (about 150 words) before class.
-- Read one recent op-ed in Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun; bring the link.
-- Piece 1: finish the reproduction and the open-data extension so Tuesday you can outline the argument.
+- Read one recent op-ed in a Colorado outlet (for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun); bring the link.
+- Piece 1: finish the reproduction and the extension so Tuesday you can outline the argument.

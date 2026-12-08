@@ -1,6 +1,6 @@
 ---
 title: "Public interest data infrastructuring"
-subtitle: "Week 2 · Tue January 12, 2027 · Opening: the contested public interest"
+subtitle: "Week 2 · Tue January 12, 2027 · Opening: the contested public interest, rescue, and liberation"
 ---
 
 ## Today's goals
@@ -8,9 +8,9 @@ subtitle: "Week 2 · Tue January 12, 2027 · Opening: the contested public inter
 By the end of class you can:
 
 1. Define **enclosure, exemption, and erosion**, and **openness, oversight, and ownership**, and say which pressure each value pushes back against.
-2. Name the six **installed-base** elements and diagnose which are missing in a short scenario.
-3. Map the professional lineages onto the four modules.
-4. Commit, push, and render a Quarto document, and make a first request to the Wikimedia pageviews API (Book Ch 1).
+2. Name the six **installed-base** elements and diagnose which are missing for a real Colorado data source.
+3. Map the professional lineages onto the four modules and their Hub work, and explain why environmental data is infrastructure.
+4. Load the Hub's source catalog, read a source's enclosure and erosion flags, and make a first request to one source's API.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -18,21 +18,24 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 10 | Three pressures and three values |
-| 10 | The installed base: six elements; a quick diagnosis |
-| 10 | Five lineages, four modules; discussion of Keegan (2026), drawing on your reading responses |
+| 10 | The installed base: six elements; the Hub's `INSTALLED-BASE.md`; a quick diagnosis |
+| 10 | Environmental data as infrastructure; lineages and modules; discussion of Keegan (2026), Edwards (2010), and The Water Desk (2020), drawing on your reading responses |
 |  | **Lab, part 1 (45 min): first request** |
-| 5 | Setup check: git, GitHub, Quarto, Python |
-| 15 | git, GitHub, and Quarto: a first rendered commit |
-| 20 | The Wikimedia pageviews API (Ch 1 tutorial) |
+| 5 | Setup check: the Hub demo run from Thursday |
+| 15 | Load the catalog; count sources by tier, theme, and flag |
+| 10 | Read one source's flags, license, and links |
+| 10 | A first request to one source's API |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** Opening (Weeks 1–2)
+- **Hub work:** **join**: today you read the Hub's catalog; Thursday you open your first pull request
+- **Hub case:** The Water Desk (2020): Colorado River data is plentiful but hard to make sense of; the Hub's `README.md` and `INSTALLED-BASE.md`
 - **Pressure → value:** all three pressures and all three values, introduced today
 - **Genre:** none yet
-- **Lab:** first request (part 1 today); a minimum viable installed base and an introduction pull request (part 2, Thursday)
+- **Lab:** first request (part 1 today); rescue and liberate, and a first Hub pull request (part 2, Thursday)
 - **Due next:** reading responses before **each Tuesday** (about 150 words); Piece 1 due **Fri Feb 5**
 
 ::: {.notes}
@@ -41,13 +44,14 @@ Reading responses are graded complete/incomplete as part of participation. Thank
 
 ## Three pressures
 
-- **Enclosure: who can observe?** Access to data about public life is withdrawn, priced, or gated (API shutdowns, paywalls, retired datasets).
-- **Exemption: who must answer?** Systems that act on the public are carved out of disclosure and accountability (trade secrecy, procurement terms, statutory carve-outs, sheer fragmentation).
-- **Erosion: what can be remembered?** Evidence dissolves through link rot, deprecation, and reorganization; *project time* outlasts nobody.
+- **Enclosure: who can observe?** Access to data is withdrawn, priced, or gated (API shutdowns, paywalls, login walls, records available only by request).
+- **Exemption: who must answer?** Systems that act on the public are carved out of disclosure and accountability (statutory carve-outs, trade secrecy, self-reporting regimes).
+- **Erosion: what can be remembered?** Evidence dissolves through removal, link rot, deprecation, and lost funding.
+- In the Hub's catalog: a water district whose data is "records-request only" (enclosure); a federal environmental justice tool removed in February 2025 (erosion).
 - Question to pose: **Which pressure have you personally run into?**
 
 ::: {.notes}
-Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth. TODO: add one image per pressure (for example: an API pricing announcement, a heavily redacted records release, a 404 page on a government site). Use images you can source and license.
+Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth. The catalog examples are `water-local-secwcd` (enclosure_flag "yes": "No machine-readable open data; records-request only") and `pollution-fed-epa-ejscreen-removed` (erosion_flag "yes"). Show the two records in the JSON file. TODO: add one image per pressure that you can source and license.
 :::
 
 ## Three values
@@ -78,41 +82,66 @@ Stress that each value is defined operationally in this course. "Openness" as a 
 Source: Book Ch 2, following Keegan (2026) and Star and Ruhleder (1994) on the installed base. Mapping to values (Book Ch 2): openness ~ linkability, interpretability, part of continuity; oversight ~ safe scrutiny, authority; ownership ~ remedy and stewardship of continuity.
 :::
 
-## Diagnose it: a five-star open data portal
+## The Hub's own installed base
 
-A city publishes dozens of datasets nightly on a vendor-hosted portal.
+The Hub's `docs/responsible-data/INSTALLED-BASE.md` turns the same framework into **repository requirements**:
 
-- Linkability and interpretability: strong within each dataset.
-- Continuity: the vendor contract is rebid every few years; URLs change with the vendor.
-- Safe scrutiny: untested. Authority: spread across departments. Remedy: none.
-- Prompt: **Which elements would you fix first, and who would have to agree?**
+- "Enclosure → Openness," "Exemption → Oversight," "Erosion → Ownership," each tied to files and practices in the repository.
+- Six elements as requirements: jurisdictional linkability; provenance-in-practice; stewardship continuity; legitimate visibility / tiered access; contestable oversight; remedy / escalation.
+- Prompt: **Compare the Hub's six names with the six in Book Ch 2. What changed when the framework became a to-do list for a repository?**
 
 ::: {.notes}
-This scenario is adapted from Book Ch 2 (the installed base). Run it as a 3-minute pair exercise. Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
+Put the file on screen. Point out that it says the Hub is "unusually on-point" for the framework: its subject is Colorado environmental data that is eroding and enclosing, so the values are both its duties and its topic. Students read this file for today.
 :::
 
-## Lineages and modules {.smaller}
+## Diagnose it: USGS streamflow data
 
-| Lineage | What it already solved | Module and genre |
+The Hub catalog's record for **USGS NWIS** (`water-fed-usgs-nwis`):
+
+- Linkability and interpretability: strong (stable site numbers; documented parameters).
+- Enclosure flag: "no" ("Open, public domain").
+- Erosion flag: "yes": legacy web pages retired, and the legacy APIs "slated for retirement late 2026/early 2027." The data persists, "but old URLs/APIs break."
+- Safe scrutiny, authority, remedy: what would you need to know?
+- Prompt: **Which element fails first when an API is retired, and who has to act?**
+
+::: {.notes}
+Quotes are from the record's `erosion_flag.note` in the catalog (compiled June 2026). Run as a 3-minute pair exercise. Tie forward: the Hub's streamflow pipeline pulls from this source, and the erosion is a live risk for our own labs (course-design.md section 9 asks to re-check the USGS retirement before Module 4).
+:::
+
+## Environmental data as infrastructure
+
+- Edwards (2010): knowledge of the climate depends on a vast, aging network of instruments, records, and models; moving data across it takes work ("data friction").
+- The Water Desk (2020): the Colorado River is "awash in data," but making sense of it is a challenge: many agencies, many formats, many gaps.
+- The Hub is one answer: a catalog of where the data lives, and pipelines that liberate four water datasets into one documented form.
+- Prompt: **Who pays the friction cost today: agencies, reporters, water users, or the public?**
+
+::: {.notes}
+Edwards (2010), selections; TODO: name the pages once chosen (course-design.md section 9). Keep this to 3 minutes and move to the lineage map.
+:::
+
+## Lineages, modules, and Hub work {.smaller}
+
+| Lineage | What it already solved | Module, Hub work, genre |
 |---|---|---|
-| Journalism | Verification, provenance, publishing under threat | M1 · Op-ed |
-| Law | Rights, duties, discovery, remedy | M2 · Testimony |
-| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · Audit |
-| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Proposal |
+| Journalism | Verification, provenance, publishing under threat | M1 · Collect · Op-ed |
+| Law | Rights, duties, discovery, remedy | M2 · Document · Testimony |
+| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · Verify · Audit |
+| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Sustain · Proposal |
 
-- Each module: pressure → lineage → value → genre.
-- Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
+- Each module: pressure → lineage → value → genre, practiced on the Hub.
+- Keegan (2026) speculative cases: *mining municipal archives* (M1), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
 
 ::: {.notes}
 The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance. Present this slide in 2 minutes; spend the rest of the block on the discussion slide.
 :::
 
-## Discussion: framing and supplementary readings
+## Discussion: framing, supplementary, and Hub case
 
-**Framing:** Keegan (2026), introduction through the framework **Supplementary:** Plantin et al. (2016), "Infrastructure studies meet platform studies"
+**Framing:** Keegan (2026), introduction through the framework **Supplementary:** Edwards (2010), selections **Hub case:** The Water Desk (2020)
 
-1. Keegan argues that values become durable only in an installed base. What is lost if we treat "public interest" as a property of a dashboard or model instead?
-2. Plantin et al. contrast infrastructures and platforms. Is a city open data portal an infrastructure or a platform? Why does the answer matter for continuity?
+1. Keegan argues that values become durable only in an installed base. What is lost if we treat "public interest" as a property of a dashboard or a dataset instead?
+2. The Water Desk describes too much data, not too little. Is that an enclosure problem, an erosion problem, or something the framework misses?
+3. The Hub's `INSTALLED-BASE.md` applies the framework to itself. Is that accountability, or a checklist that looks like it?
 
 ::: {.notes}
 No critical reading is assigned for today; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16. Draw on two or three reading responses to open the discussion.
@@ -120,79 +149,86 @@ No critical reading is assigned for today; play devil's advocate. Ask: is "infra
 
 ## Lab goal: a first request
 
-Get the toolchain working end to end, then make one well-behaved request to a public API.
+Read the Hub's catalog as data, then make one well-behaved request to a source it lists.
 
-- **Today (part 1):** git, GitHub, and Quarto; the Wikimedia pageviews API (Book Ch 1).
-- **Thursday (part 2):** a minimum viable installed base (Book Ch 2); an introduction pull request.
-- **Checkpoint 0:** `python3 --version`, `git --version`, `quarto --version` all print a version.
+- **Today (part 1):** load the catalog; find a source's enclosure and erosion flags; make a first request to its API.
+- **Thursday (part 2):** rescue an at-risk source with the Wayback Machine; read the Hub's contributing rules; open a first pull request.
+- **Checkpoint 0:** Thursday's snowpack demo run finished; `uv --version` and `git --version` print versions.
 
-::: {.notes}
-TODO: confirm how students get their course repository (GitHub Classroom, template repository, or fork) and match the setup handout. Have TAs or early finishers circulate to fix PATH and authentication problems first; nothing else works until git does.
-:::
-
-## Lab steps: git, GitHub, Quarto {.smaller .scrollable}
-
-1. `git clone` your course repository; `cd` into it.
-2. Create a branch: `git switch -c week-02`.
-3. Create `labs/week-02/first-render.qmd` with a title and one paragraph; run `quarto render labs/week-02/first-render.qmd`.
-4. `git add`, `git commit -m "week 02: first render"`, `git push -u origin week-02`.
-5. **Checkpoint 1:** your commit is visible on GitHub.
-
-```bash
-git switch -c week-02
-quarto render labs/week-02/first-render.qmd
-git add labs/week-02/first-render.qmd
-git commit -m "week 02: first render"
-git push -u origin week-02
-```
+[Lab handout, Week 2](../../handouts/labs/lab-week-02.qmd)
 
 ::: {.notes}
-TODO: confirm the folder layout (`labs/`) against the setup handout and the course repository template. Common GitHub auth issue: HTTPS password prompts. Point students to the setup handout's authentication section (SSH key or credential manager).
+Work in your portfolio repository (a notebook such as `labs/week-02/catalog.ipynb`); read the catalog from your Hub clone. TODO: confirm how students get portfolio repositories (GitHub Classroom or self-created; course-design.md section 9) and match the setup handout.
 :::
 
-## Lab steps: Wikimedia pageviews (Book Ch 1) {.smaller .scrollable}
+## Lab steps: load the catalog {.smaller .scrollable}
 
-1. Set a `User-Agent` that names you and the course; use a timeout; call `raise_for_status()`.
-2. Fetch monthly pageviews for "Public interest" on English Wikipedia.
-3. Write `fetch_pageviews()` and repeat for Spanish ("Interés_público") and Hindi editions.
-4. Concatenate, plot, save `ch01_pageviews.png`.
-5. **Checkpoint 2:** a three-line plot. Write two sentences on what the data can and cannot tell you.
+1. From your Hub clone, load `docs/planning/colorado_environmental_data_sources.json`; the records are under `"sources"`.
+2. Flatten it with `pd.json_normalize`; nested flags become columns such as `enclosure_flag.status`.
+3. Count sources by `tier`, by theme (`themes` is a list: explode it first), and by flag.
+4. **Checkpoint 1:** 56 sources; a cross-table of enclosure status by erosion status.
 
 ```python
-HEADERS = {"User-Agent": "PIDS-Spring2027 (you@colorado.edu)"}
-url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
-       "en.wikipedia/all-access/user/Public_interest/monthly/"
-       "2020010100/2024123100")
-r = requests.get(url, headers=HEADERS, timeout=30)
-r.raise_for_status()
-items = r.json()["items"]
+import json
+import pandas as pd
+
+cat = json.load(open("co-water-data/docs/planning/colorado_environmental_data_sources.json"))
+src = pd.json_normalize(cat["sources"])
+src["tier"].value_counts()
+src.explode("themes")["themes"].value_counts()
+pd.crosstab(src["enclosure_flag.status"], src["erosion_flag.status"])
+src[src["enclosure_flag.status"] != "no"][["id", "enclosure_flag.note"]]
 ```
 
 ::: {.notes}
-Practical point from Ch 1: keep the `Response` object around; calling `.json()` on an error page hides the status code. Discussion hook: the three articles are not translations of one concept; publics have different calendars. If time runs short, steps 3–4 finish at the start of Thursday's lab.
+Verified in December 2026: 56 sources (25 federal, 15 state, 16 local_regional); 2 with enclosure "yes" and 19 "partial"; 3 with erosion "yes"; 9 with `verification_status` "needs_followup". The schema is in the Hub's `docs/reference/DATA-DICTIONARY.md`. Adjust the path to wherever students cloned the Hub.
+:::
+
+## Lab steps: a first request {.smaller .scrollable}
+
+1. Pick one source with an API in `links.api` or `links.documentation`; read its `license`, `enclosure_flag`, and `erosion_flag`.
+2. Set a `User-Agent` that names you and the course; use a timeout; call `raise_for_status()`.
+3. Make **one** small request. The example asks Colorado's DWR/CDSS for one surface-water station.
+4. **Checkpoint 2:** a 200 response, and two sentences on what the catalog's flags told you before you made the request.
+
+```python
+import requests
+
+HEADERS = {"User-Agent": "PIDS-Spring2027 class lab (you@colorado.edu)"}
+url = "https://dwr.state.co.us/Rest/GET/api/v2/surfacewater/surfacewaterstations/"
+r = requests.get(url, params={"format": "json", "abbrev": "COLCAMCO"},
+                 headers=HEADERS, timeout=30)
+r.raise_for_status()
+r.json()["ResultList"][0]["usgsSiteId"]    # the USGS gauge this DWR station re-serves
+```
+
+::: {.notes}
+Verified in December 2026: this returns the Colorado River near Cameo station, which re-serves USGS gauge 09095500. CDSS throttles keyless pulls, so one request is fine but a loop is not; Week 4 covers keys and rate limits. NRCS AWDB (snowpack) needs no key. Keep the `Response` object; calling `.json()` on an error page hides the status code.
 :::
 
 ## Common pitfalls
 
 - No `User-Agent` header: requests arrive as `python-requests/...` and may be blocked.
 - Calling `.json()` before checking the status code.
-- Non-ASCII article titles: URL-encode them or copy them exactly from Wikipedia.
-- Pushing to `main` instead of a branch; then a pull request has nothing to compare.
+- Reading a flag's `status` and skipping its `note`; the note is where the evidence is.
+- Looping over many requests to a throttled API without a key or a pause.
+- Committing to the Hub's `main`; today's work goes in **your** portfolio repository.
 
 ## Commit your work
 
-- Commit and push today's files by **end of day** (labs are graded complete/incomplete).
-- Include `first-render.qmd` and `ch01_pageviews.png`.
+- Commit and push today's notebook to your portfolio repository by **end of day** (labs are graded complete/incomplete).
 - Write a one-line commit message that says what changed and why.
+- Do not commit anything to the Hub today.
 
 ## Exit ticket
 
-> Pick one data system you use (a campus portal, a city app, a transit feed). Which **one** installed-base element is weakest, and how do you know?
+> Name one catalog source by its `id`. Which **one** installed-base element is weakest for it, and which field in the catalog told you so?
 
 ## Before next time (Thu Jan 14)
 
-- **Read:** Book Ch 11.
-- **Read (framing):** McGuinness and Schank (2021), *Power to the Public*, selections.
+- **Read (framing):** Walker et al. (2018), "Practicing environmental data justice: from DataRescue to Data Together."
+- **Read:** Dillon et al. (2017), "Environmental data justice and the Trump administration."
 - **Read (critical):** Aula and Bowles (2023), "Stepping back from data and AI for good."
-- **Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction.
-- Skim the Book Ch 2 tutorial (a minimum viable installed base); Thursday's lab finishes with it.
+- **Supplementary:** Vera et al. (2019), "When data justice and environmental justice meet."
+- **Cases:** Environmental Data & Governance Initiative (2025), "Climate of Suppression," and Public Environmental Data Partners (2025), "Data + Screening Tools"; Dudley (2014), "Federal library closures and the Harper government's 'monoculture of the mind'"; Stephenson (2025), Boulder Reporting Lab, "NOAA budget request would eliminate Boulder climate labs."
+- **Hub:** read `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `docs/governance/ROLES.md`.

@@ -7,10 +7,10 @@ subtitle: "Week 4 · Tue January 26, 2027 · Module 1: Journalism"
 
 By the end of class you can:
 
-1. Distinguish **formal openness** from **durable legibility**, with a city example.
-2. Choose a license for a civic dataset and defend the choice as a governance decision.
-3. Compare a city data portal with city meeting records as sources for Piece 1.
-4. Check `robots.txt` and terms of service before collecting, and fetch data with a polite, rate-limited function (Book Ch 3).
+1. Distinguish **formal openness** from **durable legibility**, with an example from the Hub's catalog.
+2. Read a source's license as a governance decision, and treat an unstated license as restricted until confirmed.
+3. Compare agency data portals with records available only by request, using the catalog's enclosure flags.
+4. Check `robots.txt`, terms of service, and API-key rules for a catalog source, and fetch from it politely with the Hub's shared library.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -19,21 +19,22 @@ By the end of class you can:
 |  | **Seminar (30 min)** |
 | 5 | Posting is not publishing: formal openness vs. durable legibility |
 | 5 | Licensing as governance |
-| 5 | What makes a city dataset reusable: README and datasheet |
-| 5 | City data portals vs. city meeting records |
+| 5 | What makes a dataset reusable: the Hub's data dictionaries and provenance |
+| 5 | Agency portals vs. records available only by request |
 | 10 | Discussion: Keegan (2026), "Openness" and Case 1 |
-|  | **Lab, part 1 (45 min): a responsible scraper** |
-| 5 | Goal and setup; choose your city source |
-| 10 | Read before you scrape: `robots.txt` and terms of service |
-| 20 | Build the scraper with `polite_get()`: named `User-Agent`, rate limiting, retries, loud failures |
-| 5 | Test on a small request; check the pause |
+|  | **Lab, part 1 (45 min): a responsible collector** |
+| 5 | Goal and setup; choose your second catalog source |
+| 10 | Read before you collect: `robots.txt` and terms of service |
+| 10 | API keys: where they go, and where they never go |
+| 15 | A polite fetch with `co_pipeline_core`: named `User-Agent`, retries with backoff, a cache |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5)
-- **Local case:** City of Boulder and City and County of Denver open data and council records
+- **Hub work:** **collect**: today, a responsible collector for a second catalog source
+- **Hub case:** catalog sources flagged for enclosure: login-gated, vendor-mediated, or records-request only
 - **Pressure → value:** Enclosure → **Openness** (today: the value, defined operationally)
 - **Genre:** op-ed (workshop next Tuesday)
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
@@ -43,130 +44,160 @@ By the end of class you can:
 - **Formal openness:** what a compliance officer can certify (the file is at a URL, the license permits reuse, the API returns 200).
 - **Durable legibility:** what a non-expert can do six months later (load it, understand the columns, cite it, compare it with last year's).
 - The **data dump**: a technically open file no outsider can use. Formal openness without legibility reproduces exemption under another name.
-- A publication = document + record about it + citable handle + institutional commitment that the handle resolves.
+- The Hub's data dictionary: "a dataset without this file is a private spreadsheet."
 
 ::: {.notes}
-Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics. TODO: show a real city portal dataset page and walk through what is and is not there (license, data dictionary, update cadence, changelog). Choose the example before class.
+Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics. The quote is the first line of the Hub's `docs/reference/DATA-DICTIONARY.md`. Show a CDSS or USGS data page and ask what a newcomer would need to use it.
 :::
 
 ## Licensing as governance
 
 | License | What it says | Use when |
 |---|---|---|
-| **CC BY 4.0** | Reuse anything; give attribution | Most civic data where credit trails matter |
+| **CC BY 4.0** | Reuse anything; give attribution | Most public data where credit trails matter |
 | **CC0** | Waive copyright, as close to public domain as possible | Public work that should have no friction |
 | **PDDL** | Public domain dedication for databases | Jurisdictions where databases have separate rights |
 | **CC BY-NC** | Non-commercial only | Avoid: blocks local newsrooms that sell their work |
 
+- The catalog records each source's `license`. The Hub's rule: **treat "unstated" or "verify" as restricted until confirmed.**
 - Question to pose: **Who does a non-commercial clause actually stop?**
 
 ::: {.notes}
-Source: Book Ch 3 (openness). Note: US government works and many public records have their own copyright status. TODO: check how the City of Boulder and Denver portals license their data and show it.
+Source: Book Ch 3 (openness). US federal government works are generally public domain (the catalog records USGS and NRCS this way); state and local sources vary. The Hub itself is MIT-licensed. The rule is from the `license` row of the Hub's DATA-DICTIONARY.md. Normalizing licenses is one of the Hub's open good-first issues.
 :::
 
-## What makes a city dataset reusable
+## What makes a dataset reusable
 
 **README (for users), six sections:** what this is · provenance · what was done to it · column documentation · license · canonical citation
 
 **Datasheet (for auditors and future maintainers), seven sections:** motivation · composition · collection process · preprocessing · uses · distribution · maintenance
 
-- Piece 1 requires a **provenance file**; you start one today and finish it Thursday.
+- The Hub's pipelines model this: a README, `docs/data-dictionary.md`, caveats in `data/lookups/concepts.yaml`, and a `provenance.csv` for every run.
+- Piece 1 requires a **provenance file**; you started one last Thursday and extend it Thursday.
 
 ::: {.notes}
-Sources: Book Ch 3 (openness) for the README and datasheet; Gebru et al. (2021) for datasheets (Week 13 reading).
+Sources: Book Ch 3 (openness) for the README and datasheet; Gebru et al. (2021) for datasheets (Week 13 reading). The Hub's `docs/responsible-data/data-card.md` is its dataset-level summary; we use it in Module 4.
 :::
 
-## Local case: city portals vs. city meeting records
+## Hub case: portals vs. records by request
 
 ::: {.case-local}
-- **Portal data** (for example, Boulder campaign finance; Denver open data tables): structured, licensed, but often unversioned and undocumented.
-- **Meeting records** (agendas, minutes, packets): where decisions are explained, but scattered across PDFs, hard to link, and hard to search.
-- Keegan (2026), Case 1, *mining municipal archives*: what would it take to make meeting records linkable and interpretable?
-- Prompt: **For your Piece 1 extension, which source fits your question, and what will you have to document?**
+From the Hub's catalog (`enclosure_flag.note`):
+
+- **CDSS / DWR:** "Core data open via API; some permanent records only via Laserfiche WebLink."
+- **Denver Water:** "Login/account-gated, request-limited, some data withheld."
+- **Southeastern Colorado Water Conservancy District:** "No machine-readable open data; records-request only."
+- Keegan (2026), Case 1, *mining municipal archives*: what would it take to make records like these linkable and interpretable?
+- Prompt: **For your Piece 1 extension, which kind of source fits your question, and what will you have to document?**
 :::
 
 ::: {.notes}
-TODO: show one Boulder City Council packet and one portal dataset side by side (verify current URLs).
+Notes quoted from the catalog as compiled in June 2026; flags are point-in-time. Records available only by request lead straight into Module 2: on Thursday the class drafts shared CORA requests to water bodies.
 :::
 
 ## Discussion: the readings
 
-**Read:** Keegan (2026), "Openness" · Keegan (2026), Case 1, "Mining municipal archives"
+**Read:** Book Ch 3 (openness) · Keegan (2026), "Openness" · Keegan (2026), Case 1, "Mining municipal archives"
 
-1. Keegan treats openness as linkability plus interpretability plus continuity. Which of the three is weakest in Boulder's or Denver's records?
-2. Case 1 is speculative. What would a public interest version of "mining municipal archives" need so that it did not become surveillance of residents who speak at council meetings?
-3. Bring back last week's critical reading (Zong and Matias 2024): is there anything in city records that should **not** be made more linkable?
+1. Keegan treats openness as linkability plus interpretability plus continuity. Which of the three is weakest for the Colorado water source you are using for Piece 1?
+2. Case 1 is speculative. What would a public interest version of "mining municipal archives" need so that it did not become surveillance of the people named in those records?
+3. Bring back last week's critical reading (Zong and Matias 2024): is there anything in water records that should **not** be made more linkable?
 
 ::: {.notes}
-Draw on reading responses. No separate critical reading this session; prompt 3 supplies the critical turn.
+Draw on reading responses. No separate critical reading this session; prompt 3 supplies the critical turn. Possible answers to prompt 3: domestic well owners, small water-right holders, tribal data governed by the tribe.
 :::
 
-## Lab goal: a responsible scraper
+## Lab goal: a responsible collector
 
-Collect the open data for Piece 1 the responsible way, and write down what you checked.
+Collect your Piece 1 extension the responsible way, and write down what you checked.
 
-- **Part 1 (today):** `robots.txt`, terms of service, and rate limiting (Book Ch 3).
-- **Part 2 (Thursday):** ingest, clean, and document a city dataset; preview Module 2 in Boulder County's Public Records Archive.
-- Setup: Python with `pandas` and `requests`; branch `week-04`; your chosen source (Boulder campaign finance or a Denver open data table).
+- **Part 1 (today):** `robots.txt`, terms of service, API keys, and rate limiting, on a second source from the Hub's catalog.
+- **Part 2 (Thursday):** collect the source, with a provenance file; then draft the class's CORA requests.
 - If there is a download or an API, use it instead of scraping.
 
+[Lab handout, Week 4](../../handouts/labs/lab-week-04.qmd)
+
 ::: {.notes}
-TODO: confirm where the book's raw campaign finance file lives and link it. TODO: verify that the Ch 3 tutorial's Boulder query API still responds and the portal location has not moved (see the Week 4 lab handout).
+Students who extend with another Hub pipeline (for example, snowpack data to explain a low-flow story) still record what they checked; the pipeline's README and `data/lookups/sources.yaml` show what the Hub already decided.
 :::
 
-## Read before you scrape (Book Ch 3) {.smaller .scrollable}
+## Read before you collect {.smaller .scrollable}
 
-1. Fetch and parse `robots.txt` for your target site; test `can_fetch()` for your paths.
-2. Read the site's terms of service; note which clauses you rely on and any you depart from, and why.
-3. **Checkpoint 1:** what `robots.txt` and the terms allow, written in `labs/week-04/provenance.yaml`.
+1. Read your source's catalog record: `license`, `enclosure_flag`, `links`, `access_method`.
+2. Fetch and parse `robots.txt` for the host; test `can_fetch()` for your path.
+3. Read the terms of service; note which clauses you rely on and any you depart from, and why.
+4. **Checkpoint 1:** what the license, `robots.txt`, and terms allow, written in your provenance notes.
 
 ```python
 from urllib.robotparser import RobotFileParser
-rp = RobotFileParser()
-rp.set_url("https://example.gov/robots.txt")  # your target site
+
+UA = "PIDS-Spring2027 class lab (you@colorado.edu)"
+rp = RobotFileParser("https://dwr.state.co.us/robots.txt")
 rp.read()
-rp.can_fetch("PIDS-Spring2027 (you@colorado.edu)", "/path/you/want")
+rp.can_fetch(UA, "/Rest/GET/api/v2/")
 ```
 
 ::: {.notes}
-*Sandvig v. Barr*: a terms-of-service violation for research is not by itself a criminal CFAA violation, but civil exposure and bans remain (Book Ch 3). We return to this in Module 2.
+Verified in December 2026 for the CDSS REST API host: `can_fetch` returns True for the API path. The catalog records the CDSS license as "Public/as-is (indemnification disclaimer; no warranty)." A terms-of-service violation can carry civil risk and bans even when it is not a crime (Book Ch 3); Module 2 returns to this.
 :::
 
-## A polite fetcher {.smaller .scrollable}
+## API keys: where they go
 
-1. Build the scraper or downloader with `polite_get()` (Book Ch 3): named `User-Agent` with contact email, `min_interval` sleep, retries with backoff on 429/5xx, raise on other 4xx.
-2. **Test it on a small request** before you collect everything; confirm in its output that the pause between requests is happening.
-3. **Checkpoint 2:** `labs/week-04/provenance.yaml` records the URL, the `robots.txt` result, and your terms-of-service notes.
+- Some sources need a key in practice: CDSS throttles keyless pulls (the climate-stations pipeline says an anonymous pull can return "Exceeded Daily Data Limit").
+- NRCS AWDB (snowpack) needs no key.
+- The Hub's pipelines read a CDSS key from a git-ignored `dwr_api.json` in the pipeline folder, or from the `CDSS_API_KEY` environment variable.
+- **Never** put a key in a notebook cell, a commit, a pull request, or a screenshot.
 
 ::: {.notes}
-`polite_get()` is in Book Ch 3; students can copy it into a `scraper.py` module and reuse it all term.
+TODO: decide how students get API keys, or which labs run in demo mode (course-design.md section 9). The Hub's CONTRIBUTING.md: "API keys like `CDSS_API_KEY` ... are referenced by name, never inlined." Check `.gitignore` before the first commit.
+:::
+
+## A polite fetch with the Hub's library {.smaller .scrollable}
+
+1. Use `co_pipeline_core` (installed in each pipeline's environment by `uv sync`): a session with a named `User-Agent` and a local cache, and retries with exponential backoff on throttle codes.
+2. **Test on one small request** before you collect everything.
+3. **Checkpoint 2:** a 200 response, and your notes on license, `robots.txt`, terms, and key.
+
+```python
+from pathlib import Path
+from co_pipeline_core.fetch import make_session, get_with_retry
+
+sess = make_session(Path("."), UA, allowable_codes=(200,))   # caches successes only
+url = ("https://dwr.state.co.us/Rest/GET/api/v2/surfacewater/"
+       "surfacewaterstations/?format=json&abbrev=COLCAMCO")
+r = get_with_retry(sess, url, max_retries=3, timeout=30,
+                   retry_codes=(403, 429, 500, 502, 503))
+r.raise_for_status()
+```
+
+::: {.notes}
+Verified in December 2026, run with `uv run python` inside `pipelines/streamflow`. `get_with_retry` waits 2 to 30 seconds between attempts; it does not pace a loop, so add `time.sleep()` between requests in a loop. The cache file `.requests-cache.sqlite` is git-ignored in the pipeline folders; in your own repository, add it to `.gitignore`.
 :::
 
 ## Common pitfalls
 
 - Treating `robots.txt` as law or as noise. It is a signal; write down your reasoning.
-- No sleep between requests; retrying 4xx errors that will never succeed.
-- Collecting everything before testing on a small request.
-- Forgetting to record the URL and what the terms allow.
+- No pause between requests in a loop; retrying errors that will never succeed.
+- Collecting everything before testing one small request.
+- A key in a notebook cell; a cache file or raw download committed by accident.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
 git add labs/week-04/
-git commit -m "week 04: polite scraper; provenance notes"
+git commit -m "week 04: responsible collector checks for <source id>"
 git push
 ```
 
-- Push by end of day. Do **not** commit secrets, tokens, or personal data you did not need.
+- Push by end of day. Do **not** commit secrets, tokens, or data you did not need.
 
 ## Exit ticket
 
-> Name the city dataset you will extend for Piece 1, the license it carries (or "no license stated"), and what its `robots.txt` or terms allow.
+> Name the catalog source (`id`) you will use to extend Piece 1, its license, and what its `robots.txt`, terms, and key rules allow.
 
 ## Before next time (Thu Jan 28)
 
-- No new seminar reading for Thursday.
-- Lab prep: read the handout on Boulder County's released CORA records.
-- Bring one idea for a county record you would want to find in the Public Records Archive.
-- Lab prep: skim the Book Ch 3 tutorial on cleaning Boulder campaign finance data, and Ch 7 (law) on open records.
-- Thursday you run your scraper, then clean and document the city dataset.
+- **Case:** PurpleAir (2023), "API Pricing" (the announcement on PurpleAir's community forum).
+- **Case:** Jha and La Nauze (2022), "US embassy air-quality tweets led to global health benefits."
+- Bring one idea for a record a Colorado water body holds that is not online; Thursday we draft the class's CORA requests.
+- Thursday you collect your second source and finish its provenance file.
