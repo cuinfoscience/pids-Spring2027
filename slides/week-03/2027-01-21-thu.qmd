@@ -96,22 +96,23 @@ Take your part 1 number and test it against the story.
 
 [Lab handout, Week 3](../../handouts/labs/lab-week-03.qmd)
 
-## Hub case: the Palisade story
+## Hub case: the Palisade story {.smaller}
 
 ::: {.case-local}
-- Mullane (2026), The Colorado Sun: the Colorado River hit a "bleak" new low at Palisade, straining water for fish and farms.
-- The story names a USGS gauge near Palisade (09106150).
-- Check: is that gauge in the streamflow pipeline's seed?
-- If not, the gauge upstream at Cameo (09095500) is a **different place**: a reproduction there is a divergence to log, not a match.
+- Mullane (2026), The Colorado Sun: a "bleak" new low at Palisade, USGS gauge 09106150.
+- Until December 2026, the gauge was **not** in the streamflow seed: nobody had put it on the hand-picked list.
+- A Hub pull request added it. What changed, and what does it say is still owed?
+- Cameo (09095500), upstream of the Grand Valley diversion, is a **different place**: a divergence to log, not a match.
 :::
 
 ```bash
 cd co-water-data/pipelines/streamflow
 grep 09106150 data/lookups/sites.csv || echo "not in the seed"
+uv run python -m streamflow.pipeline --mode live --fresh --sites 09106150
 ```
 
 ::: {.notes}
-Verified in December 2026: gauge 09106150 is not in `data/lookups/sites.csv`, so `--sites 09106150` selects nothing. Adding a gauge means adding it to the curated list in `scripts/build_sites_seed.py` and regenerating the seed (CONTRIBUTING.md says never to edit `data/lookups/` by hand). That is a good candidate issue or pull request for the Hub. TODO: confirm with the maintainer before class whether to open that issue.
+Diagnosed in December 2026: gauge 09106150 was never in the hand-typed `CURATED` list in `scripts/build_sites_seed.py`, so `--sites 09106150` selected nothing. Hub PR #73 (https://github.com/CUPIDS-Lab/co-water-data/pull/73) adds the gauge and its DWR mirror, COLPALCO, and records the decision in the decision log. It also says the `CURATED` entry is still owed, because the seed rows were added by hand. That is a good teaching point about CONTRIBUTING.md's rule against editing `data/lookups/` in place. TODO: before class, check that PR #73 has merged; if not, demo on the PR branch. The pull gives daily means only; the story's 42.9 cfs is a 15-minute reading (see the answer key, docs/research/piece-1-shortlist.md).
 :::
 
 ## Lab steps, part 2 {.smaller .scrollable}

@@ -40,7 +40,7 @@ By the end of class you can:
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**: reproduce one finding from a shortlisted Colorado water story with Hub data, and extend it with a second catalog source and a provenance file
 
 ::: {.notes}
-TODO: post the shortlist of 5 to 10 Colorado water stories before class (course-design.md section 9). Each must cite a source that a Hub pipeline covers, so its headline number can be reproduced. Thursday's Hub case, Mullane (2026) in The Colorado Sun, is the worked example.
+The shortlist of eight stories is in the Piece 1 handout; the answer key with the tested numbers is in docs/research/piece-1-shortlist.md. Story 1, Mullane (2026) in The Colorado Sun, is Thursday's worked example and needs Hub PR #73 merged (the Palisade gauge). Confirm the wording of stories 4 to 6 on the outlets' own pages before class.
 :::
 
 ## Enclosure: who can observe?

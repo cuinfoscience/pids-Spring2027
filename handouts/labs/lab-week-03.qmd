@@ -10,7 +10,7 @@ Reproduce a published finding from public data, using the Hub's pipelines, and e
 
 Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-03/reproduce.ipynb` both days.
 
-**The story shortlist.** The instructor will post a shortlist of 5 to 10 Colorado water stories before Tuesday. The list is still to be decided. Each story on it cites a data source that a Hub pipeline covers, so its headline number can be reproduced. Mullane (2026), on the Colorado River's new low at Palisade, is the kind of story to expect.
+**The story shortlist.** Choose from the eight Colorado water stories in the [Piece 1 handout](../piece-1-journalism.qmd#the-story-shortlist). Each one cites a data source that a Hub pipeline covers, and each was tested against a live Hub pull in December 2026. The table gives each story's claim, pipeline, sites, and difficulty. The three snowpack stories (3 to 5) can share one full snowpack pull, which takes about 25 minutes, so start it early.
 
 ## Part 1 (Tuesday, January 19): reproduce the headline number
 

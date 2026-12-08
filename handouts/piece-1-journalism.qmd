@@ -24,14 +24,11 @@ In this piece you work like a data journalist, and your Hub work is to **collect
 - **Anchor:** ProPublica, "Sacrifice Zones" (US), and its published methods (Younes et al. 2021).
 - **Counter-cases:** Forbidden Stories' "Green Blood" cross-border collaboration on mining; US embassy air-quality feeds and China's PM2.5 monitoring.
 - **Enclosure case:** PurpleAir's API pricing (US).
-- **Hub case:** Colorado water stories that cite sources in the Hub's catalog (the instructor's shortlist), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request). Mullane (2026) in The Colorado Sun, on the Colorado River's "bleak" new low in Palisade, is the kind of story on the shortlist.
+- **Hub case:** Colorado water stories that cite sources in the Hub's catalog (the shortlist below), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request). Mullane (2026) in The Colorado Sun, on the Colorado River's "bleak" new low in Palisade, is the kind of story on the shortlist.
 
 ## Where the data comes from
 
-**The story.** Choose one story from the instructor's shortlist of Colorado water stories. Each story on the list cites a source that a Hub pipeline covers, so its headline number can be reproduced with Hub data.
-
-<!-- TODO: verify with instructor. Post the shortlist of 5 to 10 Colorado
-water stories for Piece 1 (course design, Section 9). -->
+**The story.** Choose one story from the shortlist below. Each story on the list cites a source that a Hub pipeline covers, so its headline number can be reproduced with Hub data.
 
 **The Hub pipeline.** Use the pipeline that covers your story's source: `reservoir-storage`, `streamflow`, `snowpack`, or `climate-stations`, under `pipelines/` in the [Hub's repository](https://github.com/CUPIDS-Lab/co-water-data). Each pipeline's `README.md` gives its commands, its caveats, and its schema. For example, to run the snowpack pipeline offline and then pull a few real stations:
 
@@ -42,11 +39,35 @@ uv run python -m snowpack.pipeline --mode demo --fresh
 uv run python -m snowpack.pipeline --mode live --fresh --sites 680:CO:SNTL,06L02:CO:SNOW
 ```
 
-The `--sites` option limits a live pull to the stations or gauges your story needs. Each pipeline selects from its committed seed list, `data/lookups/sites.csv`. If your story's gauge or station is not in the seed, say so in your README, and see below for how that can become a Hub contribution. The `climate-stations` pipeline needs a CDSS API key in practice, because CDSS throttles requests without one; the instructor will say how to get a key.
+The `--sites` option limits a live pull to the stations or gauges your story needs. Each pipeline selects from its committed seed list, `data/lookups/sites.csv`. If your story's gauge or station is not in the seed, say so in your README, and see below for how that can become a Hub contribution. The `climate-stations` pipeline needs a CDSS API key in practice, because CDSS throttles requests without one; get your own free key before Week 6 (see step 7 of the [setup guide](common/setup.qmd)).
 
 **The second source.** Choose a second source from the Hub's catalog, `docs/planning/colorado_environmental_data_sources.json`. It must connect to your finding. Record its `enclosure_flag` and its license or terms. A source flagged for enclosure is a fair choice, and so is a decision *not* to collect from it, if you document why.
 
 **Scope.** Reading a published news story to reproduce its finding does not put the story into the Hub. The Hub's planned news corpus is out of scope for this course: do not add article text or journalist records to the Hub.
+
+## The story shortlist
+
+Each story below was tested against a live Hub pull in December 2026. "Difficulty" says how much work stands between the pull and the published number, not how good the story is. Some published numbers will not match exactly. That is part of the assignment: explain the divergence.
+
+<!-- Instructor: the answer key, with the tested numbers, is in
+docs/research/piece-1-shortlist.md. Confirm the exact wording of stories
+4, 5 and 6 on the outlets' own pages before posting (those pages blocked
+automated reading). Story 1 needs Hub PR #73 merged. -->
+
+| # | Story | The claim to reproduce | Pipeline and sites | Difficulty | Watch for |
+|---|---|---|---|---|---|
+| 1 | Shannon Mullane, [Colorado River hits "bleak" new low in Palisade, straining water supplies for fish and farms](https://coloradosun.com/2026/08/06/colorado-river-bleak-low-palisade/), *The Colorado Sun*, Aug 6, 2026 | The flow near Palisade is the lowest in at least 10 years; the only similar lows were in August 2002 and April 2013; August flow is normally around 1,200 cfs. | `streamflow`, `--sites 09106150` | Medium | Daily means against 15-minute readings. Provisional data. Mean against median for "normal." |
+| 2 | Chase Woodruff (Colorado Newsline), [As litigation looms and drought takes its toll, state officials defiant over Colorado River's future](https://www.kunc.org/news/2026-08-23/as-litigation-looms-and-drought-takes-its-toll-state-officials-defiant-over-colorado-rivers-future), KUNC, Aug 23, 2026 | In nearly a century of records, the water-year volume of the Colorado River at Cameo has never been lower. | `streamflow`, `--sources usgs_nwis --sites 09095500` | Easy | Converting cfs to acre-feet. Which cutoff date makes a fair comparison with past years. |
+| 3 | Sam Brasch, [Why scientists still use a milk scale and antique aluminum tubes to track Colorado's record-low snowpack](https://www.cpr.org/2026/04/06/how-scientists-measure-low-snowpack-colorado/), CPR News, Apr 6, 2026, with its source, Russ Schumacher's [Colorado Climate Center blog post](https://climate.colostate.edu/blog/?p=1110), Apr 2, 2026 | At 60 of 64 snow courses with at least 50 years of data, the April 1 snowpack in 2026 was the lowest or tied for the lowest. Keystone measured zero. | `snowpack`, full live pull (about 25 minutes) | Medium | Snow-course surveys carry their real dates, not "April 1." Which courses count as having 50 years of data. |
+| 4 | [Colorado snowpack at shocking, historic lows](https://coloradosun.com/2026/04/03/colorado-snowpack-drought-record-lows/), *The Colorado Sun*, Apr 3, 2026, with the same Colorado Climate Center post | Statewide April 1 snowpack was about 22% of the 30-year median and less than 40% of 2012, the previous low. | `snowpack`, the same pull | Medium | Which day's data the story used. Median against average. Which stations count. |
+| 5 | [Flight data offers another grim view of Colorado's snowpack](https://coloradosun.com/2026/04/13/flight-data-grim-view-colorado-snowpack/), *The Colorado Sun*, Apr 13, 2026 | The statewide SNOTEL snowpack was 24% of its 30-year norm on April 8. | `snowpack`, the same pull | Easy | The station set and the baseline. The airborne survey in the story is not in the Hub. |
+| 6 | [Colorado's early snowmelt is a preview of a hotter future](https://www.cpr.org/2026/03/20/colorado-early-snowmelt-impact/), CPR News, Mar 20, 2026 | The record-low snowpack may have peaked weeks early. | `snowpack`, the same pull | Medium | How to define a statewide peak. Whether an early peak is also a record. |
+| 7 | Shannon Mullane, [Antiquated dams are compounding the Colorado River crisis. That needs to change, experts say.](https://coloradosun.com/2026/12/01/antiquated-dams-colorado-river-crisis-new-report/), *The Colorado Sun*, Dec 1, 2026, with story 2 | Lake Powell fell to a record low in mid-August 2026 and was at 25% of capacity on November 1. | `reservoir-storage`, `--sources reclamation_rise`; filter the output to Lake Powell | Medium | The pipeline has no capacity field, and published capacities differ. Read the pipeline's audit caveats first. |
+| 8 | Ava Garrison (The Water Desk), [Drought is reshaping Colorado's ranches, one herd at a time](https://www.kunc.org/news/2026-10-25/drought-is-reshaping-colorados-ranches-one-herd-at-a-time), KUNC, Oct 25, 2026 | Paonia Reservoir is down to its inactive pool, at less than 2% of capacity. | `reservoir-storage`; Paonia is **not** in the seed | Hard | Adding Paonia is a Hub pull request. Which capacity, and whether "under 2%" is unusual for this reservoir. |
+
+Do not change a pipeline's seed list (`data/lookups/`) by hand to get your data. If your story needs a gauge, station, or reservoir that is not in the seed, document that in your README, and propose the addition to the Hub (see the [Hub contributions guide](common/hub-contributions.qmd)).
+
+If you want to reproduce a Colorado water story that is not on this list, ask the instructor by the end of Week 3. It must cite a source that a Hub pipeline covers.
 
 ## What you submit
 

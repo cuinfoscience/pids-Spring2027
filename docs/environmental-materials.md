@@ -15,7 +15,7 @@ These are in `references.bib` and cited in the syllabus. An author is listed onl
 |---|---|---|
 | 2 Tue | The Water Desk (Oct 2020), "The Colorado River is awash in data vital to its management, but making sense of it all is a challenge" | Hub case: fragmented water data |
 | 2 Thu | Stephenson, Boulder Reporting Lab (Jul 1, 2025), NOAA budget request would eliminate Boulder climate labs | Local case: erosion of federal science |
-| 3 Thu | Mullane, The Colorado Sun (Aug 6, 2026), Colorado River hits "bleak" new low in Palisade | Hub case: a streamflow story (it names USGS gauge 09106150, which is not yet in the streamflow pipeline's site seed; adding it is a candidate Hub pull request) |
+| 3 Thu | Mullane, The Colorado Sun (Aug 6, 2026), Colorado River hits "bleak" new low in Palisade | Hub case: a streamflow story (it names USGS gauge 09106150, which was never on the streamflow seed's hand-picked list; [CUPIDS-Lab/co-water-data#73](https://github.com/CUPIDS-Lab/co-water-data/pull/73) adds it). It is story 1 on the Piece 1 shortlist; see `docs/research/piece-1-shortlist.md` |
 | 6 Thu | The Colorado Sun (Aug 23, 2023), Colorado sues EPA to stop public access to air pollution records | Case: exemption |
 | 7 Thu | Herrick, Boulder Reporting Lab (Feb 1, 2026), Boulder County wildfire ignited during Xcel's power restoration | Case: records-based reporting |
 | 9 Tue | The Water Desk (Dec 2025), Scientists clash over how to track the West's vital snowpack | Hub case: measurement disputes |
