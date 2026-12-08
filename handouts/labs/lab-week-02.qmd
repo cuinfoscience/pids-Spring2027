@@ -1,14 +1,14 @@
 ---
-title: "Lab, Week 2: First request, first pull request"
-subtitle: "Part 1: Tuesday, January 12 · Part 2: Thursday, January 14, 2027 · Opening · Book Ch 1, Ch 2, Ch 11"
-description: "Use git, GitHub, and Quarto and call the Wikimedia pageviews API (part 1); build a minimum viable installed base and open an introduction pull request to the course repository (part 2)."
+title: "Lab, Week 2: First request, first rescue, first pull request"
+subtitle: "Part 1: Tuesday, January 12 · Part 2: Thursday, January 14, 2027 · Opening · Book Ch 2"
+description: "Load the Hub's source catalog, read a source's enclosure and erosion flags, and make a first request to its API (part 1); capture an at-risk catalog source with the Wayback Machine, claim a Hub issue, and open your first pull request to the Hub (part 2)."
 ---
 
 ## Goal
 
-Leave the week with a working toolchain, two small artifacts in your portfolio, and your first pull request open. Every later lab assumes you can do each of these steps without help.
+Join the Colorado Environmental Data Hub ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)). By Thursday you can read its source catalog in code, you have made a first request to a public data source, you have rescued a copy of a source at risk, and your first pull request to the Hub is open. Every later lab builds on these steps.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Part 1 runs on Tuesday and part 2 on Thursday.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Part 1 runs on Tuesday and part 2 on Thursday. Work in `labs/week-02/` of your `pids-portfolio` repository, and use the clone of the Hub you made in Week 1.
 
 ## Part 1 (Tuesday, January 12): first request
 
@@ -17,72 +17,166 @@ Seminar that day: public interest data infrastructuring.
 ### Before part 1
 
 - Finish the [setup handout](../common/setup.qmd). Bring any error you could not fix, with its full text.
-- Read Book Ch 2 (the installed base), and skim the Ch 1 (introduction) tutorial on the Wikimedia pageviews API.
+- Read Book Ch 2 (the installed base) and Keegan (2026), from the introduction through the framework. Edwards (2010) is supplementary.
+- Read The Water Desk (2020), "The Colorado River is awash in data vital to its management, but making sense of it all is a challenge."
+- In the Hub, read `README.md` and `docs/responsible-data/INSTALLED-BASE.md`. Skim `docs/reference/DATA-DICTIONARY.md`, which defines every catalog field.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
 ### 1. Check your toolchain (10 minutes)
 
-Activate your environment, start Jupyter, and run the pageviews cell from the setup handout. Run `git status` inside `pids-portfolio`, and run `quarto --version`. If anything fails, ask now.
+In your Hub clone, get the latest version and run one pipeline in demo mode again. Demo mode works offline.
 
-### 2. A first request (Book Ch 1 tutorial)
+```bash
+cd co-water-data            # your clone from Week 1
+git pull
+cd pipelines/snowpack
+uv sync
+uv run python -m snowpack.pipeline --mode demo --fresh
+```
 
-In `labs/week-02/pageviews.ipynb`:
+If this fails, ask now.
 
-1. Follow the Ch 1 tutorial to request monthly pageviews for an article from the Wikimedia pageviews API, with a `User-Agent` that names you.
-2. Load the response into a `pandas` DataFrame, parse the timestamps, and plot views over time.
-3. Repeat for an article about a Colorado public institution of your choice, and compare.
-4. In a Markdown cell, write three sentences: what the API lets you observe, what it does not, and who decided.
+### 2. Load the catalog
+
+The catalog is one JSON file: `docs/planning/colorado_environmental_data_sources.json`. In `labs/week-02/catalog.ipynb`:
+
+```python
+import json
+from pathlib import Path
+
+import pandas as pd
+
+HUB = Path("~/co-water-data").expanduser()   # change to where you cloned the Hub
+with open(HUB / "docs/planning/colorado_environmental_data_sources.json") as f:
+    catalog = json.load(f)
+
+sources = pd.json_normalize(catalog["sources"])
+print(catalog["source_count"], len(sources))   # these two must match
+sources[["id", "tier", "themes", "enclosure_flag.status",
+         "erosion_flag.status", "verification_status"]]
+```
+
+`json_normalize` turns the nested flags into columns such as `enclosure_flag.status`, `erosion_flag.note`, and `links.api`.
+
+### 3. Read the flags
+
+1. Count the sources by `tier`, by `enclosure_flag.status`, and by `erosion_flag.status` (each is `no`, `partial`, or `yes`). Compare your counts with the distribution in `DATA-DICTIONARY.md`.
+2. Keep only the sources whose `themes` include `water`.
+3. Choose one water source. Write down its `enclosure_flag.note`, `erosion_flag.note`, `license`, and `verification_status`. The data dictionary says to treat a license of "verify" as restricted until it is confirmed, and to filter on `verification_status == "verified"` for anything that matters.
+
+### 4. A first request
+
+Make one request to the API of a catalog source, with a `User-Agent` that names you. A source that needs no key is the easiest start. For example, the NRCS snow survey (`water-fed-nrcs-snotel`) serves its data through the AWDB REST API, which the Hub's snowpack pipeline uses (see `pipelines/snowpack/data/lookups/sources.yaml`):
+
+```python
+import requests
+
+url = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data"
+params = {"stationTriplets": "680:CO:SNTL", "elements": "WTEQ",
+          "duration": "DAILY", "beginDate": "2026-01-01", "endDate": "2026-01-31"}
+r = requests.get(url, params=params,
+                 headers={"User-Agent": "INFO 4871 lab (your name, your email)"},
+                 timeout=60)
+r.raise_for_status()
+values = pd.DataFrame(r.json()[0]["data"][0]["values"])
+values.head()
+```
+
+This asks for one month of daily snow water equivalent (`WTEQ`, inches) at the Park Cone SNOTEL station. Plot it.
+
+Notice that the catalog record for this source has no `links.api`; the API address comes from the pipeline's configuration. If you pick a CDSS source instead, make only one small request: CDSS throttles requests made without an API key.
+
+### 5. Write it down
+
+In a Markdown cell, write three sentences: what this API lets you observe, what it does not, and who decided. Then write one sentence on whether the source's catalog flags match what you saw.
 
 Commit the notebook and push it to `pids-portfolio` before you leave.
 
-## Part 2 (Thursday, January 14): a minimum viable installed base and an introduction pull request
+## Part 2 (Thursday, January 14): rescue, and a first pull request
 
-Seminar that day: public interest technology and data for good.
+Seminar that day: data rescue and data liberation.
 
 ### Before part 2
 
-- Read Book Ch 11 (public interest technology and data for good).
-- Skim the Ch 2 tutorial on the minimum viable installed base.
+- Read Walker et al. (2018), Dillon et al. (2017), and Aula and Bowles (2023). Vera et al. (2019) is supplementary.
+- Read the cases: EDGI (2025) and Public Environmental Data Partners (2025); Dudley (2014); Stephenson (2025).
+- In the Hub, read `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `docs/governance/ROLES.md`, and `.github/PULL_REQUEST_TEMPLATE.md`.
+- Read the course handout on [Hub contributions](../common/hub-contributions.qmd).
 
-### 3. A minimum viable installed base (Book Ch 2 tutorial)
+### 6. Choose an at-risk source
 
-Work through the Ch 2 tutorial on the fictional small-city procurement log, which the tutorial has you generate yourself. In `labs/week-02/installed-base/`, produce:
+In your notebook, keep the catalog sources whose `erosion_flag.status` is `yes` or `partial`. Choose one that has a `links.landing_page`. Read its `erosion_flag.note`: what threatens it, and when?
 
-- a cleaned table in which every row has a stable identifier (**linkability**);
-- `provenance.yaml` documenting sources and transformations, including the undocumented currency conversion the tutorial asks you to find (**interpretability**);
-- `retention.yaml` (**continuity**);
-- a short description of who may see what (**safe scrutiny** and **authority**); and
-- `escalation.yaml` (**remedy**).
+### 7. Rescue: capture it with the Wayback Machine (Book Ch 5 tutorial)
 
-### 4. Your first pull request (course repository)
+1. **Check what is already saved.** Ask the Wayback Machine's Availability API for the closest capture:
 
-Introduce yourself to the class through a pull request to [cuinfoscience/pids-Spring2027](https://github.com/cuinfoscience/pids-Spring2027):
+    ```python
+    landing_page = "<the source's links.landing_page>"
+    r = requests.get("https://archive.org/wayback/available",
+                     params={"url": landing_page}, timeout=60)
+    r.json().get("archived_snapshots", {})
+    ```
 
-1. In your fork of the course repository, make a branch: `git switch -c intro-<your-github-username>`.
-2. Add a short Markdown file introducing yourself: your name, your program, one public institution whose data you would like to understand better, and why.
-3. Commit, push, and open a pull request to `cuinfoscience/pids-Spring2027` (`gh pr create --web`, or **Create Pull Request** in GitHub Desktop).
-4. Review one classmate's introduction pull request with a comment.
+2. **Check the page today.** Request the landing page and record the HTTP status. A status of 200 does not prove the data is there; open the page in a browser and look.
+3. **Make a capture.** Open `https://web.archive.org/save/<url>` in your browser (Save Page Now) and record the address of the new capture.
+4. **Log it** in `labs/week-02/rescue-log.csv`: catalog `id`, URL, today's status, the last capture before yours, your new capture, and the date.
 
-<!-- TODO: verify with instructor. Name the folder and file convention for
-introductions in the course repository (for example `introductions/<github-username>.md`). -->
+The Wayback Machine saves landing pages far more reliably than large data files. In a Markdown cell, write two sentences: what your capture saves, and what it cannot save (a copy is not a continuing record).
+
+### 8. Claim a first issue on the Hub
+
+The instructor will post first issues on the Hub's [issue tracker](https://github.com/CUPIDS-Lab/co-water-data/issues) before class, labeled `good-first-issue`. Choose one that nobody has claimed, and comment on it to claim it. One person per issue.
+
+If your capture showed a broken link, or a flag that no longer matches the source, you may instead open a new issue with the Hub's **Data issue / known issue** form, and claim that.
+
+### 9. Open your first pull request to the Hub
+
+Follow `CONTRIBUTING.md`:
+
+```bash
+cd co-water-data
+gh repo fork --remote                  # make your fork; your clone now pushes to it
+git switch main && git pull upstream main
+git switch -c docs/<short-slug>        # kind prefix: docs/, data/, fix/
+# make the change your issue asks for
+git add <the files you changed>
+git commit                             # the message explains WHY, not only what
+git push -u origin docs/<short-slug>
+gh pr create --web                     # base repository: CUPIDS-Lab/co-water-data
+```
+
+With GitHub Desktop, use **Fork**, **New branch**, **Commit**, **Push**, and **Create Pull Request** instead.
+
+In the pull request:
+
+- Fill in the template. Write `Closes #<issue number>`, and explain why you made the change.
+- Keep it small and about one thing.
+- Do not edit anything under a pipeline's `data/original/` or `data/lookups/`. Do not commit keys or secrets.
+- Disclose any AI use: the tool and what you used it for.
+- `.github/CODEOWNERS` requests a reviewer for the files you touched. Answer the review when it comes.
+
+Your pull request is public.
 
 ## Deliverable
 
 Commit and push to `pids-portfolio` by the end of the day on Thursday:
 
-- `labs/week-02/pageviews.ipynb` (part 1)
-- `labs/week-02/installed-base/` with the cleaned table and the three YAML files (part 2)
+- `labs/week-02/catalog.ipynb`: the catalog counts, your chosen source's flags, your first request and plot, and your sentences (part 1)
+- `labs/week-02/rescue-log.csv` and your two sentences on what a capture saves (part 2)
+- `labs/week-02/README.md` with links to the issue you claimed and your pull request to the Hub (part 2)
 
-and have your introduction pull request open on the course repository. Labs are graded complete or incomplete.
+Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: your notebook returns pageviews and plots them, with your `User-Agent`.
-- [ ] Part 2: every row of your cleaned procurement table has an identifier.
-- [ ] Part 2: `provenance.yaml` names the undocumented transformation.
-- [ ] Part 2: your introduction pull request is open and you have commented on a classmate's.
+- [ ] Part 1: your notebook loads 56 sources and `source_count` matches.
+- [ ] Part 1: you have read one source's enclosure and erosion flags, license, and verification status.
+- [ ] Part 1: your first request returns data, with a `User-Agent` that names you.
+- [ ] Part 2: your rescue log has a new Wayback capture for an at-risk source.
+- [ ] Part 2: you have claimed an issue, and your pull request to the Hub is open with the template filled in.
 - [ ] `git log` in `pids-portfolio` shows your lab commits, and they are pushed.
 
 ## Looking ahead
 
-Next week's lab reproduces "Machine Bias." Read Book Ch 3 (enclosure) and Ch 6 (journalism), and post your reading response, before Tuesday. Start noting where the book fails you: that is where your contributions to it begin (see [Book contributions](../common/book-contributions.qmd)).
+Next week you reproduce a Colorado water story with a Hub pipeline. Before Tuesday, read Book Ch 3 (enclosure) and Ch 6 (journalism), Bruns (2019), and Younes et al. (2021), "Poison in the Air" and its methods piece, and post your reading response.

@@ -1,65 +1,108 @@
 ---
-title: "Lab, Week 3: Reproduce \"Machine Bias\""
-subtitle: "Part 1: Tuesday, January 19 · Part 2: Thursday, January 21, 2027 · Module 1: Journalism · Book Ch 6"
-description: "Reproduce ProPublica's false positive and false negative rates from the COMPAS data (part 1), then apply the Flores, Bechtel, and Lowenkamp rejoinder and document where your numbers diverge (part 2)."
+title: "Lab, Week 3: Reproduce a Colorado water story"
+subtitle: "Part 1: Tuesday, January 19 · Part 2: Thursday, January 21, 2027 · Module 1: Journalism · Book Ch 3, Ch 6"
+description: "Choose a Colorado water story from the instructor's shortlist, pull its data with a Hub pipeline, and reproduce its headline number (part 1); then document where your numbers diverge from the story's and why, and start a provenance file (part 2)."
 ---
 
 ## Goal
 
-Reproduce a published data-journalism finding from the published data, explain where your numbers differ, and see what the rejoinder argues. This is the first half of Piece 1's technical artifact if you choose "Machine Bias" as your finding.
+Reproduce a published finding from public data, using the Hub's pipelines, and explain where your numbers differ. This is the first half of Piece 1's technical artifact: you reproduce one finding from a Colorado water story, and next week you extend it with a second catalog source.
 
-Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-03/machine-bias.ipynb` both days.
+Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-03/reproduce.ipynb` both days.
 
-## Part 1 (Tuesday, January 19): reproduce the error rates
+**The story shortlist.** The instructor will post a shortlist of 5 to 10 Colorado water stories before Tuesday. The list is still to be decided. Each story on it cites a data source that a Hub pipeline covers, so its headline number can be reproduced. Mullane (2026), on the Colorado River's new low at Palisade, is the kind of story to expect.
+
+## Part 1 (Tuesday, January 19): reproduce the headline number
 
 Seminar that day: enclosure and the watchdog.
 
 ### Before part 1
 
-- Read Angwin et al. (2016), "Machine Bias," and its methods note.
-- Skim the Book Ch 6 (journalism) tutorial that reproduces *Machine Bias*.
+- Read Book Ch 3 (enclosure) and Ch 6 (journalism), Bruns (2019), and Younes et al. (2021), "Poison in the Air" and "How we created the most detailed map ever of cancer-causing industrial air pollution." Read the methods piece as a model of how a newsroom shows its work.
+- Choose a story from the shortlist. Read it closely.
+- In the Hub, read the `README.md`, `docs/data-dictionary.md`, and `docs/filter-pivot-recipes.md` of the pipeline that covers your story's source.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 6 tutorial)
+### Steps
 
-1. **Pin your source.** Load `compas-scores-two-years.csv` from ProPublica's `propublica/compas-analysis` repository. Record the commit hash of the version you loaded, not just the branch name.
-2. **Apply ProPublica's filters** as in the tutorial (screening date window, recidivism flag, charge degree, score text). Check that your row count matches the count in the tutorial and in ProPublica's notebook. If it does not, find out why before you go on.
-3. **Recode the score** into "high risk" (medium or high) and "low risk," as the tutorial does.
-4. **Compute false positive and false negative rates by race.** Put your numbers in a table next to the published numbers.
+1. **Pin the claim.** Copy the story's headline number word for word, with the outlet, title, date, and URL. Name the data source the story cites, find that source's `id` in the Hub's catalog, and find the pipeline that covers it:
+
+    | Pipeline (`pipelines/...`) | Sources | Output |
+    |---|---|---|
+    | `reservoir-storage` | CO DWR/CDSS; Reclamation RISE | `data/processed/reservoir-storage.csv` |
+    | `streamflow` | USGS NWIS; CO DWR/CDSS | `data/processed/streamflow.csv` |
+    | `snowpack` | NRCS SNOTEL and snow courses (AWDB) | `data/processed/snowpack.csv` |
+    | `climate-stations` | CO DWR/CDSS | `data/processed/climate-stations.csv` |
+
+2. **Run the pipeline in demo mode first,** to check that it works offline:
+
+    ```bash
+    cd co-water-data/pipelines/streamflow     # or snowpack, reservoir-storage, climate-stations
+    uv sync
+    uv run python -m streamflow.pipeline --mode demo --fresh
+    ```
+
+    The module names are `reservoir.pipeline`, `streamflow.pipeline`, `snowpack.pipeline`, and `climate_stations.pipeline`.
+
+3. **Pull only what the story needs.** Use the `--sites` option to pull a few sites, not the whole state. For example:
+
+    ```bash
+    uv run python -m streamflow.pipeline --mode live --fresh --sites 09095500
+    uv run python -m snowpack.pipeline --mode live --fresh --sites 680:CO:SNTL,713:CO:SNTL
+    ```
+
+    `--sources` limits the pull to one source (for example, `--sources usgs_nwis`). The reservoir pipeline has `--sources` but no `--sites`. The NRCS AWDB API and USGS need no key. CDSS throttles requests made without a key, and the climate-stations pipeline needs a key in practice. If your story uses CDSS data, do not start a full live pull; the instructor will announce how the class handles CDSS keys.
+
+4. **Load the output and compute the number.** Read `data/processed/<pipeline>.csv` in your notebook. Start from the recipe in `docs/filter-pivot-recipes.md` closest to the story's claim: for example, basin snow water equivalent as a percent of normal (snowpack, recipe 4) or annual mean discharge by water year (streamflow, recipe 3).
+5. **Put your number next to the story's,** in a small table: the claim, the story's number, your number, and the difference.
 
 Commit and push the notebook before you leave.
 
-## Part 2 (Thursday, January 21): apply the rejoinder and document divergences
+## Part 2 (Thursday, January 21): document divergences
 
-Seminar that day: critique: the rejoinder and data refusal.
+Seminar that day: critique: self-reported data and data refusal.
 
 ### Before part 2
 
-- Read Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses."
-- Read Zong and Matias (2024), "Data refusal from below."
+- Read Zong and Matias (2024), "Data refusal from below," and de Marchi and Hamilton (2006), on the accuracy of self-reported Toxics Release Inventory data.
+- Read the cases: Forbidden Stories (2019), "Green Blood," and Mullane (2026), the Hub case.
+- Skim the Hub's quality audits: `audits/qa/2026-06-22-qa-audit.md` (reservoir storage) and `audits/qa/2026-06-23-pipelines-qa.md` (streamflow, snowpack, climate stations).
 
-### Steps (Book Ch 6 tutorial)
+### Steps
 
-5. **Log every divergence.** For each difference between your table and the published numbers, write one line on its likely source (library version, binarization rule, filtering, data changes since 2016).
-6. **Apply the rejoinder to your table.** In a Markdown cell, write a short paragraph: which of Flores and colleagues' criticisms your reproduction can speak to, and which would need data ProPublica did not release.
-7. **Start a provenance file,** `labs/week-03/provenance.yaml`: source URL, commit hash, retrieval date, license or terms, filters, binarization rule.
+6. **Log every divergence.** For each difference between your number and the story's, write one line on its likely source. The Hub's READMEs and data dictionaries name common ones:
+    - **Date and revision.** Recent values are often provisional (see `qa_flag`) and can change after the story ran.
+    - **Site choice.** Which gages or stations did the story use? Did it say?
+    - **Double counting.** In `streamflow`, DWR re-serves many USGS gages; keep one series per gage.
+    - **Baseline.** "Percent of normal" depends on the normals period (the snowpack recipe uses 1991 to 2020).
+    - **Missing is not zero.** A gap means a site was not reporting; it does not mean zero.
+    - **Units.** Acre-feet, cubic feet per second, and inches are not interchangeable.
+7. **Check the Hub's known problems.** If your pipeline has open findings in an audit, say whether they touch your number. The 2026-06-22 audit found impossible values in the reservoir output.
+8. **Start a provenance file,** `labs/week-03/provenance.yaml`:
+    - the story: outlet, title, date, URL, and the claim word for word;
+    - the Hub commit you ran (`git rev-parse HEAD` in your Hub clone), the pipeline, and the exact command;
+    - for each source, the `source_url`, `retrieved_at`, `sha256`, and `source_license` from the pipeline's `data/processed/provenance.csv`;
+    - every filter and calculation you applied.
+9. **Who measured it?** In a Markdown cell, write a short paragraph: who collected the data behind the story, and what de Marchi and Hamilton's critique of self-reported data would ask of it. Name one thing the data cannot show.
+
+If you find a real problem in the Hub's data, open an issue with the Hub's **Data issue / known issue** form. That can become a Hub contribution.
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-03/machine-bias.ipynb`, with the comparison table (part 1), the divergence log, and the rejoinder paragraph (part 2)
+- `labs/week-03/reproduce.ipynb`, with the comparison table (part 1), the divergence log, and the paragraph (part 2)
 - `labs/week-03/provenance.yaml`
 
-Labs are graded complete or incomplete.
+Do not commit the Hub's data files to your portfolio; your provenance file says how to regenerate them. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: your filtered row count matches the tutorial's, or you explain why not.
-- [ ] Part 1: your rates and the published rates are side by side.
+- [ ] Part 1: the pipeline ran in demo mode, then pulled live data for your story's sites.
+- [ ] Part 1: your number and the story's are side by side.
 - [ ] Part 2: every divergence has a one-line explanation.
-- [ ] Part 2: the provenance file pins the source to a commit hash.
+- [ ] Part 2: the provenance file pins the Hub commit, the command, and each source's `sha256`.
 
 ## Connects to
 
-[Piece 1](../piece-1-journalism.qmd): decide by next Tuesday whether "Machine Bias" or the posted local data story is the finding you will reproduce. Next week's lab collects the open data you will use to extend it.
+[Piece 1](../piece-1-journalism.qmd). Next week's lab collects a second catalog source to extend this finding. Before Tuesday, read Book Ch 3 (openness) and Keegan (2026), "Openness" and Case 1, "Mining municipal archives," and post your reading response.
