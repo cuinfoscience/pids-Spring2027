@@ -8,17 +8,18 @@ subtitle: "Week 15 · Thu April 15, 2027 · Module 4: Planning"
 By the end of studio you have:
 
 1. Checked Piece 4 against the checklist.
-2. Run the "agency staffer" test on your comment with a classmate.
+2. Run the "program officer" test on your proposal with a classmate.
 3. Had a classmate run your erosion evaluation from the README.
-4. A revision plan, and a plan to submit (or not) to regulations.gov.
+4. A revision plan for the next 36 hours.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
+|  | **Studio (75 min): Piece 4** |
 | 5 | Goals; studio norms |
 | 10 | Piece 4 checklist |
-| 25 | Peer review: the comment, then the artifact |
+| 25 | Peer review: the proposal, then the artifact |
 | 25 | Work time with the help queue |
 | 5 | Submission logistics; preview of the book showcase |
 | 5 | Exit ticket |
@@ -27,50 +28,63 @@ By the end of studio you have:
 ## Where we are
 
 - **Module:** M4, Planning, final session
-- **Policy case:** a federal dataset at risk and a live federal rulemaking on regulations.gov
+- **Policy case:** a federal dataset at risk
 - **Pressure → value:** Erosion → Ownership
-- **Genre:** **Public comment**, ready to submit on regulations.gov
+- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm**
 
-## Piece 4 checklist
+## Piece 4 checklist {.smaller .scrollable}
 
 Piece 4 is a **technical artifact** plus a **public text**:
 
 1. **Technical artifact**: an evaluation of the erosion of a federal dataset, **plus** either a stewardship plan **or** a refusal specification.
-2. **Public text**: a substantive public comment on a live federal rulemaking, ready to submit on regulations.gov.
+2. **Public text**: a **proposal** of 1,000–2,000 words to a **named funder or public body** to steward or recover the dataset, with:
+   - [ ] **aims**
+   - [ ] **approach**
+   - [ ] **budget**
+   - [ ] a **data management plan**
 3. **README**: how to run the artifact, and a disclosure of any AI use (which tool, for what purpose).
 
+- Late work loses one letter grade per day without an approved excuse.
+
 ::: {.notes}
+The syllabus's piece description is the checklist; nothing beyond it is required.
 Counter-cases for M4 (Te Mana Raraunga, CARE, OCAP) and the refusal case (the Algorithmic Ecology) are useful for the plan or specification but are not a separate requirement.
+If a student wrote a refusal specification, the proposal still asks to steward or recover the dataset, and the refusal governs its aims and data management plan.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
 
-**Round 1, the agency-staffer test (12 min):** the reviewer is an agency staffer drafting the final rule.
+**Round 1, the program-officer test (12 min):** the reviewer is a program officer or staff member at the named funder or public body.
 
-1. Which NPRM questions or sections does the comment address? Are they cited?
-2. What evidence does it offer that the agency did not already have?
-3. Could you draft revised rule text from the proposed changes without guessing?
-4. Does it read as substantive or as a form letter?
+1. What problem does the proposal solve, and what evidence shows the problem is real?
+2. Are the aims specific? Would you know at the end whether they were met?
+3. Does every budget line follow from a step in the approach, with a justification?
+4. Does the data management plan say who holds custody, who may access what, how long it is kept, and what happens at wind-down?
+5. Why this funder or body? Does the proposal fit what it says it funds or holds?
 
-**Round 2, the artifact (13 min):** reviewer runs the link-rot audit on a five-URL subset from the README, opens two Wayback captures, reads the datasheet's maintenance section, and reads the stewardship plan or refusal spec's decision process. Note anything that breaks or any section left blank without explanation.
+**Round 2, the artifact (13 min):** reviewer runs the link-rot audit on a five-URL subset from the README, opens two Wayback captures, reads the datasheet's "what is now missing" section, and reads the stewardship plan's custody and wind-down (or the refusal spec's decision process). Note anything that breaks or any section left blank without explanation.
+
+::: {.notes}
+TODO: confirm with Book Ch 16 whether it offers a reviewer checklist for proposals, and align the Round 1 questions with it.
+:::
 
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **docket** (finding sections, questions, citations), **evidence** (audit results as exhibits), **plan/spec** (tiers, threat model, decision process), **README** (provenance, AI-use disclosure).
+- Categories: **funder** (who, what they fund, fit), **aims and approach**, **budget** (lines, estimates, justifications), **data management plan** (custody, access, wind-down), **artifact** (audit, plan or spec), **README** (provenance, AI-use disclosure).
 - Peers who have solved the same problem are encouraged to help.
 
 ::: {.notes}
 TODO: set up the help-queue doc.
-Remind students that submitting to regulations.gov is their own choice; the assignment requires a comment that is *ready* to submit. Comments are public records.
+Remind students that submitting the proposal is not required; if they want to submit, they talk with the instructor first and follow the funder's own instructions.
 :::
 
 ## Submission logistics
 
 - Submit by **Fri Apr 16, 11:59 pm**.
-- Repository at a tagged commit; comment as PDF and plain text; submit through Canvas, with everything also in your portfolio repository.
-- If you submit to regulations.gov, include the tracking number in your README.
+- Repository at a tagged commit; proposal submitted through Canvas, with everything also in your portfolio repository.
+- Name the funder or public body at the top of the proposal.
 - **Thu Apr 22:** the book showcase, where you present your contributions to the textbook.
 
 ::: {.notes}
@@ -79,12 +93,13 @@ TODO: confirm the file-naming convention.
 
 ## Exit ticket
 
-> List your three revisions in priority order, and say whether you plan to submit the comment to the agency.
+> List your three revisions in priority order, and name the funder or public body your proposal addresses.
 
 ## Before next time (Tue Apr 20)
 
 - **Submit Piece 4** by Fri Apr 16, 11:59 pm.
-- **Read:** Book Ch 20 (the limits of the framework).
+- **Read:** Book Ch 20.
 - **Read (framing):** Keegan (2026), "Anticipating critiques" and "Discussion."
 - **Read (critical):** the reading the class chose on Tuesday.
-- Decide which piece you will take forward for the final project.
+- **Post your reading response** (about 150 words) before class.
+- Decide which piece you will take forward for the final project; Tuesday includes a planning studio.

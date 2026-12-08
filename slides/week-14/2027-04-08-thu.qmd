@@ -1,27 +1,30 @@
 ---
-title: "Lab: stewardship plan or refusal specification"
+title: "Critique: Indigenous data governance and refusal"
 subtitle: "Week 14 · Thu April 8, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
 
-By the end of lab you can:
+By the end of class you can:
 
-1. Run a **category audit** on a classification schema and treat missingness as a finding.
-2. Write **either** a stewardship plan (tiered access, a threat model, and retention, migration, custody, and wind-down) **or** a refusal specification (what not to collect, what to collect differently, who decides).
-3. Defend your design to a classmate playing a skeptical agency reviewer.
+1. Explain Te Mana Raraunga, the CARE Principles, and First Nations OCAP principles, and what each would require of a federal dataset.
+2. Describe the Stop LAPD Spying Coalition's "Algorithmic Ecology" as refusal that is generative, not only negative.
+3. Write **either** a stewardship plan (retention, custody, and wind-down) **or** a refusal specification.
+4. Defend your design to a classmate playing a skeptical agency reviewer.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; confirm each student's path |
-| 15 | Step 1: category audit (everyone) |
-| 30 | Step 2: Path A (stewardship) or Path B (refusal) |
-| 10 | Step 3: skeptical-reviewer swap |
-| 5 | Commit your work |
-| 5 | Exit ticket |
-| 5 | Buffer for help queue |
+|  | **Seminar (30 min)** |
+| 10 | Case: Te Mana Raraunga, CARE, and OCAP (non-US) |
+| 10 | Case: the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US) |
+| 10 | Discussion: Carroll et al. (2020) and Garcia et al. (2022) |
+|  | **Lab, part 2 (45 min): a stewardship plan or a refusal specification** |
+| 5 | Choose your path; write the decision and reasons |
+| 25 | Path A (stewardship) or Path B (refusal) |
+| 10 | Skeptical-reviewer swap |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -29,125 +32,129 @@ By the end of lab you can:
 - **Module:** M4, Planning (Weeks 13–15)
 - **Policy case:** a federal dataset at risk
 - **Pressure → value:** Erosion → **Ownership**
-- **Genre:** public comment (Tuesday)
+- **Genre:** proposal (seminar and workshop Tuesday)
 - **Piece 4 due:** **Fri Apr 16**; today builds the "stewardship plan or refusal specification"
 
-## Setup and prerequisites
+## Non-US case: Indigenous data sovereignty
 
-- Your `erosion-audit/` repository from Week 13; branch `week-14`.
-- Your federal dataset (or a documented sample) with its categorical fields identified.
-- **Checkpoint 0:** a list of the dataset's categorical fields and the documentation that defines them.
-
-::: {.notes}
-If a student's federal dataset has few categorical fields, let them audit a related federal classification schema (for example, a code list the dataset uses) instead.
-TODO: have one fallback dataset with rich categorical fields ready for students whose choice does not work.
+::: {.case-nonus}
+- **Te Mana Raraunga** (the Māori Data Sovereignty Network, Aotearoa New Zealand): Māori authority over data about Māori people, lands, and resources.
+- **CARE Principles** (Carroll et al. 2020): **C**ollective benefit, **A**uthority to control, **R**esponsibility, **E**thics: people- and purpose-oriented, complementing the data-oriented FAIR principles.
+- **OCAP** (First Nations in Canada): **O**wnership, **C**ontrol, **A**ccess, **P**ossession.
+- Prompt: **What would CARE require of the federal dataset you audited?**
 :::
 
-## Step 1: category audit (Book Ch 13) {.smaller .scrollable}
-
-1. Inventory every categorical field: value counts and percentages, **including missing and "not collected."**
-2. For each field, a provenance note: who defined the categories, when, for what administrative need, what changed.
-3. Cross-tabulate missingness against a grouping variable (site, region, year) where available.
-4. **Checkpoint 1:** `category_audit.csv` and one paragraph per field.
-
-```python
-def audit_field(s):
-    counts = s.value_counts(dropna=False).to_frame("n")
-    counts["pct"] = (counts["n"] / len(s) * 100).round(2)
-    counts["field"] = s.name
-    return counts.reset_index(names="value")
-
-audit = pd.concat([audit_field(df[f]) for f in CATEGORICAL_FIELDS])
-```
-
 ::: {.notes}
-Book Ch 13 uses Denver HMIS as its example; students apply the method to their federal dataset.
-Missing values can be a signal of distrust or refusal, not just poor quality.
+TODO: verify current wording of CARE and OCAP from primary sources (Global Indigenous Data Alliance; First Nations Information Governance Centre). OCAP is a registered trademark of the FNIGC; cite accordingly.
+TODO: add one concrete Te Mana Raraunga example with a source.
 :::
 
-## Step 2, Path A: stewardship plan {.smaller .scrollable}
+## US refusal case: the "Algorithmic Ecology"
 
-1. **Tiers** (Book Ch 5): public (aggregates with a minimum cell size), researcher, restricted; define each as a SQL view or a written rule.
-2. `access_policy.yaml`: audience, contents, authentication, logging, review, revocation for each tier.
-3. `threat_model.md`: assets, actors and motivations, attack paths, current mitigations, **gaps**.
-4. `preservation_plan.md` (Book Ch 19): **retention, migration, custody, wind-down**, and access/refusal conditions.
-5. **Checkpoint 2A:** all four files committed.
-
-```yaml
-tiers:
-  public:     {audience: anyone, contents: "aggregates, k >= TODO", logging: request-level}
-  researcher: {audience: [TODO], contents: "rows, no direct identifiers"}
-  restricted: {audience: case-by-case, approval: two stewards + one community member}
-```
-
-::: {.notes}
-Book Ch 5 builds tiers over the Boulder campaign finance file; Ch 19 supplies the preservation plan's four questions. Students adapt both to their federal dataset.
-The threat model's "Gaps" section is where the honest gaps in Piece 4 come from.
+::: {.case-us}
+- The Stop LAPD Spying Coalition mapped LAPD's predictive policing as an *ecology*: community, institutional, and political-economic levels (Book Ch 13).
+- Its refusal was not "fix the algorithm" but dismantle the conditions that made the algorithm look like a solution.
+- Organizing preceded and accompanied the end of programs it targeted.
+- Refusal as **generative**: specifying the conditions under which a system should not exist, and building power to enforce them.
+- Prompt: **What is the difference between refusing a dataset and failing to build one?**
 :::
 
-## Step 2, Path B: refusal specification {.smaller .scrollable}
+::: {.notes}
+TODO: verify the dates and program names (PredPol, LASER) and the coalition's role against Book Ch 13 references before stating them.
+:::
 
-1. YAML front matter with four sections (Book Ch 13):
-   - `would_not_collect` (field + rationale)
-   - `collect_differently` (current vs. proposed)
-   - `collect_under_community_governance`
-   - `decision_process`: who decides, by what process, appeals
-2. Markdown body explaining each choice with evidence from your category audit.
-3. Name the **governance body** and why it has authority (refer to CARE: authority to control).
-4. **Checkpoint 2B:** `refusal_spec.md` with all four sections, including a decision process.
+## Discussion: critical and supplementary readings
 
-```yaml
-would_not_collect:
-  - field: TODO
-    rationale: |
-      TODO: harm enabled by collection; who could subpoena or link it.
-decision_process:
-  who_decides: TODO
-  by_what_process: TODO
-  appeals: TODO
-```
+**Critical:** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance"
+**Supplementary:** Garcia et al. (2022), "No!"
+
+1. *Data Feminism* (Tuesday) asks us to examine power and to count what is missing. CARE asks who has authority to count at all. Where do they agree, and where does CARE go further?
+2. Garcia et al. treat refusal as a practice. What does the Algorithmic Ecology add to that: who refused, with what power?
+3. For Piece 4: is your federal dataset one to steward or one to refuse (in part)? Defend the choice in one sentence.
+
+::: {.notes}
+Prompt 3 feeds the path choice that opens the lab.
+:::
+
+## Lab goal, part 2
+
+- **Part 1 (Tuesday):** category audit; tiered access; threat model.
+- **Part 2 (today):** choose a path, then write a stewardship plan **or** a refusal specification, grounded in your own audit, threat model, and stakeholder map.
+- **Checkpoint 0:** write your decision and one paragraph of reasons in `labs/week-14/README.md`.
+
+::: {.notes}
+Push students to justify the decision with their own evidence, not only in general terms.
+:::
+
+## Path A: stewardship plan {.smaller .scrollable}
+
+Write `labs/week-14/stewardship-plan.md`. It builds on Tuesday's tiered access and threat model, and adds:
+
+1. **Retention:** what is kept, for how long, and why, including what happens when formats, platforms, or hosts change.
+2. **Custody:** who holds the data and who holds them accountable.
+3. **Wind-down:** what happens when the steward can no longer continue.
+4. **Checkpoint 1A:** a plan concrete enough for someone else to carry out.
+
+::: {.notes}
+Book Ch 5 supplies the stewardship plan; Book Ch 19 (archiving) has a preservation plan tutorial students may borrow from.
+:::
+
+## Path B: refusal specification {.smaller .scrollable}
+
+Write `labs/week-14/refusal-spec.md` in the Book Ch 13 structure:
+
+1. **What is refused:** which fields, linkages, releases, or uses.
+2. **For whom and by whom:** whose interests the refusal protects, and who decided.
+3. **Why:** grounded in your category audit, threat model, and stakeholder map.
+4. **Enforcement:** how the refusal is implemented and checked.
+5. **Revisiting:** when and by whom the refusal is reconsidered.
+6. Compare your specification with the "Algorithmic Ecology" in a short paragraph.
+7. **Checkpoint 1B:** all sections, including who decides and how the refusal is revisited.
 
 ::: {.notes}
 Book Ch 13 uses Denver HMIS for its refusal specification; the structure transfers.
 Push students to name a real or plausible governance body and to say how its authority is established, rather than inventing a community voice.
 :::
 
-## Step 3: skeptical-reviewer swap
+## Skeptical-reviewer swap
 
 - Swap with someone on the **other** path.
 - Reviewer plays an agency official: "Why can't we just collect it?" / "Who pays for the steward?" / "What if the community board never meets?"
 - Author answers in three sentences each (testimony habit from Week 8).
-- Record the hardest question in your `CHANGELOG.md` or README.
+- Record the hardest question in your README; it is a likely objection for your proposal.
 
 ::: {.notes}
 Pair students across paths deliberately; the strongest objections to a stewardship plan come from refusal, and vice versa.
+"Who pays for the steward?" leads directly into Tuesday's proposal seminar.
 :::
+
+## Common pitfalls
+
+- A stewardship plan whose custodian is "my GitHub account."
+- A refusal spec with no decision process or way to revisit it: a wish list.
+- Speaking *for* a community in a governance section without saying how its authority is established.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add erosion-audit/
-git commit -m "lab 09: category audit; stewardship plan (or refusal spec)"
+git add labs/week-14/
+git commit -m "week 14: stewardship plan (or refusal spec); decision and reasons"
 git push
 ```
 
-## Common pitfalls
-
-- A category audit that reports counts but no provenance.
-- Treating "Data not collected" as noise to drop.
-- Tiers defined without a minimum cell size for aggregates.
-- A threat model with no gaps listed (every real one has gaps).
-- A refusal spec with no decision process or appeals: a wish list.
-- Speaking *for* a community in a governance section without saying how its authority is established.
-
 ## Exit ticket
 
-> Paste the single most important line of your access policy or refusal specification, and the question your reviewer pushed hardest on.
+> Paste the single most important line of your plan or specification, and the question your reviewer pushed hardest on.
 
 ## Before next time (Tue Apr 13)
 
-- **Read:** Book Ch 18 (Public Comments).
-- **Read (framing):** a guide to effective public comment (TODO: instructor to assign).
-- **Read (critical):** a reading on mass comment campaigns and who is heard (TODO: instructor to assign).
-- Request a free regulations.gov API key (via api.data.gov) if you will use the API.
+- **Read:** Book Ch 16.
+- **Read (framing):** a guide to writing grant proposals (TBD).
+- **Read (critical):** a reading on the political economy of what gets funded (TBD).
+- **Post your reading response** (about 150 words) before class.
+- Pick a candidate **funder or public body** for your Piece 4 proposal (your stakeholder map is a good place to start) and read what it says it funds.
 - Come ready to **vote on the critical reading** for Week 16.
+
+::: {.notes}
+TODO: choose the framing guide to grant proposals and the critical reading on the political economy of funding (both TBD in the syllabus) and post them before Tuesday.
+:::

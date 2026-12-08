@@ -1,36 +1,49 @@
 ---
-title: "Lab: first request, first pull request"
+title: "Public interest technology and data for good"
 subtitle: "Week 2 · Thu January 14, 2027 · Opening: the contested public interest"
 ---
 
 ## Today's goals
 
-By the end of lab you can:
+By the end of class you can:
 
-1. Clone a repository, commit, push, and open a pull request on GitHub.
-2. Render a Quarto document locally.
-3. Fetch Wikimedia pageviews with a named `User-Agent`, a timeout, and `raise_for_status()` (Book Ch 1).
-4. Add identifiers and a provenance file to a small civic dataset: a minimum viable installed base (Book Ch 2).
+1. Compare a US and a non-US public interest technology project (GetCalFresh and Ushahidi) and apply Aula and Bowles's critique to one of them.
+2. Add identifiers and a provenance file to a small civic dataset: a minimum viable installed base (Book Ch 2).
+3. Open a pull request on GitHub, including an introduction pull request to the course repository.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 10 | Public interest technology, briefly: GetCalFresh (US) and Ushahidi (Kenya) |
-| 15 | Setup check: git, GitHub, Quarto, Python environment |
-| 15 | Lab part A: Wikimedia pageviews API (Ch 1 tutorial) |
-| 20 | Lab part B: a minimum viable installed base (Ch 2 tutorial) |
-| 10 | Introduction pull request to the course repository |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 5 | Public interest technology and data for good, briefly |
+| 10 | Cases: GetCalFresh (US) and Ushahidi (Kenya) |
+| 15 | Discussion: McGuinness and Schank (2021) and Aula and Bowles (2023) |
+|  | **Lab, part 2 (45 min): a minimum viable installed base; an introduction pull request** |
+| 5 | Finish part 1 if needed (pageviews plot pushed) |
+| 25 | A minimum viable installed base (Ch 2 tutorial) |
+| 10 | Your introduction pull request |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2); this is the "setup and first pull request" deliverable
+- **Module:** Opening (Weeks 1–2); the lab ends with the "setup and first pull request" deliverable
 - **Data:** a fictional small city's procurement log (Ch 2 tutorial)
 - **Pressure → value:** preview of openness (linkability, interpretability)
 - **Genre:** none yet; the pull request is your first public contribution
-- **Due next:** lab committed by end of day; Piece 1 **Fri Feb 5**
+- **Due next:** lab committed by end of day; **reading response** before Tuesday (every Tuesday from now on); Piece 1 **Fri Feb 5**
+
+## Public interest technology, briefly
+
+- **Delivery-focused** public interest technology: build services that work for the people who use them, often from inside or alongside government (McGuinness and Schank 2021).
+- **Data for good:** apply data science to social problems, often through partnerships and pilots.
+- Aula and Bowles (2023) ask us to **step back**: who defines "good," who maintains the system after the pilot, and whose labor is invisible?
+- Question to pose: **Is "working yourself out of a job" the right goal?**
+
+::: {.notes}
+Source: Book Ch 11. Keep to 5 minutes; the readings carry the argument.
+:::
 
 ## US case: GetCalFresh
 
@@ -41,7 +54,6 @@ By the end of lab you can:
 :::
 
 ::: {.notes}
-Keep to 5 minutes; the readings carry the argument.
 TODO: verify the transition year and any usage figures against Book Ch 11 references before putting numbers on the slide.
 Link to McGuinness and Schank (2021): delivery-focused public interest technology.
 :::
@@ -60,61 +72,30 @@ TODO: verify deployment counts against the Ushahidi source cited in Book Ch 11 b
 Bridge to Gray and Suri (2019): whose invisible labor (translation, moderation, verification) keeps a crowdsourcing platform running?
 :::
 
-## Setup and prerequisites
+## Discussion: framing and critical readings
 
-- Python 3.11+, `git`, a GitHub account, Quarto, and `pip install pandas requests matplotlib jupyter`.
-- Your course repository cloned locally (see the setup handout).
+**Framing:** McGuinness and Schank (2021), *Power to the Public*, selections
+**Critical:** Aula and Bowles (2023), "Stepping back from data and AI for good"
+**Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction
+
+1. McGuinness and Schank argue for building capacity inside government. What does that assume about the state, and when does the assumption fail?
+2. Aula and Bowles ask us to step back. Step back from what, toward what?
+3. Which installed-base element (Tuesday) does each case strengthen, and which does it leave weakest?
+
+::: {.notes}
+Pairs for 5 minutes on prompt 1 or 2, then whole class. Prompt 3 bridges to today's lab.
+:::
+
+## Lab goal: a minimum viable installed base
+
+Take a small civic dataset that has no identifiers and no documentation, and give it the first layers of an installed base.
+
+- **Part 1 (Tuesday):** git, GitHub, Quarto; a first request to the Wikimedia pageviews API.
+- **Part 2 (today):** identifiers, provenance, and retention for a procurement log (Book Ch 2); then a pull request.
 - Book data folder available for the Ch 2 procurement file (`data/smallcity_procurement.csv`).
-- Checkpoint 0: `python3 --version`, `git --version`, `quarto --version` all print a version.
 
 ::: {.notes}
-TODO: confirm how students get their course repository (GitHub Classroom, template repository, or fork) and match the setup handout.
 TODO: confirm where the Ch 2 dataset lives in the book repository and paste the link here.
-Have TAs or early finishers circulate to fix PATH and authentication problems first; nothing else works until git does.
-:::
-
-## Lab steps: git, GitHub, Quarto {.smaller .scrollable}
-
-1. `git clone` your course repository; `cd` into it.
-2. Create a branch: `git switch -c week-02`.
-3. Create `labs/week-02/first-render.qmd` with a title and one paragraph; run `quarto render labs/week-02/first-render.qmd`.
-4. `git add`, `git commit -m "week 02: first render"`, `git push -u origin week-02`.
-5. **Checkpoint 1:** your commit is visible on GitHub.
-
-```bash
-git switch -c week-02
-quarto render labs/week-02/first-render.qmd
-git add labs/week-02/first-render.qmd
-git commit -m "week 02: first render"
-git push -u origin week-02
-```
-
-::: {.notes}
-TODO: confirm the folder layout (`labs/`) against the setup handout and the course repository template.
-Common GitHub auth issue: HTTPS password prompts. Point students to the setup handout's authentication section (SSH key or credential manager).
-:::
-
-## Lab steps: Wikimedia pageviews (Book Ch 1) {.smaller .scrollable}
-
-1. Set a `User-Agent` that names you and the course; use a timeout; call `raise_for_status()`.
-2. Fetch monthly pageviews for "Public interest" on English Wikipedia.
-3. Write `fetch_pageviews()` and repeat for Spanish ("Interés_público") and Hindi editions.
-4. Concatenate, plot, save `ch01_pageviews.png`.
-5. **Checkpoint 2:** a three-line plot. Write two sentences on what the data can and cannot tell you.
-
-```python
-HEADERS = {"User-Agent": "PIDS-Spring2027 (you@colorado.edu)"}
-url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
-       "en.wikipedia/all-access/user/Public_interest/monthly/"
-       "2020010100/2024123100")
-r = requests.get(url, headers=HEADERS, timeout=30)
-r.raise_for_status()
-items = r.json()["items"]
-```
-
-::: {.notes}
-Practical point from Ch 1: keep the `Response` object around; calling `.json()` on an error page hides the status code.
-Discussion hook: the three articles are not translations of one concept; publics have different calendars.
 :::
 
 ## Lab steps: a minimum viable installed base (Book Ch 2) {.smaller .scrollable}
@@ -152,15 +133,13 @@ Model the review: approve one PR live on screen and leave a substantive comment,
 ## Commit your work
 
 - Commit and push all lab files by **end of day** (labs are graded complete/incomplete).
-- Include `ch01_pageviews.png`, the v2 CSV, and the YAML files.
+- Include `ch01_pageviews.png` (from Tuesday), the v2 CSV, and the YAML files.
 - Write a one-line commit message that says what changed and why.
 
 ## Common pitfalls
 
-- No `User-Agent` header: requests arrive as `python-requests/...` and may be blocked.
-- Calling `.json()` before checking the status code.
-- Non-ASCII article titles: URL-encode them or copy them exactly from Wikipedia.
 - Editing the raw CSV in a spreadsheet program (silent type coercion). Treat raw data as immutable.
+- Minting new UUIDs on every run, so identifiers change each time; mint once and save.
 - Committing secrets or large data files. Add them to `.gitignore`.
 - Pushing to `main` instead of a branch; then the PR has nothing to compare.
 
@@ -170,8 +149,9 @@ Model the review: approve one PR live on screen and leave a substantive comment,
 
 ## Before next time (Tue Jan 19)
 
-- **Read:** Book Ch 3 (enclosure) and Ch 6 (journalism).
+- **Read:** Book Ch 3 (enclosure) and Ch 6.
 - **Read (framing):** Bruns (2019), "After the APIcalypse."
-- **Read (critical):** Zong and Matias (2024), "Data refusal from below."
-- Finish and push anything left from today's lab.
+- **Read (framing):** Angwin et al. (2016), "Machine Bias," and the methods note.
+- **Post your reading response** (about 150 words) before class.
+- Bring a laptop with `pandas` installed; Tuesday's lab starts reproducing "Machine Bias."
 - Start thinking about your **textbook contribution**: which chapter would you improve?

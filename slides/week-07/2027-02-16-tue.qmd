@@ -9,30 +9,32 @@ By the end of class you can:
 
 1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
 2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
-3. Explain discovery as a linkability mechanism, and its costs.
-4. Analyze a case where the state itself is the adversary (SyRI) against a US redesign (AFST).
+3. Explain discovery as a linkability mechanism, its costs, and what changes when the state is the adversary.
+4. Inventory, hash, and extract tables and text from the records Boulder County released.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Released-records check-in: what did your request(s) yield? |
-| 15 | Routine auditability vs. episodic audits |
-| 10 | Remedy and escalation pathways |
-| 10 | Discovery; the state as adversary; records laws turned against the public |
-| 10 | Cases: SyRI (Netherlands); AFST redesigns (US) |
-| 5 | Local case: who in Boulder County can act? |
-| 15 | Discussion: Nielsen and Albiston (2006); SyRI judgment; Amnesty (2021) |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 10 | Routine auditability vs. episodic audits |
+| 5 | Remedy and escalation pathways; who in Boulder County can act? |
+| 5 | Discovery; the state as adversary |
+| 10 | Discussion: Book Ch 4 (oversight) and the SyRI judgment |
+|  | **Lab, part 1 (45 min): extract tables and text** |
+| 10 | Inventory and hash the release |
+| 20 | Extract text and tables: text layer first, OCR second |
+| 10 | Spot-check rows against the PDFs |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Local case:** records Boulder County has already released under CORA (Public Records Archive)
+- **Local case:** records Boulder County released through its Public Records Archive, plus supplementary county records
 - **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony (workshop next Tuesday)
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
+- **Genre:** testimony (seminar and studio next Tuesday)
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**; this week you turn released records into a table, the core of Piece 2's technical artifact
 
 ## Routine auditability vs. episodic audits
 
@@ -51,10 +53,14 @@ Source: Book Ch 4 (oversight).
 - Remedy types (Book Ch 4): **restorative** (reinstate a denied benefit), **structural** (decommission a tool), **financial** (damages).
 - An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
 - Without it: "an archive of grievances, not a correction mechanism."
-- Prompt: **For the system your records concern, who would be notified, and what could they actually do?**
+
+::: {.case-local}
+**Local:** for the system your released request(s) concern, map the authority (department, county attorney, Board of County Commissioners, state oversight, courts). What remedy exists today for a resident harmed by it? Your testimony will ask a body that can act to do one specific thing.
+:::
 
 ::: {.notes}
-Thursday's lab builds a remedy and escalation log from the county's responses to the released requests students chose from the Public Records Archive.
+Thursday's lab builds a remedy and escalation ledger from what the county withheld or redacted.
+TODO: confirm the public hearing and public comment procedures of one body students might address (for example, the Board of County Commissioners) for the Week 8 deck.
 :::
 
 ## Discovery, and the state as adversary
@@ -68,63 +74,103 @@ Thursday's lab builds a remedy and escalation log from the county's responses to
 TODO: if you cite a specific instance of records laws being used for immigration enforcement, add a verified source.
 :::
 
-## Non-US case: SyRI and the Dutch childcare-benefits scandal
-
-::: {.case-nonus}
-- SyRI: struck down under Article 8 ECHR; remedy was shutdown.
-- Amnesty International (2021), "Xenophobic Machines": a tax-authority risk-classification model, nationality as a risk factor, aggressive clawbacks that harmed many families.
-- Families could not learn why they were flagged, so they could not contest individual decisions; the pattern surfaced only through journalism and parliamentary inquiry.
-- Prompt: **What would routine auditability have changed, and when?**
-:::
-
-::: {.notes}
-TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 4 references before stating them.
-:::
-
-## US case: Allegheny Family Screening Tool redesigns
-
-::: {.case-us}
-- The tool has been revised multiple times since its introduction (Book Ch 4 ledger).
-- Redesign is a form of remedy, but a structural one, decided by the deployer.
-- For a family already flagged and investigated, individual remedy is nearly absent (Book Ch 2).
-- Prompt: **Who gets to decide that a redesign is enough? Who should?**
-:::
-
-::: {.notes}
-TODO: summarize one documented redesign (what changed, when, and who reported it), with a citation. Do not describe redesign details from memory.
-:::
-
-## Local case: who in Boulder County can act?
-
-::: {.case-local}
-- Map the authority for the system your released request(s) concern: department, county attorney, Board of County Commissioners, state oversight, courts.
-- What remedy exists today for a resident harmed by it?
-- Your testimony (Piece 2) will ask a body that can act to do one specific thing.
-:::
-
-::: {.notes}
-TODO: confirm the public hearing and public comment procedures of one body students might address (for example, the Board of County Commissioners) for the Week 8 deck.
-:::
-
 ## Discussion: the readings
 
-**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice"
-**Supplementary:** SyRI judgment, selections · Amnesty International (2021), "Xenophobic Machines"
+**Read:** Book Ch 4 (oversight) · SyRI judgment, selections
+**Supplementary:** Amnesty International (2021), "Xenophobic Machines"
 
-1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
-2. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
-3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Draw it.
+1. The SyRI court did not order disclosure; it ordered the system stopped. When is shutdown a better remedy than transparency?
+2. Read the judgment as a document: what did the court need to see, and what did it never see?
+3. If a Boulder County resident were harmed by the system your released records concern, what is their path today? Sketch it.
 
 ::: {.notes}
-Prompt 3 as a quick sketch exercise in small groups (students who chose related requests together); collect sketches as input for testimony.
+Draw on reading responses. Thursday takes up SyRI as a case, with the Dutch childcare-benefits scandal from Amnesty (2021); today, read the judgment for what it says about remedy.
+Prompt 3 as a quick sketch in pairs; collect sketches as input for testimony and Thursday's remedy ledger.
 :::
+
+## Lab goal: from released PDFs to a table
+
+Turn what the county released into **a table you can cite**: every row traces to a file and a page.
+
+- **Part 1 (today):** extract tables and text from released county records (Book Ch 7).
+- **Part 2 (Thursday):** log the CORA exemptions cited; draft a remedy and escalation ledger (Book Ch 4).
+- Setup: `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`. The released records, unedited, in `labs/week-07/data/raw/`.
+- **Checkpoint 0:** `data/raw/` listed with file sizes.
+
+::: {.notes}
+TODO: decide whether students install `tesseract`/`poppler` locally or use a shared environment; scanned releases are common.
+These steps follow the Book Ch 7 PDF-to-table tutorial (on Boulder County Resolution 2025-058).
+:::
+
+## Step 1: inventory and hash {.smaller .scrollable}
+
+1. For every file: name, SHA-256, size, page count, born-digital or scanned.
+2. Insert each into the tracker's `documents` table, linked to the response.
+3. **Checkpoint 1:** an inventory table whose hashes match the tracker.
+
+```python
+import hashlib, pdfplumber
+from pathlib import Path
+
+def sha256_of(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 16), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+rows = []
+for pdf in sorted(Path("data/raw").glob("*.pdf")):
+    with pdfplumber.open(pdf) as doc:
+        text = "".join((p.extract_text() or "") for p in doc.pages)
+        rows.append({"file": pdf.name, "sha256": sha256_of(pdf),
+                     "pages": len(doc.pages), "has_text": len(text) > 100})
+```
+
+## Step 2: extract text and tables {.smaller .scrollable}
+
+1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table with file and page number.
+2. Scanned pages only: `pdftoppm -r 300` then `tesseract` (Book Ch 7 `ocr_pdf()`); note which rows came from OCR.
+3. Build **one table** in which every row records its source file and page; parse dates and amounts in code.
+4. **Spot-check ten rows** against the PDFs by hand; record the result.
+5. **Checkpoint 2:** a tidy table with `source_file` and `page` columns, and a recorded spot check.
+
+```python
+tables = []
+with pdfplumber.open("data/raw/example.pdf") as doc:
+    for i, page in enumerate(doc.pages, start=1):
+        for t in page.extract_tables():
+            df = pd.DataFrame(t[1:], columns=t[0])
+            df["source_file"], df["page"] = "example.pdf", i
+            tables.append(df)
+```
+
+::: {.notes}
+Every extracted row must trace back to a file and a page: that is provenance at the level a reporter or attorney needs.
+:::
+
+## Common pitfalls
+
+- Trusting `extract_text()` on a scanned page (it returns nothing); check `has_text` first.
+- Merged header cells and multi-line rows breaking `extract_tables()`; fix by hand and document the fix.
+- OCR errors in numbers (0/O, 1/l); always spot-check.
+- Losing the page number, and with it the citation.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-07/extract.ipynb labs/week-07/data/clean/ labs/week-07/hashes.csv
+git commit -m "week 07: extracted county records; hashes"
+git push
+```
+
+- Do not commit records containing personal information; commit hashes and extracted, non-personal fields instead.
 
 ## Exit ticket
 
-> Name one specific remedy your Piece 2 testimony could ask for, and the body that could grant it.
+> Name one specific remedy your Piece 2 testimony could ask for, and the body that could grant it. Then paste your table's row count.
 
-## Before next time (Thu Feb 18, lab)
+## Before next time (Thu Feb 18)
 
-- Bring the released records (PDFs, spreadsheets, emails) you downloaded from the Public Records Archive, plus any supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
-- Install PDF tools per the lab notes (`pdfplumber`; optional `tesseract` and `poppler` for scanned pages).
-- Re-read the Book Ch 7 (law) tutorial on analyzing a small corpus of released records.
+- **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice."
+- Re-read Book Ch 4 on remedy and escalation; Thursday's lab drafts the ledger.

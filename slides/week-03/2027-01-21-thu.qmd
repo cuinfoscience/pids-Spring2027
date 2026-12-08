@@ -1,29 +1,32 @@
 ---
-title: "Lab: reproduce \"Machine Bias\""
+title: "Critique: the rejoinder and data refusal"
 subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism"
 ---
 
 ## Today's goals
 
-By the end of lab you can:
+By the end of class you can:
 
-1. Load ProPublica's COMPAS data at a pinned commit and apply its documented filters.
-2. Reproduce false positive and false negative rates by race.
-3. Document divergences from the published numbers in a short methods note.
-4. Say which of Flores, Bechtel, and Lowenkamp's criticisms your reproduction can and cannot address.
+1. Explain the Flores, Bechtel, and Lowenkamp rejoinder to "Machine Bias" and the fairness trade-off it turns on.
+2. Use Zong and Matias's "data refusal from below" to argue when refusal is a legitimate counter-move.
+3. Analyze how the Pegasus Project and Forbidden Stories govern cross-border collaboration.
+4. Apply the rejoinder to your reproduction, document where your numbers diverge, and pin your source in a provenance file.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 10 | Framing: what "reproduce" means; FPR, FNR, and the impossibility result |
-| 10 | Setup: clone or download, pin the commit, load the CSV |
-| 10 | Apply ProPublica's filters |
-| 15 | Compute FPR and FNR by race |
-| 10 | Check divergence; write the methods note |
-| 10 | Discuss the Flores et al. rejoinder |
-| 5 | Commit and exit ticket |
-| 5 | Buffer for help queue |
+|  | **Seminar (30 min)** |
+| 10 | The rejoinder to "Machine Bias" |
+| 5 | Data refusal from below |
+| 5 | Case: the Pegasus Project and Forbidden Stories (non-US) |
+| 10 | Discussion: Zong and Matias (2024) and Flores et al. (2016) |
+|  | **Lab, part 2 (45 min): apply the rejoinder** |
+| 5 | Check part 1: filtered counts and rates |
+| 15 | Side by side with the published rates; log every divergence |
+| 10 | Read the rejoinder against your table |
+| 10 | Start the provenance file |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -31,78 +34,8 @@ By the end of lab you can:
 - **Module:** M1, Journalism (Weeks 3–5)
 - **Data:** today's come from a county court system; Piece 1 extends a finding with open data you collect (for example, Boulder or Denver)
 - **Pressure → value:** Enclosure → **Openness** (ProPublica published its data and notebook)
-- **Genre:** op-ed; today you build the "reproduce one published finding" half of Piece 1's technical artifact
+- **Genre:** op-ed; this week you build the "reproduce one published finding" half of Piece 1's technical artifact
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
-
-## Lab goal
-
-Reproduce one headline statistic from *Machine Bias* and document every choice that could make your number differ.
-
-- A **false positive** here: labeled Medium or High risk, did **not** reoffend within two years.
-- A **false negative:** labeled Low risk, **did** reoffend within two years.
-- The output is a table plus a methods note, not a verdict on COMPAS.
-
-::: {.notes}
-Book Ch 6 tutorial is the source for every step today.
-Impossibility result (Chouldechova; cited in Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it here; the rejoinder turns on it.
-:::
-
-## Setup and prerequisites {.smaller .scrollable}
-
-- Python with `pandas`; the course repository cloned; a new branch `week-03`.
-- Source: `propublica/compas-analysis`, file `compas-scores-two-years.csv`.
-- **Pin a commit hash** and record it; do not read from a moving branch for your final artifact.
-- **Checkpoint 0:** `df.shape` prints the row and column counts; compare with the Ch 6 tutorial.
-
-```python
-import pandas as pd
-URL = ("https://raw.githubusercontent.com/propublica/"
-       "compas-analysis/master/compas-scores-two-years.csv")
-df = pd.read_csv(URL)
-df.shape
-```
-
-::: {.notes}
-TODO: pick and announce the commit hash the class will pin to; replace `master` in the URL with that hash.
-:::
-
-## Lab steps {.smaller .scrollable}
-
-1. **Filter** as ProPublica did: screening within 30 days of arrest, valid recidivism flag, no ordinary-traffic charges, valid score text.
-2. **Checkpoint 1:** the filtered row count matches the count in ProPublica's notebook (Ch 6 gives it).
-3. **Binarize:** `high_risk = score_text in {"Medium", "High"}`.
-4. **Compute** FPR and FNR by race; keep `n` in the table.
-5. **Checkpoint 2:** compare your African-American and Caucasian rows with the article's figures.
-6. **Divergence:** list every reason your numbers could differ (library versions, file changes, binarization rule, missing values).
-7. **Methods note:** commit hash, filter, binarization rule, your exact numbers, in plain prose.
-
-## Code: filter and rates {.smaller .scrollable}
-
-```python
-mask = (
-    df["days_b_screening_arrest"].between(-30, 30)
-    & (df["is_recid"] != -1)
-    & (df["c_charge_degree"] != "O")
-    & (df["score_text"] != "N/A")
-)
-f = df[mask].copy()
-f["high_risk"] = f["score_text"].isin(["High", "Medium"]).astype(int)
-
-def rates(g):
-    neg, pos = g["two_year_recid"] == 0, g["two_year_recid"] == 1
-    return pd.Series({
-        "n": len(g),
-        "fpr": ((g["high_risk"] == 1) & neg).sum() / neg.sum(),
-        "fnr": ((g["high_risk"] == 0) & pos).sum() / pos.sum(),
-    })
-
-f.groupby("race").apply(rates)
-```
-
-::: {.notes}
-This is a compressed version of the Ch 6 code; students may use the book's version directly.
-Point out the `n` column: rates for small groups are noise.
-:::
 
 ## The rejoinder: Flores, Bechtel, and Lowenkamp
 
@@ -113,21 +46,82 @@ Point out the `n` column: rates for small groups are noise.
 - The rejoinder exists **because the data were public**.
 
 ::: {.notes}
-Pair discussion, 5 minutes, then share. Tie back to openness: publication enabled the dispute and the literature that followed.
+Impossibility result (Chouldechova; cited in Book Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold.
+Tie back to openness: publication enabled the dispute and the literature that followed. Book Ch 6 (journalism) makes this argument.
+:::
+
+## Data refusal from below
+
+- Zong and Matias (2024): **data refusal from below**: data subjects withholding or resisting collection is a legitimate counter-move in an asymmetric information environment.
+- Platforms refuse researchers (Tuesday); people can refuse platforms, researchers, and the state.
+- Prompt: **Bruns describes researchers losing access; Zong and Matias describe people refusing access. Are these the same pressure seen from two sides, or opposites?**
+
+::: {.notes}
+Forward reference: Book Ch 13 (refusal as design) in Module 4.
+:::
+
+## Non-US case: the Pegasus Project and Forbidden Stories
+
+::: {.case-nonus}
+- Forbidden Stories exists to continue the work of journalists who have been killed or jailed by sharing their material across member newsrooms.
+- The Pegasus Project was a cross-border collaboration investigating the use of commercial spyware against journalists, activists, and others.
+- Cross-border method: shared secure platforms, coordinated fact-checking and legal review, embargoed joint publication.
+- Openness is **tiered**: wide inside a governed consortium, narrow outside it, with publication as a coordinated act.
+- Prompt: **What governance makes a collaboration survive legal threats and leaks? Is controlled sharing a failure of openness, or a more honest version of it?**
+:::
+
+::: {.notes}
+TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified.
+Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models.
+Tiered openness sets up tiered access (Book Ch 5, ownership) in Module 4.
+:::
+
+## Discussion: the critical readings
+
+**Critical:** Zong and Matias (2024), "Data refusal from below"
+**Critical:** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses"
+
+1. Flores et al. could only write their rejoinder because ProPublica published. Does openness favor the critic or the vendor?
+2. Who in the COMPAS data could not refuse to be in it? What would refusal from below look like for them?
+3. Which journalism standard (sourcing, corroboration, right of reply, documentation) would most improve a data science paper you have read?
+
+::: {.notes}
+Small groups of 3–4, one prompt each, 5 minutes; 5 minutes report-out.
+:::
+
+## Lab goal, part 2
+
+Take your part 1 table and test it against the rejoinder.
+
+- **Part 1 (Tuesday):** FPR and FNR by race, with counts.
+- **Part 2 (today):** compare with the published numbers, log every divergence, read the rejoinder against your table, and start a provenance file.
+- The output is a table, a divergence log, and a provenance file, not a verdict on COMPAS.
+
+## Lab steps, part 2 {.smaller .scrollable}
+
+1. **Check part 1:** filtered row count matches the tutorial and ProPublica's notebook, or you explain why not; FPR and FNR table with `n`.
+2. **Side by side:** put your rates next to the published rates in one table.
+3. **Log every divergence:** for each difference, one line on its likely source (library version, binarization rule, filtering, data changes since 2016).
+4. **Read the rejoinder against your table:** a short paragraph on which of Flores and colleagues' criticisms your reproduction can speak to, and which would need data ProPublica did not release.
+5. **Start a provenance file,** `labs/week-03/provenance.yaml`: source URL, commit hash, retrieval date, license or terms, filters, binarization rule.
+6. **Checkpoint 3:** comparison table, divergence log, rejoinder paragraph, and provenance file committed.
+
+::: {.notes}
+Steps follow the Week 3 lab handout (handouts/labs/lab-week-03.qmd) and the Book Ch 6 tutorial.
 :::
 
 ## Checkpoints
 
-- [ ] Filtered row count matches the notebook
-- [ ] FPR and FNR table by race with `n`
-- [ ] Your numbers are close to the article's; differences listed
-- [ ] Methods note (150–250 words) committed alongside the notebook
+- [ ] Your filtered row count matches the tutorial's, or you explain why not
+- [ ] Your rates and the published rates are side by side, with `n`
+- [ ] Every divergence has a one-line explanation
+- [ ] The provenance file pins the source to a commit hash
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-03/machine-bias.ipynb labs/week-03/methods-note.md
-git commit -m "lab 02: reproduce Machine Bias FPR/FNR; methods note"
+git add labs/week-03/machine-bias.ipynb labs/week-03/provenance.yaml
+git commit -m "week 03: divergence log, rejoinder paragraph, provenance"
 git push
 ```
 
@@ -135,12 +129,10 @@ git push
 
 ## Common pitfalls
 
-- Reading from `master` instead of a pinned commit; your result changes when the file does.
-- Forgetting the filter, then wondering why the row count is off.
 - Binarizing as "High" only; that is a different (defensible) rule, but say so.
-- `groupby().apply()` behavior differs across pandas versions; check group order and warnings.
-- Reporting rates without counts.
 - Treating a reproduction as an adjudication of the debate.
+- Reporting rates for groups with tiny `n`.
+- A provenance file that names the branch but not the commit hash.
 
 ## Exit ticket
 
@@ -150,5 +142,6 @@ git push
 
 - **Read:** Book Ch 3 (openness).
 - **Read:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
-- Push your methods note today.
-- Piece 1: decide whether you will reproduce "Machine Bias" or the local data story; draft a one-line idea for your open-data extension.
+- **Post your reading response** (about 150 words) before class.
+- Push your divergence log and provenance file today.
+- Piece 1: draft a one-line idea for your open-data extension.

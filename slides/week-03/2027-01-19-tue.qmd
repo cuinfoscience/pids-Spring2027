@@ -7,22 +7,26 @@ subtitle: "Week 3 · Tue January 19, 2027 · Module 1: Journalism"
 
 By the end of class you can:
 
-1. Explain enclosure as a shift in *who can observe*, using the Reddit/Pushshift timeline.
-2. Contrast a US platform-access story with the EU Digital Services Act's Article 40 researcher-access regime.
+1. Explain enclosure as a shift in *who can observe*: API shutdowns, paywalls, and retired datasets.
+2. Argue when *not* collecting data is legitimate.
 3. Name four verification standards journalism uses (sourcing, corroboration, right of reply, publication with documentation).
-4. Argue when *not* collecting data is legitimate.
+4. Load ProPublica's COMPAS data at a pinned commit and reproduce false positive and false negative rates by race.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
+|  | **Seminar (30 min)** |
 | 5 | Module 1 launch: what Piece 1 asks of you |
-| 15 | Enclosure: the APIcalypse and the asymmetry of observation |
-| 10 | Case pair: Reddit and Pushshift (US); DSA Article 40 (EU) |
-| 15 | Journalism's watchdog role; Pegasus Project and Forbidden Stories |
-| 5 | Local case: Boulder and Denver records |
-| 20 | Discussion: Bruns (2019) and Zong and Matias (2024) |
-| 5 | Exit ticket |
+| 10 | Enclosure: who can observe? When is *not* collecting legitimate? |
+| 10 | Journalism's watchdog role: verification and provenance |
+| 5 | Discussion: Bruns (2019) and Angwin et al. (2016) |
+|  | **Lab, part 1 (45 min): reproduce "Machine Bias"** |
+| 5 | What "reproduce" means; FPR and FNR |
+| 10 | Setup: pin the commit, load the CSV |
+| 10 | Apply ProPublica's filters |
+| 15 | Compute FPR and FNR by race |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -30,13 +34,18 @@ By the end of class you can:
 - **Module:** M1, Journalism (Weeks 3–5)
 - **Local case:** City of Boulder and City and County of Denver open data and council records
 - **Pressure → value:** **Enclosure → Openness**
-- **Genre:** **Op-ed** (750 words, for a named local outlet, plus a one-paragraph pitch)
+- **Genre:** **Op-ed** (750 words, for a named local outlet, plus a pitch)
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**: reproduce one published finding and extend it with responsibly collected open data and a provenance file
+
+::: {.notes}
+Module 1 cases: anchor ProPublica, "Machine Bias" (US); counter-cases the Pegasus Project and Forbidden Stories (Thursday) and EU DSA Article 40 (Week 4 Thursday); enclosure case Reddit and Pushshift (Week 4 Thursday); local case Boulder and Denver.
+TODO: choose the local data story for Piece 1 (open item in course-design.md section 9) and announce it here or Thursday.
+:::
 
 ## Enclosure: who can observe?
 
 - Enclosure (historical): shared commons fenced off, often in the language of improvement.
-- Today: observation itself is enclosed. Research APIs shut down, priced out, or replaced by partnerships under NDA.
+- Today: observation itself is enclosed. Research APIs shut down, priced out, or replaced by partnerships under NDA; paywalls; retired datasets.
 - **APIcalypse** (Bruns 2019): platforms that welcomed researchers while growing withdraw access once extracting value.
 - The asymmetry: platforms observe users in detail and share with firms and governments; journalists and researchers are shut out.
 - Responses: diversify your sources, plan for access to be withdrawn, archive what you rely on, and know when to refuse.
@@ -44,35 +53,18 @@ By the end of class you can:
 ::: {.notes}
 Book Ch 3 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll.
 TODO: add a screenshot of a platform API pricing or shutdown announcement (sourced, dated).
+The Reddit and Pushshift case and DSA Article 40 are Week 4 Thursday's cases; mention them only as a preview.
 :::
 
-## US case: Reddit API pricing and the end of Pushshift
+## When is *not* collecting legitimate?
 
-::: {.case-us}
-- Pushshift archived Reddit from 2015 and served it to researchers for free.
-- 2023: Reddit revoked Pushshift's API access and announced paid API tiers (Book Ch 3 timeline).
-- Loss of *new* and *old* data at once: the archive lost the credential it needed to keep serving what it had collected.
-- The same year, Reddit licensed data for model training to a large firm.
-- Prompt: **Is this a business decision or an openness failure? Who decides which description sticks?**
-:::
+- Platforms refuse researchers; researchers and communities can refuse too.
+- `robots.txt` disallow, terms of service, and community norms are signals to weigh, not just obstacles.
+- Prompt: **Name a dataset you could collect but should not. What is the test?**
 
 ::: {.notes}
-TODO: verify month-level dates and the licensing deal against Book Ch 3 references before class.
-Gaffney and Matias (2018) showed silent gaps in Pushshift even before shutdown: an archive can be incomplete without anyone noticing.
-:::
-
-## Non-US case: EU Digital Services Act, Article 40
-
-::: {.case-nonus}
-- A legal route for vetted researchers to request data from very large online platforms for research on systemic risks.
-- Turns researcher access from goodwill into a regulated obligation, with vetting and conditions.
-- Questions it raises: who counts as a "vetted researcher"? Who is left out (journalists, community groups, researchers outside the EU)?
-- Prompt: **Does a legal right of access fix enclosure, or reallocate it to credentialed insiders?**
-:::
-
-::: {.notes}
-TODO: verify the current implementation status of Article 40 (delegated act, data access portal) as of January 2027 and update this slide.
-TODO: if possible, show one sentence of the article's text on screen with citation.
+Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them?
+Thursday's critical reading (Zong and Matias 2024, "Data refusal from below") takes this up directly; plant the question today.
 :::
 
 ## The watchdog, operationalized
@@ -91,66 +83,109 @@ Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.)
 We will use right of reply as a model for audits in Module 3.
 :::
 
-## Non-US counter-case: Pegasus Project and Forbidden Stories
+## Discussion: the framing readings
 
-::: {.case-nonus}
-- Forbidden Stories exists to continue the work of journalists who have been killed or jailed by sharing their material across member newsrooms.
-- The Pegasus Project was a cross-border collaboration investigating the use of commercial spyware against journalists, activists, and others.
-- Cross-border method: shared secure platforms, coordinated fact-checking and legal review, embargoed joint publication.
-- Prompt: **What governance makes a collaboration survive legal threats and leaks? What would a class project need?**
-:::
+**Framing:** Bruns (2019), "After the APIcalypse" · Angwin et al. (2016), "Machine Bias," and the methods note
+
+1. Bruns describes researchers losing access. What made ProPublica's COMPAS analysis possible, and could it be done today?
+2. Which journalism standard (sourcing, corroboration, right of reply, documentation) does the "Machine Bias" methods note meet most clearly?
 
 ::: {.notes}
-TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified.
-Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models.
+Draw on two or three reading responses. Keep to 5 minutes; the lab is where students test the methods note.
 :::
 
-## Local case: Boulder and Denver records
+## Lab goal: reproduce "Machine Bias"
 
-::: {.case-local}
-- City of Boulder and City and County of Denver open data portals; council agendas, minutes, and packets.
-- Keegan (2026), Case 1: *mining municipal archives*. Meeting records are public but often hard to search, link, or analyze.
-- Your Piece 1 extension uses open data you collect responsibly (scraped or downloaded), with a provenance file.
-- Prompt: **What local decision would you want to observe that the portal does not show you?**
-:::
+Reproduce one headline statistic from *Machine Bias* and document every choice that could make your number differ.
+
+- **Part 1 (today):** reproduce the false positive and false negative rates from ProPublica's COMPAS data.
+- **Part 2 (Thursday):** apply the rejoinder and document where your numbers diverge.
+- A **false positive** here: labeled Medium or High risk, did **not** reoffend within two years.
+- A **false negative:** labeled Low risk, **did** reoffend within two years.
 
 ::: {.notes}
-TODO: show the current Boulder and Denver open data portal home pages and the council records search pages (verify URLs before class).
-TODO: choose the local data story for Piece 1 (open item in course-design.md section 9) and announce it here or Thursday.
+Book Ch 6 tutorial is the source for every step.
+Impossibility result (Chouldechova; cited in Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Introduce it Thursday; the rejoinder turns on it.
 :::
 
-## When is *not* collecting legitimate?
+## Setup and prerequisites {.smaller .scrollable}
 
-- Platforms refuse researchers; researchers and communities can refuse too.
-- Zong and Matias (2024): **data refusal from below**: data subjects withholding or resisting collection is a legitimate counter-move in an asymmetric information environment.
-- `robots.txt` disallow, terms of service, and community norms are signals to weigh, not just obstacles.
-- Prompt: **Name a dataset you could collect but should not. What is the test?**
+- Python with `pandas`; the course repository cloned; a new branch `week-03`.
+- Source: `propublica/compas-analysis`, file `compas-scores-two-years.csv`.
+- **Pin a commit hash** and record it; do not read from a moving branch for your final artifact.
+- **Checkpoint 0:** `df.shape` prints the row and column counts; compare with the Ch 6 tutorial.
+
+```python
+import pandas as pd
+URL = ("https://raw.githubusercontent.com/propublica/"
+       "compas-analysis/master/compas-scores-two-years.csv")
+df = pd.read_csv(URL)
+df.shape
+```
 
 ::: {.notes}
-Forward reference: Book Ch 13 (refusal as design) in Module 4.
-Keep this tension live: enclosure is bad when it shuts out the public, refusal can be good when it protects people. What distinguishes them?
+TODO: pick and announce the commit hash the class will pin to; replace `master` in the URL with that hash.
 :::
 
-## Discussion: framing and critical readings
+## Lab steps, part 1 {.smaller .scrollable}
 
-**Framing:** Bruns (2019), "After the APIcalypse"
-**Critical:** Zong and Matias (2024), "Data refusal from below"
+1. **Filter** as ProPublica did: screening within 30 days of arrest, valid recidivism flag, no ordinary-traffic charges, valid score text.
+2. **Checkpoint 1:** the filtered row count matches the count in ProPublica's notebook (Ch 6 gives it).
+3. **Binarize:** `high_risk = score_text in {"Medium", "High"}`.
+4. **Compute** FPR and FNR by race; keep `n` in the table.
+5. **Checkpoint 2:** compare your African-American and Caucasian rows with the article's figures.
 
-1. Bruns describes researchers losing access. Zong and Matias describe people refusing access. Are these the same pressure seen from two sides, or opposites?
-2. If the DSA gives vetted researchers access, should journalists get the same? Who vets them?
-3. Which journalism standard (sourcing, corroboration, right of reply, documentation) would most improve a data science paper you have read?
+## Code: filter and rates {.smaller .scrollable}
+
+```python
+mask = (
+    df["days_b_screening_arrest"].between(-30, 30)
+    & (df["is_recid"] != -1)
+    & (df["c_charge_degree"] != "O")
+    & (df["score_text"] != "N/A")
+)
+f = df[mask].copy()
+f["high_risk"] = f["score_text"].isin(["High", "Medium"]).astype(int)
+
+def rates(g):
+    neg, pos = g["two_year_recid"] == 0, g["two_year_recid"] == 1
+    return pd.Series({
+        "n": len(g),
+        "fpr": ((g["high_risk"] == 1) & neg).sum() / neg.sum(),
+        "fnr": ((g["high_risk"] == 0) & pos).sum() / pos.sum(),
+    })
+
+f.groupby("race").apply(rates)
+```
 
 ::: {.notes}
-Small groups of 3–4 for 10 minutes, one prompt each; 10 minutes report-out.
+This is a compressed version of the Ch 6 code; students may use the book's version directly.
+Point out the `n` column: rates for small groups are noise.
 :::
+
+## Common pitfalls
+
+- Reading from `master` instead of a pinned commit; your result changes when the file does.
+- Forgetting the filter, then wondering why the row count is off.
+- `groupby().apply()` behavior differs across pandas versions; check group order and warnings.
+- Reporting rates without counts.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-03/machine-bias.ipynb
+git commit -m "week 03: reproduce Machine Bias FPR/FNR (part 1)"
+git push
+```
+
+- Push by end of day. Thursday you log divergences, read the rejoinder against your table, and start a provenance file.
 
 ## Exit ticket
 
-> Name one local dataset or record (for example, from Boulder or Denver) you might use for Piece 1, and one reason it might be hard to observe.
+> Paste your FPR and FNR for two groups (with `n`), and name one local dataset or record (for example, from Boulder or Denver) you might use for Piece 1.
 
-## Before next time (Thu Jan 21, lab)
+## Before next time (Thu Jan 21)
 
-- **Read (framing):** Angwin et al. (2016), "Machine Bias," and the ProPublica methods note.
+- **Read (critical):** Zong and Matias (2024), "Data refusal from below."
 - **Read (critical):** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses."
-- Skim the Book Ch 6 (journalism) tutorial on reproducing *Machine Bias*.
-- Bring a laptop with `pandas` installed; confirm you can reach GitHub.
+- Finish part 1 of the lab if you did not reach Checkpoint 2.

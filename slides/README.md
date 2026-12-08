@@ -16,12 +16,27 @@ they disagree, the syllabus wins.
 
 ## Deck structure
 
-Goals · agenda (75 minutes) · where we are (module, case, pressure → value,
-genre, next due date) · content (Tuesdays: concepts, US / non-US / local or
-policy cases, a discussion slide pairing the framing and critical readings) or
-lab steps (Thursdays: goal, setup, numbered steps that follow a book tutorial,
-checkpoints, commit, pitfalls) or studio (the piece checklist from the
-syllabus, peer-review protocol, help queue) · exit ticket · before next time.
+Every meeting is a hybrid of about 30 minutes of seminar and about 45 minutes
+of lab, as in the syllabus's "Course Design." Tuesday's seminar takes up the
+week's framing reading; Thursday's takes up the critical reading and the week's
+cases. Each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday. In
+the last week of each module, Tuesday is a 30-minute genre seminar plus a
+45-minute workshop, and the studio before the piece is due is a full 75-minute
+meeting (Week 5 Thu, Week 12 Thu, Week 15 Thu, Week 16 Thu). Week 8 Tuesday is
+a 30-minute testimony seminar plus a 45-minute studio; Week 16 Tuesday is a
+30-minute seminar plus a 45-minute final-project planning studio.
+
+Each deck runs: goals · agenda (75 minutes, split into a seminar block and a
+lab, workshop, or studio block, each with its subtotal) · where we are
+(module, case, pressure → value, genre, next due date) · seminar content
+(concepts on Tuesdays; cases on Thursdays and in genre seminars, using `.case-us`, `.case-nonus`,
+and `.case-local` blocks; a discussion slide naming that meeting's readings) ·
+lab steps (goal, setup, numbered steps that follow a book tutorial,
+checkpoints, pitfalls, commit), a workshop, or a studio (the piece checklist
+from the syllabus, peer-review protocol, help queue) · exit ticket · before
+next time (the next meeting's readings, exactly as the syllabus lists them;
+every deck before a Tuesday also reminds students to post a reading response
+of about 150 words).
 
 Book chapters are cited by number and topic, using the syllabus's readings
 (the textbook is thematic and assigned out of order).

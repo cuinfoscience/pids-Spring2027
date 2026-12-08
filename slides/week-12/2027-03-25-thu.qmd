@@ -8,7 +8,7 @@ subtitle: "Week 12 · Thu March 25, 2027 · Module 3: Assurance"
 By the end of studio you have:
 
 1. Checked Piece 3 against the checklist.
-2. Run the three-layer skeleton test on your report with a classmate.
+2. Run the skeleton test on your audit with a classmate.
 3. Had a classmate clone your audit and run it.
 4. A revision plan for the next 36 hours.
 
@@ -16,9 +16,10 @@ By the end of studio you have:
 
 | Min | Block |
 |---:|---|
+|  | **Studio (75 min): Piece 3** |
 | 5 | Goals; studio norms |
 | 10 | Piece 3 checklist |
-| 25 | Peer review: report skeleton test, then artifact run |
+| 25 | Peer review: the skeleton test, then the artifact run |
 | 25 | Work time with the help queue |
 | 5 | Submission logistics |
 | 5 | Exit ticket |
@@ -28,42 +29,52 @@ By the end of studio you have:
 
 - **Module:** M3, Assurance, final session
 - **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
-- **Genre:** **Report** section (~2,000 words) for a named body that can act
+- **Genre:** **Audit**: 1,000–2,000 words for a named body that can act
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**
 
-## Piece 3 checklist
+## Piece 3 checklist {.smaller .scrollable}
 
 Piece 3 is a **technical artifact** plus a **public text**:
 
 1. **Technical artifact**: a disaggregated audit with a **manifest** and **thresholds**.
-2. **Public text**: a report section of about 2,000 words for a named body that can act, with an **executive summary, methods, findings, and recommendations**.
+2. **Public text**: an **audit** of 1,000–2,000 words for a **named body that can act**, with:
+   - [ ] **scope and criteria**
+   - [ ] **methods**
+   - [ ] **findings**
+   - [ ] an **overall opinion**
+   - [ ] **recommendations**
 3. **README**: how to run the audit, and a disclosure of any AI use (which tool, for what purpose).
 
+- Late work loses one letter grade per day without an approved excuse.
+
 ::: {.notes}
+The syllabus's piece description is the checklist; nothing beyond it is required.
 Tests, CI, and a changelog from the Week 9 and 10 labs strengthen the audit but are not piece requirements.
-Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the report.
+Counter-cases for M3 (EU AI Act conformity assessment; Canada's Algorithmic Impact Assessment; worker observatories) are useful comparisons for the audit.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
 
-**Round 1, the skeleton test (12 min):** give your reviewer **only** the executive summary, the headings, and the figure captions. Reviewer answers:
+**Round 1, the skeleton test (12 min):** give your reviewer **only** the scope and criteria, the overall opinion, the headings, and the recommendations. Reviewer answers:
 
-1. What did the audit find?
-2. What does the author want done, by whom, by when?
-3. What is the strongest objection, and does the report answer it?
+1. What was audited, against what criteria?
+2. What is the overall opinion, and does it follow from the criteria?
+3. What does the author want done, by which body, by when?
+4. Could the opinion have been adverse? What is the strongest objection, and does the audit answer it?
 
 Then the author shows the full draft: where was the missing answer hiding?
 
-**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs the audit as the README says, and reads the manifest and thresholds. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count.
+**Round 2, the artifact (13 min):** reviewer clones the repository, reads the README, runs the audit as the README says, and reads the manifest and thresholds. Note: anything that broke; any threshold without a stated rationale; any small cell reported without a count; whether the findings in the text match the numbers the code produces.
 
 ::: {.notes}
-The skeleton test comes from Book Ch 15 (the report).
+The skeleton test is adapted from Book Ch 15 (writing for a named body).
+TODO: confirm the skeleton test's wording against Book Ch 15 after its revision for the audit genre.
 :::
 
 ## Help queue
 
 - Add your name and a one-line problem to the queue.
-- Categories: **runs?** (environment, paths), **audit** (metrics, small cells, recoding), **report** (summary, recommendations, audience), **README** (provenance, AI-use disclosure).
+- Categories: **runs?** (environment, paths), **audit method** (metrics, small cells, recoding), **audit text** (scope, criteria, opinion, recommendations, audience), **README** (provenance, AI-use disclosure).
 - Instructor works in order; peers who have solved the same issue are encouraged to help.
 
 ::: {.notes}
@@ -74,7 +85,8 @@ TODO: set up the help-queue doc. Have a known-good `requirements.txt` ready to s
 
 - Submit by **Fri Mar 26, 11:59 pm**.
 - Audit repository at a tagged commit.
-- Report section: submit through Canvas, with everything also in your portfolio repository.
+- Audit text: submit through Canvas, with everything also in your portfolio repository.
+- Name the body that can act at the top of the audit.
 
 ::: {.notes}
 TODO: confirm the file-naming convention.
@@ -87,7 +99,10 @@ TODO: confirm the file-naming convention.
 ## Before next time (Tue Mar 30)
 
 - **Submit Piece 3** by Fri Mar 26, 11:59 pm.
-- **Read:** Book Ch 5 (Erosion) and Ch 9 (Planning).
+- **Read:** Book Ch 5 (erosion) and Ch 9.
 - **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
-- **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
-- **Supplementary:** Gebru et al. (2021), "Datasheets for datasets"; Gaffney and Matias (2018), "Caveat emptor"; Keegan (2026), Case 3.
+- **Read:** Gebru et al. (2021), "Datasheets for datasets."
+- **Read:** Gaffney and Matias (2018), "Caveat emptor."
+- **Supplementary:** Keegan (2026), Case 3.
+- **Post your reading response** (about 150 words) before class.
+- Choose a federal dataset you might audit, and start collecting **20–30 URLs** related to it (landing pages, documentation, download links, citations to it).

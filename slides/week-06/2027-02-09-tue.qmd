@@ -8,22 +8,25 @@ subtitle: "Week 6 · Tue February 9, 2027 · Module 2: Law"
 By the end of class you can:
 
 1. Distinguish **legal exemption** from **practical exemption**, with one example of each.
-2. Explain how the CFAA chilled audit research and what *Sandvig v. Barr* changed (and did not).
+2. Explain how trade secrecy, terms of service, and the CFAA's chilling effect keep systems from answering.
 3. Describe public interest lawyering's two-tier structure and where data scientists fit.
-4. Compare the Allegheny Family Screening Tool (US) and SyRI (Netherlands) as exemption cases.
+4. Build a records tracker in SQLite from the released requests you chose in Boulder County's Public Records Archive.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Check-in: the released request(s) you are leaning toward |
-| 15 | Exemption: legal carve-outs, trade secrecy, terms of service, fragmentation |
-| 10 | The lineage: public interest lawyering and its two tiers |
-| 10 | US anchor: the CFAA and *Sandvig v. Barr* |
-| 10 | Cases: Allegheny Family Screening Tool (US); SyRI (Netherlands) |
-| 5 | Local case: Boulder County's released CORA records |
-| 15 | Discussion: Pasquale (2016) and Eubanks (2018) |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 10 | Exemption: legal carve-outs, trade secrecy, terms of service as regulation |
+| 5 | The CFAA's chilling effect |
+| 5 | The lineage: public interest lawyering and its two tiers |
+| 10 | Discussion: Pasquale (2016) and Albiston (2017) |
+|  | **Lab, part 1 (45 min): the records tracker** |
+| 5 | Which released request(s) did you choose? |
+| 10 | Create the tracker schema (Ch 7), with fees |
+| 15 | Load your archived requests, releases, and documents |
+| 10 | Working days to close: a query |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -32,7 +35,11 @@ By the end of class you can:
 - **Local case:** records Boulder County has already released under CORA (Public Records Archive)
 - **Pressure → value:** **Exemption → Oversight** (as rights, duties, and remedy)
 - **Genre:** **Testimony**: about 1,000 words for a public hearing
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact: the records you chose, turned into a table)
+
+::: {.notes}
+Module 2 cases: anchors *Sandvig v. Barr* and the CFAA, and the Allegheny Family Screening Tool (Thursday); counter-case *NJCM v. the Netherlands* (SyRI) (Week 7 Thursday).
+:::
 
 ## Exemption: who must answer?
 
@@ -47,93 +54,105 @@ Source: Book Ch 4 (exemption).
 TODO: add an image of a heavily redacted public record (sourced) to make practical exemption concrete.
 :::
 
+## The CFAA's chilling effect
+
+- The Computer Fraud and Abuse Act criminalizes "unauthorized access." Broad readings made terms-of-service violations (for example, test accounts for audits) a felony risk.
+- The chilling effect worked without prosecutions: IRBs, counsel, and students avoided the method.
+- Terms of service work as regulation written by the party being studied.
+- Prompt: **What other research methods are chilled today without anyone being charged?**
+
+::: {.notes}
+Thursday's case, *Sandvig v. Barr*, is the challenge to this; keep the ruling itself for Thursday.
+:::
+
 ## The lineage: public interest lawyering
 
 - A *stance*, not a specialty: representing interests the market will not pay to represent; cases as instruments for changing rules (cause lawyering).
-- **Two tiers** (Albiston and Nielsen): a small set of well-funded organizations working on appellate strategy and legislation; a large tier of legal aid and clinics absorbing front-line demand.
+- **Two tiers** (Albiston): a small set of well-funded organizations working on appellate strategy and legislation; a large tier of legal aid and clinics absorbing front-line demand.
 - Data science has the same shape: a few policy-tier organizations; many journalists, clinicians, organizers, and municipal IT staff doing front-line work.
 - Our tools in this module aim at the **second tier**.
 
 ::: {.notes}
-Source: Book Ch 7. Albiston (2017) is supplementary today; Nielsen and Albiston (2006) is the critical reading next Tuesday.
+Source: Book Ch 7. Albiston (2017) is supplementary today; Nielsen and Albiston (2006) is the critical reading in Week 7.
 :::
 
-## US anchor: the CFAA and *Sandvig v. Barr*
-
-::: {.case-us}
-- The CFAA criminalizes "unauthorized access." Broad readings made terms-of-service violations (for example, test accounts for audits) a felony risk.
-- *Sandvig v. Barr*: researchers auditing housing and employment platforms sought a ruling that their research was not a crime; the court narrowed the statute (Book Ch 7).
-- The chilling effect worked without prosecutions: IRBs, counsel, and students avoided the method.
-- What remains: civil suits, bans, state computer-crime laws.
-- Prompt: **What other research methods are chilled today without anyone being charged?**
-:::
-
-::: {.notes}
-TODO: verify the ruling's year and holding, and the relationship to *Van Buren v. United States* (2021), against primary sources before presenting.
-:::
-
-## US anchor: Allegheny Family Screening Tool
-
-::: {.case-us}
-- A risk score shown to child-welfare hotline screeners in Allegheny County, Pennsylvania.
-- Unusually documented for a public-sector model, and still incomplete in ways that are not random (Book Ch 4).
-- Eubanks (2018): a predictive instrument that extends surveillance into poor families under the name of decision support.
-- Prompt: **Which installed-base element is weakest: authority or remedy?**
-:::
-
-::: {.notes}
-Thursday's evidence ledger uses AFST as the worked example.
-TODO: verify deployment date and any statistics (referral volume) against Book Ch 4 references before stating numbers.
-:::
-
-## Non-US counter-case: SyRI (*NJCM v. the Netherlands*)
-
-::: {.case-nonus}
-- A Dutch cross-agency system that scored households for fraud risk.
-- A civil-society coalition challenged it under Article 8 of the European Convention on Human Rights; the District Court of The Hague ruled against the state.
-- The ruling turned on opacity and breadth, not model accuracy. The remedy was **shutdown**, not disclosure.
-- Here the state is the adversary: the deployer, the data holder, and the party refusing disclosure are one.
-- Prompt: **Is there a US forum where a system-level challenge like this could be brought?**
-:::
-
-::: {.notes}
-TODO: verify the judgment date and holding; consider showing one paragraph of the judgment (SyRI judgment selections are supplementary next week).
-:::
-
-## Local case: Boulder County's released CORA records
-
-::: {.case-local}
-- We work with requests **someone else filed and the county already answered**, from the **Public Records Archive** in Boulder County's Open Records Center. No new requests in Module 2.
-- The archive's metadata is data: office, dates requested and closed, outcome, redactions, exemptions cited, fees.
-- Each outcome is evidence: delay, cost, redaction, and withholding are forms of practical exemption.
-- Supplement with Board of County Commissioners agendas, minutes, packets, and budget documents.
-:::
-
-::: {.notes}
-Ask two or three students to show a request from their Week 4 shortlist and what the archive says about it.
-County Policy 5.04 (as checked October 2026): the county is typically required to respond within 3 working days, extendable to 10 under extenuating circumstances. TODO: re-check against the county's current CORA page and Book Ch 7 before class.
-:::
-
-## Discussion: framing and critical readings
+## Discussion: framing and supplementary readings
 
 **Framing:** Pasquale (2016), *The Black Box Society*, selections
-**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter
-**Supplementary:** Albiston (2017)
+**Supplementary:** Albiston (2017), "Public interest law organizations and the two-tier system of access to justice"
 
-1. Pasquale's remedy is largely transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
-2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
-3. Which tier of public interest practice could act on what your released records show, and what would it need from you?
+1. Pasquale's remedy is largely transparency. When the deployer is a county and the system is a vendor's, who should be made transparent to whom?
+2. Which tier of public interest practice could act on what your released records show, and what would it need from you?
 
 ::: {.notes}
-Pairs for prompt 1 (5 min), whole class for 2 and 3.
+Draw on reading responses. Pairs for prompt 1 (3 min), whole class for prompt 2.
+Thursday's critical reading (Eubanks 2018) asks who is surveilled in the first place; plant that question.
 :::
+
+## Lab goal: the records tracker
+
+Make the county's released records **legible and iterable**: every archived request you chose, with its dates, outcome, redactions, exemptions cited, and fees in one place.
+
+- **Part 1 (today):** a records tracker in SQLite built from the county's Public Records Archive (Book Ch 7).
+- **Part 2 (Thursday):** an evidence ledger for a deployed system (Book Ch 4).
+- Setup: Python with `pandas` and the standard-library `sqlite3`; branch `week-06`; your chosen request(s) and the released files, downloaded with your retrieval date.
+
+::: {.notes}
+TODO: verify what fields each Public Records Archive entry displays, so students know which tracker columns they can fill and which they must mark missing.
+Remind students: record requests by identifier; do not enter requesters' names.
+:::
+
+## The CORA tracker (Book Ch 7) {.smaller .scrollable}
+
+1. Create the schema: `requests`, `responses`, `followups`, `documents` (status and type values are constrained with `CHECK`).
+2. **Add fees** (not in the book's schema yet): a `fees` table with `request_id`, `date`, `amount_estimated`, `amount_paid`, `waiver_requested`, `notes`.
+3. Load your chosen archived request(s) with `insert_request()`; add other archived requests to the same office if you can, for comparison.
+4. Record each release with `record_response()`; hash each downloaded file into `documents` (SHA-256).
+5. Compute working days from request to close for each request; list those beyond 3 working days and beyond 10.
+6. **Checkpoint 1:** a query that returns each request with its outcome, redactions and exemptions cited, and fees.
+
+```sql
+CREATE TABLE IF NOT EXISTS fees (
+    id INTEGER PRIMARY KEY,
+    request_id INTEGER NOT NULL REFERENCES requests(id),
+    date TEXT NOT NULL,
+    amount_estimated REAL,
+    amount_paid REAL,
+    waiver_requested INTEGER CHECK (waiver_requested IN (0, 1)),
+    notes TEXT
+);
+```
+
+::: {.notes}
+Students append this table to the `SCHEMA` string from Ch 7.
+County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 7 helpers fit archived (already closed) requests, and re-check the policy against the county's current CORA page and Book Ch 7 before class.
+When the archive does not show a field, record it as missing; that absence is a finding.
+Practical point (Ch 7): design the tracker for iteration; redactions are metadata.
+:::
+
+## Common pitfalls
+
+- Storing dates in mixed formats; use ISO 8601 strings everywhere.
+- Forgetting `REFERENCES` and getting orphaned responses.
+- Guessing a field the archive does not show, instead of recording it as missing.
+- Entering requesters' names.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-06/ cora_tracker.sqlite
+git commit -m "week 06: records tracker from the Public Records Archive"
+git push
+```
+
+- Do not commit requesters' names, personal contact information, or unredacted personal data that appears in a release.
 
 ## Exit ticket
 
-> In one sentence: what form of exemption (legal or practical) does the released request you are leaning toward show, and how can you tell from the archive?
+> In one sentence: what form of exemption (legal or practical) does the released request you chose show, and how can you tell from the tracker?
 
-## Before next time (Thu Feb 11, lab)
+## Before next time (Thu Feb 11)
 
+- **Read (critical):** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter.
 - **Supplementary:** Warren et al. (2025), "RequestAtlas."
-- Skim the Book Ch 7 (law) tutorial on a CORA tracker in SQLite and the evidence ledger in Ch 4 (exemption).
-- Choose your released request(s) from your Week 4 shortlist; download the released records and note every date the archive shows.
+- Skim the Book Ch 4 (exemption) tutorial on the evidence ledger.

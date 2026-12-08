@@ -16,6 +16,7 @@ By the end of studio you have:
 
 | Min | Block |
 |---:|---|
+|  | **Studio (75 min): Piece 1** |
 | 5 | Goals; studio norms |
 | 10 | Piece 1 checklist |
 | 25 | Peer review: two rounds (op-ed, then artifact) |
@@ -28,7 +29,7 @@ By the end of studio you have:
 
 - **Module:** M1, Journalism, final session
 - **Pressure → value:** Enclosure → Openness
-- **Genre:** **Op-ed** (750 words) plus a one-paragraph pitch
+- **Genre:** **Op-ed** (750 words) for a named local outlet, plus a pitch
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
 
 ## Piece 1 checklist {.smaller .scrollable}
@@ -92,8 +93,8 @@ TODO: confirm the file-naming convention and whether to tag a release.
 ## Before next time (Tue Feb 9)
 
 - **Submit Piece 1** by Fri Feb 5, 11:59 pm.
-- **Read:** Book Ch 4 (Exemption) and Ch 7 (Law).
+- **Read:** Book Ch 4 (exemption) and Ch 7.
 - **Read (framing):** Pasquale (2016), *The Black Box Society*, selections.
-- **Read (critical):** Eubanks (2018), *Automating Inequality*, introduction and the Allegheny chapter.
-- **Supplementary:** Albiston (2017).
-- Revisit your Week 4 shortlist from Boulder County's Public Records Archive and narrow it toward the request(s) you will use for Piece 2.
+- **Supplementary:** Albiston (2017), "Public interest law organizations and the two-tier system of access to justice."
+- **Post your reading response** (about 150 words) before class.
+- Revisit your Week 4 shortlist from Boulder County's Public Records Archive; Tuesday's lab loads it into a records tracker.

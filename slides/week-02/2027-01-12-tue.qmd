@@ -7,22 +7,24 @@ subtitle: "Week 2 · Tue January 12, 2027 · Opening: the contested public inter
 
 By the end of class you can:
 
-1. Define **enclosure, exemption, and erosion** and give one example of each.
-2. Define **openness, oversight, and ownership** and say which pressure each pushes back against.
-3. Name the six **installed-base** elements and diagnose which are missing in a short scenario.
-4. Map the professional lineages (journalism, law, accounting and engineering, planning) onto the four modules.
+1. Define **enclosure, exemption, and erosion**, and **openness, oversight, and ownership**, and say which pressure each value pushes back against.
+2. Name the six **installed-base** elements and diagnose which are missing in a short scenario.
+3. Map the professional lineages onto the four modules.
+4. Commit, push, and render a Quarto document, and make a first request to the Wikimedia pageviews API (Book Ch 1).
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Exit-ticket themes from Thursday |
-| 15 | Three pressures: enclosure, exemption, erosion |
-| 10 | Three values: openness, oversight, ownership |
-| 15 | The installed base: six elements |
-| 10 | Lineages and the four modules |
-| 15 | Discussion: Keegan (2026) and Plantin et al. (2016) |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 10 | Three pressures and three values |
+| 10 | The installed base: six elements; a quick diagnosis |
+| 10 | Five lineages, four modules; discussion of Keegan (2026), drawing on your reading responses |
+|  | **Lab, part 1 (45 min): first request** |
+| 5 | Setup check: git, GitHub, Quarto, Python |
+| 15 | git, GitHub, and Quarto: a first rendered commit |
+| 20 | The Wikimedia pageviews API (Ch 1 tutorial) |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -30,14 +32,18 @@ By the end of class you can:
 - **Module:** Opening (Weeks 1–2)
 - **Pressure → value:** all three pressures and all three values, introduced today
 - **Genre:** none yet
-- **Due next:** setup handout done before Thursday; first pull request in Thursday's lab; Piece 1 due **Fri Feb 5**
+- **Lab:** first request (part 1 today); a minimum viable installed base and an introduction pull request (part 2, Thursday)
+- **Due next:** reading responses before **each Tuesday** (about 150 words); Piece 1 due **Fri Feb 5**
+
+::: {.notes}
+Reading responses are graded complete/incomplete as part of participation. Thank students who posted; remind anyone who has not how to post.
+:::
 
 ## Three pressures
 
 - **Enclosure: who can observe?** Access to data about public life is withdrawn, priced, or gated (API shutdowns, paywalls, retired datasets).
 - **Exemption: who must answer?** Systems that act on the public are carved out of disclosure and accountability (trade secrecy, procurement terms, statutory carve-outs, sheer fragmentation).
 - **Erosion: what can be remembered?** Evidence dissolves through link rot, deprecation, and reorganization; *project time* outlasts nobody.
-- Each pressure narrows the public's capacity to observe and govern data-intensive systems.
 - Question to pose: **Which pressure have you personally run into?**
 
 ::: {.notes}
@@ -88,44 +94,115 @@ This scenario is adapted from Book Ch 2 (the installed base). Run it as a 3-minu
 Contrast case from the same section: the Allegheny Family Screening Tool, strong on linkability, weak on remedy. We return to it in Module 2.
 :::
 
-## Lineages and modules
+## Lineages and modules {.smaller}
 
 | Lineage | What it already solved | Module and genre |
 |---|---|---|
 | Journalism | Verification, provenance, publishing under threat | M1 · Op-ed |
 | Law | Rights, duties, discovery, remedy | M2 · Testimony |
-| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · Report |
-| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Public comment |
+| Accounting + engineering (assurance) | Independent verification, testing, incident review | M3 · Audit |
+| Planning | Long horizons, stakeholders, who is missing from the room | M4 · Proposal |
 
 - Each module: pressure → lineage → value → genre.
 - Keegan (2026) speculative cases: *mining municipal archives* (M1, M2), *supporting worker observatories* (M3), *sustaining archives in the Anthropocene* (M4).
 
 ::: {.notes}
 The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance.
+Present this slide in 2 minutes; spend the rest of the block on the discussion slide.
 :::
 
 ## Discussion: framing and supplementary readings
 
-**Framing:** Keegan (2026), introduction through "Public interest data infrastructuring"
+**Framing:** Keegan (2026), introduction through the framework
 **Supplementary:** Plantin et al. (2016), "Infrastructure studies meet platform studies"
 
 1. Keegan argues that values become durable only in an installed base. What is lost if we treat "public interest" as a property of a dashboard or model instead?
 2. Plantin et al. contrast infrastructures and platforms. Is a city open data portal an infrastructure or a platform? Why does the answer matter for continuity?
-3. Which of the six elements is hardest to build with code alone? Which can only be built by institutions?
 
 ::: {.notes}
 No critical reading is assigned for today; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16.
+Draw on two or three reading responses to open the discussion.
 :::
+
+## Lab goal: a first request
+
+Get the toolchain working end to end, then make one well-behaved request to a public API.
+
+- **Today (part 1):** git, GitHub, and Quarto; the Wikimedia pageviews API (Book Ch 1).
+- **Thursday (part 2):** a minimum viable installed base (Book Ch 2); an introduction pull request.
+- **Checkpoint 0:** `python3 --version`, `git --version`, `quarto --version` all print a version.
+
+::: {.notes}
+TODO: confirm how students get their course repository (GitHub Classroom, template repository, or fork) and match the setup handout.
+Have TAs or early finishers circulate to fix PATH and authentication problems first; nothing else works until git does.
+:::
+
+## Lab steps: git, GitHub, Quarto {.smaller .scrollable}
+
+1. `git clone` your course repository; `cd` into it.
+2. Create a branch: `git switch -c week-02`.
+3. Create `labs/week-02/first-render.qmd` with a title and one paragraph; run `quarto render labs/week-02/first-render.qmd`.
+4. `git add`, `git commit -m "week 02: first render"`, `git push -u origin week-02`.
+5. **Checkpoint 1:** your commit is visible on GitHub.
+
+```bash
+git switch -c week-02
+quarto render labs/week-02/first-render.qmd
+git add labs/week-02/first-render.qmd
+git commit -m "week 02: first render"
+git push -u origin week-02
+```
+
+::: {.notes}
+TODO: confirm the folder layout (`labs/`) against the setup handout and the course repository template.
+Common GitHub auth issue: HTTPS password prompts. Point students to the setup handout's authentication section (SSH key or credential manager).
+:::
+
+## Lab steps: Wikimedia pageviews (Book Ch 1) {.smaller .scrollable}
+
+1. Set a `User-Agent` that names you and the course; use a timeout; call `raise_for_status()`.
+2. Fetch monthly pageviews for "Public interest" on English Wikipedia.
+3. Write `fetch_pageviews()` and repeat for Spanish ("Interés_público") and Hindi editions.
+4. Concatenate, plot, save `ch01_pageviews.png`.
+5. **Checkpoint 2:** a three-line plot. Write two sentences on what the data can and cannot tell you.
+
+```python
+HEADERS = {"User-Agent": "PIDS-Spring2027 (you@colorado.edu)"}
+url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
+       "en.wikipedia/all-access/user/Public_interest/monthly/"
+       "2020010100/2024123100")
+r = requests.get(url, headers=HEADERS, timeout=30)
+r.raise_for_status()
+items = r.json()["items"]
+```
+
+::: {.notes}
+Practical point from Ch 1: keep the `Response` object around; calling `.json()` on an error page hides the status code.
+Discussion hook: the three articles are not translations of one concept; publics have different calendars.
+If time runs short, steps 3–4 finish at the start of Thursday's lab.
+:::
+
+## Common pitfalls
+
+- No `User-Agent` header: requests arrive as `python-requests/...` and may be blocked.
+- Calling `.json()` before checking the status code.
+- Non-ASCII article titles: URL-encode them or copy them exactly from Wikipedia.
+- Pushing to `main` instead of a branch; then a pull request has nothing to compare.
+
+## Commit your work
+
+- Commit and push today's files by **end of day** (labs are graded complete/incomplete).
+- Include `first-render.qmd` and `ch01_pageviews.png`.
+- Write a one-line commit message that says what changed and why.
 
 ## Exit ticket
 
 > Pick one data system you use (a campus portal, a city app, a transit feed). Which **one** installed-base element is weakest, and how do you know?
 
-## Before next time (Thu Jan 14, lab)
+## Before next time (Thu Jan 14)
 
-- **Finish the setup handout.** Bring your laptop charged, with Python 3.11+, git, a GitHub account, and Quarto installed.
-- **Read:** Book Ch 11 (public interest technology and data for good).
+- **Read:** Book Ch 11.
 - **Read (framing):** McGuinness and Schank (2021), *Power to the Public*, selections.
 - **Read (critical):** Aula and Bowles (2023), "Stepping back from data and AI for good."
 - **Supplementary:** Gray and Suri (2019), *Ghost Work*, introduction.
-- Skim the Book Ch 1 and Ch 2 tutorials; we run them on Thursday.
+- Skim the Book Ch 2 tutorial (a minimum viable installed base); Thursday's lab finishes with it.

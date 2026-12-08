@@ -1,27 +1,30 @@
 ---
-title: "Lab: the records tracker and the evidence ledger"
+title: "Critique: automating inequality"
 subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law"
 ---
 
 ## Today's goals
 
-By the end of lab you can:
+By the end of class you can:
 
-1. Build a records tracker in SQLite with requests, responses, follow-ups, documents, and fees.
-2. Load the released requests you chose from Boulder County's Public Records Archive and query how long each took to close.
-3. Build a two-column evidence ledger (what a source tells us, what it does not) for a deployed system.
-4. Turn ledger gaps into questions for testimony (or, for the final project, a possible new records request).
+1. Use Eubanks (2018) to ask who is surveilled before asking who can see the system.
+2. Analyze the Allegheny Family Screening Tool as an exemption case: weakest on authority or on remedy?
+3. Explain what *Sandvig v. Barr* changed about the CFAA's chilling effect, and what it did not.
+4. Build a two-column evidence ledger (what a source tells us, what it does not) for a deployed system.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Which released request(s) did you choose? |
-| 25 | Part A: the records tracker in SQLite, built from the Public Records Archive (Ch 7) |
-| 25 | Part B: the evidence ledger (Ch 4) |
-| 10 | Discuss: RequestAtlas and what request metadata makes visible |
-| 5 | Commit your work |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 10 | Case: the Allegheny Family Screening Tool (US) |
+| 10 | Case: *Sandvig v. Barr* and the CFAA (US) |
+| 10 | Discussion: Eubanks (2018); RequestAtlas |
+|  | **Lab, part 2 (45 min): the evidence ledger** |
+| 5 | The ledger's shape: the Ch 4 AFST example |
+| 25 | Build your ledger for the system your records concern |
+| 10 | Mark the gaps; decide on your corpus for Week 7 |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -30,62 +33,66 @@ By the end of lab you can:
 - **Local case:** records Boulder County has already released under CORA (Public Records Archive)
 - **Pressure → value:** Exemption → **Oversight** (remedy)
 - **Genre:** testimony; the tracker and ledger can become exhibits for your testimony
-- **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact: the records you chose, turned into a table)
+- **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## Lab goal
+## US anchor: Allegheny Family Screening Tool
 
-Make the county's released records **legible and iterable**: every archived request you chose, with its dates, outcome, redactions, exemptions cited, and fees in one place, plus a ledger that treats absences as findings.
+::: {.case-us}
+- A risk score shown to child-welfare hotline screeners in Allegheny County, Pennsylvania.
+- Unusually documented for a public-sector model, and still incomplete in ways that are not random (Book Ch 4).
+- Eubanks (2018): a predictive instrument that extends surveillance into poor families under the name of decision support.
+- The tool has been revised since its introduction (Book Ch 4 ledger); redesign is a structural remedy decided by the deployer.
+- Prompt: **Which installed-base element is weakest: authority or remedy?**
+:::
+
+::: {.notes}
+Today's lab starts from the Ch 4 AFST evidence ledger.
+TODO: verify deployment date, any statistics (referral volume), and one documented redesign (what changed, when, who reported it) against Book Ch 4 references before stating them.
+:::
+
+## US anchor: the CFAA and *Sandvig v. Barr*
+
+::: {.case-us}
+- Recall Tuesday: broad readings of the CFAA made terms-of-service violations for audit research a felony risk.
+- *Sandvig v. Barr*: researchers auditing housing and employment platforms sought a ruling that their research was not a crime; the court narrowed the statute (Book Ch 7).
+- What remains: civil suits, bans, state computer-crime laws.
+- Prompt: **Does a narrower statute end the chilling effect, or only the criminal part of it?**
+:::
+
+::: {.notes}
+TODO: verify the ruling's year and holding, and the relationship to *Van Buren v. United States* (2021), against primary sources before presenting.
+:::
+
+## Discussion: critical and supplementary readings
+
+**Critical:** Eubanks (2018), *Automating Inequality*, introduction and Allegheny chapter
+**Supplementary:** Warren et al. (2025), "RequestAtlas"
+
+1. Pasquale (Tuesday) asked for transparency. Eubanks asks who is surveilled in the first place. Would more transparency have changed what happened to the families Eubanks describes?
+2. Is the problem with AFST that it is exempt from scrutiny, or that it exists?
+3. One requester sees a delay; an archive of many requests shows a **pattern**. The requests we reuse were filed by other people: what should we publish from them, and what should we not?
+
+::: {.notes}
+Pairs for prompt 1 (5 min), whole class for 2 and 3.
+TODO: summarize the RequestAtlas paper's main contribution in one line after re-reading it; do not paraphrase from memory.
+:::
+
+## Lab goal: the evidence ledger
 
 > "An absence that has a citation is an absence you can litigate." (Book Ch 4)
 
-## Setup and prerequisites
+- **Part 1 (Tuesday):** the records tracker, built from the Public Records Archive.
+- **Part 2 (today):** an evidence ledger for the deployed system or county office your request(s) concern, in `labs/week-06/evidence-ledger.ipynb`.
+- **Checkpoint 0:** your tracker from Tuesday is pushed and its timeliness query runs.
 
-- Python with `pandas` and the standard-library `sqlite3`; branch `week-06`.
-- Your Week 4 shortlist, narrowed to the released request(s) you chose, with what the archive shows (office, dates requested and closed, outcome, exemptions cited, fees, URL).
-- The released files, downloaded from the Public Records Archive, with your retrieval date.
-- **Checkpoint 0:** `cora_tracker.sqlite` created with four tables.
+## Build the evidence ledger (Book Ch 4) {.smaller .scrollable}
 
-::: {.notes}
-TODO: verify what fields each Public Records Archive entry displays, so students know which tracker columns they can fill and which they must mark missing.
-Remind students: record requests by identifier; do not enter requesters' names.
-:::
-
-## Part A: the CORA tracker (Book Ch 7) {.smaller .scrollable}
-
-1. Create the schema: `requests`, `responses`, `followups`, `documents` (status and type values are constrained with `CHECK`).
-2. **Add fees** (not in the book's schema yet): a `fees` table with `request_id`, `date`, `amount_estimated`, `amount_paid`, `waiver_requested`, `notes`.
-3. Load your chosen archived request(s) with `insert_request()`; add other archived requests to the same office if you can, for comparison.
-4. Record each release with `record_response()`; hash each downloaded file into `documents` (SHA-256).
-5. Compute working days from request to close for each request; list those beyond 3 working days and beyond 10.
-6. **Checkpoint 1:** a query that returns each request with its outcome, redactions and exemptions cited, and fees.
-
-```sql
-CREATE TABLE IF NOT EXISTS fees (
-    id INTEGER PRIMARY KEY,
-    request_id INTEGER NOT NULL REFERENCES requests(id),
-    date TEXT NOT NULL,
-    amount_estimated REAL,
-    amount_paid REAL,
-    waiver_requested INTEGER CHECK (waiver_requested IN (0, 1)),
-    notes TEXT
-);
-```
-
-::: {.notes}
-Students append this table to the `SCHEMA` string from Ch 7.
-County Policy 5.04 (as checked October 2026): typically 3 working days, extendable to 10. Use the county's holiday calendar for the working-day count. TODO: verify the Ch 7 helpers fit archived (already closed) requests.
-When the archive does not show a field, record it as missing; that absence is a finding.
-Practical point (Ch 7): design the tracker for iteration; redactions are metadata.
-:::
-
-## Part B: the evidence ledger (Book Ch 4) {.smaller .scrollable}
-
-1. Start from the Ch 4 AFST ledger (five rows) to see the shape.
-2. Build your own for the **county system or process your released request(s) concern**: one row per public source.
-3. Columns: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
-4. Sort by date; export the gaps (`date`, `source`, `what_it_doesnt`) to CSV.
-5. For each gap, write the follow-up: another archived request to check, a question for testimony, or a "cannot learn" note.
-6. **Checkpoint 2:** at least five rows and a gaps CSV committed.
+1. Start from the Ch 4 AFST ledger to see the shape.
+2. Find every public document you can about your system or office: Board of County Commissioners agendas and packets, budget lines, contracts already posted, news coverage.
+3. For each: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
+4. **Treat silences as entries:** if no document states something you need, add a row that says so, with the date you looked.
+5. Mark which gaps the released records fill, and which they do not; export the ledger to CSV.
+6. **Checkpoint 1:** at least five rows, including at least one documented silence.
 
 ```python
 evidence = pd.DataFrame(rows)
@@ -94,40 +101,28 @@ gaps = evidence.sort_values("date")[["date", "source", "what_it_doesnt"]]
 gaps.to_csv("ledger_gaps.csv", index=False)
 ```
 
-::: {.notes}
-Supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents) are good ledger sources alongside the released records.
-:::
+## Decide on your corpus
 
-## Discussion: what request metadata makes visible
+- Confirm that the released records you chose can become a table next week.
+- If they are too thin, choose another request from the archive now, or plan supplementary county records (Board of County Commissioners agendas, minutes, packets; budget documents).
+- Write one line in `labs/week-06/README.md`: which released request(s) you chose, and any supplementary records.
+- **Checkpoint 2:** you know which corpus you will extract on Tuesday.
 
-**Supplementary:** Warren et al. (2025), "RequestAtlas"
+## Common pitfalls
 
-- One requester sees a delay. An archive of many requests shows a **pattern** of delays, fees, and exemption citations.
-- Pooled archived requests can describe an agency's practice with more confidence than any single request.
-- Prompt: **The requests we reuse were filed by other people. What should we publish from them, and what should we not (requester names, correspondence, fee disputes)?**
-
-::: {.notes}
-TODO: summarize the RequestAtlas paper's main contribution in one line after re-reading it; do not paraphrase from memory.
-:::
+- A one-column ledger (a bibliography) instead of a two-column ledger (an argument).
+- Writing "the county does not disclose…" in prose and moving on instead of recording the absence as a row.
+- Committing released records that contain personal information.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-06/ cora_tracker.sqlite ledger_gaps.csv
-git commit -m "lab 04: records tracker from the Public Records Archive; evidence ledger"
+git add labs/week-06/
+git commit -m "week 06: evidence ledger; corpus decision"
 git push
 ```
 
 - Do not commit requesters' names, personal contact information, or unredacted personal data that appears in a release.
-- Push by end of day.
-
-## Common pitfalls
-
-- Storing dates in mixed formats; use ISO 8601 strings everywhere.
-- Forgetting `REFERENCES` and getting orphaned responses.
-- A one-column ledger (a bibliography) instead of a two-column ledger (an argument).
-- Writing "the county does not disclose…" in prose and moving on instead of recording the absence as a row.
-- Committing released records that contain personal information.
 
 ## Exit ticket
 
@@ -135,7 +130,8 @@ git push
 
 ## Before next time (Tue Feb 16)
 
-- **Read:** Book Ch 4 (Oversight).
-- **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice."
-- **Supplementary:** SyRI judgment, selections; Amnesty International (2021), "Xenophobic Machines."
-- Pick the released documents you will extract on Thursday and put them, unedited, in `data/raw/`.
+- **Read:** Book Ch 4 (oversight).
+- **Read:** SyRI judgment, selections.
+- **Supplementary:** Amnesty International (2021), "Xenophobic Machines."
+- **Post your reading response** (about 150 words) before class.
+- Put the released records you chose, unedited, in `labs/week-07/data/raw/`; install `pdfplumber`.

@@ -1,28 +1,29 @@
 ---
-title: "Lab: an erosion audit of a federal dataset"
+title: "Critique: the genealogy of datasets"
 subtitle: "Week 13 · Thu April 1, 2027 · Module 4: Planning"
 ---
 
 ## Today's goals
 
-By the end of lab you can:
+By the end of class you can:
 
-1. Classify a list of URLs as ok, redirected, broken, or unreachable, and explain why "200" can lie.
-2. Recover broken links with the Wayback Machine and request captures of pages you cite.
-3. Write a seven-section datasheet for a federal dataset.
+1. Describe the volunteer preservation response to federal dataset removals, and its limits.
+2. Use Denton et al. (2021) to ask how a dataset came to be, and what was not written down.
+3. Write a seven-section datasheet for a federal dataset, plus what is now missing.
 4. Build a stakeholder map that records who was in the room and who was not.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
-| 5 | Goals; confirm everyone has a dataset and a URL list |
-| 15 | Step 1: link-rot audit |
-| 15 | Step 2: Wayback recovery and capture-at-citation |
-| 15 | Step 3: the datasheet |
-| 15 | Step 4: the stakeholder map and "who was missing" |
-| 5 | Commit your work |
-| 5 | Exit ticket |
+|  | **Seminar (30 min)** |
+| 10 | Case: federal dataset removals and volunteer preservation (EDGI, DataRefuge, and successors) |
+| 5 | The local face of federal memory: NOAA, NIST, NCAR in Boulder |
+| 15 | Discussion: Denton et al. (2021) |
+|  | **Lab, part 2 (45 min): a datasheet; a stakeholder map** |
+| 20 | The datasheet, with "what is now missing" |
+| 20 | The stakeholder map and "who was missing" |
+| 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
@@ -30,60 +31,56 @@ By the end of lab you can:
 - **Module:** M4, Planning (Weeks 13–15)
 - **Policy case:** a federal dataset at risk
 - **Pressure → value:** **Erosion** → Ownership
-- **Genre:** public comment (Week 15)
-- **Piece 4 due:** **Fri Apr 16**; today builds the evaluation of your federal dataset's erosion (link rot, Wayback recovery, datasheet)
+- **Genre:** proposal (workshop in Week 15)
+- **Piece 4 due:** **Fri Apr 16**; this week builds the evaluation of your federal dataset's erosion
 
-## Setup and prerequisites
+## US anchor: federal dataset removals and volunteer preservation
 
-- `requests`, `pandas`; branch `week-13`; folder `erosion-audit/`.
-- `urls.txt`: 20–30 URLs about your federal dataset.
-- A `User-Agent` naming you and the course.
-- **Checkpoint 0:** `urls.txt` loads into a list.
-
-## Step 1: link-rot audit (Book Ch 5) {.smaller .scrollable}
-
-1. Use `classify_url()` to fetch each URL (timeout, redirects allowed) and record status, final URL, and category.
-2. Categories: `ok`, `redirect_same_host`, `redirect_offsite`, `client_error`, `server_error`, `timeout`, `dns_fail`.
-3. Tabulate by category; open a sample of "ok" rows **by eye** (soft 404s, block pages, empty JavaScript shells).
-4. **Checkpoint 1:** `linkrot.csv` and a category count.
-
-```python
-def audit(urls):
-    return pd.DataFrame([classify_url(u) for u in urls])
-
-report = audit(urls)
-report.groupby("category").size()
-```
-
-::: {.notes}
-`redirect_offsite` deserves first attention: the link resolves, but to the wrong thing.
-Be polite: add a short sleep between requests (reuse `polite_get()` ideas from Week 4).
+::: {.case-us}
+- Federal environmental and public health data have been removed, reorganized, or left to decay across administrations.
+- Volunteers responded: **EDGI**, **DataRefuge**, and successors archived pages and datasets and monitored changes.
+- Volunteer preservation is vital and fragile: it runs on project time.
+- Prompt: **Should preservation of federal data depend on volunteers? If not, on whom, and who would pay?**
 :::
 
-## Step 2: Wayback recovery {.smaller .scrollable}
-
-1. For broken or off-site rows, query the Availability API for the closest capture.
-2. Record `wayback_url`, `captured_at`, and `status`; verify a sample of captures by eye (an archived 404 is still a 404).
-3. For pages you will cite in Piece 4 that are still live, request a capture (Save Page Now) and record it.
-4. **Checkpoint 2:** `recovered.csv` with a capture for each broken URL that has one, and a count of those that do not.
-
-```python
-def find_capture(url, timestamp=None):
-    params = {"url": url, **({"timestamp": timestamp} if timestamp else {})}
-    r = requests.get("http://archive.org/wayback/available",
-                     params=params, headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    snap = r.json().get("archived_snapshots", {}).get("closest")
-    return snap if snap and snap.get("available") else None
-```
-
 ::: {.notes}
-TODO: confirm the Availability API endpoint and Save Page Now behavior (rate limits, login requirement) the week of class.
+TODO: pick two documented removal events (agency, dataset or page, date) with sources, and one example of EDGI or DataRefuge work. Verify current status of these organizations and their successors.
+The "who would pay" question sets up the Week 15 proposal: a funder or public body that could steward or recover the dataset.
 :::
 
-## Step 3: the datasheet (Gebru et al. 2021; Book Ch 5) {.smaller .scrollable}
+## Local anchor: the local face of federal memory
 
-Fill the seven sections for your federal dataset:
+::: {.case-local}
+- Boulder hosts federal research infrastructure: **NOAA**, **NIST**, and **NCAR**.
+- Federal data stewardship decisions land here as jobs, programs, and datasets that local governments and researchers rely on.
+- Prompt: **Which federal dataset produced or used in Boulder would your community miss first?**
+:::
+
+::: {.notes}
+TODO: identify two or three datasets associated with these institutions that students could audit, and check their current landing pages. NCAR is federally funded and operated by UCAR; state the relationship accurately.
+:::
+
+## Discussion: the critical reading
+
+**Critical:** Denton et al. (2021), "On the genealogy of machine learning datasets"
+
+1. Denton et al. reconstruct how a dataset was made after the fact. What would have to be written down at creation time so that genealogy was not archaeology?
+2. Volunteer mirrors preserve the file. Do they preserve its genealogy?
+3. Tuesday's link-rot audit showed what is gone. Whose decisions, and whose absence, does that loss record?
+
+::: {.notes}
+Pairs on prompt 1 (5 min), whole class on 2 and 3.
+:::
+
+## Lab goal, part 2
+
+- **Part 1 (Tuesday):** a link-rot audit and Wayback recovery for your federal dataset.
+- **Part 2 (today):** a datasheet (Gebru et al. 2021; Book Ch 5) and a stakeholder map (Book Ch 9).
+- **Checkpoint 0:** Tuesday's `linkrot.csv` and `recovered.csv` are pushed.
+
+## The datasheet (Gebru et al. 2021; Book Ch 5) {.smaller .scrollable}
+
+Fill the seven sections for your federal dataset in `labs/week-13/datasheet.md`:
 
 1. **Motivation**: who made it, for what, funded by whom
 2. **Composition**: what an instance is, how many, labels, known imbalances
@@ -93,18 +90,19 @@ Fill the seven sections for your federal dataset:
 6. **Distribution**: license, channel, restrictions, expected lifetime
 7. **Maintenance**: maintainer, errata channel, versioning, next review
 
-- **Checkpoint 3:** `datasheet.md` with every section filled or explicitly marked "unknown, because…".
+- Add a section the original authors did not have to write: **what is now missing**, from Tuesday's audit.
+- **Checkpoint 1:** every section filled or explicitly marked "unknown, because…".
 
 ::: {.notes}
 Blank maintenance fields are a finding: no named maintainer means no plan for erosion.
 :::
 
-## Step 4: stakeholder map (Book Ch 9) {.smaller .scrollable}
+## The stakeholder map (Book Ch 9) {.smaller .scrollable}
 
-1. In `stakeholders.yaml`, list producers, funders, mandates, downstream users, the people described, and volunteer mirrors.
-2. For each: `interests`, `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
-3. Write `missing.md`: whose perspectives are absent from decisions about this dataset, and why.
-4. **Checkpoint 4:** at least eight stakeholders and a "who was missing" paragraph.
+1. In `labs/week-13/stakeholders.yaml`, list who produces the dataset, who uses it, who is described by it, who funds it, who decides its future, and volunteer mirrors.
+2. For each: `interests` (including in whether the dataset survives), `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
+3. Name **who was missing from the room**, and why.
+4. **Checkpoint 2:** at least eight stakeholders, at least one missing from the room.
 
 ```yaml
 stakeholders:
@@ -116,29 +114,32 @@ stakeholders:
     access: {in_the_room: yes, documents_produced: [documentation, notices]}
 ```
 
-## Commit your work {.smaller .scrollable}
-
-```bash
-git add erosion-audit/
-git commit -m "lab 08: link-rot audit, Wayback recovery, datasheet, stakeholders"
-git push
-```
+::: {.notes}
+The funders and deciders students list here are candidates for the body their Piece 4 proposal addresses.
+:::
 
 ## Common pitfalls
 
-- Trusting status codes; always check a sample by eye.
-- Hammering a server with no delay; you are auditing a public resource, not stress-testing it.
-- Treating a Wayback capture as complete; images, scripts, and linked files may have been captured at other times or not at all.
 - Datasheets that copy agency marketing text instead of answering the questions.
 - Stakeholder maps that only list agencies.
+- Speaking *for* the people described instead of recording whether they were in the room.
+
+## Commit your work {.smaller .scrollable}
+
+```bash
+git add labs/week-13/
+git commit -m "week 13: datasheet; stakeholder map"
+git push
+```
 
 ## Exit ticket
 
-> Paste your link-rot category counts and the one stakeholder you think was most clearly missing from the room.
+> Paste the "what is now missing" section of your datasheet in one sentence, and the one stakeholder you think was most clearly missing from the room.
 
 ## Before next time (Tue Apr 6)
 
-- **Read:** Book Ch 5 (Ownership) and Ch 13 (Critical Data Studies, Data Justice, and Refusal).
+- **Read:** Book Ch 5 (ownership) and Ch 13.
 - **Read (framing):** D'Ignazio and Klein (2020), *Data Feminism*, selections.
-- **Read (critical):** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
-- **Supplementary:** Taylor (2017), "What is data justice?"; Garcia et al. (2022), "No!"
+- **Read:** Taylor (2017), "What is data justice?"
+- **Post your reading response** (about 150 words) before class.
+- Bring your federal dataset (or a documented sample) with its categorical fields identified.
