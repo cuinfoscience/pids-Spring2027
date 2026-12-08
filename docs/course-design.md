@@ -412,7 +412,6 @@ Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its 
 - [ ] Decide the rules for optional final-project CORA requests (approval, filing deadline, who pays fees). Boulder County Policy 5.04 section G lets the county treat related requests from one group as a single request for fees.
 - [ ] Choose the critical reading marked "a reading on…" in Week 8.
 - [ ] Choose the framing and critical readings for the audit (Week 12) and proposal (Week 15) genres.
-- [ ] Update the slides and handouts, which still describe the old Tuesday ideas / Thursday lab rhythm and the report and public-comment genres: the Piece 3 and Piece 4 handouts; the Week 12 and Week 15 decks; and every deck's agenda, for the 30-minute seminar and 45-minute lab format.
 - [ ] Choose the published finding(s) or local data story students may reproduce for Piece 1.
 - [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created).
 - [ ] Decide the final-project rubric.

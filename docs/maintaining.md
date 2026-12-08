@@ -28,7 +28,6 @@ When something changes (a date, a case, a weight, a reading), edit `syllabus/syl
 - [ ] Decide what the required textbook contributions consist of.
 - [ ] Resolve point (4) of the syllabus's AI policy, which still mentions "the memo accompanying the final project" (the reflection memo was removed).
 - [ ] Choose the critical reading marked "a reading on…" in Week 8, and the framing and critical readings for the audit (Week 12) and proposal (Week 15) genres.
-- [ ] Update the slides and handouts to the 30-minute seminar and 45-minute lab format and to the audit and proposal genres: the Piece 3 and Piece 4 handouts, the Week 12 and Week 15 decks, and every deck's agenda.
 - [ ] Check that chapter numbers in slides and handouts match the reading map in `course-design.md` (Section 8).
 - [ ] Resolve the `TODO` notes in slides and handouts (`grep -rn "TODO" slides handouts`).
 - [ ] Turn on GitHub Pages for this repository with **Source: GitHub Actions**.
