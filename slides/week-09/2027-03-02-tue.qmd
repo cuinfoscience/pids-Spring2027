@@ -21,7 +21,7 @@ By the end of class you can:
 | 5 | Accounting's public interest mandate: independence, standards, disclosure |
 | 5 | Enron and Arthur Andersen; audits as accountability theater |
 | 5 | Measuring snowpack: what is in dispute (Hub case) |
-| 10 | Discussion: Raji et al. (2020), Buolamwini and Gebru (2018), and The Water Desk (2025) |
+| 10 | Discussion: Raji et al. (2020), Oyler et al. (2015), Zou (2021), and The Water Desk (2025) |
 |  | **Lab, part 1 (45 min): a disaggregated audit** |
 | 10 | Run the snowpack pipeline live |
 | 10 | Our basin percent of normal on one date |
@@ -81,14 +81,14 @@ Summary from docs/research/news-brl-waterdesk.md (WD-1); check it against the ar
 
 ## Discussion: the readings
 
-**Framing:** Raji et al. (2020), "Closing the AI accountability gap" · **Read:** Buolamwini and Gebru (2018), "Gender Shades" · **Hub case:** The Water Desk (2025) · **Supplementary:** Baker (2005)
+**Framing:** Raji et al. (2020), "Closing the AI accountability gap" · **Read:** Oyler et al. (2015), "Artificial amplification of warming trends" · Zou (2021), "Unwatched pollution," selections · **Hub case:** The Water Desk (2025) · **Supplementary:** Baker (2005)
 
 1. Raji et al. design an *internal* audit with stages (scoping, mapping, artifact collection, testing, reflection). Which stages fit an external audit of an agency's snowpack report?
-2. "Gender Shades" showed that one overall accuracy number hid large gaps between groups. What could one statewide snowpack percentage hide?
+2. Oyler et al. broke SNOTEL temperatures down by elevation and by sensor period, and a famous trend shrank to almost nothing. Zou split EPA readings into monitored and unmonitored days. What could one statewide snowpack percentage hide?
 3. Your Piece 3 audit will be external and unpaid. What gives it authority with the body you address?
 
 ::: {.notes}
-Draw on reading responses. Pairs on prompt 1, then whole class. Prompt 2 sets up today's disaggregation by basin, network, and decade.
+Draw on reading responses. Pairs on prompt 1, then whole class. Prompt 2 sets up today's disaggregation by basin, network, and decade. Oyler et al. (2015) audit SNOTEL, the same NRCS network as today's lab: the 1991-2012 minimum-temperature trend at high elevations falls from about +1.16 C to about +0.11 C per decade once sensor changes are accounted for (from the abstract; TODO: check against the full text). Zou (2021): pollution is worse on days the one-in-six-day monitors do not sample, which is audit-washing by schedule.
 :::
 
 ## Lab goal: a disaggregated audit

@@ -319,7 +319,8 @@ The three speculative cases in Keegan (2026) are read across the modules: *minin
 - *Read:*
     - Ch 8
     - [@raji2020closing] (framing)
-    - [@buolamwini2018gender]
+    - [@oyler2015artificial] (method model)
+    - [@zou2021unwatched], selections
     - [@baker2005what] (supplementary)
     - [@waterdesk2025scientists] (Hub case)
 - *Due:* reading response (about 150 words), before class.

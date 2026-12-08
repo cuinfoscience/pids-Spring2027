@@ -20,7 +20,7 @@ Seminar that day: accounting's public interest mandate, and audit-washing.
 
 ### Before part 1
 
-- Read Book Ch 8 (accounting and auditing), Raji et al. (2020), and Buolamwini and Gebru (2018), which models a disaggregated audit. Baker (2005) is supplementary.
+- Read Book Ch 8 (accounting and auditing), Raji et al. (2020), Oyler et al. (2015), which models a disaggregated audit of the same NRCS station network you audit today, and selections from Zou (2021). Baker (2005) is supplementary.
 - Read The Water Desk, "Scientists clash over how to track the West's vital snowpack" (the Hub case).
 - Set up the pipeline at home, and confirm the offline tests and the demo pass:
 

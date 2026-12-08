@@ -160,7 +160,8 @@ TODO: confirm office hours or an online help channel for the reading day (Thu Fe
 - **Submit Piece 2** by **Fri Feb 26, 11:59 pm**.
 - **Read:** Book Ch 8.
 - **Read (framing):** Raji et al. (2020), "Closing the AI accountability gap."
-- **Read:** Buolamwini and Gebru (2018), "Gender Shades."
+- **Read:** Oyler et al. (2015), "Artificial amplification of warming trends across the mountains of the western United States."
+- **Read:** Zou (2021), "Unwatched pollution," selections.
 - **Read (Hub case):** The Water Desk (2025), "Scientists clash over how to track the West's vital snowpack."
 - **Supplementary:** Baker (2005), "What is the meaning of 'the public interest'?"
 - **Post your reading response** (about 150 words) before class.

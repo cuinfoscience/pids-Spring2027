@@ -43,7 +43,7 @@ Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and c
 
 | Week | Date | Seminar | Lab | Read | Due |
 |---|---|---|---|---|---|
-| 9 | Tue Mar 2 | Accounting's public interest mandate, and audit-washing | A disaggregated audit, part 1: reconcile a Hub pipeline against its source | Ch 8; Raji et al. (2020); Buolamwini and Gebru (2018); Baker (2005); The Water Desk (2025), on snowpack measurement | Reading response |
+| 9 | Tue Mar 2 | Accounting's public interest mandate, and audit-washing | A disaggregated audit, part 1: reconcile a Hub pipeline against its source | Ch 8; Raji et al. (2020); Oyler et al. (2015); Zou (2021), selections; Baker (2005); The Water Desk (2025), on snowpack measurement | Reading response |
 | 9 | Thu Mar 4 | Critique: audit-washing. Cases: Volkswagen; rainforest carbon offsets; Colorado's public health laboratory | A disaggregated audit, part 2: a manifest, thresholds, and a changelog | Goodman and Tréhu (2022); Thompson et al. (2014), executive summary; West et al. (2023); Greenfield (2023); CPR News (2025) | |
 | 10 | Tue Mar 9 | Engineering's duty to the public. Cases: Flint; Walkerton | Test the audit, part 1: range and regression tests | Ch 10; Petroski (1992) or Vaughan (1996), selections; Hanna-Attisha et al. (2016); O'Connor (2002), summary; Keegan (2026), Case 2 | Reading response |
 | 10 | Thu Mar 11 | Counter-records and civic technoscience. Cases: Public Lab; Safecast; Cañon City tap water | Test the audit, part 2: continuous integration; a post-incident review of a Hub audit | Ch 12; Miceli et al. (2022); Bharosa (2022); Taylor (2021); Wylie et al. (2014); Brown et al. (2016); *Colorado Sun* (2026), on Cañon City | |
