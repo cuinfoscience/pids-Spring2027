@@ -524,7 +524,7 @@ Labs may teach ledgers, tests, and continuous integration; these are not piece r
 - **Recast** it in a different genre from the one you used (for example, turn the Piece 3 audit into an op-ed, or the Piece 2 testimony into a proposal).
 - **Optional: file an individual CORA request.** With the instructor's approval, a student may file their own CORA request for the final project. File early: agencies typically have 3 working days to respond and can extend by up to 7 more.
 
-Due **Thu Apr 29, 11:59 pm**. **Rubric for the final project:** to be decided.
+Due **Thu Apr 29, 11:59 pm**. **Rubric for the final project (100 points):** deepen, the new work (25); reproducibility and provenance (20); recast, genre and audience (25); evidence and argument (15); limits (10); README and AI-use disclosure (5). The full rubric is in `handouts/final-project.qmd`.
 
 ## Late work
 
@@ -578,7 +578,7 @@ Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its 
 - [ ] Choose the selections from Power (1997), *The Audit Society*, for Week 12.
 - [ ] Invite the four guest lecturers (Weeks 5, 8, 12, 15). Leads are in `docs/environmental-materials.md`; nobody has been contacted.
 - [ ] Replace news case readings that go stale before the term; the full reviews of four Colorado outlets are in `docs/research/`.
-- [ ] Before Week 3, confirm the wording of shortlist stories 4 to 6 on the outlets' own pages. (Decided: an eight-story Piece 1 shortlist, tested against live Hub pulls on Dec 8, 2026, is in the Piece 1 handout; the answer key is `docs/research/piece-1-shortlist.md`, which must not reach students.)
+- [ ] Before Week 3, confirm the wording of shortlist stories 4 to 6 on the outlets' own pages. (Decided: an eight-story Piece 1 shortlist, tested against live Hub pulls on Dec 8, 2026, is in the Piece 1 handout; the instructor's answer key is `docs/research/piece-1-shortlist.md`. The repository is public, so students can read it; that is accepted, because they must still reproduce and explain each number.)
 - [ ] Choose the agency data products students may audit for Piece 3 (for example, NRCS basin snowpack reports or a state drought declaration), and confirm that the Hub's data can check them.
 - [ ] Decide how many Hub pull requests are required and of what size. (Decided: a substantive pull request counts when the student responds to review, merged or not.) Coordinate the review load with the Hub's `ROLES.md` and `CODEOWNERS`, and seed enough good first issues for the class (as of December 2026, open examples include verifying the catalog's `needs_followup` sources, normalizing licenses, and defining acronyms).
 - [ ] Before Week 6, confirm the CDSS API key registration steps in the setup handout. (Decided: each student registers for a free CDSS key and keeps it in a git-ignored `.env` file.)
@@ -589,7 +589,7 @@ Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its 
 - [ ] Post the reference NRCS basin reports and dates for the Week 9 audit lab.
 - [ ] Confirm the Hub's canonical repository name and URL; parts of its README still link to `CUPIDS-Lab/co-environmental-data`.
 - [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created).
-- [ ] Decide the final-project rubric.
+- [ ] Review and approve the draft final-project rubric in `handouts/final-project.qmd` ([#8](https://github.com/cuinfoscience/pids-Spring2027/issues/8)). Then write the rubrics for Pieces 1 to 4: all four handouts still say "Rubric: to be decided."
 - [ ] Decide the INFO 5871 major chapter revision: what it must include, when it is due, and how it is graded within participation.
 - [ ] Resolve the syllabus's AI policy point (4), which still refers to "the memo accompanying the final project" although the final project no longer has a reflection memo.
 - [ ] Decide the handout rules that the design does not yet state: asking before submitting an op-ed or testifying for real; no requests to the Sheriff or District Attorney.
