@@ -24,7 +24,7 @@ Seminar that day: exemption: who must answer?
 
 ### A note on CDSS limits
 
-CDSS throttles requests made without an API key. The Hub's pipeline docs record HTTP 403 throttles on keyless bursts, and a daily data limit (the API returns `"Error: Exceeded Daily Data Limit"`). So pull one district or one structure, not the state, pause between requests, and save every response so you never pull it twice. Use the free CDSS API key you registered for in the [setup handout](../common/setup.qmd). Keep it out of git: read it from the `CDSS_API_KEY` environment variable, as the Hub does.
+CDSS throttles requests made without an API key. The Hub's pipeline docs record HTTP 403 throttles on keyless bursts, and a daily data limit (the API returns `"Error: Exceeded Daily Data Limit"`). So pull one district or one structure, not the state, pause between requests, and save every response so you never pull it twice. Use the free CDSS API key you registered for in the [setup handout](../common/setup.qmd). Keep it out of git: read it from the `CDSS_API_KEY` environment variable, as the Hub does, and send it in the `Token` request header, not as an `apiKey=` URL argument. A key in the URL ends up in every URL you save.
 
 ### Steps (Book Ch 7 tutorial, part 1)
 
@@ -38,10 +38,13 @@ CDSS throttles requests made without an API key. The Hub's pipeline docs record 
     BASE = "https://dwr.state.co.us/rest/get/api/v2"
     HEADERS = {"User-Agent": "INFO 4871 lab (your name, your email)"}
 
+    if os.environ.get("CDSS_API_KEY"):
+        # Send the key in a header, not in the URL, so it never appears
+        # in a saved URL, a log, or git.
+        HEADERS["Token"] = os.environ["CDSS_API_KEY"]
+
     def get_all(endpoint, **params):
         params = {"format": "json", "pageSize": 500, **params}
-        if os.environ.get("CDSS_API_KEY"):
-            params["apiKey"] = os.environ["CDSS_API_KEY"]
         rows, page = [], 1
         while True:
             r = requests.get(f"{BASE}/{endpoint}/",

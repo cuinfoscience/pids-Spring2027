@@ -70,6 +70,15 @@ The README names the Hub commit and pipelines you used, and links any Hub pull r
 
 ## Rubric
 
-Rubric: to be decided.
+The final project is graded out of 100 points.
+
+| Criterion | Points | Full credit |
+|---|---|---|
+| **Deepen: the new work** | 25 | The artifact goes clearly beyond the original piece in at least one of the four ways above. The method fits the question, and the README says what is new and what it adds. |
+| **Reproducibility and provenance** | 20 | The artifact runs from a fresh clone. The README names the Hub commit and pipelines. Each new source has a provenance record, its license or terms were checked, and no personal information about private individuals is committed. |
+| **Recast: genre and audience** | 25 | The text is in a different course genre, for a named audience that fits that genre. It follows the genre's length and form. Its ask and its evidence change for the new audience; it is not a trimmed copy of the original. |
+| **Evidence and argument** | 15 | Each claim in the recast text follows from the artifact, and the numbers in the text match the numbers the artifact produces. The text states its uncertainty honestly. |
+| **Limits** | 10 | The project names what the Hub, the data, or the method cannot show, and what that means for the audience's decision (Book Ch 20). |
+| **README and disclosure** | 5 | The README is complete (see the folder layout above) and ends with an AI-use disclosure. |
 
 Late work loses one letter grade for each day after the deadline without an approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for the AI policy.
