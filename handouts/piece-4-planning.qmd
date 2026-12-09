@@ -1,12 +1,13 @@
 ---
 title: "Piece 4: Planning"
 subtitle: "Erosion evaluation plus a proposal of 1,000–2,000 words. Due Fri Apr 16, 2027, 11:59 pm"
-description: "Assignment sheet for Portfolio Piece 4: evaluate the erosion of a federal dataset, write a stewardship plan or a refusal specification, and write a proposal of 1,000–2,000 words to a named funder or public body to steward or recover the dataset, with aims, approach, budget, and a data management plan."
+description: "Assignment sheet for Portfolio Piece 4: choose an eroding source in the Hub's catalog, a catalog source with no Hub pipeline yet, or the Hub itself; evaluate its erosion, write a datasheet and a stewardship plan or a refusal specification, and write a proposal of 1,000–2,000 words to a named funder or public body to steward, recover, or build it, with aims, approach, budget, and a data management plan."
 ---
 
 | | |
 |---|---|
 | **Module** | 4: Planning (Weeks 13–15) |
+| **Hub work** | Sustain |
 | **Pressure → value** | Erosion → ownership (stewardship, collective governance, sovereignty, and refusal) |
 | **Genre** | Proposal (1,000–2,000 words) to a named funder or public body |
 | **Weight** | 15% of the course grade |
@@ -14,18 +15,27 @@ description: "Assignment sheet for Portfolio Piece 4: evaluate the erosion of a 
 
 ## The question
 
-Public knowledge erodes quietly: links rot, datasets are deprecated, a page is "temporarily unavailable" for years. Planning, at its best, is the profession that thinks in infrastructure time, asks who was missing from the room, and plans for the people a project will outlast. Ownership answers erosion, but it has more than one meaning: stewardship by an institution, collective governance by a community, sovereignty for peoples whose data was taken, and sometimes refusal, the decision that some data should not be collected or kept at all.
+Public knowledge erodes quietly: links rot, datasets are deprecated, a page is "temporarily unavailable" for years, and a lab loses its funding. Planning, at its best, is the profession that thinks in infrastructure time, asks who was missing from the room, and plans for the people a project will outlast. The Colorado River's operating rules are being rewritten for the years after 2026, and the federal research labs in Boulder that measure the river's snow and climate face cuts. Ownership answers erosion, but it has more than one meaning: stewardship by an institution, collective governance by a community, sovereignty for peoples whose data was taken, and sometimes refusal, the decision that some data should not be collected or kept at all.
 
 Stewardship also has to be paid for. Someone has to decide that keeping a dataset alive is worth money and staff time, and the proposal is the genre in which that case gets made.
 
-In this piece you work like an advocacy planner. You **evaluate the erosion** of a federal dataset, write a **stewardship plan** or a **refusal specification** for it, and write a **proposal** to a named funder or public body to steward or recover the dataset.
+In this piece you work like an advocacy planner, and your Hub work is to **sustain**. You choose a subject, **evaluate its erosion**, write a **datasheet** and a **stewardship plan** or a **refusal specification** for it, and write a **proposal** to a named funder or public body to steward, recover, or build it.
 
 ## Cases
 
-- **Anchors:** federal environmental and public health dataset removals and the volunteer preservation response (EDGI, DataRefuge, and successors) (US); federal research infrastructure in Boulder (NOAA, NIST, NCAR).
-- **Counter-cases:** Māori data sovereignty (Te Mana Raraunga), the CARE Principles, and First Nations OCAP principles.
-- **Refusal case:** the Stop LAPD Spying Coalition's "Algorithmic Ecology" (US).
-- **Policy case:** a federal dataset at risk.
+- **Anchors:** the Colorado River and its post-2026 operating guidelines (US); federal research infrastructure in Boulder (NOAA, NIST, NCAR) and the threats to it (US).
+- **Counter-cases:** Cape Town's 2018 "Day Zero" water crisis (South Africa); Māori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles.
+- **Refusal case:** the Standing Rock water protectors and the Dakota Access Pipeline (US).
+- **Local case:** tribal water access in Colorado.
+- **Hub case:** your choice of subject (below).
+
+## Choose your subject
+
+Choose one of these three, and say in your README which you chose and why:
+
+1. **A catalog source that is eroding.** Use the Hub's catalog, `docs/planning/colorado_environmental_data_sources.json`, and its `erosion_flag` (each source has a `status` of `yes`, `partial`, or `no`, and a note). For example, USGS is retiring its legacy NWIS web pages and APIs; the Hub's streamflow pipeline pulls from NWIS. Check the current status of any retirement before you write about it.
+2. **A catalog source that has no Hub pipeline yet.** The Hub's four pipelines cover reservoir storage, streamflow, snowpack, and climate stations. Most of the 56 sources in the catalog have no pipeline. Your proposal asks to build one.
+3. **The Hub itself.** The Hub is a real project with its own erosion risks. Read its `docs/planning/ROADMAP.md`, `docs/governance/GOVERNANCE.md`, `docs/governance/ROLES.md`, and `.github/CODEOWNERS` (which says the project has a single maintainer today), and ask what happens to it when the course, the lab, or its upstream sources change.
 
 ## What you submit
 
@@ -33,25 +43,28 @@ A piece is a **technical artifact** plus a **public text**. Both go in `piece-4/
 
 ### Technical artifact
 
-1. **An evaluation of the dataset's erosion** (Book Ch 5, erosion and ownership): for example, a link-rot audit of the dataset's landing pages, documentation, and download links, dated, with what can and cannot be recovered from the Wayback Machine. The Week 13 lab walks through this, along with a datasheet and a stakeholder map you may use as evidence.
-2. **Either a stewardship plan or a refusal specification** (Book Ch 5 and Ch 13, critical data studies, data justice, and refusal):
-   - A **stewardship plan** covers tiered access with a threat model, retention, custody, and wind-down: who keeps this, how, for how long, and what happens when they stop.
+1. **An evaluation of erosion** (Book Ch 5, erosion and ownership): for example, a link-rot audit of the source's landing pages, documentation, API endpoints, and download links (start from the catalog's `links`), dated, with what can and cannot be recovered from the Wayback Machine. For a new pipeline, evaluate the source the pipeline would pull from. For the Hub itself, evaluate what it depends on: its upstream sources, its people, its funding, and its scheduled refresh. The Week 13 lab walks through a link-rot audit of the catalog and a stakeholder map you may use as evidence.
+2. **A datasheet** for your subject, modeled on the Hub's data card (`docs/responsible-data/data-card.md`) and on Gebru et al. (2021): motivation and intended use, provenance and collection, composition, recommended and out-of-scope uses, known limitations, and maintenance and governance.
+3. **Either a stewardship plan or a refusal specification** (Book Ch 5 and Ch 13, critical data studies, data justice, and refusal):
+   - A **stewardship plan** covers tiered access with a threat model, retention, custody, and wind-down: who keeps this, how, for how long, and what happens when they stop. The access tiers in the Hub's `docs/governance/GOVERNANCE.md` and its `docs/responsible-data/data-management-plan.md` are models.
    - A **refusal specification** states what should not be collected, kept, linked, or released, for whom, why, and how the refusal is enforced and revisited.
 
    Say in your README which you chose and why.
 
+If your evaluation finds broken links or an out-of-date erosion flag in the catalog, a pull request that fixes the catalog entry is a good Hub contribution. So is a draft datasheet for a pipeline, or a starter issue for a new one. See [Hub contributions](common/hub-contributions.qmd). A pull request is not a required part of this piece.
+
 ### Public text: proposal
 
-A **proposal of 1,000–2,000 words** to a **named funder or public body** to **steward or recover** the dataset (Book Ch 16). Name the funder or body and say why it is the right one: what it funds or holds, and why this dataset falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
+A **proposal of 1,000–2,000 words** to a **named funder or public body** to **steward, recover, or build** your subject (Book Ch 16). Name the funder or body and say why it is the right one: what it funds or holds, and why your subject falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
 
 The proposal has four parts:
 
-1. **Aims.** What the work will achieve, in two to four specific aims: for example, recover what can be recovered, document what is lost, and set up stewardship for what remains. Open with the problem your erosion evaluation shows.
+1. **Aims.** What the work will achieve, in two to four specific aims: for example, recover what can be recovered, document what is lost, build the missing pipeline, and set up stewardship for what remains. Open with the problem your erosion evaluation shows.
 2. **Approach.** How you will meet each aim, drawing on your erosion evaluation, datasheet, and stakeholder map. Say who does the work, who is consulted, and who decides, including anyone your stakeholder map found missing from the room.
 3. **Budget.** What the work costs and for how long: people, storage, computing, and anything else, with a one-line justification for each line. Show how you estimated each figure.
-4. **Data management plan.** What data the project keeps and produces, in what formats and with what documentation; who may access what (your tiered access and threat model); how long it is kept; who holds custody; and what happens at wind-down. This is where your stewardship plan does its work.
+4. **Data management plan.** What data the project keeps and produces, in what formats and with what documentation; who may access what (your tiered access and threat model); how long it is kept; who holds custody; and what happens at wind-down. This is where your stewardship plan does its work. Michener (2015) and the Hub's own data management plan are models.
 
-If you wrote a **refusal specification**, the proposal still asks to steward or recover the dataset, and the refusal governs it: the aims and the data management plan say what the project will not collect, keep, link, or release, and how that refusal is enforced and revisited.
+If you wrote a **refusal specification**, the proposal still asks to steward, recover, or build your subject, and the refusal governs it: the aims and the data management plan say what the project will not collect, keep, link, or release, and how that refusal is enforced and revisited.
 
 You are not required to submit the proposal. If you decide to, talk with the instructor first, follow the funder's own instructions, and say in your README that you submitted.
 
@@ -60,7 +73,7 @@ funders or public bodies, a budget template or ceiling, and whether real submiss
 
 ### README and AI-use disclosure
 
-`piece-4/README.md` says what to install, what to run, what the reader will see, and whether you chose a stewardship plan or a refusal specification. It ends with your AI-use disclosure (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+`piece-4/README.md` says what to install, what to run, what the reader will see, which subject you chose, and whether you chose a stewardship plan or a refusal specification. It ends with your AI-use disclosure (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
 
 ## Milestones
 
@@ -68,22 +81,23 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Mar 30 | Seminar: Erosion and the planner's conscience. [Lab: an erosion audit of a federal dataset](labs/lab-week-13.qmd), part 1 | Ch 5 (erosion), Ch 9 | Reading response on Davidoff (1965) posted. Federal dataset chosen; link-rot audit run and dated; Wayback recovery attempted. |
-| **Thu Apr 1** | Seminar: Critique: the genealogy of datasets. [Lab: an erosion audit of a federal dataset](labs/lab-week-13.qmd), part 2 | Ch 5 and Ch 9 tutorials | Read Denton et al. (2021). Datasheet started; stakeholder map drafted. |
-| Tue Apr 6 | Seminar: Ownership, sovereignty, and refusal. [Lab: stewardship plan or refusal specification](labs/lab-week-14.qmd), part 1 | Ch 5 (ownership), Ch 13 | Reading response posted. Category audit done; tiered access and threat model drafted. |
-| **Thu Apr 8** | Seminar: Critique: Indigenous data governance and refusal. [Lab: stewardship plan or refusal specification](labs/lab-week-14.qmd), part 2 | Ch 5 and Ch 13 tutorials | Read Carroll et al. (2020). Stewardship plan or refusal specification committed. Candidate funder or public body chosen. |
-| Tue Apr 13 | Seminar: The proposal. Workshop: outline your Piece 4 proposal | Ch 16 | Reading response posted. Aims, approach, and budget outlined. |
+| Tue Mar 30 | Seminar: Erosion and the planner's conscience. [Lab: an erosion audit of the Hub's catalog](labs/lab-week-13.qmd), part 1 | Ch 5 (erosion), Ch 9 | Reading response on Davidoff (1965) posted. Link-rot audit of the catalog run and dated; Wayback recovery attempted. Subject chosen. |
+| **Thu Apr 1** | Seminar: Critique: the genealogy of datasets. [Lab: a datasheet and a stakeholder map](labs/lab-week-13.qmd), part 2 | Hub: `docs/responsible-data/data-card.md` | Read Denton et al. (2021). Datasheet for your subject started; stakeholder map drafted. |
+| Tue Apr 6 | Seminar: Ownership, sovereignty, and refusal. [Lab: a category audit and tiered access](labs/lab-week-14.qmd), part 1 | Ch 5 (ownership), Ch 13 | Reading response posted. Category audit of the catalog's themes and flags done; tiered access and threat model drafted with the Hub's governance tiers. |
+| **Thu Apr 8** | Seminar: Critique: Indigenous data governance and refusal. [Lab: stewardship plan or refusal specification](labs/lab-week-14.qmd), part 2 | Hub: `docs/responsible-data/data-management-plan.md` | Read Carroll et al. (2020). Stewardship plan or refusal specification committed. Candidate funder or public body chosen. |
+| Tue Apr 13 | Seminar: The proposal, with a guest. Workshop: outline your Piece 4 proposal | Ch 16 | Reading response posted. Aims, approach, and budget outlined. |
 | **Thu Apr 15** | Studio: Piece 4 (full meeting) | | Full draft of the proposal, with its data management plan; artifact runs from a fresh clone. |
 | **Fri Apr 16** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist
 
-- [ ] `piece-4/README.md` says what to install, what to run, what you will see, and whether you chose a stewardship plan or a refusal specification, and ends with an AI-use disclosure.
+- [ ] `piece-4/README.md` says what to install, what to run, what you will see, which subject you chose, and whether you chose a stewardship plan or a refusal specification, and ends with an AI-use disclosure.
 - [ ] The erosion evaluation runs from a fresh clone and records the date of each check.
 - [ ] What could and could not be recovered is recorded.
+- [ ] A datasheet for your subject, modeled on the Hub's data card, is committed.
 - [ ] A stewardship plan (tiered access and threat model; retention, custody, wind-down) or a refusal specification is committed.
 - [ ] `public-text.md` holds a proposal of 1,000–2,000 words to a named funder or public body, with aims, approach, budget, and a data management plan.
-- [ ] The proposal draws on your erosion evaluation and your plan or specification, and every budget line is justified.
+- [ ] The proposal draws on your erosion evaluation, your datasheet, and your plan or specification, and every budget line is justified.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-4/` at your final commit.
 
 ## Rubric

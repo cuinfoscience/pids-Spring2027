@@ -1,12 +1,13 @@
 ---
 title: "Piece 1: Journalism"
 subtitle: "Technical artifact plus a 750-word op-ed. Due Fri Feb 5, 2027, 11:59 pm"
-description: "Assignment sheet for Portfolio Piece 1: reproduce one published finding, extend it with responsibly collected open data and a provenance file, and write a 750-word op-ed for a named local outlet, with a pitch."
+description: "Assignment sheet for Portfolio Piece 1: reproduce one finding from a Colorado water story with data from a Hub pipeline, extend it with responsibly collected data from a second catalog source and a provenance file, and write a 750-word op-ed for a named local outlet, with a pitch."
 ---
 
 | | |
 |---|---|
 | **Module** | 1: Journalism (Weeks 3–5) |
+| **Hub work** | Collect |
 | **Pressure → value** | Enclosure → openness |
 | **Genre** | Op-ed, with a pitch |
 | **Weight** | 15% of the course grade |
@@ -14,16 +15,59 @@ description: "Assignment sheet for Portfolio Piece 1: reproduce one published fi
 
 ## The question
 
-Journalism's public interest role is to watch power and to show its work. ProPublica's "Machine Bias" published its data and notebook so that anyone could check the finding, and Flores, Bechtel, and Lowenkamp did. That is openness as a practice, not a slogan. Meanwhile, the platforms and agencies whose data watchdogs need are closing doors: API price changes, retired datasets, portals that post files nobody can interpret. That is enclosure.
+Journalism's public interest role is to watch power and to show its work. ProPublica's "Sacrifice Zones" mapped cancer-causing industrial air pollution, and it published how it built the map (Younes et al. 2021), so that anyone could check the finding. That is openness as a practice, not a slogan. But the map rests on what companies report about themselves, and self-reported data has limits (de Marchi and Hamilton 2006). Meanwhile, the agencies and vendors whose data watchdogs need are closing doors: API price changes, login walls, retired datasets, and records you can get only by request. That is enclosure.
 
-In this piece you work like a data journalist. You **reproduce one published finding**, **extend it with open data** you collected responsibly, document where every number came from, and **argue in an op-ed** for what should be opened, kept open, or published differently.
+In this piece you work like a data journalist, and your Hub work is to **collect**. You **reproduce one finding** from a Colorado water story with data from a Hub pipeline, **extend it with a second source** from the Hub's catalog that you collected responsibly, document where every number came from, and **argue in an op-ed** for what should be opened, kept open, or published differently.
 
 ## Cases
 
-- **Anchor:** ProPublica, "Machine Bias" (2016), and its published data and methods.
-- **Counter-cases:** the Pegasus Project and Forbidden Stories' cross-border collaborations; EU Digital Services Act Article 40 researcher access.
-- **Enclosure case:** Reddit's API pricing and the end of Pushshift (US).
-- **Local case:** City of Boulder and City and County of Denver open data and council records (Keegan 2026, Case 1, "Mining municipal archives").
+- **Anchor:** ProPublica, "Sacrifice Zones" (US), and its published methods (Younes et al. 2021).
+- **Counter-cases:** Forbidden Stories' "Green Blood" cross-border collaboration on mining; US embassy air-quality feeds and China's PM2.5 monitoring.
+- **Enclosure case:** PurpleAir's API pricing (US).
+- **Hub case:** Colorado water stories that cite sources in the Hub's catalog (the shortlist below), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request). Mullane (2026) in The Colorado Sun, on the Colorado River's "bleak" new low in Palisade, is the kind of story on the shortlist.
+
+## Where the data comes from
+
+**The story.** Choose one story from the shortlist below. Each story on the list cites a source that a Hub pipeline covers, so its headline number can be reproduced with Hub data.
+
+**The Hub pipeline.** Use the pipeline that covers your story's source: `reservoir-storage`, `streamflow`, `snowpack`, or `climate-stations`, under `pipelines/` in the [Hub's repository](https://github.com/CUPIDS-Lab/co-water-data). Each pipeline's `README.md` gives its commands, its caveats, and its schema. For example, to run the snowpack pipeline offline and then pull a few real stations:
+
+```bash
+cd pipelines/snowpack
+uv sync
+uv run python -m snowpack.pipeline --mode demo --fresh
+uv run python -m snowpack.pipeline --mode live --fresh --sites 680:CO:SNTL,06L02:CO:SNOW
+```
+
+The `--sites` option limits a live pull to the stations or gauges your story needs. Each pipeline selects from its committed seed list, `data/lookups/sites.csv`. If your story's gauge or station is not in the seed, say so in your README, and see below for how that can become a Hub contribution. The `climate-stations` pipeline needs a CDSS API key in practice, because CDSS throttles requests without one; get your own free key before Week 6 (see step 7 of the [setup guide](common/setup.qmd)).
+
+**The second source.** Choose a second source from the Hub's catalog, `docs/planning/colorado_environmental_data_sources.json`. It must connect to your finding. Record its `enclosure_flag` and its license or terms. A source flagged for enclosure is a fair choice, and so is a decision *not* to collect from it, if you document why.
+
+**Scope.** Reading a published news story to reproduce its finding does not put the story into the Hub. The Hub's planned news corpus is out of scope for this course: do not add article text or journalist records to the Hub.
+
+## The story shortlist
+
+Each story below was tested against a live Hub pull in December 2026. "Difficulty" says how much work stands between the pull and the published number, not how good the story is. Some published numbers will not match exactly. That is part of the assignment: explain the divergence.
+
+<!-- Instructor: the answer key, with the tested numbers, is in
+docs/research/piece-1-shortlist.md. Confirm the exact wording of stories
+4, 5 and 6 on the outlets' own pages before posting (those pages blocked
+automated reading). Story 1 needs Hub PR #73 merged. -->
+
+| # | Story | The claim to reproduce | Pipeline and sites | Difficulty | Watch for |
+|---|---|---|---|---|---|
+| 1 | Shannon Mullane, [Colorado River hits "bleak" new low in Palisade, straining water supplies for fish and farms](https://coloradosun.com/2026/08/06/colorado-river-bleak-low-palisade/), *The Colorado Sun*, Aug 6, 2026 | The flow near Palisade is the lowest in at least 10 years; the only similar lows were in August 2002 and April 2013; August flow is normally around 1,200 cfs. | `streamflow`, `--sites 09106150` | Medium | Daily means against 15-minute readings. Provisional data. Mean against median for "normal." |
+| 2 | Chase Woodruff (Colorado Newsline), [As litigation looms and drought takes its toll, state officials defiant over Colorado River's future](https://www.kunc.org/news/2026-08-23/as-litigation-looms-and-drought-takes-its-toll-state-officials-defiant-over-colorado-rivers-future), KUNC, Aug 23, 2026 | In nearly a century of records, the water-year volume of the Colorado River at Cameo has never been lower. | `streamflow`, `--sources usgs_nwis --sites 09095500` | Easy | Converting cfs to acre-feet. Which cutoff date makes a fair comparison with past years. |
+| 3 | Sam Brasch, [Why scientists still use a milk scale and antique aluminum tubes to track Colorado's record-low snowpack](https://www.cpr.org/2026/04/06/how-scientists-measure-low-snowpack-colorado/), CPR News, Apr 6, 2026, with its source, Russ Schumacher's [Colorado Climate Center blog post](https://climate.colostate.edu/blog/?p=1110), Apr 2, 2026 | At 60 of 64 snow courses with at least 50 years of data, the April 1 snowpack in 2026 was the lowest or tied for the lowest. Keystone measured zero. | `snowpack`, full live pull (about 25 minutes) | Medium | Snow-course surveys carry their real dates, not "April 1." Which courses count as having 50 years of data. |
+| 4 | [Colorado snowpack at shocking, historic lows](https://coloradosun.com/2026/04/03/colorado-snowpack-drought-record-lows/), *The Colorado Sun*, Apr 3, 2026, with the same Colorado Climate Center post | Statewide April 1 snowpack was about 22% of the 30-year median and less than 40% of 2012, the previous low. | `snowpack`, the same pull | Medium | Which day's data the story used. Median against average. Which stations count. |
+| 5 | [Flight data offers another grim view of Colorado's snowpack](https://coloradosun.com/2026/04/13/flight-data-grim-view-colorado-snowpack/), *The Colorado Sun*, Apr 13, 2026 | The statewide SNOTEL snowpack was 24% of its 30-year norm on April 8. | `snowpack`, the same pull | Easy | The station set and the baseline. The airborne survey in the story is not in the Hub. |
+| 6 | [Colorado's early snowmelt is a preview of a hotter future](https://www.cpr.org/2026/03/20/colorado-early-snowmelt-impact/), CPR News, Mar 20, 2026 | The record-low snowpack may have peaked weeks early. | `snowpack`, the same pull | Medium | How to define a statewide peak. Whether an early peak is also a record. |
+| 7 | Shannon Mullane, [Antiquated dams are compounding the Colorado River crisis. That needs to change, experts say.](https://coloradosun.com/2026/12/01/antiquated-dams-colorado-river-crisis-new-report/), *The Colorado Sun*, Dec 1, 2026, with story 2 | Lake Powell fell to a record low in mid-August 2026 and was at 25% of capacity on November 1. | `reservoir-storage`, `--sources reclamation_rise`; filter the output to Lake Powell | Medium | The pipeline has no capacity field, and published capacities differ. Read the pipeline's audit caveats first. |
+| 8 | Ava Garrison (The Water Desk), [Drought is reshaping Colorado's ranches, one herd at a time](https://www.kunc.org/news/2026-10-25/drought-is-reshaping-colorados-ranches-one-herd-at-a-time), KUNC, Oct 25, 2026 | Paonia Reservoir is down to its inactive pool, at less than 2% of capacity. | `reservoir-storage`; Paonia is **not** in the seed | Hard | Adding Paonia is a Hub pull request. Which capacity, and whether "under 2%" is unusual for this reservoir. |
+
+Do not change a pipeline's seed list (`data/lookups/`) by hand to get your data. If your story needs a gauge, station, or reservoir that is not in the seed, document that in your README, and propose the addition to the Hub (see the [Hub contributions guide](common/hub-contributions.qmd)).
+
+If you want to reproduce a Colorado water story that is not on this list, ask the instructor by the end of Week 3. It must cite a source that a Hub pipeline covers.
 
 ## What you submit
 
@@ -33,20 +77,21 @@ A piece is a **technical artifact** plus a **public text**. Both go in `piece-1/
 
 A reproducible notebook or small repository that:
 
-1. **Reproduces one published finding**, either from "Machine Bias" (for example, the false positive and false negative rates by race) or from a local data story the instructor posts. Show your number next to the published number, and explain any divergence.
-2. **Extends it with open data** (for example, from the City of Boulder or Denver) that you scraped or downloaded responsibly: you checked `robots.txt` and the terms of service, identified yourself, and rate-limited your requests.
-3. **Includes a provenance file** (for example `provenance.yaml`, as in Book Ch 2 on the installed base) that records each source, its URL, the retrieval date, the license or terms, and every transformation between raw and analysis-ready.
+1. **Reproduces one finding** from your shortlisted story with data from a Hub pipeline. Show your number next to the published number, and explain any divergence: a different gauge or station, a different period, provisional data that was later revised, or a missing value that is not a zero.
+2. **Extends it with a second catalog source** that you collected responsibly: you checked `robots.txt` and the terms of service, used an API key where the source asks for one (and kept the key out of your repository), identified yourself, and rate-limited your requests.
+3. **Includes a provenance file** for every source you used. Model it on the sidecar each Hub pipeline writes to `data/processed/provenance.csv`, which records `source`, `vintage`, `source_url`, `retrieved_at`, `sha256`, `extraction_quality`, `extraction_notes`, `parser_module`, and `source_license`. Add the Hub commit you ran and every transformation between raw and analysis-ready data.
 
-<!-- TODO: verify with instructor. Post the local data story option for
-Piece 1 (course design open item: "Choose the local data story for Piece 1"). -->
+"Extend" can take several forms. You might test the story's claim on a longer record or a second gauge; check the finding against an independent source (for example, a snowpack number against a climate-station record); or show what the story could not say because a source is enclosed or eroding. The extension must use real data and must connect to the finding you reproduced.
 
-"Extend" can take several forms. You might test whether the city publishes enough data to ask the same question locally (and document what is missing); compare a city dataset to the records the city council actually discussed; or show how a table's undocumented categories change the answer. The extension must use real open data and must connect to the finding you reproduced.
+### Contributing to the Hub
+
+A pull request is not a required part of this piece, but this piece often produces one. If your story's gauge or station is missing from a pipeline's seed, adding it is a good pull request. So is a fix to the catalog entry for your second source: a broken link, an unclear license, or a source marked `needs_followup` that you have now checked. Hub contributions count toward participation. See [Hub contributions](common/hub-contributions.qmd) for how to make one, and disclose any AI use in the pull request description.
 
 ### Public text: op-ed and pitch
 
 - A **750-word op-ed** (aim for 700–800) for a **named local outlet**: for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun. Read that outlet's opinion submission guidelines and follow them.
 - A **pitch** to that outlet's opinion editor: one paragraph with the argument in one sentence, why now, why you, and the word count.
-- Structure from Book Ch 14 (op-eds): a hook, a nut graf, an argument built on your evidence, and a concrete **ask** of a body or official that can act.
+- Structure from Book Ch 14 (op-eds): a hook, a nut graf, an argument built on your evidence, and a concrete **ask** of a body or official that can act: for example, an agency that could open a dataset, keep one alive, or publish it with better documentation.
 
 You are not required to submit the op-ed to the outlet. If you want to, talk with the instructor first.
 <!-- TODO: instructor decision pending. The rule to ask before submitting an
@@ -54,7 +99,7 @@ op-ed for real is not yet in the course design. -->
 
 ### README and AI-use disclosure
 
-`piece-1/README.md` says what to install, what to run, and what the reader will see. It ends with your AI-use disclosure: which tool you used, if any, and for what (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
+`piece-1/README.md` says what to install, what to run, and what the reader will see. It names the story, the Hub pipeline and commit, and the second source. It ends with your AI-use disclosure: which tool you used, if any, and for what (see the [portfolio guide](common/portfolio-guide.qmd#generative-ai-what-is-allowed-and-what-you-must-disclose)).
 
 ## Milestones
 
@@ -62,21 +107,23 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Jan 19 | Seminar: Enclosure and the watchdog. [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd), part 1 | Ch 3 (enclosure), Ch 6 | Reading response on Bruns (2019) or Angwin et al. (2016) posted. Reproduced the false positive and false negative rates. Started a list of local open datasets you might use. |
-| **Thu Jan 21** | Seminar: Critique: the rejoinder and data refusal. [Lab: reproduce "Machine Bias"](labs/lab-week-03.qmd), part 2 | Ch 6 tutorial | Read Zong and Matias (2024) and the Flores, Bechtel, and Lowenkamp rejoinder. Applied the rejoinder and logged divergences. Decide whether "Machine Bias" or the local story is your finding. |
-| Tue Jan 26 | Seminar: Openness: posting is not publishing. [Lab: a responsible scraper](labs/lab-week-04.qmd), part 1 | Ch 3 (openness) | Reading response posted. Picked your dataset and wrote down its license or terms; checked `robots.txt` and the terms of service; scraper or downloader identifies itself and rate-limits. |
-| **Thu Jan 28** | Seminar: Enclosure cases. [Lab: a city dataset](labs/lab-week-04.qmd), part 2 | Ch 3 tutorials | Ingested, cleaned, and documented your data with a provenance file. (This lab also previews Piece 2: you shortlist released requests from Boulder County's Public Records Archive.) |
-| Tue Feb 2 | Seminar: The op-ed. Workshop: outline and pitch your Piece 1 op-ed | Ch 14 | Reading response posted. Chose your outlet and read its submission rules. Drafted your hook, nut graf, ask, and pitch. |
+| Tue Jan 19 | Seminar: Enclosure and the watchdog. [Lab: reproduce a Colorado water story](labs/lab-week-03.qmd), part 1 | Ch 3 (enclosure), Ch 6 | Reading response on Bruns (2019) or Younes et al. (2021) posted. Chose a story from the shortlist; pulled its data with a Hub pipeline; reproduced its headline number, or know what blocks you. |
+| **Thu Jan 21** | Seminar: Critique: self-reported data and data refusal. [Lab: reproduce a Colorado water story](labs/lab-week-03.qmd), part 2 | Hub: the pipeline's `README.md` | Read Zong and Matias (2024) and de Marchi and Hamilton (2006). Logged where your numbers diverge from the story's, and why. Committed to your story. |
+| Tue Jan 26 | Seminar: Openness: posting is not publishing. [Lab: a responsible collector](labs/lab-week-04.qmd), part 1 | Ch 3 (openness) | Reading response posted. Picked your second catalog source and recorded its `enclosure_flag` and its license or terms; checked `robots.txt` and the terms of service; know whether it needs an API key. Your collector identifies itself and rate-limits. |
+| **Thu Jan 28** | Seminar: Enclosure cases. [Lab: a responsible collector](labs/lab-week-04.qmd), part 2 | Hub: `provenance.csv` in a pipeline | Collected your second source, with a provenance file. Helped draft the class's CORA requests to water bodies (this previews Piece 2; see the [CORA requests handout](module-2/cora-requests.qmd)). |
+| Fri Jan 29 | | | The class CORA requests are filed. |
+| Tue Feb 2 | Seminar: The op-ed, with a guest. Workshop: outline and pitch your Piece 1 op-ed | Ch 14 | Reading response posted. Chose your outlet and read its submission rules. Drafted your hook, nut graf, ask, and pitch. |
 | **Thu Feb 4** | Studio: Piece 1 (full meeting) | | Full draft of the op-ed and pitch; artifact runs from a fresh clone. Trade drafts with a classmate. |
 | **Fri Feb 5** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist
 
-- [ ] `piece-1/README.md` says what to install, what to run, and what you will see, and ends with an AI-use disclosure.
+- [ ] `piece-1/README.md` says what to install, what to run, and what you will see; names the story, the Hub pipeline and commit, and the second source; and ends with an AI-use disclosure.
 - [ ] The artifact runs from a fresh clone of your repository.
 - [ ] Your reproduced number appears next to the published number, with any divergence explained.
-- [ ] Your data has a provenance file with URL, retrieval date, license or terms, and transformations.
-- [ ] Your collection code identifies itself, respects `robots.txt`, and rate-limits.
+- [ ] Every source has a provenance record with URL, retrieval time, hash, license or terms, and transformations.
+- [ ] Your collection code identifies itself, respects `robots.txt`, rate-limits, and keeps API keys out of the repository.
+- [ ] No article text or journalist records were added to the Hub.
 - [ ] `public-text.md` holds the op-ed (700–800 words) and the pitch, and names the outlet.
 - [ ] The op-ed makes a concrete ask of a named body or official.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-1/` at your final commit.

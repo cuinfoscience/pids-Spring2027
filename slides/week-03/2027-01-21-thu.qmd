@@ -1,5 +1,5 @@
 ---
-title: "Critique: the rejoinder and data refusal"
+title: "Critique: self-reported data and data refusal"
 subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism"
 ---
 
@@ -7,24 +7,24 @@ subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism"
 
 By the end of class you can:
 
-1. Explain the Flores, Bechtel, and Lowenkamp rejoinder to "Machine Bias" and the fairness trade-off it turns on.
+1. Explain the limits of the industry self-reports that "Sacrifice Zones" rests on, using de Marchi and Hamilton (2006).
 2. Use Zong and Matias's "data refusal from below" to argue when refusal is a legitimate counter-move.
-3. Analyze how the Pegasus Project and Forbidden Stories govern cross-border collaboration.
-4. Apply the rejoinder to your reproduction, document where your numbers diverge, and pin your source in a provenance file.
+3. Analyze how Forbidden Stories' "Green Blood" governed a cross-border investigation of mining.
+4. Document where your numbers diverge from your story's and why, and start a provenance file.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | The rejoinder to "Machine Bias" |
+| 10 | Self-reported data: the Toxics Release Inventory and "Sacrifice Zones" |
 | 5 | Data refusal from below |
-| 5 | Case: the Pegasus Project and Forbidden Stories (non-US) |
-| 10 | Discussion: Zong and Matias (2024) and Flores et al. (2016) |
-|  | **Lab, part 2 (45 min): apply the rejoinder** |
-| 5 | Check part 1: filtered counts and rates |
-| 15 | Side by side with the published rates; log every divergence |
-| 10 | Read the rejoinder against your table |
+| 5 | Case: Forbidden Stories' "Green Blood" (non-US) |
+| 10 | Discussion: Zong and Matias (2024) and de Marchi and Hamilton (2006) |
+|  | **Lab, part 2 (45 min): document the divergences** |
+| 5 | Check part 1: your number, site, and date range |
+| 10 | Side by side with the story's number |
+| 15 | Log every divergence; Hub case: the Palisade story |
 | 10 | Start the provenance file |
 | 5 | Commit your work and exit ticket |
 | **75** | |
@@ -32,53 +32,54 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M1, Journalism (Weeks 3–5)
-- **Data:** today's come from a county court system; Piece 1 extends a finding with open data you collect (for example, Boulder or Denver)
-- **Pressure → value:** Enclosure → **Openness** (ProPublica published its data and notebook)
-- **Genre:** op-ed; this week you build the "reproduce one published finding" half of Piece 1's technical artifact
+- **Hub work:** **collect**
+- **Cases:** "Sacrifice Zones" (anchor, US); Forbidden Stories' "Green Blood" (non-US)
+- **Hub case:** Mullane (2026), The Colorado Sun: the Colorado River's "bleak" low at Palisade, a story the streamflow pipeline can test
+- **Pressure → value:** Enclosure → **Openness**: a reproduction is only as open as the data under it
+- **Genre:** op-ed; this week you build the "reproduce one finding" half of Piece 1's technical artifact
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
 
-## The rejoinder: Flores, Bechtel, and Lowenkamp
+## Self-reported data
 
-- Argue ProPublica conflated fairness criteria: **error-rate balance** (ProPublica) versus **predictive parity** (vendor).
-- Later work shows both cannot hold when base rates differ: you must *choose* which matters for the decision.
-- Which criticisms can your reproduction speak to? (binarization, filters)
-- Which need data ProPublica did not release?
-- The rejoinder exists **because the data were public**.
+- "Sacrifice Zones" maps risk from emissions that facilities **report themselves** to EPA's Toxics Release Inventory.
+- de Marchi and Hamilton (2006) test the accuracy of those self-reports against independent evidence.
+- A reproduction can match the story exactly and still inherit every error in the self-reports.
+- **Corroboration** (Tuesday) is the standard at stake: what independent evidence could check a self-report?
+- Prompt: **When you reproduce a number, what exactly have you verified?**
 
 ::: {.notes}
-Impossibility result (Chouldechova; cited in Book Ch 6): with different base rates, equal false positive rates and equal positive predictive value cannot both hold. Tie back to openness: publication enabled the dispute and the literature that followed. Book Ch 6 (journalism) makes this argument.
+TODO: before class, confirm the exact methods and findings of de Marchi and Hamilton (2006) (which independent data they compared TRI reports with, and what they found) and put one sentence on the slide. Tie to the Hub: its pipelines check sources against each other (streamflow compares USGS with DWR for the same gauge; snowpack compares SNOTEL with nearby snow courses). That is corroboration built into code, and Module 3 (verify) returns to it.
 :::
 
 ## Data refusal from below
 
-- Zong and Matias (2024): **data refusal from below**: data subjects withholding or resisting collection is a legitimate counter-move in an asymmetric information environment.
-- Platforms refuse researchers (Tuesday); people can refuse platforms, researchers, and the state.
+- Zong and Matias (2024): **data refusal from below**: people withholding or resisting data collection can be a legitimate counter-move when power is unequal.
+- Agencies and platforms refuse the public (Tuesday); people can refuse agencies, researchers, and companies.
 - Prompt: **Bruns describes researchers losing access; Zong and Matias describe people refusing access. Are these the same pressure seen from two sides, or opposites?**
 
 ::: {.notes}
-Forward reference: Book Ch 13 (refusal as design) in Module 4.
+Forward reference: Book Ch 13 (refusal as design) in Module 4. Ask whether the Hub's own refusal (no news article text or journalist records until its gates are met) is "from below" or "from above."
 :::
 
-## Non-US case: the Pegasus Project and Forbidden Stories
+## Non-US case: Forbidden Stories, "Green Blood"
 
 ::: {.case-nonus}
-- Forbidden Stories exists to continue the work of journalists who have been killed or jailed by sharing their material across member newsrooms.
-- The Pegasus Project was a cross-border collaboration investigating the use of commercial spyware against journalists, activists, and others.
-- Cross-border method: shared secure platforms, coordinated fact-checking and legal review, embargoed joint publication.
+- Forbidden Stories continues the work of journalists who are threatened, jailed, or killed, by sharing it with partner newsrooms.
+- "Green Blood" (2019): 40 journalists from 15 countries investigated mining in India, Tanzania, and Guatemala; 30 media organizations published.
 - Openness is **tiered**: wide inside a governed consortium, narrow outside it, with publication as a coordinated act.
-- Prompt: **What governance makes a collaboration survive legal threats and leaks? Is controlled sharing a failure of openness, or a more honest version of it?**
+- Prompt: **What governance lets a collaboration survive legal threats and pressure from mining companies? Is controlled sharing a failure of openness, or a more honest version of it?**
 :::
 
 ::: {.notes}
-TODO: add the publication year, partner count, and the forensic verification partner for the Pegasus Project from a cited source; do not state numbers until verified. Book Ch 6 also mentions ICIJ (Panama Papers) and Lighthouse Reports as related models. Tiered openness sets up tiered access (Book Ch 5, ownership) in Module 4.
+Figures are from the Forbidden Stories case page cited in references.bib (forbiddenstories.org/case/green-blood/ and "About Green Blood"). Tiered openness sets up tiered access (Book Ch 5, ownership) in Module 4. Ask: whose data did Green Blood rely on, when official records were missing or untrustworthy?
 :::
 
 ## Discussion: the critical readings
 
-**Critical:** Zong and Matias (2024), "Data refusal from below" **Critical:** Flores, Bechtel, and Lowenkamp (2016), "False positives, false negatives, and false analyses"
+**Critical:** Zong and Matias (2024), "Data refusal from below" **Critical:** de Marchi and Hamilton (2006), "Assessing the accuracy of self-reported data" **Case:** Forbidden Stories (2019), "Green Blood"
 
-1. Flores et al. could only write their rejoinder because ProPublica published. Does openness favor the critic or the vendor?
-2. Who in the COMPAS data could not refuse to be in it? What would refusal from below look like for them?
+1. If the polluter writes the record, who can refuse it, and how?
+2. Who near a "sacrifice zone" could not refuse to be measured, or could not get measured at all?
 3. Which journalism standard (sourcing, corroboration, right of reply, documentation) would most improve a data science paper you have read?
 
 ::: {.notes}
@@ -87,52 +88,73 @@ Small groups of 3–4, one prompt each, 5 minutes; 5 minutes report-out.
 
 ## Lab goal, part 2
 
-Take your part 1 table and test it against the rejoinder.
+Take your part 1 number and test it against the story.
 
-- **Part 1 (Tuesday):** FPR and FNR by race, with counts.
-- **Part 2 (today):** compare with the published numbers, log every divergence, read the rejoinder against your table, and start a provenance file.
-- The output is a table, a divergence log, and a provenance file, not a verdict on COMPAS.
+- **Part 1 (Tuesday):** your number, from a Hub pipeline, with site ID and date range.
+- **Part 2 (today):** compare with the story's number, log every divergence, and start a provenance file.
+- The output is a comparison, a divergence log, and a provenance file, not a verdict on the story.
+
+[Lab handout, Week 3](../../handouts/labs/lab-week-03.qmd)
+
+## Hub case: the Palisade story {.smaller}
+
+::: {.case-local}
+- Mullane (2026), The Colorado Sun: a "bleak" new low at Palisade, USGS gauge 09106150.
+- Until December 2026, the gauge was **not** in the streamflow seed: nobody had put it on the hand-picked list.
+- A Hub pull request added it. What changed, and what does it say is still owed?
+- Cameo (09095500), upstream of the Grand Valley diversion, is a **different place**: a divergence to log, not a match.
+:::
+
+```bash
+cd co-water-data/pipelines/streamflow
+grep 09106150 data/lookups/sites.csv || echo "not in the seed"
+uv run python -m streamflow.pipeline --mode live --fresh --sites 09106150
+```
+
+::: {.notes}
+Diagnosed in December 2026: gauge 09106150 was never in the hand-typed `CURATED` list in `scripts/build_sites_seed.py`, so `--sites 09106150` selected nothing. Hub PR #73 (https://github.com/CUPIDS-Lab/co-water-data/pull/73) adds the gauge and its DWR mirror, COLPALCO, and records the decision in the decision log. It also says the `CURATED` entry is still owed, because the seed rows were added by hand. That is a good teaching point about CONTRIBUTING.md's rule against editing `data/lookups/` in place. TODO: before class, check that PR #73 has merged; if not, demo on the PR branch. The pull gives daily means only; the story's 42.9 cfs is a 15-minute reading (see the answer key, docs/research/piece-1-shortlist.md).
+:::
 
 ## Lab steps, part 2 {.smaller .scrollable}
 
-1. **Check part 1:** filtered row count matches the tutorial and ProPublica's notebook, or you explain why not; FPR and FNR table with `n`.
-2. **Side by side:** put your rates next to the published rates in one table.
-3. **Log every divergence:** for each difference, one line on its likely source (library version, binarization rule, filtering, data changes since 2016).
-4. **Read the rejoinder against your table:** a short paragraph on which of Flores and colleagues' criticisms your reproduction can speak to, and which would need data ProPublica did not release.
-5. **Start a provenance file,** `labs/week-03/provenance.yaml`: source URL, commit hash, retrieval date, license or terms, filters, binarization rule.
-6. **Checkpoint 3:** comparison table, divergence log, rejoinder paragraph, and provenance file committed.
+1. **Check part 1:** your number, site ID, date range, and the Hub commit hash.
+2. **Side by side:** your number next to the story's, in one table.
+3. **Log every divergence:** one line each on its likely source: a different gauge or station; provisional versus approved values (`qa_flag`); daily mean versus an instantaneous reading; date window; units; USGS versus DWR source; a value revised since publication.
+4. **Start a provenance file:** copy the pipeline's `data/processed/provenance.csv` row(s) and add the story URL, the Hub commit hash, your filters, and the retrieval date.
+5. **Checkpoint 2:** comparison table, divergence log, and provenance file committed.
 
 ::: {.notes}
-Steps follow the Week 3 lab handout (handouts/labs/lab-week-03.qmd) and the Book Ch 6 tutorial.
+The Hub's provenance file already has `source, vintage, source_url, retrieved_at, sha256, extraction_quality, extraction_notes, parser_module, source_license`. Students extend it; they do not need to invent a format. Steps follow the Week 3 lab handout.
 :::
 
 ## Checkpoints
 
-- [ ] Your filtered row count matches the tutorial's, or you explain why not
-- [ ] Your rates and the published rates are side by side, with `n`
+- [ ] Your number and the story's number are side by side, with site ID and date range
 - [ ] Every divergence has a one-line explanation
-- [ ] The provenance file pins the source to a commit hash
+- [ ] The provenance file names the source URL, retrieval time, sha256, license, and Hub commit hash
+- [ ] You know whether your story's site is in the Hub's seed
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-03/machine-bias.ipynb labs/week-03/provenance.yaml
-git commit -m "week 03: divergence log, rejoinder paragraph, provenance"
+git add labs/week-03/
+git commit -m "week 03: divergence log and provenance for <story>"
 git push
 ```
 
 - Push by end of day. This notebook can become the reproduction half of Piece 1.
+- If you found a gap in the Hub (a missing gauge, a wrong note), open an **issue** on the Hub, not a silent workaround.
 
 ## Common pitfalls
 
-- Binarizing as "High" only; that is a different (defensible) rule, but say so.
-- Treating a reproduction as an adjudication of the debate.
-- Reporting rates for groups with tiny `n`.
-- A provenance file that names the branch but not the commit hash.
+- Calling a nearby gauge "the same" as the one the story names.
+- Treating a reproduction as a verdict on the story.
+- A provenance file that names the pipeline but not the Hub commit hash or retrieval time.
+- Forgetting that recent values may change once the agency approves them.
 
 ## Exit ticket
 
-> In one sentence: what is the single biggest reason your FPR could differ from ProPublica's, and how did you check it?
+> In one sentence: what is the single biggest reason your number could differ from the story's, and how did you check it?
 
 ## Before next time (Tue Jan 26)
 
@@ -140,4 +162,4 @@ git push
 - **Read:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
 - **Post your reading response** (about 150 words) before class.
 - Push your divergence log and provenance file today.
-- Piece 1: draft a one-line idea for your open-data extension.
+- Piece 1: pick a **second catalog source** that could extend your finding, and note its `id`, `license`, and flags.

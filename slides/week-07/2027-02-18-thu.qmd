@@ -7,86 +7,139 @@ subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law"
 
 By the end of class you can:
 
-1. Analyze *NJCM v. the Netherlands* (SyRI) as a case where the state itself is the adversary.
-2. Use Nielsen and Albiston (2006) to predict which algorithmic harms get litigated, and by whom.
-3. Log which CORA exemptions were cited, where, and how often.
-4. Draft a remedy and escalation ledger to inform your Piece 2 testimony.
+1. Compare *Urgenda* and Chile's Water Code as non-US cases of law shaping who controls water and climate.
+2. Use Nielsen and Albiston (2006) to predict which environmental harms get litigated, and by whom.
+3. Read records-based reporting on a Boulder County wildfire for the records it relied on.
+4. Write a data dictionary and a provenance file for your table, modeled on the Hub's, and log the CORA exemptions cited.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 15 | Case: *NJCM v. the Netherlands* (SyRI), and the Dutch childcare-benefits scandal |
+| 10 | Cases: *Urgenda*; Chile's Water Code and its 2022 reform (non-US) |
+| 5 | Case: records behind a Boulder County wildfire story (local) |
 | 15 | Discussion: Nielsen and Albiston (2006) |
-|  | **Lab, part 2 (45 min): exemptions and a remedy ledger** |
-| 5 | Goals; what each released request withheld |
+|  | **Lab, part 2 (45 min): document the table** |
+| 15 | A data dictionary, modeled on the Hub's |
+| 10 | A provenance file |
 | 15 | Log the CORA exemptions cited |
-| 20 | Draft the remedy and escalation ledger |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M2, Law (Weeks 6–8)
-- **Local case:** records Boulder County released through its Public Records Archive, plus supplementary county records
+- **Hub work:** **document**
+- **Hub case:** water rights in CDSS plus the class's CORA responses, now as tables
+- **Local case:** records-based reporting on a Boulder County wildfire (Herrick 2026)
 - **Pressure → value:** Exemption → **Oversight (remedy)**
-- **Genre:** testimony; the exemptions and remedy logs are lab practice that can inform it, not piece requirements
+- **Genre:** testimony; the dictionary, provenance file, and exemptions log make your table citable at a hearing
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## Non-US counter-case: SyRI (*NJCM v. the Netherlands*)
+## Non-US counter-case: *Urgenda v. the Netherlands*
 
 ::: {.case-nonus}
-- A Dutch cross-agency system that scored households for fraud risk.
-- A civil-society coalition challenged it under Article 8 of the European Convention on Human Rights; the District Court of The Hague ruled against the state.
-- The ruling turned on opacity and breadth, not model accuracy. The remedy was **shutdown**, not disclosure.
-- Here the state is the adversary: the deployer, the data holder, and the party refusing disclosure are one.
-- Prompt: **Is there a US forum where a system-level challenge like this could be brought?**
+- A Dutch foundation and hundreds of citizens sued their own state over its climate target.
+- The Supreme Court of the Netherlands (2019) upheld the order to cut emissions by at least 25% below 1990 levels by the end of 2020.
+- Public interest law as **oversight of the state**: the remedy was a duty, not a disclosure.
+- Prompt: **Is there a US or Colorado forum where a claim like this could be brought? What records would it need?**
 :::
 
 ::: {.notes}
-TODO: verify the judgment date and holding.
+Tuesday read the judgment for remedy; today, read the case for who brought it and how it was organized. TODO: verify the number of co-plaintiffs before stating it.
 :::
 
-## Related: the Dutch childcare-benefits scandal
+## Non-US counter-case: Chile's Water Code
 
 ::: {.case-nonus}
-- Amnesty International (2021), "Xenophobic Machines": a tax-authority risk-classification model, nationality as a risk factor, aggressive clawbacks that harmed many families.
-- Families could not learn why they were flagged, so they could not contest individual decisions; the pattern surfaced only through journalism and parliamentary inquiry.
-- Prompt: **What would routine auditability (Tuesday) have changed, and when?**
+- Chile's 1981 Water Code made water rights private property, separate from land and freely traded.
+- Bauer (2004): international agencies held Chile up as a model; Bauer shows the costs, including weak public oversight of who holds water.
+- A 2022 reform changed the code, putting human consumption first and limiting new rights in time.
+- Compare Colorado: rights are also private and decreed, and their records are public in CDSS.
+- Prompt: **Does a public registry of private rights make a water market accountable? To whom?**
 :::
 
 ::: {.notes}
-TODO: verify specific figures (number of families affected) and the government's response from Amnesty (2021) and Book Ch 4 references before stating them.
+TODO: verify the 2022 reform's main provisions (priority for human consumption, time-limited new rights) and the law's number against a primary or reliable secondary source before class. Keep the slide at this level of generality unless verified.
+:::
+
+## Local case: the records behind a wildfire story
+
+::: {.case-local}
+- Herrick (2026), Boulder Reporting Lab: fire chiefs told the state Public Utilities Commission that a Sunshine Canyon fire started along a downed line during power restoration after a windstorm shutoff.
+- The story rests on records: a Sheriff's case report, a PUC proceeding on planned shutoffs, and county dispatch records.
+- Prompt: **Which of these records could a member of the public request? Which are already public in a docket?**
+:::
+
+::: {.notes}
+Summary from docs/research/news-brl-waterdesk.md (BRL-9); check it against the article before class. Do not suggest students file requests with the Sheriff or a District Attorney (open item in course-design.md section 9).
 :::
 
 ## Discussion: the critical reading
 
-**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice"
+**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice: 1975–2004"
 
-1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that organization predict about which algorithmic harms get litigated?
-2. SyRI was brought by a coalition. Who in Boulder County could bring a challenge to the system your records concern, and who would pay for it?
+1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that predict about which environmental harms get litigated?
+2. *Urgenda* was brought by an organized coalition. Who in Colorado could bring a challenge about the water body your class asked, and who would pay?
 3. Your testimony speaks at a hearing, not in court. What can testimony do that litigation cannot, and the reverse?
 
 ::: {.notes}
-Small groups (students who chose related requests together), 8 minutes; whole class, 7 minutes.
+Small groups, 8 minutes; whole class, 7 minutes.
 :::
 
 ## Lab goal, part 2
 
-Turn what the county withheld or redacted into **evidence**.
+Make your table **citable by someone who never met you**.
 
-- **Part 1 (Tuesday):** hashed inventory and one table, every row traced to a file and page.
-- **Part 2 (today):** `exemptions.csv` and a remedy and escalation ledger.
-- **Checkpoint 0:** Tuesday's table and hashes are pushed; your tracker from Week 6 is at hand.
+- **Part 1 (Tuesday):** a request log, a hashed inventory, and extracted tables, every row traced to a file and page.
+- **Part 2 (today):** `DATA-DICTIONARY.md`, `provenance.csv`, and `exemptions.csv`.
+- **Handouts:** [Lab, Week 7](../../handouts/labs/lab-week-07.qmd) · [Class CORA requests](../../handouts/module-2/cora-requests.qmd)
+- **Checkpoint 0:** Tuesday's table, hashes, and request log are pushed; your Week 6 `water_rights.sqlite` is at hand.
+
+## A data dictionary, modeled on the Hub's {.smaller .scrollable}
+
+Models in the Hub: `docs/reference/DATA-DICTIONARY.md` (the catalog) and `pipelines/streamflow/docs/data-dictionary.md` (one pipeline).
+
+For each column, the Hub's pattern is:
+
+```markdown
+## `site_id`
+- **Type:** `string`
+- **Description:** Source-native gage identifier ...
+- **Known caveat:** the two sources use different id namespaces ...
+```
+
+1. One entry per column of your combined table: type, description, allowed values or units, and a **known caveat**.
+2. A **Known issues** section at the end, as the Hub's catalog dictionary has.
+3. Say how a CORA row joins a CDSS row (`wdid`, structure name, or case number), and what does not join.
+4. **Checkpoint 1:** every column has an entry; at least two caveats are specific.
+
+::: {.notes}
+The Hub's 2026-06-22 QA audit added a Known issues section to the reservoir pipeline's data dictionary because it was missing; a dictionary with no caveats is a finding.
+:::
+
+## A provenance file {.smaller .scrollable}
+
+The Hub records one row per extract in each pipeline's `data/processed/provenance.csv`, with these columns:
+
+`source, vintage, source_url, retrieved_at, sha256, extraction_quality, extraction_notes, parser_module, source_license`
+
+1. One row per CDSS pull (the URL with its query, the retrieval time, the hash of the saved JSON).
+2. One row per CORA response file (the `request_id` in place of a URL, the date received, the hash, `extraction_quality` such as clean or OCR).
+3. **Checkpoint 2:** every row of your table can be traced, through `source_file` or a CDSS id, to a provenance row.
+
+::: {.notes}
+Column list checked against a demo run of the snowpack and reservoir-storage pipelines in December 2026. For CORA responses, `source_license` is usually blank or "public record"; record what you know and mark the rest unknown.
+:::
 
 ## Log the CORA exemptions cited {.smaller .scrollable}
 
 1. Search response letters and redaction labels for statutory citations (for example, `24-72-204`) and exemption phrases.
 2. `exemptions.csv`: one row per redaction or withholding: `request_id`, `document`, `page`, the ground cited **verbatim**, kind of record, `redaction_type` (full, partial, page withheld).
-3. Count: which grounds are cited most, for which kinds of records? Compare across the archived requests in your tracker.
+3. Count: which grounds are cited most, for which kinds of records?
 4. A request closed without records is a row too, with dates.
-5. **Checkpoint 1:** a frequency table of exemptions cited, plus a list of withholdings with **no** stated basis.
+5. **Checkpoint 3:** a frequency table of exemptions cited, plus a list of withholdings with **no** stated basis.
 
 ```python
 import re
@@ -98,55 +151,34 @@ pd.DataFrame(log).value_counts("citation")
 ```
 
 ::: {.notes}
-TODO: verify the statutory sections most likely to be cited and their meanings before class; have a short reference table ready. Do not interpret exemptions from memory on the slide.
-:::
-
-## Draft the remedy and escalation ledger (Book Ch 4) {.smaller .scrollable}
-
-For each gap (each thing withheld, redacted, or never answered), write a row:
-
-| Field | Example question |
-|---|---|
-| `gap` | What could you not learn? |
-| `remedy_available` | A new request to the custodian, court review, a question to the Board of County Commissioners in public comment, a request to another office, none? |
-| `who_holds_it` | Which named office or body? |
-| `cost` | What would it cost in time and money? |
-| `deadline` | Is there a statutory or procedural clock? |
-
-- You document these paths; you do not pursue them.
-- **Checkpoint 2:** at least three rows; at least one points to the public hearing you will address in Piece 2.
-
-::: {.notes}
-Students may write this as YAML (like Week 2's `escalation.yaml`) or as a CSV. TODO: verify CORA's appeal and enforcement routes before suggesting them as remedies.
+TODO: prepare a short reference table of the CORA sections most likely to be cited and their meanings before class. Do not interpret exemptions from memory on the slide.
 :::
 
 ## Common pitfalls
 
 - Paraphrasing the ground cited instead of quoting it verbatim.
 - Treating "no records found" as nothing; log it as a response.
-- A remedy ledger with no named office or body.
+- A dictionary that restates column names without units or caveats.
+- A provenance row with no hash or no retrieval date.
 - Committing records that contain personal information.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-07/exemptions.csv labs/week-07/remedy-ledger.csv
-git commit -m "week 07: exemptions log; remedy and escalation ledger"
+git add labs/week-07/DATA-DICTIONARY.md labs/week-07/provenance.csv labs/week-07/exemptions.csv
+git commit -m "week 07: data dictionary, provenance, and exemptions log"
 git push
 ```
 
 ## Exit ticket
 
-> Paste your exemptions frequency table (or "no exemptions cited") and one sentence on what the pattern suggests.
+> Paste your exemptions frequency table (or "no exemptions cited") and one caveat from your data dictionary.
 
 ## Before next time (Tue Feb 23)
 
 - **Read:** Book Ch 17.
-- **Read (framing):** Haugen (2021), Senate Commerce Committee testimony.
-- **Read (critical):** a reading on the limits of whistleblower testimony.
+- **Read (framing):** U.S. House Committee on Oversight and Government Reform (2016), *Examining Federal Administration of the Safe Drinking Water Act in Flint, Michigan*, testimony of LeeAnne Walters.
+- **Read (critical):** Nixon (2011), *Slow Violence and the Environmentalism of the Poor*, selections.
+- **Read (case):** Watt-Cloutier (2005), petition to the Inter-American Commission on Human Rights, summary.
 - **Post your reading response** (about 150 words) before class.
-- **Bring a draft** of your testimony (about 1,000 words). Tuesday is a 30-minute seminar plus a 45-minute studio, with delivery practice.
-
-::: {.notes}
-TODO: assign the critical reading on the limits of whistleblower testimony (open item in course-design.md section 9).
-:::
+- **Bring a draft** of your testimony (about 1,000 words). Tuesday is a guest lecture plus a 45-minute studio, with delivery practice.

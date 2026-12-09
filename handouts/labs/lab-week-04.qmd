@@ -1,79 +1,90 @@
 ---
-title: "Lab, Week 4: A responsible scraper, a city dataset, and the Public Records Archive"
-subtitle: "Part 1: Tuesday, January 26 · Part 2: Thursday, January 28, 2027 · Module 1: Journalism · Book Ch 3, Ch 7"
-description: "Build a scraper that respects robots.txt, terms of service, and rate limits (part 1); ingest, clean, and document a city dataset, and preview Module 2 by browsing Boulder County's Public Records Archive and shortlisting released requests (part 2)."
+title: "Lab, Week 4: A responsible collector, a second source, and the class CORA requests"
+subtitle: "Part 1: Tuesday, January 26 · Part 2: Thursday, January 28, 2027 · Module 1: Journalism · Book Ch 3"
+description: "Build a responsible collector for a source in the Hub's catalog: robots.txt, terms, API keys, and rate limits (part 1); collect that second source to extend your Piece 1 finding, with a provenance file, and draft the class's CORA requests to water bodies (part 2)."
 ---
 
 ## Goal
 
-Collect the open data for Piece 1 the responsible way and document it. Then preview Module 2: browse the **Public Records Archive** in Boulder County's Open Records Center, where the county posts records it has already released under CORA, and shortlist requests you might analyze for Piece 2. You do not file any requests.
+Extend your Piece 1 finding with a second source from the Hub's catalog, and collect it the responsible way: check what the source allows, identify yourself, go slowly, and record where every byte came from. Then preview Module 2: draft the class's shared CORA requests to water bodies, which the class files by **Friday, January 29**.
 
 Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes. Work in `labs/week-04/` both days.
 
-## Part 1 (Tuesday, January 26): a responsible scraper
+## Part 1 (Tuesday, January 26): a responsible collector
 
 Seminar that day: openness: posting is not publishing.
 
 ### Before part 1
 
-- Read the Book Ch 3 (enclosure and openness) tutorial on building a responsible scraper.
-- Pick your city dataset: Boulder campaign finance, or a Denver open data table. Find its license or terms of use.
+- Read Book Ch 3 (openness), including the tutorial "A responsible scraper, from scratch."
+- Read Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
+- Choose your second source from the Hub's catalog (see step 1).
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 3 tutorial)
+### Steps
 
-1. **Check before you collect.** For your source, read `robots.txt` and the terms of service. Write down what they allow, in `labs/week-04/provenance.yaml`. If there is a download or an API, use it instead of scraping.
-2. **Build the scraper or downloader** from the tutorial: it sends a `User-Agent` that identifies you, checks `robots.txt`, waits between requests (rate limiting), retries transient errors, and fails loudly on permanent ones.
-3. **Test it on a small request** before you collect everything, and confirm in its output that the pause between requests is happening.
+1. **Choose a second catalog source.** It must be a different source from the one your Week 3 pipeline used, and it should add something to your finding: a different measure, place, or period. From the catalog (`docs/planning/colorado_environmental_data_sources.json`), record its `id`, `access_method`, `formats`, `license`, `links`, `enclosure_flag`, and `verification_status`. If the license is "verify," treat the data as restricted until you confirm the terms. If the status is `needs_followup`, confirm the URLs by hand first.
+2. **Check before you collect.** Write what you find in `labs/week-04/collector-check.yaml`:
+    - **Download or API first.** If the source has an API or a bulk download, use it instead of scraping pages.
+    - **`robots.txt`.** Read the host's `robots.txt` and test your URLs with `urllib.robotparser`. Some catalog hosts have detailed rules; `dwr.state.co.us`, for example, allows some REST paths and disallows others. `robots.txt` is written for crawlers: write down how you decided it applies to your requests.
+    - **Terms of use and license.** What may you copy, keep, and publish?
+    - **Keys.** Does the source need a key, or limit requests made without one? Never commit a key. The Hub reads keys from the environment or from a git-ignored file (for CDSS, `CDSS_API_KEY` or `dwr_api.json`), and so should you.
+    - **Rate limits.** What limits does the source document? The Hub records CDSS's in its pipeline docs: keyless requests are throttled.
+3. **Build the collector** (Book Ch 3 tutorial). Model it on the Hub's shared fetch code in `pipelines/_core/src/co_pipeline_core/fetch.py`. Your collector:
+    - sends a `User-Agent` that names you and the course (see `user_agent()` in `pipelines/_core/src/co_pipeline_core/config.py` for the Hub's own);
+    - respects `robots.txt` as you decided in step 2;
+    - pauses between requests (the Hub's pipelines use a rate-limit setting, such as `SNOWPACK_RATE_LIMIT`, default 0.3 seconds);
+    - retries only transient errors, with exponential back-off, as `get_with_retry()` does;
+    - fails loudly on permanent errors; and
+    - saves each raw response untouched.
+4. **Test it on one small request** before you collect anything else. Confirm in its output that the pause is happening.
 
-Commit and push the code and `provenance.yaml` before you leave.
+Commit and push the code and `collector-check.yaml` before you leave.
 
-<!-- TODO: verify before the lab. The Ch 3 tutorial collects Boulder election
-contributions from the city's live query API; confirm it still responds and that the portal location has not moved. -->
-
-## Part 2 (Thursday, January 28): a city dataset, and a preview of Module 2
+## Part 2 (Thursday, January 28): collect, document, and draft the CORA requests
 
 Seminar that day: enclosure cases.
 
 ### Before part 2
 
-- Read the Book Ch 3 tutorial on cleaning Boulder campaign finance data, and skim Ch 7 (law) on open records.
-- Read the [guide to Boulder County's released CORA records](../module-2/cora-boulder-county.qmd).
+- Read the cases: PurpleAir (2023), "API pricing," and Jha and La Nauze (2022), on US embassy air-quality tweets.
+- Read the handout on the [class CORA requests](../module-2/cora-requests.qmd).
 
-### A city dataset: ingest, clean, and document (Book Ch 3 tutorial)
+### Collect the second source
 
-4. **Ingest.** Run your scraper or downloader and save the raw file untouched in `data/raw/`, with the retrieval date in the provenance file.
-5. **Clean it in code:** read everything as strings first; parse dates to ISO 8601; strip currency symbols; normalize names; flag, do not drop, malformed rows. Write the cleaned table to `data/clean/`.
-6. **Document it:** a `README.md` for the dataset with columns, units, known problems, and license. Note anything the portal does not tell you (no versioning, no changelog, undocumented codes). That gap is evidence for your op-ed.
+5. **Collect** what your finding needs, and no more. Save the raw files untouched in `labs/week-04/data/original/`, as the Hub's pipelines do.
+6. **Write a provenance file,** `labs/week-04/provenance.csv`, with the same columns as the Hub's per-pipeline `data/processed/provenance.csv`: `source`, `vintage`, `source_url`, `retrieved_at` (ISO 8601, UTC), `sha256`, `extraction_quality` (`clean`, `caveats`, or `degraded`), `extraction_notes`, `parser_module`, and `source_license`. One row per extract. Compute `sha256` from the raw file with `hashlib`.
+7. **Clean it in code** into a tidy table in `labs/week-04/data/processed/`. Flag malformed rows; do not drop them.
+8. **Join it to your Week 3 data.** In a Markdown cell, write two sentences: how the second source extends your Piece 1 finding, and one thing it still cannot tell you. Note anything the source does not document (no changelog, unclear codes, no license). That gap is evidence for your op-ed.
 
-### Preview Module 2: browse the Public Records Archive
+### Preview Module 2: draft the class CORA requests
 
-Leave time for this; if you run short, finish the shortlist after class.
+Leave about 20 minutes for this.
 
-7. **Open the Public Records Archive** in the [Boulder County Open Records Center](https://bouldercountyco.govqa.us/WEBAPP/_rs/supporthome.aspx).
-8. **Search and browse** for requests that concern a data system, a vendor, a policy, or a program the county runs or buys. Use the [guide's criteria](../module-2/cora-boulder-county.qmd#finding-and-choosing-released-requests): a system you could testify about at a public hearing, released records you can turn into a table, and some trace of process (an extension, a fee, a redaction).
-9. **Shortlist two or three requests.** For each, record what the archive shows: the request identifier, office, dates requested and closed, outcome, any exemptions cited, any fees, and the URL.
-10. **Note what the archive does not show.** A missing field is a finding.
+9. **Find what is only available by request.** Filter the catalog for water sources whose `enclosure_flag.status` is `yes`, and read their `access_method`. Two examples: `water-local-secwcd` is "public-information request only (no open portal)," and `water-local-denver-water` uses a registered data request application.
+10. **Draft in groups.** Following the [CORA requests handout](../module-2/cora-requests.qmd), each group drafts one request to a water body: which body and records custodian, which records, what date range, what format (ask for electronic files such as CSV), and a question about fees. Ask for records that could become a table for Piece 2.
+11. **Bring the drafts together.** The instructor approves the final text of each request and the body it goes to (and confirms that each is subject to CORA). Each team then files its request in its own names by Fri Jan 29. Never pay a fee or deposit yourself: forward any cost estimate to the instructor, who decides case by case. Do not file a request on your own.
 
-You do not file any CORA requests in this lab or in Module 2. You commit to your request(s) by part 1 of the Week 6 lab (Tuesday, February 9).
+**The class files its CORA requests by Friday, January 29.** Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses should arrive by about February 12, before the Week 7 lab.
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-04/` with your scraper or downloader (part 1), `data/raw/`, `data/clean/`, `provenance.yaml`, and the dataset `README.md` (part 2)
-- `labs/week-04/records-shortlist.md`: your two or three candidate requests from the Public Records Archive, with the metadata above and one sentence each on why it might work for Piece 2
+- `labs/week-04/` with your collector and `collector-check.yaml` (part 1)
+- `data/original/`, `data/processed/`, `provenance.csv`, and your two sentences (part 2)
+- `labs/week-04/cora-draft.md`: your group's draft request, with the body, records, date range, format, and fee question (part 2)
 
-Labs are graded complete or incomplete.
+Do not commit keys. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: `provenance.yaml` records the `robots.txt` and terms check.
-- [ ] Part 1: your code identifies itself and rate-limits.
-- [ ] Part 2: `provenance.yaml` records the source URL and the retrieval date.
-- [ ] Part 2: the raw file is unchanged; every cleaning step is in code.
-- [ ] Part 2: your shortlist names two or three released requests with their metadata and URLs.
+- [ ] Part 1: `collector-check.yaml` records the `robots.txt`, terms, key, and rate-limit checks.
+- [ ] Part 1: your collector identifies itself, pauses, and retries only transient errors.
+- [ ] Part 2: the raw files are unchanged, and every cleaning step is in code.
+- [ ] Part 2: `provenance.csv` has the Hub's columns and a `sha256` for each raw file.
+- [ ] Part 2: your group's CORA draft names a body, the records, and a format.
 
 ## Connects to
 
-[Piece 1](../piece-1-journalism.qmd) (this is your open data) and [Piece 2](../piece-2-law.qmd) (your shortlist of released records).
+[Piece 1](../piece-1-journalism.qmd) (this is your second source) and [Piece 2](../piece-2-law.qmd) (the class's CORA responses). Next week has no lab: Tuesday is the op-ed seminar with a guest and a workshop, and Thursday is the studio for Piece 1, due **Friday, February 5**. Before Tuesday, read Book Ch 14, The OpEd Project, "Op-ed writing: the basics," McMillan Cottom (2019), selections, Shearston (2025), and Wichmann (2016), and post your reading response.

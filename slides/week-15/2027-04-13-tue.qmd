@@ -1,5 +1,5 @@
 ---
-title: "The proposal"
+title: "The proposal, with a guest"
 subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 ---
 
@@ -8,33 +8,34 @@ subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 By the end of class you can:
 
 1. Name the parts of a proposal as a planning genre: aims, approach, budget, and a data management plan.
-2. Ask who funds stewardship, and who decides what gets funded.
+2. Ask who funds stewardship, who decides what gets funded, and what science is left undone.
 3. Name the funder or public body your Piece 4 proposal addresses and what it funds.
-4. Outline your Piece 4 proposal: aims, approach, and budget.
+4. Outline your Piece 4 proposal: aims, approach, budget, and a data management plan modeled on the Hub's.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | The proposal as a planning genre: aims, approach, budget, data management plan |
-| 5 | Who funds stewardship, and who decides what gets funded |
-| 10 | Discussion: the framing and critical readings |
-| 5 | Vote: the class's critical reading for Week 16 |
+| 5 | The proposal as a planning genre |
+| 20 | Guest lecture: a data steward, a program officer, or a planner (to be confirmed) |
+| 5 | Q&A: who funds stewardship? |
 |  | **Workshop (45 min): outline your Piece 4 proposal** |
 | 5 | Name your funder or public body |
 | 10 | Aims |
-| 15 | Approach |
-| 10 | Budget |
+| 10 | Approach |
+| 10 | Budget and data management plan |
+| 5 | Vote: the class's critical reading for Week 16 |
 | 5 | Exit ticket and studio prep |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M4, Planning (Weeks 13–15), final week
-- **Policy case:** a federal dataset at risk
+- **Hub work:** **sustain**
+- **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** Erosion → **Ownership**
-- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward or recover the dataset: aims, approach, budget, and a data management plan
+- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm** (studio Thursday)
 
 ## The proposal as a planning genre
@@ -43,54 +44,40 @@ By the end of class you can:
 |---|---|
 | **Aims** | What will be different if this is funded? For whom? |
 | **Approach** | How you will meet each aim: who does the work, who is consulted, who decides |
-| **Budget** | What it costs and for how long, with a justification for each line |
-| **Data management plan** | What data are kept and produced, in what formats; who may access what; how long; who holds custody; what happens at wind-down |
+| **Budget** | What it costs and for how long, with a reason for each line |
+| **Data management plan** | What data are kept and made, in what formats; who may access what; for how long; who holds custody; what happens at wind-down |
 
 - A proposal is a plan addressed to someone who can pay for it or require it.
-- Your erosion audit is the **need**; your stewardship plan or refusal specification is the start of the **approach** and the **data management plan**.
+- Your erosion evaluation is the **need**. Your stewardship plan or refusal specification is the start of the **approach** and the **data management plan**.
 
 ::: {.notes}
-Source: Book Ch 16 (Research Proposals). TODO: check this slide's labels and definitions against Book Ch 16 and align the wording.
+Source: Book Ch 16 (Research Proposals) and Michener (2015). TODO: check this slide's labels against Book Ch 16 and align the wording.
 :::
 
-## Who funds stewardship?
+## Guest lecture
+
+- **Guest:** a data steward, a program officer, or a planner who funds or writes proposals (**to be confirmed**).
+- Listen for: what makes a proposal fundable; how maintenance gets paid for; what a data management plan must show; who reviews it.
+- Write down one question about **who funds stewardship** and one about **who decides what gets funded**.
+
+::: {.notes}
+TODO: confirm the guest, the guest's title, and the time. Nobody has been contacted yet. Leads are in docs/environmental-materials.md. Send the guest Michener (2015), Frickel et al. (2010), and a short description of the Hub in advance. If the guest cannot come, run the Hub's data management plan as a 20-minute close reading instead.
+:::
+
+## Q&A: who funds stewardship?
 
 - Stewardship runs on **infrastructure time**; most funding runs on **project time** (Week 13).
-- Who decides what gets funded: program officers, review panels, appropriations, agency priorities, foundation boards.
-- What is easy to fund (a new tool, a pilot) is not always what is needed (maintenance, custody, wind-down).
-- If you wrote a **refusal specification**, the proposal still asks to steward or recover the dataset, and the refusal governs it: the aims and the data management plan say what will not be collected, kept, linked, or released.
-- Question to pose: **Who would have to say yes, and why would they?**
+- Frickel et al. (2010): **undone science** is research that civil society asks for and that nobody funds. Which of your erosion findings are undone science?
+- **Hub case:** the Hub's data card records "funding via CU (no external grant recorded)," and its `ROLES.md` shows one maintainer holding most roles. Who would fund the Hub's next five years, and why?
+- If you wrote a **refusal specification**, your proposal still asks to steward, recover, or build, and the refusal governs it: the aims and the data management plan say what will not be collected, kept, linked, or released.
 
 ::: {.notes}
-Connect to the Week 14 reviewer question "Who pays for the steward?" Avoid naming specific funders or programs on the slide until verified; let students research their own.
-:::
-
-## Discussion: framing and critical readings
-
-**Framing:** a guide to writing grant proposals (TBD) **Critical:** a reading on the political economy of what gets funded (TBD)
-
-1. A proposal speaks the funder's language. What does that make it hard to propose?
-2. Who is never the applicant for funding to steward data about them? How could your proposal make room for them rather than speak for them?
-3. Your stakeholder map named who was missing from the room. Is your funder in the room, and should it be?
-
-::: {.notes}
-TODO: choose both readings (TBD in the syllabus; open item in course-design.md section 9) and replace the placeholders on this slide. Draw on reading responses.
-:::
-
-## Vote: Week 16 critical reading
-
-- Week 16's framing reading is Keegan (2026), "Anticipating critiques" and "Discussion."
-- The class chooses **one critical reading** to pair with it.
-- Candidates: TODO (instructor offers three to four options).
-- Vote now; the winner is posted tonight.
-
-::: {.notes}
-TODO: prepare the candidate list. Choose readings that press on US-centrism, records over refusal, labor, or the state as partner and threat.
+Connect to the Week 14 reviewer question "Who pays for the steward?" Do not name specific funders or programs on the slide until verified; let students research their own.
 :::
 
 ## Workshop: name your funder or public body
 
-- A **named** funder or public body that could steward or recover your dataset: what does it say it funds or requires?
+- A **named** funder or public body that could steward, recover, or build your choice: what does it say it funds or requires?
 - Who on its staff reads proposals, and on what calendar?
 - Your stakeholder map's funders and deciders are a good place to start.
 
@@ -100,22 +87,35 @@ TODO: provide a short verified list of candidate funders and public bodies, with
 
 ## Workshop: aims
 
-- Two to four specific aims, each one sentence (for example: recover what can be recovered, document what is lost, set up stewardship for what remains).
-- Open with the problem your erosion evaluation shows; each aim answers a finding.
+- Two to four specific aims, each one sentence. For example: recover what can be recovered; document what is lost; build a pipeline for a source the Hub lacks; set up stewardship for what remains.
+- Open with the problem your erosion evaluation shows. Each aim answers a finding.
+- Model: each row of the Hub's `docs/planning/ROADMAP.md` has a task, an owner, a size, and a **definition of done**. Can you say when each aim is done?
 - Swap with a neighbor: can they say what will be different if your proposal is funded?
 
-## Workshop: approach and budget {.smaller}
+## Workshop: approach, budget, and data management plan {.smaller .scrollable}
 
 | Section | Your outline |
 |---|---|
 | **Approach** | For each aim: the steps, who does the work, who is consulted, and who decides (including anyone your stakeholder map found missing) |
-| **Budget** | People, storage, computing, anything else; for how long; a one-line justification for each line |
-| **Data management plan** | Draw on your stewardship plan or refusal specification: formats, access tiers, custody, wind-down |
+| **Budget** | People, storage, computing, anything else; for how long; a one-line reason for each line |
+| **Data management plan** | Follow the headings of the Hub's `docs/responsible-data/data-management-plan.md`: data types and sources; storage and backup; metadata and documentation standards; sharing conditions; access controls; retention and secure disposal; compliance |
 
-- Show how you estimated each figure; every line should trace to a step in the approach.
+- Show how you estimated each figure. Every budget line should trace to a step in the approach.
+- Check your plan against Michener's (2015) ten rules.
 
 ::: {.notes}
 Circulate; check that every budget line traces to a step in the approach. TODO: decide whether to post a budget template or ceiling (open item in the Piece 4 handout).
+:::
+
+## Vote: Week 16 critical reading
+
+- Week 16's framing reading is Keegan (2026), "Anticipating critiques" and "Discussion."
+- The class chooses **one critical reading** to pair with it.
+- Candidates: TODO (the instructor offers three or four options).
+- Vote now; the winner is posted tonight.
+
+::: {.notes}
+TODO: prepare the candidate list. Choose readings that press on US-centrism, records over refusal, labor, or the state as partner and threat.
 :::
 
 ## Exit ticket
@@ -125,5 +125,5 @@ Circulate; check that every budget line traces to a step in the approach. TODO: 
 ## Before next time (Thu Apr 15, studio)
 
 - Bring a **full draft** of your proposal (aims, approach, budget, a data management plan; 1,000–2,000 words).
-- Bring your erosion evaluation and stewardship plan or refusal specification, runnable from the README.
+- Bring your erosion evaluation and your stewardship plan or refusal specification, runnable from the README.
 - Draft the README, including a disclosure of any AI use.

@@ -1,27 +1,35 @@
 ---
 title: "Getting set up"
 subtitle: "Do this before Tuesday, January 12, 2027"
-description: "Install Python, Jupyter, git, and Quarto; make a GitHub account; clone the book and course repositories; create your portfolio repository."
+description: "Install Python, uv, Jupyter, git, and Quarto; make a GitHub account; fork the Colorado Environmental Data Hub and run one pipeline in demo mode; create your portfolio repository (INFO 5871: fork the book)."
 ---
 
-You start this handout in the lab time of our first meeting (Thursday, January 7) and finish it on your own. Six things must work on your laptop before part 1 of the Week 2 lab on Tuesday, January 12. Allow about an hour. If a step fails and you cannot fix it with the troubleshooting notes at the end, e-mail the instructor before Tuesday, January 12, at [brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the error message to class. Do not arrive at the Week 2 lab with an environment that does not work.
+You start this handout in the lab time of our first meeting (Thursday, January 7) and finish it on your own. Six things must work on your laptop before part 1 of the Week 2 lab on Tuesday, January 12. The seventh step, a free CDSS API key, can wait until the Week 6 lab. Allow about an hour. If a step fails and you cannot fix it with the troubleshooting notes at the end, e-mail the instructor before Tuesday, January 12, at [brian.keegan@colorado.edu](mailto:brian.keegan@colorado.edu), and bring the error message to class. Do not arrive at the Week 2 lab with an environment that does not work.
 
 Every class meeting is about 30 minutes of seminar and about 45 minutes of lab. From Week 2 on, each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday. Every lab assumes the tools below work. Before each Tuesday's class you also post a short [reading response](reading-responses.qmd).
 
 | | What | Why |
 |---|---|---|
-| 1 | **Python 3.11 or newer**, through Anaconda or `uv` | The language and the libraries every lab uses |
+| 1 | **Python 3.11 or newer**, and **`uv`** | The language, the libraries every lab uses, and the tool that runs the Hub's pipelines |
 | 2 | **Jupyter** | Notebooks hold code, notes, and results in one file |
 | 3 | **git**, plus GitHub Desktop or the `gh` CLI | Records your work and sends it to GitHub |
-| 4 | **A free GitHub account** | Holds your portfolio and your book contributions |
-| 5 | **Quarto 1.4 or newer** | Renders the textbook, the course site, and your public texts |
-| 6 | **Three repositories on your laptop** | The book, the course site, and your own portfolio |
+| 4 | **A free GitHub account** | Holds your portfolio and your pull requests to the Hub |
+| 5 | **Quarto 1.4 or newer** | Renders your public texts (INFO 5871: and the textbook) |
+| 6 | **Your repositories** | Your fork of the Hub and your own portfolio (INFO 5871: and your fork of the book) |
 
 ---
 
 ## 1. Python 3.11 or newer
 
-Pick **one** of the two options. Both work for every assignment this term.
+You need **`uv`** in every case: the Colorado Environmental Data Hub, the course's shared project, runs each of its pipelines in its own `uv` environment. For your own notebooks, pick **one** of the two options below. Both work for every assignment this term.
+
+### Install `uv` (everyone)
+
+Install `uv` by following [its documentation](https://docs.astral.sh/uv/). Check it:
+
+```bash
+uv --version
+```
 
 ### Option A: Anaconda (pick this if you are new to Python)
 
@@ -35,9 +43,9 @@ pip install notebook pandas requests beautifulsoup4 matplotlib pyyaml pytest
 
 Run `conda activate pids` each time you open a new terminal.
 
-### Option B: `uv` (pick this if you already use a terminal)
+### Option B: `uv` for your notebooks too (pick this if you already use a terminal)
 
-Install `uv` by following [its documentation](https://docs.astral.sh/uv/). Then, in the folder where you keep course work:
+In the folder where you keep course work:
 
 ```bash
 uv venv --python 3.12 .venv
@@ -49,7 +57,7 @@ Activate the environment each time you open a new terminal.
 
 ### Why a separate environment
 
-An environment records which version of each library your analysis used. That is part of what makes your technical artifacts reproducible, and every portfolio piece starts with a technical artifact. It also keeps this course from breaking the libraries of another project. Later labs add a few libraries (for example `fairlearn`, `scikit-learn`, and `folktables` in Week 9). Each lab handout gives the install line when you need it.
+An environment records which version of each library your analysis used. That is part of what makes your technical artifacts reproducible, and every portfolio piece starts with a technical artifact. It also keeps this course from breaking the libraries of another project. The Hub's pipelines do not use this environment: each one has its own pinned environment, which `uv sync` creates from the pipeline's `uv.lock`. Each lab handout says which environment to use and gives the install line when you need a new library.
 
 > **Note:** do all coursework in Python and plain text. Do not use spreadsheet
 > software to clean or analyze data for assignments. A spreadsheet silently
@@ -64,28 +72,18 @@ You installed it with the `notebook` package above. Start it from the folder tha
 jupyter notebook
 ```
 
-Jupyter opens in your browser. Make a new notebook with **New → Python 3 (ipykernel)** and run this cell. It is the first request of Book Chapter 1 (introduction):
+Jupyter opens in your browser. Make a new notebook with **New → Python 3 (ipykernel)** and run this cell:
 
 ```python
-import requests
 import pandas as pd
-
-# Identify yourself. Wikimedia refuses requests that do not say who sends them.
-headers = {"User-Agent": "PIDS-course/1.0 (your-email@colorado.edu)"}
-
-api = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article"
-url = f"{api}/en.wikipedia/all-access/user/Public_interest/monthly/2024010100/2024123100"
-
-data = requests.get(url, headers=headers, timeout=30).json()
-df = pd.DataFrame(data["items"])
-df[["timestamp", "views"]].head()
+pd.__version__
 ```
 
-Your setup works if you see a small table of months and view counts. Put your own e-mail address in the `User-Agent` header. Identifying yourself to the servers you query is the first habit of responsible collection, and Week 3 explains why.
+Your setup works if the cell prints a version number. You test the network and the Hub in step 6.
 
 ## 3. git, plus GitHub Desktop or `gh`
 
-You will use git all term: every lab, every piece, and your book contribution live in git repositories. Pick one way to drive it.
+You will use git all term: every lab, every piece, and every pull request to the Hub live in git repositories. Pick one way to drive it.
 
 ### Option A: GitHub Desktop (pick this if git is new to you)
 
@@ -110,7 +108,7 @@ git config --global user.email "you@colorado.edu"
 
 ## 4. A free GitHub account
 
-Make an account at [github.com](https://github.com) if you do not have one. Adding your `colorado.edu` address to the account makes you eligible for the [GitHub Student Developer Pack](https://education.github.com/pack). Pick a username you are comfortable having on a public contribution list: your book pull requests will be public, and so will your name in the book's history.
+Make an account at [github.com](https://github.com) if you do not have one. Adding your `colorado.edu` address to the account makes you eligible for the [GitHub Student Developer Pack](https://education.github.com/pack). Pick a username you are comfortable having on a public contribution list: your pull requests to the Hub will be public, and so will your name in the Hub's history.
 
 ## 5. Quarto 1.4 or newer
 
@@ -121,39 +119,49 @@ quarto --version     # should print 1.4 or higher
 quarto check         # confirms Quarto can find your Python and Jupyter
 ```
 
-If `quarto check` cannot find Python, run it again from a terminal where your `pids` environment is active.
+If `quarto check` cannot find Python, run it again from a terminal where your `pids` environment is active. Quarto renders your public texts and, for INFO 5871, the book.
 
-## 6. Three repositories on your laptop
+## 6. Your repositories
 
-Make one folder for the course (for example `~/pids`) and put all three repositories inside it.
+Make one folder for the course (for example `~/pids`) and put every repository for the course inside it.
 
-### 6a. The textbook, as your own fork
+### 6a. The Colorado Environmental Data Hub, as your own fork
 
-You will contribute to the book this term (see [Book contributions](book-contributions.qmd)), so make your own copy (a **fork**) now and clone it.
+The **Colorado Environmental Data Hub** ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)) is the shared project for the whole term. It has a catalog of Colorado environmental data sources and four pipelines (reservoir storage, streamflow, snowpack, and climate stations). You will contribute to it through pull requests (see [Hub contributions](hub-contributions.qmd)), so make your own copy (a **fork**) now and clone it.
 
 With `gh`:
 
 ```bash
 cd ~/pids
-gh repo fork cuinfoscience/Public-Interest-Data-Science-Book --clone
+gh repo fork CUPIDS-Lab/co-water-data --clone
 ```
 
-With GitHub Desktop: open [cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book), click **Fork**, then in Desktop choose **File → Clone repository** and pick your fork.
+With GitHub Desktop: open [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data), click **Fork**, then in Desktop choose **File → Clone repository** and pick your fork.
 
-Check that the book builds. This takes a few minutes the first time:
+Now run one pipeline in **demo mode**. Demo mode is an offline smoke test: it needs no network and no API key, and it seeds one snowpack station from a file in the repository.
 
 ```bash
-cd Public-Interest-Data-Science-Book
-quarto render --to html
+cd co-water-data/pipelines/snowpack
+uv sync                                           # the pipeline's pinned environment
+uv run pytest                                     # the tests pass
+uv run python -m snowpack.pipeline --mode demo --fresh
 ```
 
-### 6b. The course repository
+Your setup works if the tests pass and the last command finishes without an error. The first `uv sync` downloads the pipeline's libraries and takes a few minutes.
 
-The course site (this page, the schedule, the slides, every handout) lives in [cuinfoscience/pids-Spring2027](https://github.com/cuinfoscience/pids-Spring2027). In part 2 of the Week 2 lab (Thursday, January 14) you open your first pull request to it. Fork and clone it the same way:
+Last, open the catalog. It is a plain JSON file: `docs/planning/colorado_environmental_data_sources.json`. Skim it in your editor or browser; you load it with `pandas` in the Week 2 lab.
+
+### 6b. The textbook
+
+The course textbook, [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book), is open source. You read it online. Its chapters have the tutorials that the labs follow.
+
+**INFO 5871 only:** you revise a chapter this term (see [Graduate chapter revision](graduate-chapter-revision.qmd)), so fork and clone the book too, and check that it builds. The build takes a few minutes the first time:
 
 ```bash
 cd ~/pids
-gh repo fork cuinfoscience/pids-Spring2027 --clone
+gh repo fork cuinfoscience/Public-Interest-Data-Science-Book --clone
+cd Public-Interest-Data-Science-Book
+quarto render --to html
 ```
 
 ### 6c. Your portfolio repository
@@ -198,6 +206,23 @@ git push
 
 The [Portfolio guide](portfolio-guide.qmd) explains what goes inside each piece folder.
 
+## 7. A free CDSS API key (before Week 6)
+
+Colorado's Decision Support Systems (CDSS) publish water rights, streamflow, and climate data through a web API. Since December 2025, CDSS limits requests made without a key, so each student registers for their **own free key**. You need it by the Week 6 lab (Tuesday, February 9); getting it now is easier.
+
+1. Follow the instructions on the [CDSS REST API help page](https://dwr.state.co.us/rest/get/help) to request a free API key.
+2. Keep the key **out of git**. The Hub's pipelines read it from the `CDSS_API_KEY` environment variable, or from a git-ignored `dwr_api.json` file in the pipeline's folder. For your own notebooks, put it in a git-ignored `.env` file and read the environment variable:
+
+```python
+import os
+key = os.environ.get("CDSS_API_KEY")   # never paste the key itself into a notebook
+```
+
+Never commit a key, paste it into a notebook cell, or put it in an issue or pull request. If a key leaks, request a new one.
+
+<!-- TODO: verify before the term. Confirm the CDSS key registration steps on
+the help page and that keys are still free. -->
+
 ---
 
 ## Checklist
@@ -205,12 +230,14 @@ The [Portfolio guide](portfolio-guide.qmd) explains what goes inside each piece 
 Before Tuesday, January 12, you can tick every line:
 
 - [ ] `python --version` prints 3.11 or higher inside your course environment.
-- [ ] The Wikimedia pageviews cell above returns a table.
+- [ ] `uv --version` prints a version.
+- [ ] In your fork of the Hub, `uv run pytest` passes and the snowpack pipeline runs in demo mode.
 - [ ] `git config --global user.name` prints your name.
 - [ ] You can sign in to GitHub Desktop or `gh auth status` shows you signed in.
-- [ ] `quarto --version` prints 1.4 or higher, and the book renders.
-- [ ] Your forks of the book and the course repository are on your laptop.
+- [ ] `quarto --version` prints 1.4 or higher (INFO 5871: and the book renders).
+- [ ] Your fork of the Hub is on your laptop (INFO 5871: and your fork of the book).
 - [ ] `pids-portfolio` exists on GitHub, is private, and the instructor is a collaborator.
+- [ ] Before Week 6: you have your own CDSS API key, and it is not in any repository.
 
 ## Troubleshooting
 
@@ -220,10 +247,12 @@ Before Tuesday, January 12, you can tick every line:
 
 **`ModuleNotFoundError` for a library you installed.** Your notebook is using a different Python from your environment. Run `import sys; print(sys.executable)` in the notebook and check that the path points inside your `pids` environment (or `.venv`). If it does not, start Jupyter again from a terminal where the environment is active.
 
-**A 403 or `ConnectionError` from the pageviews API.** Check your network connection, and check that you sent the `User-Agent` header with your e-mail address in it.
+**`uv sync` fails or is very slow.** It downloads libraries from the internet the first time. Check your network connection and try again. Run it from inside the pipeline's folder (for example `pipelines/snowpack`), not from the top of the repository.
 
-**`quarto render` fails in the book.** Read the last twenty lines of the output: the failing file and line are usually named. If the error is about Python or Jupyter, run `quarto check` from an active environment. If it is about a file you did not touch, tell the instructor, because the book is being revised and the error may not be yours.
+**`uv run pytest` fails in the Hub.** Copy the last twenty lines of the output and bring them to class. The Hub is a live project; the failure may not be yours, and a failing test that you report is a first contribution.
 
-**Permission denied when you push.** You are probably pushing to `cuinfoscience/...` instead of your fork. Run `git remote -v`: `origin` should point at your username.
+**`quarto render` fails in the book (INFO 5871).** Read the last twenty lines of the output: the failing file and line are usually named. If the error is about Python or Jupyter, run `quarto check` from an active environment. If it is about a file you did not touch, tell the instructor, because the book is being revised and the error may not be yours.
+
+**Permission denied when you push.** You are probably pushing to `CUPIDS-Lab/...` or `cuinfoscience/...` instead of your fork. Run `git remote -v`: `origin` should point at your username.
 
 **No laptop, or you cannot install software?** Tell the instructor right away. An accommodation is easy to arrange in Week 1 and hard to arrange the night a piece is due.

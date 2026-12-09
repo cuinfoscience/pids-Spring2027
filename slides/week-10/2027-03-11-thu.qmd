@@ -1,5 +1,5 @@
 ---
-title: "Procurement as governance"
+title: "Counter-records and civic technoscience"
 subtitle: "Week 10 · Thu March 11, 2027 · Module 3: Assurance"
 ---
 
@@ -7,24 +7,24 @@ subtitle: "Week 10 · Thu March 11, 2027 · Module 3: Assurance"
 
 By the end of class you can:
 
-1. Read a procurement document for the clauses that decide linkability, auditability, and continuity.
-2. Compare the Colorado AI Act, Canada's Directive on Automated Decision-Making, and worker observatories as assurance designs.
-3. Run your audit's tests in continuous integration on every push.
-4. Write a short, blameless post-incident review.
+1. Distinguish GovTech, civic tech, and community monitoring, and ask who gets to produce official data.
+2. Compare Public Lab, Safecast, and Cañon City's tap-water testing as **counter-records**: data that residents produce when agencies do not.
+3. Run the Hub's continuous integration on a pull request in your fork: red on the bug, green on the fix.
+4. Write a short, blameless post-incident review of a finding in one of the Hub's quality audits.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | GovTech, civic tech, and procurement clauses |
-| 10 | Case: the Colorado AI Act and Colorado's procurement of automated decision systems (local) |
-| 5 | Case: Canada's Directive on Automated Decision-Making (non-US) |
-| 5 | Case: worker observatories, Worker Info Exchange (UK) |
-| 5 | Discussion: Miceli, Posada, and Yang (2022) |
-|  | **Lab, part 2 (45 min): continuous integration; a post-incident review** |
-| 20 | GitHub Actions: red on the bug, green on the fix |
-| 15 | Post-incident review |
+| 5 | GovTech, civic tech, and community monitoring |
+| 5 | Case: Public Lab after the Gulf oil spill (US) |
+| 5 | Case: Safecast after Fukushima (non-US) |
+| 5 | Case: tap-water testing in Cañon City (local) |
+| 10 | Discussion: Miceli, Posada, and Yang (2022) |
+|  | **Lab, part 2 (45 min): CI and a post-incident review** |
+| 20 | The Hub's CI: red on the bug, green on the fix |
+| 15 | Post-incident review of a Hub audit finding |
 | 5 | Changelog entry |
 | 5 | Commit your work and exit ticket |
 | **75** | |
@@ -32,140 +32,164 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M3, Assurance (Weeks 9–10, 12)
-- **Local case:** the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems
-- **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
+- **Hub work:** **verify**
+- **Hub case:** the Hub's quality audits (`audits/qa/`) and its CI (`.github/workflows/pipelines-ci.yml`)
+- **Local case:** residents' own tap-water testing in Cañon City (The Colorado Sun 2026)
+- **Pressure → value:** Exemption (audit-washing) → **Oversight (independent verification, incident learning)**
 - **Genre:** audit (Week 12, after spring break)
 - **Piece 3 due:** **Fri Mar 26**
 
-## Procurement is where the governance is
+## Who gets to produce official data?
 
-- Most government technology arrives through contracts. The RFP declares what data the system must produce, what it must expose, and what happens at termination.
-- **GovTech vs. civic tech** (Bharosa 2022; Taylor 2021): vendors building for government, and the public values they may or may not carry.
-- Five clauses worth writing (Book Ch 12): **data export**, **interoperability** (persistent identifiers), **auditability** (immutable logs, third-party inspection), **source code ownership**, **vendor transition**.
-- Prompt: **Which missing clause would most weaken an audit like yours?**
+- **GovTech** (Bharosa 2022): technology built for and sold to government. **Civic tech:** technology built by residents, often outside it.
+- Taylor (2021): private and civic actors increasingly do public work without public values or public accountability.
+- **Community monitoring:** residents measure their own air, water, or radiation and publish it.
+- A **counter-record** is evidence produced by the people a system affects, not by its operator.
+- Prompt: **When a resident's measurement and an agency's disagree, what would make you trust either one?**
 
 ::: {.notes}
-Source: Book Ch 12.
+Source: Book Ch 12. Taylor (2021) is supplementary.
 :::
 
-## Local case: the Colorado AI Act and procurement
+## US anchor: Public Lab after the Gulf oil spill
+
+::: {.case-us}
+- After the 2010 Gulf oil spill, volunteers mapped the coast with cameras on balloons and kites, and published the images openly.
+- Wylie et al. (2014): from this grew Public Lab, a community that builds low-cost tools for environmental research ("civic technoscience").
+- The method is open, so anyone can check it; the question is whether agencies and courts will accept it.
+- Prompt: **What does a community map need before an agency can use it as evidence?**
+:::
+
+::: {.notes}
+Quote Wylie et al. for the organization's history and methods; do not add details from memory.
+:::
+
+## Non-US counter-case: Safecast after Fukushima
+
+::: {.case-nonus}
+- After the 2011 Fukushima Daiichi nuclear disaster, volunteers built and carried radiation detectors and published the readings as open data.
+- Brown et al. (2016): Safecast's measurements were extensive, open, and checked against official data, and the project shaped public understanding where official information was trusted less.
+- Prompt: **Safecast published everything, including its method. Is openness a substitute for official certification, or a different kind of verification?**
+:::
+
+::: {.notes}
+TODO: quote Brown et al.'s own summary of how Safecast data compared with official data before class.
+:::
+
+## Local case: Cañon City tap water
 
 ::: {.case-local}
-- SB 24-205 (2024) set obligations for developers and deployers of high-risk AI systems used in consequential decisions.
-- In 2026 it was repealed and reenacted as **SB 26-189** (signed May 14, 2026; effective January 1, 2027): a narrower **disclosure law** for automated decision-making technology.
-- Colorado's procurement of automated decision systems: what do current solicitations require?
-- Prompt: **What does a disclosure law require, and what would an independent audit or a procurement clause add that disclosure cannot?**
+- The Colorado Sun (2026): with the agencies not testing residents' taps near the Lincoln Park and Cotter uranium Superfund site, a nonprofit organized free tap-water testing.
+- Some samples exceeded the federal limit for uranium. The state health department said it had a summary, but not the sampling data or locations.
+- A counter-record meets an agency: who holds the data now decides whether it counts.
+- Prompt: **What would the testers need to publish for CDPHE, or the Hub, to use their data? What might they reasonably withhold?**
 :::
 
 ::: {.notes}
-TODO: verify SB 26-189's specific disclosure provisions, who enforces them, and any rulemaking status before class; replace this slide's general description with verified specifics and citations. TODO: find one current or recent Colorado solicitation involving an automated decision system and show what it does and does not require. Verify the procurement portal URL. Use the history as a case: an audit-and-assessment law narrowed to disclosure before it took effect.
-:::
-
-## Non-US case: Canada's Directive on Automated Decision-Making
-
-::: {.case-nonus}
-- A federal directive requiring an **Algorithmic Impact Assessment** before deploying automated decision systems, with requirements scaled to the assessed impact level.
-- An example of assurance designed in before procurement rather than after harm.
-- Prompt: **Compare it to NYC LL144: which is routine, which is episodic?**
-:::
-
-::: {.notes}
-TODO: verify the current version of the Directive and the AIA tool (impact levels, publication requirements) and show one published AIA.
-:::
-
-## Non-US case: worker observatories
-
-::: {.case-nonus}
-- Worker Info Exchange (UK) helps workers obtain and pool the data platforms hold about them.
-- A **counter-record** (Tuesday): evidence produced by the people a system measures, not by its operator.
-- Miceli, Posada, and Yang (2022): "studying up" the data work and the power relations behind ML datasets.
-- Prompt: **Who audits the auditors' data? What would a Colorado worker observatory need?**
-:::
-
-::: {.notes}
-TODO: verify Worker Info Exchange's current activities and one concrete example (with source) before class.
+Summary from docs/research/news-cpr-sun.md (SUN-8); check it against the article before class. The "14 of 249 samples" figure is from search excerpts, not the article page: do not state it until verified. The Sun's June 16, 2026 follow-up reported samples unsafe to drink. Byline unconfirmed. Community water-testing data is listed as a candidate new Hub source in docs/environmental-materials.md.
 :::
 
 ## Discussion: the critical reading
 
-**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data" **Read:** Bharosa (2022) · **Supplementary:** Taylor (2021)
+**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data" · **Read:** Bharosa (2022) · **Supplementary:** Taylor (2021)
 
-1. Miceli et al. ask us to study up. In your audit, who produced the data, and who is invisible in it?
-2. Is a procurement clause a better oversight tool than an audit? What does each need from the other?
+1. Miceli et al. ask us to "study up": to look at who has power over data, not only at bias in it. In your snowpack audit, who produced the data, and who decided what "normal" means?
+2. Should the Hub accept community-collected data alongside agency data? What would its governance (`docs/governance/GOVERNANCE.md`) have to say first?
 
 ::: {.notes}
-Whole class, 5 minutes; use prompt 2 to set up the Week 12 audit genre.
+Whole class, 10 minutes. Prompt 2 previews Module 4 (sustain).
 :::
 
 ## Lab goal, part 2
 
-- **Part 1 (Tuesday):** fixture; shape, range, and regression tests; a deliberate bug on a branch.
-- **Part 2 (today):** continuous integration on every push; a post-incident review of Tuesday's bug.
-- **Checkpoint 0:** `pytest` passes locally on `main`; your bug branch fails.
+- **Part 1 (Tuesday):** range and regression tests; a deliberate bug on `demo/median-bug`.
+- **Part 2 (today):** the Hub's CI on a pull request in your fork; a post-incident review of a Hub audit finding.
+- **Handout:** [Lab, Week 10](../../handouts/labs/lab-week-10.qmd)
+- **Checkpoint 0:** `uv run pytest -q` passes on `week-10`; it fails on `demo/median-bug`.
 
-## Step 5: continuous integration {.smaller .scrollable}
+## The Hub's CI {.smaller .scrollable}
 
-```yaml
-# .github/workflows/ci.yml
-name: ci
-on: [push, pull_request]
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: pip install -r requirements.txt pytest
-      - run: pytest -v
-```
+`.github/workflows/pipelines-ci.yml` runs on pull requests that touch `pipelines/**`. For each pipeline it:
 
-- Push the bug branch and open a PR: CI should go **red**. Fix the bug and push: **green**.
-- Watch it run on GitHub's **Actions** tab.
-- **Checkpoint 5:** a link to a red run and a green run.
+1. `uv sync --extra dev`
+2. `uv run pytest -q` (offline tests)
+3. a **doc-accuracy** check: the test count stated in the pipeline's `README.md` must match the number of `def test_` lines
+4. an offline demo: `uv run python -m <module>.pipeline --mode demo --fresh`
+5. a dry run of the Dataverse deposit kit
+
+- The pipeline list is discovered from `pipelines/*/pyproject.toml` (`.github/scripts/discover-pipelines.sh`), so a new pipeline is tested with no workflow edit.
 
 ::: {.notes}
-TODO: check the current major versions of the checkout and setup-python actions before class. Students need a `requirements.txt`; pin versions they used in Week 9.
+Checked against the Hub repository in December 2026. The snowpack README states no test count, so adding tests there does not trip the doc-accuracy check; in `streamflow` or `reservoir-storage` (whose READMEs state 25 and 30 tests) it would, and the fix is to update the README in the same pull request.
 :::
 
-## Step 6: post-incident review
+## Step 4: red, then green {.smaller .scrollable}
 
-Write `labs/week-10/post-incident-review.md` (one page), from your notes on Tuesday's bug:
+1. In your fork on GitHub, open the **Actions** tab and enable workflows if GitHub asks.
+2. Open a pull request **within your fork**: base `week-10`, compare `demo/median-bug`. Do not open it against `CUPIDS-Lab/co-water-data`.
+3. Watch the `pipelines-ci` run: the `snowpack` job should go **red** at "Tests (offline)."
+4. Fix the bug on the branch (`.mean()` back to `.median()`), commit, and push: **green**.
+5. **Checkpoint 4:** links to a red run and a green run.
 
-1. Summary · 2. Timeline (UTC) · 3. Impact · 4. Contributing factors · 5. What we are changing (assigned, dated)
+```bash
+git switch demo/median-bug
+# restore .median() in src/snowpack/audit.py
+git commit -am "fix: compute the station normal as a median again"
+git push
+```
 
-- No blame, only mechanisms.
-- Add a `CHANGELOG.md` entry for the tests, the workflow, and the review.
+::: {.notes}
+TODO: verify before class that `pipelines-ci` runs on a pull request between two branches of a fork (the workflow triggers on `pull_request` with a `paths` filter on `pipelines/**`; forks may need Actions enabled first). If it does not, push to the fork's `main` instead, since the workflow also runs on pushes to `main`. The docstring of `basin_percent_normal` in `pipelines/snowpack/src/snowpack/audit.py` says the normal is the station's median SWE for that day over 1991–2020; cite the code, not memory.
+:::
+
+## Step 5: post-incident review {.smaller .scrollable}
+
+Write `labs/week-10/post-incident-review.md` (one page) on **one** finding from the Hub's `audits/qa/2026-06-22-qa-audit.md`, for example the reservoir reconciliation that the docs called done but that was stubbed:
+
+1. **Summary:** what was wrong, when it was found, what it affected.
+2. **Timeline (UTC):** from the audit, the `CHANGELOG.md`, and the commit history.
+3. **Impact:** which outputs or claims were wrong, and for how long.
+4. **Contributing factors:** plural, mechanisms not people.
+5. **What we are changing:** specific, assigned, dated; check `docs/planning/ROADMAP.md` (issues #38–#40) for what is already planned.
+
+- No blame, only mechanisms. Then add a `CHANGELOG.md` entry for your tests, your CI run, and the review.
+
+::: {.notes}
+As of December 2026, the audit records: `docs/survey-notes.md` claimed the reconcile was done; `data/audit/reconcile.json` came from placeholder values; the notebook's `expected` block was commented out; README test counts were stale (17 vs. 30). #38–#40 are still open in the ROADMAP and the first Dataverse publish (#36) is blocked on them. Students can use `git log` in their fork to build the timeline.
+:::
 
 ## Common pitfalls
 
-- Forgetting `requirements.txt`; CI cannot install your dependencies.
-- Tests that need the network or the full dataset; CI fails or takes forever.
-- A blameful review ("Alex broke it") instead of contributing factors.
+- Opening the bug pull request against the real Hub repository.
+- Tests that need the network; CI has no live data and fails or skips.
+- Adding a test in a pipeline whose README states a test count, and forgetting to update the count.
+- A blameful review ("someone forgot") instead of contributing factors.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add .github/ labs/week-10/post-incident-review.md CHANGELOG.md requirements.txt
-git commit -m "week 10: CI, post-incident review"
+git add labs/week-10/post-incident-review.md labs/week-10/CHANGELOG.md
+git commit -m "week 10: post-incident review of a Hub audit finding; CI run links"
 git push
 ```
 
-- A green check on your latest commit is part of the deliverable.
+- Put the links to your red and green CI runs in the review.
 
 ## Exit ticket
 
-> Paste the link to your red CI run and your green CI run.
+> Paste the links to your red and green CI runs, and the one contributing factor from your review that a test could prevent.
 
 ## Before next time (Tue Mar 23, after spring break)
 
 - **No class Mar 16 and 18** (spring break).
 - **Read:** Book Ch 8 (the audit) and Ch 15 (writing for a named body).
-- **Read (framing):** a published audit report, for example from the GAO or an inspector general (TBD).
-- **Read (critical):** a reading on audits as accountability theater (TBD).
+- **Read (framing):** U.S. Government Accountability Office (2011), *Drinking Water: Unreliable State Data Limit EPA's Ability to Target Enforcement Priorities*.
+- **Read (case):** European Court of Auditors (2021), *Sustainable Water Use in Agriculture*.
+- **Read (critical):** Power (1997), *The Audit Society: Rituals of Verification*, selections.
+- **Read (case):** Testa (2025), Boulder Reporting Lab, "Boulder has cut greenhouse gas emissions nearly in half since 2005."
 - **Post your reading response** (about 150 words) before class.
-- Choose your Piece 3 audience: a **named** body that can act on your findings.
+- Choose your Piece 3 audience: a **named** body that can act on your findings. Tuesday's seminar is a guest lecture.
 
 ::: {.notes}
-TODO: choose the framing audit report and the critical reading on audits as accountability theater (both TBD in the syllabus) and post them before spring break.
+TODO: post the selections from Power (1997) before spring break. TODO: confirm the Week 12 guest (a public auditor or environmental data journalist); nobody has been contacted.
 :::

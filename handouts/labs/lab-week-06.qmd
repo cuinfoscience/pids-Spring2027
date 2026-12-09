@@ -1,78 +1,115 @@
 ---
-title: "Lab, Week 6: The records tracker and the evidence ledger"
+title: "Lab, Week 6: A water-rights table and an evidence ledger"
 subtitle: "Part 1: Tuesday, February 9 · Part 2: Thursday, February 11, 2027 · Module 2: Law · Book Ch 4, Ch 7"
-description: "Build a records tracker in SQLite from Boulder County's Public Records Archive (part 1) and an evidence ledger for a deployed system (part 2)."
+description: "Build a water-rights table in SQLite from Colorado's Decision Support Systems (CDSS): rights, decrees, priority dates, and structures (part 1); then build an evidence ledger for one water right or administrative call (part 2)."
 ---
 
 ## Goal
 
-Turn the released requests you chose from Boulder County's Public Records Archive into a structured record that can carry evidence, and start a ledger of what you know (and cannot learn) about the county office or system your request(s) concern. Both feed Piece 2.
+Document Colorado water law as data. Colorado's Decision Support Systems (CDSS and HydroBase, catalog `id` `water-state-cdss-dwr`) publish water rights, decrees, and administrative calls through a REST API. This week you turn part of that record into a SQLite table, then write down what the record tells you about one right or call, and what it does not. Both feed Piece 2, which combines water-rights records with the responses to the class's CORA requests.
 
 Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes.
 
-## Part 1 (Tuesday, February 9): the records tracker
+## Part 1 (Tuesday, February 9): a water-rights table
 
 Seminar that day: exemption: who must answer?
 
 ### Before part 1
 
-- Read the Book Ch 7 (law) tutorial on a CORA tracker in SQLite.
-- Choose your request(s) from your Week 4 shortlist. Download the released records and note each request's identifier, URL, and every date the archive shows.
+- Read Book Ch 4 (exemption) and Ch 7 (law), including the Ch 7 tutorial on a CORA tracker in SQLite. You reuse its SQLite patterns here.
+- Read Pasquale (2015), selections. Sax (1970) is supplementary.
+- Read the CDSS REST API help page (<https://dwr.state.co.us/rest/get/help>), the catalog's `documentation` link for `water-state-cdss-dwr`.
+- Choose your scope: one water district, or one stream. Keep it small.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 7 tutorial)
+### A note on CDSS limits
 
-1. Create the tracker database from the Ch 7 schema: requests, responses, follow-ups, and documents. Make sure it captures the fields the archive gives you: **office, dates requested and closed, outcome, redactions (the grounds cited, verbatim), exemptions cited, and fees**, plus the archive URL and your retrieval date.
-2. Enter the released request(s) you chose and everything the archive shows about them: each release, each fee, each extension or clarification. Where the archive does not show a field, record it as missing rather than guessing.
-3. Add rows for other archived requests to the same office, if you can, so the metadata can be compared.
-4. Use the tutorial's working-day clock to compute how many working days each request took from request to close. Pass the county's holiday calendar, not one you assume.
-5. Write a query that lists requests that took longer than the county's three-working-day window, and those that took longer than the extended ten-working-day window.
+CDSS throttles requests made without an API key. The Hub's pipeline docs record HTTP 403 throttles on keyless bursts, and a daily data limit (the API returns `"Error: Exceeded Daily Data Limit"`). So pull one district or one structure, not the state, pause between requests, and save every response so you never pull it twice. Use the free CDSS API key you registered for in the [setup handout](../common/setup.qmd). Keep it out of git: read it from the `CDSS_API_KEY` environment variable, as the Hub does.
 
-Commit and push the tracker before you leave.
+### Steps (Book Ch 7 tutorial, part 1)
 
-<!-- TODO: verify with the book. Confirm the Ch 7 tutorial's schema and
-working-day clock fit archived (already closed) requests, and whether students should pool tracker rows in a class repository. -->
+1. **Pull the records.** In `labs/week-06/water-rights.ipynb`, write one paged helper for the API:
+
+    ```python
+    import os, time, sqlite3
+    import requests
+    import pandas as pd
+
+    BASE = "https://dwr.state.co.us/rest/get/api/v2"
+    HEADERS = {"User-Agent": "INFO 4871 lab (your name, your email)"}
+
+    def get_all(endpoint, **params):
+        params = {"format": "json", "pageSize": 500, **params}
+        if os.environ.get("CDSS_API_KEY"):
+            params["apiKey"] = os.environ["CDSS_API_KEY"]
+        rows, page = [], 1
+        while True:
+            r = requests.get(f"{BASE}/{endpoint}/",
+                             params={**params, "pageIndex": page},
+                             headers=HEADERS, timeout=60)
+            r.raise_for_status()
+            body = r.json()   # fails if CDSS returns an error string instead of JSON
+            rows.extend(body["ResultList"])
+            if page >= body["PageCount"]:
+                break
+            page += 1
+            time.sleep(1)     # be polite
+        return pd.DataFrame(rows)
+
+    structures = get_all("structures", waterDistrict=6)
+    net = get_all("waterrights/netamount", waterDistrict=6)
+    decrees = get_all("waterrights/transaction", waterDistrict=6)
+    ```
+
+    Use your own water district, or `wdid=` for one structure. Save each raw response to `labs/week-06/data/original/` with the URL and retrieval time.
+
+2. **Create the database** `labs/week-06/water_rights.db` with three tables, keyed on `wdid` (the structure's water district identifier):
+    - **`structures`**: `wdid`, `structureName`, `structureType`, `waterSource`, `ciuCode`, `division`, `waterDistrict`, `county`, `latdecdeg`, `longdecdeg`.
+    - **`net_amounts`** (one row per water right's net amount): `wdid`, `structureName`, `waterSource`, `appropriationDate`, `adjudicationDate`, `adminNumber`, `decreedUses`, `netAbsolute`, `netConditional`, `decreedUnits`.
+    - **`decrees`** (one row per decree transaction): `wdid`, `caseNumber`, `adjudicationType`, `adjudicationDate`, `appropriationDate`, `adminNumber`, `decreedUses`, `comments`.
+3. **Read the codes.** `adminNumber` sets priority: the lower the number, the more senior the right. `decreedUnits` and `decreedUses` are codes. Look each code up in the API help, and keep a short list of what each means. Where you cannot find a meaning, write that down.
+4. **Query it.** Write SQL that lists the ten most senior rights on your stream, with their structure, appropriation date, and decreed amount. Then count rights by decreed use.
+5. **Check it.** Choose three rows and compare them with the same records in the API's raw JSON. Record the result.
+
+Commit and push the notebook and the database before you leave.
 
 ## Part 2 (Thursday, February 11): the evidence ledger
 
-Seminar that day: critique: automating inequality.
+Seminar that day: critique: who bears the harm?
 
 ### Before part 2
 
-- Read the Book Ch 4 (exemption and oversight) tutorial on the evidence ledger.
-- Read Eubanks (2018), *Automating Inequality*, introduction and the Allegheny chapter.
+- Read Commission for Racial Justice, United Church of Christ (1987), *Toxic Wastes and Race in the United States*.
+- Read the cases: United States Congress (2005), the Energy Policy Act of 2005, section 322, with Wiseman (2009); and The Colorado Sun (2023), "Colorado sues EPA to stop public access to air pollution records."
 - Optional: Warren et al. (2025), "RequestAtlas."
+- Read the Book Ch 4 section on the evidence ledger.
 
-### Steps (Book Ch 4 tutorial)
+### Steps (Book Ch 4)
 
-In `labs/week-06/evidence-ledger.ipynb`, build a ledger for the deployed system or county office your request(s) concern:
-
-6. Find every public document you can about it: Board of County Commissioners agendas and packets, budget lines, contracts already posted, news coverage.
-7. For each, record `source`, `date`, `type`, `what_it_tells_us`, and `what_it_doesnt`.
-8. Treat silences as entries. If no document states something you need, add a row that says so, with the date you looked.
-9. Mark which gaps the released records fill, and which they do not.
-
-### Decide on your corpus
-
-Confirm that the released records you chose can become a table next week. If they are too thin, choose another request from the archive now, or plan supplementary county records (Board of County Commissioners agendas, minutes, and packets; budget documents; see the [guide](../module-2/cora-boulder-county.qmd#supplementing-the-archive)).
+6. **Choose one water right or one administrative call** from your district. For calls, the API has `administrativecalls/active` and `administrativecalls/historical`, with fields such as `callNumber`, `dateTimeSet`, `dateTimeReleased`, `waterSourceName`, `priorityWdid`, `priorityDate`, and `priorityAdminNumber`. Filter calls by `division`, not `waterDistrict`.
+7. **Find every public record about it:** its CDSS records (a decree's `caseNumber` and `comments`, a call's dates), the water court case, documents in DWR's Laserfiche WebLink (the catalog's `enclosure_flag.note` says some permanent records are only there), and news coverage.
+8. **Build the ledger.** In `labs/week-06/evidence-ledger.ipynb`, record each document with `source`, `date`, `type`, `what_it_tells_us`, and `what_it_doesnt`.
+9. **Treat silences as entries.** If no record states something you need (who uses the water, how much was actually diverted, why a call was placed), add a row that says so, with the date you looked.
+10. **Mark what the CORA responses might fill.** Flag the gaps the class's CORA requests could answer, and the gaps they cannot. You extract the responses next week.
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-06/tracker.ipynb` (or `.py`) that creates the schema, inserts your rows from the archive, computes the working-day clock, and runs the timeliness query (part 1)
+- `labs/week-06/water-rights.ipynb` and `water_rights.db`: the pull, the three tables, the two queries, and your three-row check (part 1)
+- `labs/week-06/data/original/` with the raw responses, URLs, and retrieval times (part 1)
 - `labs/week-06/evidence-ledger.ipynb` and the ledger exported to CSV (part 2)
-- one line in `labs/week-06/README.md`: which released request(s) you chose, and any supplementary records
 
-Labs are graded complete or incomplete.
+Do not commit keys. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: your chosen request(s) are in the tracker with verbatim grounds, every date, and the archive URL.
-- [ ] Part 1: the timeliness query runs.
+- [ ] Part 1: your three tables share the `wdid` key and come from saved raw responses.
+- [ ] Part 1: the seniority query runs, and you can say what `adminNumber` means.
+- [ ] Part 1: you pulled one district or stream, with pauses, not the whole state.
 - [ ] Part 2: your ledger has at least five rows, including at least one documented silence.
-- [ ] Part 2: you know which corpus you will extract next week.
+- [ ] Part 2: you have marked which gaps the CORA responses might fill.
 
 ## Connects to
 
-[Piece 2](../piece-2-law.qmd). The evidence ledger is lab work, not a required part of the piece, but it is a good source of evidence for your testimony.
+[Piece 2](../piece-2-law.qmd). The evidence ledger is lab work, not a required part of the piece, but it is a good source of evidence for your testimony. Before Tuesday, read Book Ch 4 (oversight), Hoge Raad der Nederlanden (2019), the *Urgenda* decision of the Supreme Court of the Netherlands, selections, and Bauer (2004), selections (supplementary), and post your reading response.

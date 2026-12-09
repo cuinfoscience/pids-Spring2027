@@ -7,39 +7,40 @@ subtitle: "Week 9 · Tue March 2, 2027 · Module 3: Assurance"
 
 By the end of class you can:
 
-1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a revocable credential.
+1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a credential that can be revoked.
 2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails, and how audits become accountability theater.
-3. Apply Raji et al.'s (2020) audit stages to an algorithmic system.
-4. Compute metrics by intersectional group for a Colorado `folktables` task with `fairlearn`, with counts.
+3. Explain why scientists dispute how to measure snowpack, and what that means for anyone who audits a snowpack number.
+4. Reconcile the Hub's snowpack pipeline against NRCS's basin figures, and break the differences down by basin, network, and decade.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | Module 3 launch: what Piece 3 asks of you |
+| 5 | Module 3 launch: the Hub verb is **verify**; what Piece 3 asks of you |
 | 5 | Accounting's public interest mandate: independence, standards, disclosure |
-| 5 | Enron and Arthur Andersen: when the auditor is captured |
-| 5 | From financial to algorithmic audit: Raji et al. (2020) |
-| 10 | Discussion: Raji et al. (2020) and "Gender Shades" |
+| 5 | Enron and Arthur Andersen; audits as accountability theater |
+| 5 | Measuring snowpack: what is in dispute (Hub case) |
+| 10 | Discussion: Raji et al. (2020), Oyler et al. (2015), Zou (2021), and The Water Desk (2025) |
 |  | **Lab, part 1 (45 min): a disaggregated audit** |
-| 10 | Load the Colorado `ACSIncome` task; split; hold back the evaluation set |
-| 10 | Train a simple model |
-| 15 | `MetricFrame` by race, by sex, and by race and sex, with `n` |
-| 5 | Check the code, not the conclusions |
+| 10 | Run the snowpack pipeline live |
+| 10 | Our basin percent of normal on one date |
+| 10 | Compare with NRCS's published figures |
+| 10 | Break the differences down by basin, network, and decade |
 | 5 | Commit your work and exit ticket |
 | **75** | |
 
 ## Where we are
 
 - **Module:** M3, Assurance: accounting and engineering (Weeks 9–10, 12)
-- **Local case:** the Colorado AI Act (SB 24-205, repealed and reenacted in 2026 as SB 26-189) and Colorado's procurement of automated decision systems
+- **Hub work:** **verify**
+- **Hub case:** an agency's data product (for example, an NRCS basin snowpack report or a drought declaration), audited with Hub data. The Hub's own quality audits are the model.
 - **Pressure → value:** **Exemption through audit-washing → Oversight through independent verification**
 - **Genre:** **Audit**: 1,000–2,000 words for a named body that can act (scope and criteria, methods, findings, an overall opinion, recommendations)
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Lab work before spring break; the audit workshop and studio after it.
 
 ::: {.notes}
-Module 3 cases: anchors NYC Local Law 144 bias audits (Thursday) and a disaggregated audit on Colorado ACS data (the labs); counter-cases the EU AI Act's conformity assessments (Thursday), Canada's Directive on Automated Decision-Making and worker observatories (Week 10 Thursday); local case the Colorado AI Act and procurement (Week 10 Thursday).
+Module 3 cases: anchors Volkswagen's diesel emissions (Thursday), the Flint water crisis (Week 10 Tuesday), and Public Lab after the Gulf oil spill (Week 10 Thursday); counter-cases rainforest carbon offsets (Thursday), Walkerton, Ontario (Week 10 Tuesday), and Safecast after Fukushima (Week 10 Thursday); local cases Colorado's public health laboratory (Thursday) and tap-water testing in Cañon City (Week 10 Thursday). TODO: choose the agency data products students may audit for Piece 3 (open item in course-design.md section 9).
 :::
 
 ## Accounting's public interest mandate
@@ -49,7 +50,7 @@ Module 3 cases: anchors NYC Local Law 144 bias audits (Thursday) and a disaggreg
 - **Disclosure:** the opinion and its basis are published to people who did not pay for it.
 - **Workpapers:** dated, attributable records a reviewer can reconstruct a year later.
 - **A credential that can be revoked.**
-- Baker (2005): the profession invokes "the public interest" while serving paying clients. Public-interested audit protects *all those affected*, not the entity signing the check.
+- Baker (2005): the profession invokes "the public interest" while serving paying clients. A public-interested audit protects *all those affected*, not the entity that pays.
 
 ::: {.notes}
 Source: Book Ch 8 (accounting) and Baker (2005, supplementary).
@@ -61,115 +62,135 @@ Source: Book Ch 8 (accounting) and Baker (2005, supplementary).
 - Independence eroded by revenue, not by a single bad decision.
 - The collapse led to new rules separating audit from consulting and creating independent oversight of auditors.
 - **Audits as accountability theater:** the form of an independent opinion without its substance.
-- Question to pose: **Which algorithmic auditors today also sell compliance services to the firms they audit?**
+- Question to pose: **Who checks the numbers an agency publishes about water, and who pays them?**
 
 ::: {.notes}
-TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified. TODO: add one image (for example, a newspaper front page) with source. Thursday's critical reading (Goodman and Trehu 2023) names this "audit-washing"; preview the term only.
+TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified. Thursday's critical reading (Goodman and Tréhu 2022) names this "audit-washing"; preview the term only.
 :::
 
-## From financial audit to algorithmic audit {.smaller .scrollable}
+## Hub case: measuring snowpack
 
-Raji et al. (2020): an **internal** audit framework borrowed from accounting, aerospace, and medicine.
-
-| Stage | Output |
-|---|---|
-| Scoping | What is audited, against what standard, and why |
-| Mapping | Stakeholders, systems, and data flows |
-| Artifact collection | Documentation, models, datasets |
-| Testing | Disaggregated evaluation and stress tests |
-| Reflection | Findings, risk, remediation, and a record |
-
-- Durable, dated workpapers are the point: a reasonable outsider can reconstruct what was examined, found, and decided.
+- The Water Desk (2025): scientists dispute whether a few high-elevation "hotspot" stations can predict runoff as well as airborne lidar mapping; airborne-survey advocates object to the study's method.
+- A **SNOTEL** snow pillow measures one point. A basin "percent of normal" sums many points and compares them to a 30-year baseline.
+- The Hub's `snowpack` pipeline computes the same headline number NRCS publishes: `audit.basin_percent_normal`, the sum of current SWE over the sum of each station's 1991–2020 median for that day.
+- Prompt: **If experts disagree on how to measure snowpack, what can an independent audit of a snowpack report claim?**
 
 ::: {.notes}
-Stage names per Book Ch 8. Thursday's lab produces the thresholds file, manifest, and changelog: the workpapers.
+Summary from docs/research/news-brl-waterdesk.md (WD-1); check it against the article before class. The byline is unconfirmed. Method description from `pipelines/snowpack/src/snowpack/audit.py` (`basin_percent_normal`, `NORMAL_BASELINE = (1991, 2020)`).
 :::
 
 ## Discussion: the readings
 
-**Framing:** Raji et al. (2020), "Closing the AI accountability gap" **Read:** Buolamwini and Gebru (2018), "Gender Shades" **Supplementary:** Baker (2005)
+**Framing:** Raji et al. (2020), "Closing the AI accountability gap" · **Read:** Oyler et al. (2015), "Artificial amplification of warming trends" · Zou (2021), "Unwatched pollution," selections · **Hub case:** The Water Desk (2025) · **Supplementary:** Baker (2005)
 
-1. Raji et al. design an *internal* audit. Can an internal audit ever be public-interested? What would it have to disclose, and to whom?
-2. "Gender Shades" was an external audit by researchers with no commercial tie to the vendors. What made it hard to dismiss?
+1. Raji et al. design an *internal* audit with stages (scoping, mapping, artifact collection, testing, reflection). Which stages fit an external audit of an agency's snowpack report?
+2. Oyler et al. broke SNOTEL temperatures down by elevation and by sensor period, and a famous trend shrank to almost nothing. Zou split EPA readings into monitored and unmonitored days. What could one statewide snowpack percentage hide?
 3. Your Piece 3 audit will be external and unpaid. What gives it authority with the body you address?
 
 ::: {.notes}
-Draw on reading responses. Pairs on prompt 1, then whole class.
+Draw on reading responses. Pairs on prompt 1, then whole class. Prompt 2 sets up today's disaggregation by basin, network, and decade. Oyler et al. (2015) audit SNOTEL, the same NRCS network as today's lab: the 1991-2012 minimum-temperature trend at high elevations falls from about +1.16 C to about +0.11 C per decade once sensor changes are accounted for (from the abstract; TODO: check against the full text). Zou (2021): pollution is worse on days the one-in-six-day monitors do not sample, which is audit-washing by schedule.
 :::
 
 ## Lab goal: a disaggregated audit
 
-Produce a disaggregated audit **a second auditor could rerun and get the same table**, with every decision written down before the numbers come out.
+Check an agency's headline number with an **independent recomputation**, and show where the two agree and where they do not.
 
-- **Part 1 (today):** `fairlearn` on a Colorado `folktables` task; metrics by intersectional group, on a development set.
-- **Part 2 (Thursday):** thresholds committed first; then the evaluation run, a manifest, and a changelog.
-- Setup: `pip install folktables fairlearn scikit-learn joblib`; branch `week-09`; the Colorado ACS data downloaded **before class**.
-
-::: {.notes}
-The `fairlearn` audit lives in Book Ch 8 (folktables `ACSIncome`, `states=["CO"]`). TODO: confirm the ACS survey year the class will pin (the book example uses 2022) and record it in the manifest on Thursday. The task: predict income above $50,000 from demographic and employment features. Deliberately banal, so the audit is the point.
-:::
-
-## Load, split, train {.smaller .scrollable}
-
-1. Load `ACSIncome` for Colorado with the survey year the tutorial uses.
-2. Split into training and **evaluation** sets with a fixed random seed; split a **development** set off the training data. **Set the evaluation set aside** until Thursday.
-3. Map `SEX` and `RAC1P` to labels; decide how to treat Hispanic origin and **write the decision down** in `DECISIONS.md`.
-4. Fit a simple `scikit-learn` model, as in the tutorial.
-5. **Checkpoint 1:** development-set accuracy printed; recoding decisions written down.
-
-```python
-from folktables import ACSDataSource, ACSIncome
-
-src = ACSDataSource(survey_year="2022", horizon="1-Year", survey="person")
-co = src.get_data(states=["CO"], download=True)
-features, label, group = ACSIncome.df_to_pandas(co)
-features.shape, label.mean()
-```
+- **Part 1 (today):** reconcile the Hub's snowpack pipeline against NRCS's published basin figures for **one** date; break the differences down by basin, network, and decade.
+- **Part 2 (Thursday):** thresholds committed first; then a second date, a manifest, and a changelog.
+- **Handout:** [Lab, Week 9](../../handouts/labs/lab-week-09.qmd)
+- Setup: your fork of the Hub; `cd pipelines/snowpack && uv sync`. NRCS's AWDB needs no API key.
+- **Checkpoint 0:** `uv run pytest` passes (28 tests).
 
 ::: {.notes}
-A simple model is a feature, not a bug: if the audit only works on your model, it is commentary, not an audit. Holding the evaluation set back until thresholds are committed (Thursday) keeps thresholds ahead of results.
+Test count checked in December 2026. Hold the second date back until Thursday, after thresholds are committed: that keeps thresholds ahead of results. TODO: choose the two report dates and post NRCS's published basin percentages for them (with the report's URL and retrieval date) before class.
 :::
 
-## Disaggregate on the development set {.smaller .scrollable}
+## Step 1: run the pipeline live {.smaller .scrollable}
 
-1. Build a `MetricFrame` with `n`, selection rate, accuracy, FPR, and FNR.
-2. By race, by sex, and by **race and sex together** (intersectional).
-3. **Check the code, not the conclusions:** confirm the groups and columns are what you expect and the group sizes add up. Note which cells are too small to say anything about.
-4. **Checkpoint 2:** `mf.by_group` table with `n`, including the intersectional breakdown.
+```bash
+cd pipelines/snowpack
+uv run python -m snowpack.pipeline --mode live --fresh        # all 199 stations
+# or a quick sample first:
+uv run python -m snowpack.pipeline --mode live --fresh \
+    --sites 680:CO:SNTL,06L02:CO:SNOW,713:CO:SNTL
+```
+
+- Output: `data/processed/snowpack.csv` (tidy long: `source, vintage, site_id, site_name, datetime, variable, value, unit, qa_flag, concept`) and `data/processed/provenance.csv`.
+- The audit stage also writes `data/audit/basin-percent-normal.json` and `data/audit/summary-latest.md`.
+- **Checkpoint 1:** row count and station count from the run's `[3/5] clean` line.
+
+::: {.notes}
+The sample command was run in December 2026 (87,521 rows, 3 stations). TODO: time the full live pull before class; if it is slow, pre-pull once and share the CSV and its provenance file.
+:::
+
+## Step 2: our number vs. NRCS's {.smaller .scrollable}
 
 ```python
-metrics = {"selection_rate": selection_rate, "fpr": false_positive_rate,
-           "fnr": false_negative_rate, "accuracy": accuracy_score,
-           "count": lambda y_t, y_p: len(y_t)}
-sensitive = pd.DataFrame({"race": r_dev, "sex": s_dev})
-mf = MetricFrame(metrics=metrics, y_true=y_dev, y_pred=y_pred_dev,
-                 sensitive_features=sensitive)
-mf.by_group
+import pandas as pd
+from snowpack import audit
+
+ours = audit.basin_percent_normal(target_date="2026-04-01")   # your assigned date
+nrcs = pd.DataFrame({"basin": [...], "nrcs_pct": [...]})      # from the NRCS report
+diff = ours.merge(nrcs, on="basin", how="outer")
+diff["points"] = diff["pct_of_normal"] - diff["nrcs_pct"]
+diff
 ```
+
+- One row per basin plus `STATEWIDE`: `stations`, `current_swe_in`, `normal_swe_in`, `pct_of_normal`.
+- Record which basins **NRCS reports and we do not**, and the reverse; a missing row is a finding.
+- **Checkpoint 2:** a `diff` table with a difference in points for every basin.
+
+::: {.notes}
+The Hub also has `audit.reconcile_basin_pct_normal(expected_pct, tol_points=10.0)`, but it compares against the latest date in the data only, not a chosen date. For a past report date, compare by hand as above. That limitation is itself something an auditor should note, and a possible Hub issue.
+:::
+
+## Step 3: disaggregate {.smaller .scrollable}
+
+```python
+df = pd.read_csv("data/processed/snowpack.csv", parse_dates=["datetime"])
+sites = pd.read_csv("data/lookups/sites.csv")
+swe = df[df["variable"] == "swe_in"].merge(
+    sites[["site_id", "basin", "network"]], on="site_id")
+swe["decade"] = swe["datetime"].dt.year // 10 * 10
+swe.groupby(["basin", "network", "decade"])["site_id"].nunique().unstack("decade")
+```
+
+- **By basin:** which basins differ most from NRCS?
+- **By network:** `SNTL` (automated, daily) vs. `SNOW` (snow courses, manual); the Hub's percent of normal uses SNOTEL only.
+- **By decade:** how many stations report in each decade? A thin baseline makes a thin "normal."
+- **Checkpoint 3:** one table by basin, network, and decade, with station counts.
+
+::: {.notes}
+Code tested on a live sample in December 2026. Snow courses can extend a record before SNOTEL (pipeline README); `audit.reconcile_cross_source` checks co-located SNOTEL and snow-course pairs, a second independent comparison for students who finish early.
+:::
 
 ## Common pitfalls
 
-- Reporting metrics for cells with a handful of people; always show `n`.
-- Recoding race silently; the choice changes the audit.
-- Scoring the evaluation set today; then Thursday's thresholds are chosen after seeing the numbers.
-- Forgetting `random_state`; a rerun gives a different table.
-- Large data files committed to git.
+- Comparing our number for one date with NRCS's number for another.
+- Reporting a basin's percentage without its station count.
+- Treating a missing value as zero; the pipeline keeps NA, so should you.
+- Changing the baseline years to make the numbers match.
+- Committing the processed CSV; commit the code and the provenance file.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
-git add labs/week-09/audit.py labs/week-09/DECISIONS.md
-git commit -m "week 09: Colorado ACS audit, development-set metrics"
+git add labs/week-09/reconcile.py labs/week-09/diff.csv labs/week-09/DECISIONS.md
+git commit -m "week 09: snowpack reconciliation against NRCS, by basin, network, and decade"
 git push
 ```
 
-- Do **not** commit the raw ACS download; Thursday you record its source, year, and hash in the manifest.
+- Write each decision (date, basins, how you read the NRCS report) in `DECISIONS.md` as you make it.
 
 ## Exit ticket
 
-> Paste one row of your `by_group` table (with `n`) and one sentence a non-specialist decision-maker could understand about it.
+> Paste the basin with the largest difference from NRCS, its station count, and one sentence a non-specialist could understand about why it might differ.
 
 ## Before next time (Thu Mar 4)
 
-- **Read (critical):** Goodman and Trehu (2023), "AI audit-washing and accountability."
-- Keep the evaluation set untouched; Thursday you commit thresholds before scoring it.
+- **Read (critical):** Goodman and Tréhu (2022), "AI audit-washing and accountability."
+- **Read (case):** Thompson et al. (2014), *In-Use Emissions Testing of Light-Duty Diesel Vehicles in the United States*, executive summary.
+- **Read (case):** West et al. (2023), "Action needed to make carbon offsets from forest conservation work for climate change mitigation."
+- **Read (case):** CPR News (2025), "'A culture of fear,' outdated equipment and data manipulation. How the Colorado public health lab unraveled."
+- **Supplementary:** Greenfield (2023), The Guardian, "Revealed: more than 90% of rainforest carbon offsets by biggest certifier are worthless."
+- Do not compare your second date yet; Thursday you commit thresholds first.

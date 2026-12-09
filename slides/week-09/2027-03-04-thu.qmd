@@ -7,22 +7,23 @@ subtitle: "Week 9 · Thu March 4, 2027 · Module 3: Assurance"
 
 By the end of class you can:
 
-1. Recognize **audit-washing** in a published "bias audit."
-2. Compare NYC Local Law 144 bias audits (US) with the EU AI Act's conformity assessments (non-US).
-3. Commit thresholds **before** scoring the evaluation set, then compare each group and metric to them.
-4. Wrap the audit in workpapers: a thresholds file, a manifest, and a changelog.
+1. Recognize **audit-washing** (Goodman and Tréhu 2022) in a certification, a test, or a lab's quality record.
+2. Explain how independent road tests exposed Volkswagen's diesel emissions, and what that says about self-certified compliance.
+3. Compare rainforest carbon offsets and Colorado's public health laboratory as cases where verification failed.
+4. Commit thresholds **before** checking a second date, then wrap your snowpack audit in workpapers: a thresholds file, a manifest, and a changelog.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: NYC Local Law 144 bias audits (US) |
-| 10 | Case: the EU AI Act's conformity assessments (non-US) |
-| 10 | Discussion: Goodman and Trehu (2023) |
+| 10 | Case: Volkswagen's diesel emissions and the road tests (US) |
+| 5 | Case: rainforest carbon offsets (non-US) |
+| 5 | Case: Colorado's public health laboratory (local) |
+| 10 | Discussion: Goodman and Tréhu (2022) |
 |  | **Lab, part 2 (45 min): manifest, thresholds, and changelog** |
 | 10 | Write `thresholds.yaml` and commit it first |
-| 15 | Run the audit on the evaluation set: pass, fail, or too few cases |
+| 15 | Run the comparison on the second date: pass, fail, or too few stations |
 | 10 | `manifest.yaml` and `CHANGELOG.md` |
 | 5 | Rerun from a fresh clone |
 | 5 | Commit your work and exit ticket |
@@ -31,125 +32,155 @@ By the end of class you can:
 ## Where we are
 
 - **Module:** M3, Assurance (Weeks 9–10, 12)
-- **Data:** Colorado American Community Survey data (`folktables`)
-- **Pressure → value:** Exemption (audit-washing) → **Oversight (independent verification)**
-- **Genre:** audit (workshop in Week 12)
+- **Hub work:** **verify**
+- **Hub case:** NRCS basin snowpack figures, checked against the Hub's `snowpack` pipeline
+- **Local case:** data manipulation at Colorado's public health laboratory (CPR News 2025)
+- **Pressure → value:** **Exemption (audit-washing)** → Oversight (independent verification)
+- **Genre:** audit (guest and workshop in Week 12)
 - **Piece 3 due:** **Fri Mar 26**; this week builds the "disaggregated audit with a manifest and thresholds"
 
-## US anchor: NYC Local Law 144 bias audits
+## US anchor: Volkswagen's diesel emissions
 
 ::: {.case-us}
-- Requires employers using automated employment decision tools to commission a "bias audit" and publish a summary (Book Ch 8).
-- What it leaves open: who is an adequate auditor, how data are collected, and what happens when an audit finds a problem.
-- Published audits range from serious workpapers to one-page attestations.
-- **Audit-washing** (Goodman and Trehu 2023): the form of oversight without its substance.
-- Prompt: **What three things would a published audit need to show before you trusted it?**
+- Thompson et al. (2014): a West Virginia University team measured nitrogen oxide emissions from light-duty diesel cars **on the road**, not on a lab test cycle.
+- Some cars emitted far more on the road than the US standard allowed; on the official lab test, they passed.
+- Regulators later found software that detected the lab test (a "defeat device").
+- **Audit-washing in hardware:** the certification was real, and it certified the wrong thing.
+- Prompt: **What made the road tests independent? Who paid for them, and who did not?**
 :::
 
 ::: {.notes}
-TODO: verify the effective date and any compliance-rate figures before stating numbers (Book Ch 4 and 8 cite estimates; check primary sources). TODO: show one real published LL144 audit summary (anonymize the employer if appropriate).
+TODO: quote the executive summary's own findings (which vehicles, by how much) before class; do not state figures from memory. TODO: verify the date and form of EPA's notice of violation before mentioning it.
 :::
 
-## Non-US counter-case: EU AI Act conformity assessment
+## Non-US counter-case: rainforest carbon offsets
 
 ::: {.case-nonus}
-- High-risk systems require conformity assessment: internal assessment with technical documentation, or a third-party notified body, depending on category (Book Ch 8).
-- Borrows from EU product-safety practice (technical files, notified bodies, CE marking).
-- Risk: the same vendors selling thin attestations now sell conformity packages.
-- Prompt: **Does a third-party assessor fix the independence problem, or relocate it?**
+- A carbon offset is a certified claim that a project avoided emissions, for example by protecting a forest that would otherwise be cut.
+- West et al. (2023): for many forest-conservation projects, the claimed avoided deforestation was not borne out when compared with a credible counterfactual.
+- Greenfield (2023), The Guardian: an analysis found most rainforest offsets by the biggest certifier were worthless.
+- The certifier's methods, the project's baseline, and the buyer's claim each need verification.
+- Prompt: **Who is the auditor here, who pays them, and who could check their work?**
 :::
 
 ::: {.notes}
-TODO: verify the current application timeline for high-risk obligations as of March 2027.
+Quote West et al.'s own summary of findings; the Guardian headline gives the "more than 90%" figure, cite it as the headline. TODO: check whether the certifier has responded or changed methods since 2023.
+:::
+
+## Local case: Colorado's public health laboratory
+
+::: {.case-local}
+- CPR News (2025): CPR obtained a root cause analysis and a heavily redacted investigative report on data manipulation at the state lab that tests drinking water and food.
+- The manipulation went undetected; the lab lost federal certifications; its former director says she had warned for years about underfunding.
+- A lab's quality-control record **is** an audit trail. When it is falsified, every result downstream inherits the error.
+- Prompt: **Which public datasets did this lab's results feed into, and how would a user of those datasets know?**
+:::
+
+::: {.notes}
+Summary from docs/research/news-cpr-sun.md (CPR-10); check it against the article before class. Byline unconfirmed. Pair with The Colorado Sun (Dec 26, 2024) on the suspension of drinking-water testing at the state chemistry lab. The redacted report is also a Module 2 callback: what the obtained records did and did not show.
 :::
 
 ## Discussion: the critical reading
 
-**Critical:** Goodman and Trehu (2023), "AI audit-washing and accountability"
+**Critical:** Goodman and Tréhu (2022), "AI audit-washing and accountability"
 
-1. Raji et al. (Tuesday) designed an internal audit. Goodman and Trehu worry about audits that credential anything. Which features of today's two cases guard against audit-washing, and which invite it?
-2. Is a thin published audit worse than none? Who benefits from each?
-3. What in your own lab audit could someone use to wash a system? How would you prevent it?
+1. Goodman and Tréhu worry about audits that credential anything. Which features of today's three cases invited audit-washing, and which exposed it?
+2. Is a thin certification worse than none? Who benefits from each?
+3. The Hub's 2026-06-22 QA audit found a reconciliation that its documentation called done but that was stubbed. Is that audit-washing, or an honest error? What is the difference?
 
 ::: {.notes}
-Pairs on prompt 1 (5 min), then whole class.
+Pairs on prompt 1 (5 min), then whole class. The Hub audit is at `audits/qa/2026-06-22-qa-audit.md` in the Hub repository.
 :::
 
 ## Lab goal, part 2
 
-- **Part 1 (Tuesday):** metrics by intersectional group on the development set, with `n`.
-- **Part 2 (today):** thresholds committed **before** the evaluation run; then the run, a manifest, and a changelog.
-- **Checkpoint 0:** Tuesday's `audit.py` is pushed, and the evaluation set has not been scored yet.
+- **Part 1 (Tuesday):** our basin percent of normal vs. NRCS's, on one date, by basin, network, and decade.
+- **Part 2 (today):** thresholds committed **before** the second date; then the comparison, a manifest, and a changelog.
+- **Handout:** [Lab, Week 9](../../handouts/labs/lab-week-09.qmd)
+- **Checkpoint 0:** Tuesday's `reconcile.py` and `diff.csv` are pushed; the second date has not been compared yet.
 
 ## Thresholds first {.smaller .scrollable}
 
-1. Write `thresholds.yaml` and **commit it before anything else**: which metric gaps count as a finding, each with a one-line reason and who would set it in practice.
-2. Set the **minimum group size** below which you report "too few cases to say."
-3. **Checkpoint 1:** `git log` shows `thresholds.yaml` committed before any evaluation results.
+1. Write `thresholds.yaml` and **commit it before anything else**: how many points of difference count as a finding, each with a one-line reason and who would set it in practice.
+2. Set the **minimum station count** below which a basin is "too few stations to say."
+3. **Checkpoint 1:** `git log` shows `thresholds.yaml` committed before any second-date results.
 
 ```yaml
 # thresholds.yaml
-demographic_parity_difference: {warn: 0.05, fail: 0.10}
-equalized_odds_difference:     {warn: 0.05, fail: 0.10}
-min_group_n: TODO
-notes: "Illustrative values from Book Ch 8; justify your own."
+basin_pct_points: {warn: 5, fail: 10}
+min_stations_per_basin: TODO
+notes: "The Hub's reconcile_basin_pct_normal uses 10 points by default; justify your own."
 ```
 
 ::: {.notes}
-Thresholds are a policy choice; in Piece 3, say who would set them in practice.
+The 10-point default is `tol_points=10.0` in `pipelines/snowpack/src/snowpack/audit.py`; its docstring explains why it is looser than the streamflow check (methods and the normals baseline differ). Thresholds are a policy choice; in Piece 3, say who would set them in practice.
 :::
 
-## Run the audit on the evaluation set {.smaller .scrollable}
+## Run the comparison on the second date {.smaller .scrollable}
 
-1. Run the audit on the evaluation set; compare each group and metric to your thresholds: **pass, fail, or too few cases to say**.
-2. Compute demographic parity difference and equalized odds difference; explain in a sentence why they can disagree.
-3. Save the by-group results as CSV.
-4. **Checkpoint 2:** a results CSV with `n` and a pass/fail/too-few column.
+1. Rerun Tuesday's code with the second date; compare each basin with your thresholds: **pass, fail, or too few stations to say**.
+2. Add a `verdict` column; save the results as CSV.
+3. **Checkpoint 2:** a results CSV with station counts and a verdict for every basin.
+
+```python
+import yaml
+
+t = yaml.safe_load(open("thresholds.yaml"))
+def verdict(row):
+    if row["stations"] < t["min_stations_per_basin"]:
+        return "too few stations"
+    gap = abs(row["points"])
+    return "fail" if gap > t["basin_pct_points"]["fail"] else (
+           "warn" if gap > t["basin_pct_points"]["warn"] else "pass")
+diff["verdict"] = diff.apply(verdict, axis=1)
+```
 
 ## Workpapers: manifest and changelog {.smaller .scrollable}
 
-1. `manifest.yaml`: data source and vintage (survey year), task, model and parameters, random seed, library versions, date, analyst.
-2. `CHANGELOG.md`: a dated entry for this run: inputs, findings (which metrics fail), decisions. Every later change to data, code, or thresholds gets a new entry.
-3. **Checkpoint 3:** rerunning the audit from a fresh clone produces the same numbers.
+1. `manifest.yaml`: the Hub commit (`git rev-parse HEAD`), the pipeline command you ran, `retrieved_at` from `data/processed/provenance.csv`, the target dates, the NRCS report (title, date, URL, retrieval date), the normals baseline (1991–2020), the hash of `uv.lock`, the date, and the analyst.
+2. `CHANGELOG.md`: a dated entry for this run, in the Hub's style ("Keep a Changelog," as in the Hub's own `CHANGELOG.md`): inputs, findings, decisions. Every later change to data, code, or thresholds gets a new entry.
+3. **Checkpoint 3:** rerunning from a fresh clone of your fork, at the commit in your manifest, gives the same table.
 
 ::: {.notes}
-Book Ch 8's manifest example audits COMPAS; adapt its fields to the folktables task.
+A live pull on a later day can change the numbers (NRCS revises data, and the pipeline rebuilds full history). Record that in the changelog rather than hiding it; the Hub's monthly refresh notes the same behavior (`.github/workflows/README.md`).
 :::
 
 ## Checkpoints
 
-- [ ] `thresholds.yaml` committed before the evaluation results file
-- [ ] By-group results on the evaluation set, with `n`, as CSV
-- [ ] Manifest records library versions and the seed
+- [ ] `thresholds.yaml` committed before the second-date results
+- [ ] Results by basin on the second date, with station counts and verdicts, as CSV
+- [ ] Manifest records the Hub commit, the dates, and the NRCS report
 - [ ] Changelog entry for this run
-- [ ] A fresh clone reproduces the numbers
+- [ ] A fresh clone reproduces the table
 
 ## Common pitfalls
 
 - Thresholds chosen after seeing the numbers.
-- Treating demographic parity and equalized odds as interchangeable; they can disagree, and that is information.
-- A manifest with no library versions; a rerun next year will not match.
-- Committing the raw ACS download; record its source, year, and hash instead.
+- A manifest with no Hub commit; a rerun next month will not match and you will not know why.
+- Calling a basin "fail" when it has one station.
+- Copying NRCS figures without recording which report and which date.
 
 ## Commit your work {.smaller .scrollable}
 
 ```bash
 git add labs/week-09/
-git commit -m "week 09: thresholds, evaluation run, manifest, changelog"
+git commit -m "week 09: thresholds, second-date comparison, manifest, changelog"
 git push
 ```
 
 ## Exit ticket
 
-> Paste one threshold with its reason, and one group-and-metric result that failed it (or say none did).
+> Paste one threshold with its reason, and one basin that failed it on the second date (or say none did).
 
 ## Before next time (Tue Mar 9)
 
 - **Read:** Book Ch 10.
-- **Read (framing):** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996) on normalization of deviance.
+- **Read (framing):** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996), *The Challenger Launch Decision*, selections.
+- **Read (case):** Hanna-Attisha et al. (2016), "Elevated blood lead levels in children associated with the Flint drinking water crisis."
+- **Read (case):** O'Connor (2002), *Report of the Walkerton Inquiry, Part One*, summary.
 - **Supplementary:** Keegan (2026), Case 2.
 - **Post your reading response** (about 150 words) before class.
-- Install `pytest`; make sure your audit repository is pushed to GitHub.
+- Make sure your Hub fork is pushed to GitHub and `uv run pytest` passes in `pipelines/snowpack`.
 
 ::: {.notes}
 TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.

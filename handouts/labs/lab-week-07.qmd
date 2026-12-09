@@ -1,12 +1,12 @@
 ---
-title: "Lab, Week 7: From released PDFs to a table"
+title: "Lab, Week 7: From CORA responses to a documented table"
 subtitle: "Part 1: Tuesday, February 16 · Part 2: Thursday, February 18, 2027 · Module 2: Law · Book Ch 4, Ch 7"
-description: "Extract tables and text from records Boulder County released through its Public Records Archive (part 1), then log the CORA exemptions cited and draft a remedy and escalation ledger (part 2)."
+description: "Extract tables and text from the responses to the class's CORA requests (part 1); then write a data dictionary and a provenance file for your table, modeled on the Hub's, and log the CORA exemptions cited (part 2)."
 ---
 
 ## Goal
 
-Turn records the county released through its Public Records Archive into a table you can analyze, and turn the county's redactions and withholdings into evidence. By the end of the week you have Piece 2's extraction notebook, plus an exemptions log and a first draft of a remedy and escalation ledger you can draw on in your testimony.
+Turn the responses to the class's CORA requests into a table that someone else can trust and reuse. The class filed its requests by Friday, January 29, so the responses should be in by about February 12. The request and response metadata (dates, outcomes, exemptions cited, fees) is data too. By Thursday you have Piece 2's extraction notebook, a data dictionary and a provenance file modeled on the Hub's, and a log of every exemption the water bodies cited.
 
 Each meeting opens with about 30 minutes of seminar; the lab is the remaining 45 minutes.
 
@@ -16,62 +16,71 @@ Seminar that day: oversight as remedy.
 
 ### Before part 1
 
-- Read the Book Ch 7 (law) tutorial on going from a county PDF to a table.
-- Put the released records you chose (and any supplementary county records) in `labs/week-07/data/raw/`. Do not edit them.
-- Install the PDF library the tutorial uses: `pip install pdfplumber`.
+- Read Book Ch 4 (oversight).
+- Read Hoge Raad der Nederlanden (2019), the *Urgenda* decision of the Supreme Court of the Netherlands, selections. Bauer (2004), selections, is supplementary.
+- Re-read the Book Ch 7 tutorial, part 2, "From a county PDF to a table."
+- Get the responses to the class's CORA requests. The instructor will announce where they are posted. Put the files you will use in `labs/week-07/data/original/`, and do not edit them.
+- Install the PDF library the tutorial uses: `pip install pdfplumber` (or `uv add pdfplumber` in a `uv` project).
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 7 tutorial)
+### Steps (Book Ch 7 tutorial, part 2)
 
 1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can confirm they have the same documents.
-2. **Try the text layer first.** Born-digital PDFs have one; open them with `pdfplumber` and extract text and tables.
-3. **Only if a file is a scan,** use OCR as the tutorial describes, and note in your table which rows came from OCR.
-4. **Build one table** in which every row records its source file and page. Parse dates and amounts in code.
-5. **Spot-check ten rows** against the PDFs by hand, and record the result.
+2. **Build the request table first.** One row per class request: the water body, the records requested, the date filed, the date of each reply, any extension, the outcome (records released, partly released, denied, no records), the fees, and the exemptions cited. Count working days from filing to response. Agencies typically have 3 working days and can extend by up to 7 more.
+3. **Try the text layer first.** Born-digital PDFs have one; open them with `pdfplumber` and extract text and tables. Read spreadsheets with every column as text first.
+4. **Use OCR only if a file is a scan,** as the tutorial describes, and mark which rows came from OCR.
+5. **Build one records table** in which every row records its source file and page (or sheet). Parse dates and amounts in code. If the records name structures or water rights, add a `wdid` column so the table joins to your Week 6 water-rights table.
+6. **Spot-check ten rows** against the original files by hand, and record the result.
 
-Commit and push the notebook, the table, and the hashes before you leave.
+If a response has not arrived, work with the request table and the responses that have. Record the missing response as a row; a late answer is a finding.
 
-## Part 2 (Thursday, February 18): exemptions and a remedy ledger
+Commit and push the notebook, the tables, and the hashes before you leave.
+
+## Part 2 (Thursday, February 18): document the table, and log the exemptions
 
 Seminar that day: critique: who practices public interest law.
 
 ### Before part 2
 
-- Read Book Ch 4 (exemption and oversight) on remedy and escalation.
 - Read Nielsen and Albiston (2006), "The organization of public interest practice."
+- Read the case: Herrick (2026), on the Boulder County wildfire that ignited during Xcel's power restoration.
+- In the Hub, read `docs/reference/DATA-DICTIONARY.md` and one pipeline's `docs/data-dictionary.md` (for example, `pipelines/snowpack/docs/data-dictionary.md`).
 
-### 6. Log the CORA exemptions cited
+### 7. A data dictionary, modeled on the Hub's
 
-Make `exemptions.csv` with one row per redaction or withholding: document, page (if any), the ground cited **verbatim**, and the kind of record. Then count: which grounds are cited most, for which kinds of records? Use your tracker to compare across the archived requests you logged. If a request was closed without records, log that as a row too, with dates.
+Write `labs/week-07/DATA-DICTIONARY.md` for your records table and your request table. Follow the Hub's form:
 
-### 7. Draft the remedy and escalation ledger (Book Ch 4)
+- **At the top:** the file, the **grain** (what one row is), the source and provenance, the license or terms, the sensitivity, and the update cadence.
+- **One entry per column,** as in the Hub's `DATA-DICTIONARY.md` table: variable, type, units or vocabulary, allowed values, description, and missingness. Use the pipeline dictionaries' **Known caveat** notes where a column needs a warning.
+- **Known issues and caveats:** what the table supports and what it does not. Say plainly that missing is not zero, and which rows came from OCR.
 
-For each gap (each thing withheld, redacted, or never answered), record:
+### 8. A provenance file, modeled on the Hub's
 
-- what you could not learn;
-- the remedy or escalation path that exists (a new request to the custodian, review by a court, a question to the Board of County Commissioners in public comment, a request to another office);
-- **who holds it** (a named office or body); and
-- what it would cost in time and money.
+Write `labs/week-07/provenance.csv` with the columns of the Hub's per-pipeline `provenance.csv`: `source`, `vintage`, `source_url`, `retrieved_at`, `sha256`, `extraction_quality` (`clean`, `caveats`, or `degraded`), `extraction_notes`, `parser_module`, and `source_license`. One row per response file. For a CORA response, `source` names the water body and the request, and `source_url` (or the extraction notes) says how the file was delivered.
 
-You document these paths; you do not pursue them.
+### 9. Log the CORA exemptions cited
+
+Make `labs/week-07/exemptions.csv` with one row per redaction or withholding: the request, the document, the page (if any), the ground cited **word for word**, the statute section cited, and the kind of record. If a request was denied or closed without records, log that as a row too, with its dates. Then count: which grounds are cited most, by which bodies, and for which kinds of records?
 
 ## Deliverable
 
 Commit and push by the end of the day on Thursday:
 
-- `labs/week-07/extract.ipynb`, the output table in `data/clean/`, and a file of hashes (part 1)
-- `labs/week-07/exemptions.csv` (part 2)
-- `labs/week-07/remedy-ledger.csv` (or `.yaml`) (part 2)
+- `labs/week-07/extract.ipynb`, the request table and the records table in `data/processed/`, and a file of hashes (part 1)
+- `labs/week-07/DATA-DICTIONARY.md` and `labs/week-07/provenance.csv` (part 2)
+- `labs/week-07/exemptions.csv` and your counts (part 2)
 
-Do not commit personal information about private individuals that appears in released records. Labs are graded complete or incomplete.
+Do not commit personal information about private individuals that appears in the records. Labs are graded complete or incomplete.
 
 ## Checkpoints
 
-- [ ] Part 1: every row of your table traces to a file and page.
+- [ ] Part 1: every class request has a row in the request table, with its dates, outcome, and fees.
+- [ ] Part 1: every row of your records table traces to a file and page.
 - [ ] Part 1: your ten-row spot check is recorded.
-- [ ] Part 2: every redaction or withholding is in `exemptions.csv` with the verbatim ground.
-- [ ] Part 2: every gap in the remedy ledger names who holds the next step.
+- [ ] Part 2: your data dictionary states the grain and documents every column.
+- [ ] Part 2: `provenance.csv` has a `sha256` for every response file.
+- [ ] Part 2: every redaction or withholding is in `exemptions.csv` with the ground cited word for word.
 
 ## Connects to
 
-[Piece 2](../piece-2-law.qmd). Next Tuesday (February 23) is the testimony seminar followed by the studio for Piece 2; Thursday, February 25, is the Midsemester Reading Day, so that Tuesday studio is your only one. Bring a one-paragraph draft of what you will ask the hearing body to do.
+[Piece 2](../piece-2-law.qmd), which documents water-rights records plus these CORA responses as a table. Next Tuesday (February 23) is the testimony seminar, with a guest, followed by the studio for Piece 2. Thursday, February 25, is the Midsemester Reading Day, so that Tuesday studio is your only one. Piece 2 is due **Friday, February 26**. Before Tuesday, read Book Ch 17, the U.S. House Committee on Oversight and Government Reform (2016) hearing, testimony of LeeAnne Walters, Nixon (2011), selections, and Watt-Cloutier (2005), summary, and post your reading response. Bring a one-paragraph draft of what you will ask the hearing body to do.

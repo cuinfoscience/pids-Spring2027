@@ -8,7 +8,7 @@ Your grade in this course comes from a portfolio you build across the term, plus
 
 | Component | Weight | Due |
 |---|---|---|
-| Participation (including book contributions) | 15% | Throughout |
+| Participation (including Hub contributions) | 15% | Throughout |
 | Piece 1: Journalism / Op-ed | 15% | Fri Feb 5, 11:59 pm |
 | Piece 2: Law / Testimony | 15% | Fri Feb 26, 11:59 pm |
 | Piece 3: Assurance / Audit | 15% | Fri Mar 26, 11:59 pm |
@@ -17,17 +17,17 @@ Your grade in this course comes from a portfolio you build across the term, plus
 
 All deadlines are 11:59 p.m. Mountain Time.
 
-Participation includes [reading responses](reading-responses.qmd) posted before each Tuesday's class (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and required contributions to the course textbook (see [Book contributions](book-contributions.qmd)). Graduate students (INFO 5871) also submit a [major revision of a chapter](graduate-chapter-revision.qmd) of the textbook.
+Participation includes [reading responses](reading-responses.qmd) posted before each Tuesday's class (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and required pull requests to the Colorado Environmental Data Hub (see [Hub contributions](hub-contributions.qmd)). Graduate students (INFO 5871) also submit a [major revision of a chapter](graduate-chapter-revision.qmd) of the textbook.
 
 ## The logic of the portfolio
 
-Each three-week module borrows one profession's methods (journalism, law, assurance, planning), and each module ends in a portfolio piece that does two things a working professional in that lineage would do: build evidence that someone else can check, and carry that evidence to a named audience in the genre that audience reads. Each module brings a new case, so you build range across the term; the final project lets you go deep on one.
+Each three-week module borrows one profession's methods (journalism, law, assurance, planning), and each module ends in a portfolio piece that does two things a working professional in that lineage would do: build evidence that someone else can check, and carry that evidence to a named audience in the genre that audience reads. One real project runs under all four: the **Colorado Environmental Data Hub** ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)). Every piece's technical artifact uses the Hub's data, and each module adds one kind of work on it: you **collect** in journalism, **document** in law, **verify** in assurance, and **sustain** in planning. The final project **applies** it to a public interest task. Each module also brings new environmental cases, so you build range across the term while you go deep on one shared project.
 
 ## The weekly rhythm
 
-Every class meeting is a hybrid: about 30 minutes of **seminar**, then about 45 minutes of **lab**. Tuesday's seminar takes up the week's framing reading, and your [reading response](reading-responses.qmd) is due before it; Thursday's seminar takes up the critical reading and the week's cases. Each lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs build most of each piece's technical artifact.
+Every class meeting is a hybrid: about 30 minutes of **seminar**, then about 45 minutes of **lab** on the Hub. Tuesday's seminar takes up the week's framing reading, and your [reading response](reading-responses.qmd) is due before it; Thursday's seminar takes up the critical reading and the week's cases. Each lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs build most of each piece's technical artifact.
 
-The last week of each module turns to the piece. Tuesday's lab time becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for it. In Week 8 the Piece 2 studio follows Tuesday's seminar, because Thursday is the Midsemester Reading Day. Each piece is due on the Friday of that week.
+The last week of each module turns to the piece. Tuesday's seminar is a guest lecture by a practitioner of the module's genre, Tuesday's lab time becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for it. In Week 8 the Piece 2 studio follows Tuesday's seminar, because Thursday is the Midsemester Reading Day. Each piece is due on the Friday of that week.
 
 ## What every piece contains
 
@@ -41,6 +41,7 @@ A reproducible notebook or small repository that a classmate can clone and run. 
 - Data that you are allowed to redistribute is committed (or fetched by code that is committed). Data you are not allowed to redistribute is described, with instructions for getting it.
 - The raw data is never edited by hand. Every change from raw to analysis-ready happens in code.
 - A classmate starting from a fresh clone gets your numbers.
+- When you use Hub data, record which pipeline or catalog entry it came from, the Hub commit you used (`git rev-parse HEAD` in your fork), and the date you ran the pipeline. Pipelines in live mode return data that changes over time.
 
 ### Public text
 
@@ -87,7 +88,7 @@ Without an approved excuse, a late portfolio piece or final project loses one le
 
 Generative AI tools are part of contemporary data science practice. You may use them in this course for exploratory purposes, such as brainstorming, understanding unfamiliar library documentation, or getting unstuck on syntax, within these limits:
 
-- **Disclose every use in the piece's README.** End each piece's README with an AI-use disclosure that names the tool and what you used it for (for example, "Claude, to explain a `pandas` error message"; "GitHub Copilot, to autocomplete plotting code"). If you used no tool, say "None."
+- **Disclose every use in the piece's README** (for a pull request to the Hub, in the pull request description). End each piece's README with an AI-use disclosure that names the tool and what you used it for (for example, "Claude, to explain a `pandas` error message"; "GitHub Copilot, to autocomplete plotting code"). If you used no tool, say "None."
 - **Do not use AI for the primary analytical or argumentative content.** The finding, the argument of your public text, and your reasoning must be your own. Using a tool to fix grammar in a sentence you wrote is different from using it to write the sentence.
 - **Submit only code you wrote and can explain.** You are responsible for every line. The instructor may ask you to walk through any part of your artifact and say why it is correct.
 
@@ -95,7 +96,7 @@ Undisclosed AI use in submitted work is academic misconduct. Never cite a source
 
 ## The final project
 
-The final project takes one of your four pieces further: you **deepen** the analysis and **recast** it in a different genre. Its rubric is to be decided. See the [final project handout](../final-project.qmd).
+The final project takes one of your four pieces further: you **deepen** the analysis and **recast** it in a different genre, and so **apply** the Hub to a public interest task. Its rubric is to be decided. See the [final project handout](../final-project.qmd).
 
 ## Where to find each piece's sheet
 

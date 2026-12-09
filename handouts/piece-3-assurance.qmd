@@ -1,12 +1,13 @@
 ---
 title: "Piece 3: Assurance"
 subtitle: "Disaggregated audit plus a written audit of 1,000–2,000 words. Due Fri Mar 26, 2027, 11:59 pm"
-description: "Assignment sheet for Portfolio Piece 3: a disaggregated audit with a manifest and thresholds, written up as an audit of 1,000–2,000 words for a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations."
+description: "Assignment sheet for Portfolio Piece 3: audit an agency's data product with Hub data in a disaggregated audit with a manifest and thresholds, written up as an audit of 1,000–2,000 words for a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations."
 ---
 
 | | |
 |---|---|
 | **Module** | 3: Assurance, meaning accounting and engineering (Weeks 9, 10, and 12) |
+| **Hub work** | Verify |
 | **Pressure → value** | Exemption through audit-washing → oversight through independent verification, testing, and incident learning |
 | **Genre** | Audit (1,000–2,000 words) for a named body that can act |
 | **Weight** | 15% of the course grade |
@@ -16,17 +17,30 @@ Spring break (March 15–19) falls in the middle of this module on purpose: you 
 
 ## The question
 
-"We had it audited" can be accountability, or it can be theater. Accounting learned this the hard way: independence, standards, workpapers, and disclosure exist because audits without them failed the public. Engineering adds a second discipline: tests that run every time, incidents that get reviewed, and a duty to the public that outranks the client. An algorithmic audit that cannot be rerun, has no stated thresholds, and records no changes is audit-washing.
+"We had it checked" can be accountability, or it can be theater. Accounting learned this the hard way: independence, standards, workpapers, and disclosure exist because audits without them failed the public. Engineering adds a second discipline: tests that run every time, incidents that get reviewed, and a duty to the public that outranks the client. Volkswagen's diesel cars passed their official emissions tests; independent road tests showed what the official tests missed. A check that cannot be rerun, has no stated thresholds, and records no changes is audit-washing.
 
-In this piece you work like an auditor. You run a **disaggregated audit** of a model trained on Colorado data, wrap it in the **scaffolding that makes it verifiable** (a manifest and thresholds), and write it up as an **audit**: a public document that states what you examined, against what criteria, what you found, what you conclude, and what a named body that can act should do about it.
+The Hub has its own lesson here. Its 2026-06-22 quality audit (`audits/qa/2026-06-22-qa-audit.md`) found that the reservoir pipeline's reconciliation was stubbed and failing while its documentation called it done, and that its output had impossible values and a bug that turned real zeros into missing values. The audit said so in public, dated, with evidence.
+
+In this piece you work like an auditor, and your Hub work is to **verify**. You audit an **agency's data product**, such as a basin snowpack report or a drought declaration, with Hub data. You run a **disaggregated audit**, wrap it in the **scaffolding that makes it verifiable** (a manifest and thresholds), and write it up as an **audit**: a public document that states what you examined, against what criteria, what you found, what you conclude, and what a named body that can act should do about it.
 
 ## Cases
 
-- **Anchors:** NYC Local Law 144 bias audits (US); a disaggregated audit of a model trained on Colorado American Community Survey data, via `folktables`.
-- **Counter-cases:** the EU AI Act's conformity assessments; Canada's Directive on Automated Decision-Making; worker observatories such as Worker Info Exchange (UK) (Keegan 2026, Case 2).
-- **Local case:** the Colorado AI Act and Colorado's procurement of automated decision systems. The Colorado AI Act (SB 24-205) was repealed and reenacted as SB 26-189, signed May 14, 2026 and effective January 1, 2027: a narrower disclosure law for automated decision-making technology.
+- **Anchors:** Volkswagen's diesel emissions and the independent road tests that exposed them (US); the Flint water crisis (US); Public Lab and civic monitoring after the 2010 Gulf oil spill (US).
+- **Counter-cases:** the verification of rainforest carbon offsets; the Walkerton, Ontario, water contamination and its public inquiry (Canada); Safecast's radiation monitoring after Fukushima (Japan).
+- **Local cases:** data manipulation at Colorado's public health laboratory; residents' own tap-water testing in Cañon City.
+- **Hub case:** an agency's data product, audited with Hub data. The Hub's own quality audits in `audits/qa/` are the model.
 
-Check the law's current status on the Colorado General Assembly's site before you cite it, and cite the version you checked, with the date.
+## What you audit
+
+Choose one agency data product that Hub data can check. The instructor will post a list of products you may audit: for example, an NRCS basin snowpack report or a state drought declaration. You may also audit a product that is not on the list, if Hub data can check it and you can name a body that can act on your audit.
+
+<!-- TODO: verify with instructor. Post the list of agency data products for
+Piece 3, and confirm that the Hub's data can check each one (course design,
+Section 9). -->
+
+Some Hub tools help. The snowpack pipeline computes basin snow water equivalent as a percent of normal (`audit.basin_percent_normal` in `pipelines/snowpack/src/snowpack/audit.py`), and `audit.reconcile_basin_pct_normal` compares it with the figures you read off an NRCS basin report for the same date. Its default tolerance is 10 percentage points. That default is not your criterion: you set your own thresholds, and you say why.
+
+Audit your evidence before you audit the agency. Read the caveats in your pipeline's `README.md`, and check the Hub data you rely on for impossible values and for missing values that look like zeros. If you use the reservoir pipeline, check whether the problems in the 2026-06-22 audit have been fixed, and say what you found. A problem you find in the Hub is a finding too: report it, and consider an issue or a pull request (see [Hub contributions](common/hub-contributions.qmd)).
 
 ## What you submit
 
@@ -36,22 +50,20 @@ A piece is a **technical artifact** plus a **public text**. Both go in `piece-3/
 
 A small, self-contained audit pipeline (Book Ch 8, accounting and auditing) with:
 
-1. **A disaggregated audit** using `fairlearn` and `scikit-learn` on a Colorado `folktables` task: performance and error metrics by group, including at least one intersectional breakdown, with group sizes reported so small cells are visible.
-2. **A manifest** (`manifest.yaml`) recording the data source and vintage, the task, the model, the random seed, and the library versions.
-3. **Thresholds** (`thresholds.yaml`) stating, before you look at the evaluation results, what disparity would count as a finding, and why. These are the criteria your written audit applies.
+1. **A disaggregated audit.** Reconcile the agency's product against Hub data: recompute the product's numbers (or the parts you can) and compare them with what the agency published. Break the differences down by the groups that matter for the product: for example, by basin, by network (SNOTEL or snow course), and by decade. Report the count behind each figure (for example, the number of stations reporting in each basin), so small cells are visible.
+2. **A manifest** (`manifest.yaml`) recording the agency product and its date or version, the Hub pipeline and the Hub commit you ran, the data vintage (from the pipeline's `provenance.csv`), any random seed, and the library versions.
+3. **Thresholds** (`thresholds.yaml`) stating, before you look at the comparison, what difference would count as a finding, and why. These are the criteria your written audit applies.
 
-The labs add more: a changelog (Week 9), and tests, continuous integration, and a post-incident review (Week 10, Book Ch 10, engineering). Keep them if you built them; they are not required parts of the piece, but they make your audit easier to trust.
-
-You may substitute another Colorado dataset or system for the `folktables` task if you clear it with the instructor by Thursday, March 11 (part 2 of the Week 10 lab).
+The labs add more: a changelog (Week 9), and shape, range, and regression tests, continuous integration, and a post-incident review of one of the Hub's quality audits (Week 10, Book Ch 10, engineering). Keep them if you built them; they are not required parts of the piece, but they make your audit easier to trust.
 
 ### Public text: the audit
 
-A **written audit of 1,000–2,000 words** for a **named body that can act** on your findings: for example, a legislative committee, an agency, a task force, an oversight board, or the office that procures the system. Name the body and say why it is the right one: what power it has over the system you audited. The audit has five parts (Book Ch 8 on the audit, and Ch 15 on writing for a named body):
+A **written audit of 1,000–2,000 words** for a **named body that can act** on your findings: for example, the agency that publishes the product, a board or committee that oversees it, or a body that relies on it to make decisions. Name the body and say why it is the right one: what power it has over the product you audited. The Hub's quality audits in `audits/qa/` show one way to lay out scope, checklists, a verdict for each item, and the evidence behind it. The audit has five parts (Book Ch 8 on the audit, and Ch 15 on writing for a named body):
 
-1. **Scope and criteria.** What you audited (the system, the data, the period) and what you did not. The criteria you audited against: your thresholds, and where each comes from (a statute, a standard, a procurement requirement, or your own stated reasoning). Say who you are and what your relationship is to the system, because independence is part of what makes an audit credible.
-2. **Methods.** How you tested the system against the criteria, what evidence you used, and what you could not test. Link to the artifact and its manifest so a reader can rerun your work.
-3. **Findings.** For each finding, the criterion, what you found, and why it matters, with figures or tables a non-specialist can read and with group sizes shown. Say what the audit does not show as plainly as what it does.
-4. **An overall opinion.** One clear judgment on the system as a whole against your criteria. Accounting's audit opinions are a model: the system meets the criteria; it meets them except for stated exceptions; it does not meet them; or the evidence was not enough to form an opinion. Choose one and justify it from your findings.
+1. **Scope and criteria.** What you audited (the product, the data, the period) and what you did not. The criteria you audited against: your thresholds, and where each comes from (a statute, a standard, the agency's own stated method, or your own stated reasoning). Say who you are and what your relationship is to the product, because independence is part of what makes an audit credible.
+2. **Methods.** How you tested the product against the criteria, what evidence you used, and what you could not test. Say what the Hub data can and cannot check. Link to the artifact and its manifest so a reader can rerun your work.
+3. **Findings.** For each finding, the criterion, what you found, and why it matters, with figures or tables a non-specialist can read and with counts shown. Say what the audit does not show as plainly as what it does.
+4. **An overall opinion.** One clear judgment on the product as a whole against your criteria. Accounting's audit opinions are a model: the product meets the criteria; it meets them except for stated exceptions; it does not meet them; or the evidence was not enough to form an opinion. Choose one and justify it from your findings.
 5. **Recommendations.** Specific actions the named body can take, each tied to a finding.
 
 A real audit also gives the audited party a chance to respond. You do not need to obtain a response, but you may say whom the body should ask to respond, and to what.
@@ -66,25 +78,26 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 
 | When | In class | Book | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Mar 2 | Seminar: Accounting's public interest mandate, and audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 1 | Ch 8 | Reading response on Raji et al. (2020) posted. Model trained; metrics by intersectional group computed on a development split. |
-| **Thu Mar 4** | Seminar: Critique: audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 2 | Ch 8 tutorial | Read Goodman and Trehu (2023). Thresholds committed before evaluation results; manifest and changelog committed. Picked the body you might address. |
-| Tue Mar 9 | Seminar: Engineering's duty to the public. [Lab: test the audit](labs/lab-week-10.qmd), part 1 | Ch 10 | Reading response posted. Shape, range, and regression tests pass; deliberate bug caught. |
-| **Thu Mar 11** | Seminar: Procurement as governance. [Lab: test the audit](labs/lab-week-10.qmd), part 2 | Ch 12 | Read Miceli, Posada, and Yang (2022). Continuous integration green; post-incident review written. Noted what a procurement clause could require of a vendor's audit. Any substitute dataset cleared with the instructor. |
+| Tue Mar 2 | Seminar: Accounting's public interest mandate, and audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 1 | Ch 8 | Reading response on Raji et al. (2020) posted. Reconciled a Hub pipeline against its agency source; broke the differences down by basin, network, and decade. Chose the product you will audit. |
+| **Thu Mar 4** | Seminar: Critique: audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 2 | Hub: `audits/qa/` | Read Goodman and Tréhu (2022). Thresholds committed before you look at the comparison; manifest and changelog committed. Picked the body you might address. |
+| Tue Mar 9 | Seminar: Engineering's duty to the public. [Lab: test the audit](labs/lab-week-10.qmd), part 1 | Ch 10 | Reading response posted. Shape, range, and regression tests pass; impossible values screened; deliberate bug caught. |
+| **Thu Mar 11** | Seminar: Counter-records and civic technoscience. [Lab: test the audit](labs/lab-week-10.qmd), part 2 | Ch 12 | Read Miceli, Posada, and Yang (2022). Continuous integration green; post-incident review of a Hub quality audit written. Any product not on the list cleared with the instructor. |
 | Mar 15–19 | Spring Break: no class | | Rest. If you work, draft your scope and criteria. |
-| Tue Mar 23 | Seminar: The audit. Workshop: draft the scope, criteria, and opinion of your Piece 3 audit | Ch 8 (the audit), Ch 15 | Reading response posted. Body named; scope, criteria, and overall opinion drafted. |
+| Tue Mar 23 | Seminar: The audit, with a guest. Workshop: draft the scope, criteria, and opinion of your Piece 3 audit | Ch 8 (the audit), Ch 15 | Reading response posted. Body named; scope, criteria, and overall opinion drafted. |
 | **Thu Mar 25** | Studio: Piece 3 (full meeting) | | Full draft of the audit; artifact runs from a fresh clone. |
 | **Fri Mar 26** | | | **Submit by 11:59 pm.** |
 
 ## Submission checklist
 
 - [ ] `piece-3/README.md` says what to install, what to run, and what you will see, and ends with an AI-use disclosure.
-- [ ] The audit reports metrics by group, at least one intersectional breakdown, and group sizes.
-- [ ] `manifest.yaml` and `thresholds.yaml` are committed, and the thresholds were set before you looked at the evaluation results (your commit history shows when).
+- [ ] The audit names the agency product and its date or version, and reconciles it against Hub data.
+- [ ] The differences are broken down by at least one grouping (for example, basin, network, or decade), with counts reported.
+- [ ] `manifest.yaml` and `thresholds.yaml` are committed, and the thresholds were set before you looked at the comparison (your commit history shows when).
+- [ ] You checked the Hub data you rely on, and you report any problems you found in it.
 - [ ] The artifact runs from a fresh clone.
 - [ ] `public-text.md` holds an audit of 1,000–2,000 words, addressed to a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations.
 - [ ] Every finding states its criterion, and the overall opinion follows from the findings.
 - [ ] Every recommendation ties to a finding and is something the named body can do.
-- [ ] Any claim about the Colorado AI Act cites the version you checked, with the date.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-3/` at your final commit.
 
 ## Rubric
