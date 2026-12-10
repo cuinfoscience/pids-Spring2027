@@ -132,7 +132,7 @@
 
 \section{Course Description}
 
-Data-driven systems are increasingly found in housing, labor, policing, public health, elections, and the environment. But access to the data and infrastructures needed to scrutinize these systems is narrowing. This course asks how democratic societies can observe, audit, and hold accountable the data-intensive systems that now mediate public life, and what data scientists can do about it. We take up these questions in one domain: the \textbf{environment}. Every reading, case, and lab is about environmental data (water, air, snow, climate, and land), the public's stake in it, and the work of rescuing, liberating, and sustaining it.
+Data-driven systems are increasingly found in housing, labor, policing, public health, elections, and the environment. But access to the data and infrastructures needed to scrutinize these systems is narrowing. This course asks how democratic societies can observe, audit, and hold accountable the data-intensive systems that now mediate public life, and what data scientists can do about it. We take up these questions in one domain: the \textbf{environment}. Every case and lab, and most readings, are about environmental data (water, air, snow, climate, and land), the public's stake in it, and the work of rescuing, liberating, and sustaining it.
 
 We treat ``the public interest'' as a contested and partial project, not a settled field. Each week pairs scholarly readings with recent reporting, much of it from Colorado newsrooms. The course opens with two first moves of public interest data work: \textit{data rescue} (copying public data before it disappears) and \textit{data liberation} (turning data that is technically public into data that people can use). The course is built on the framework of \textit{public interest data infrastructuring}. Three \textit{pressures} narrow the public's capacity to see and govern: \textit{enclosure} (who can observe?), \textit{exemption} (who must answer?), and \textit{erosion} (what can be remembered?). Three \textit{values} push back: \textit{openness}, \textit{oversight}, and \textit{ownership}. Those values last only when they are built into an \textit{installed base} of identifiers, records, access tiers, retention rules, and pathways to remedy.
 
@@ -309,448 +309,428 @@ This is a week-by-week outline of the semester, with every deadline. Each meetin
 \clearpage
 \section{Course Schedule}
 
-The schedule will evolve during the semester; consult the course website and Canvas for the current version. ``Ch'' refers to chapters of the course textbook; other readings are cited in full and listed in the course bibliography (\texttt{references.bib} in the course repository). Readings marked ``case'' are short case materials for the seminar, often news stories. Each module names a US anchor case, a non-US counter-case, and a Hub case. ``Hub'' refers to the Colorado Environmental Data Hub repository (\href{\huburl}{\huburl}).
+The schedule will evolve during the semester; consult the course website and Canvas for the current version. Readings are assigned by the week: do the week's \textbf{Readings} before Tuesday's class, and post your reading response on them. Each week has one or two scholarly readings and two or three news stories, many from Colorado newsrooms; studio weeks are lighter. \textbf{Additional readings} are optional, for students who want to go further or need sources for a portfolio piece. ``Selections'' means the instructor posts the pages on Canvas. Every reading is listed in the course bibliography (\texttt{references.bib} in the course repository). ``Hub'' refers to the Colorado Environmental Data Hub (\href{\huburl}{\huburl}); each lab handout lists the Hub files it uses.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Opening: The Contested Public Interest, Rescue, and Liberation (Weeks 1--2)}
-
-\subsection*{Week 1}
-\meeting{Thu, Jan 7}{What is ``the public interest,'' and who gets to say?}
+\section{Week 1 (Jan 7): The contested public interest}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} course overview; the portfolio, the Hub, and the final project; the term's emancipatory and exclusionary histories. \textbf{Cases:} the Hetch Hetchy dam (US); the Narmada dams (India).
-    \item \textbf{Lab (45 min):} start the setup handout: Python, \texttt{uv}, Jupyter, git, GitHub, and Quarto; clone the Hub and run one pipeline in demo mode.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 1
-        \item \fullcite{washington2024defining} (framing)
-        \item \fullcite{stapleton2022who} (critical)
-        \item \fullcite{righter2005battle}, selections (case)
-        \item \fullcite{roy1999greater} (case)
-    \end{itemize}
-    \item \textbf{Due before Week 2:} complete the setup handout.
+    \item \textbf{Thu, Jan 7:} What is ``the public interest,'' and who gets to say? \textit{Lab:} start the setup handout; clone the Hub and run one pipeline in demo mode.
 \end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 2}
-\meeting{Tue, Jan 12}{Public interest data infrastructuring}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} three pressures, three values, the installed base, and five lineages; environmental data as infrastructure.
-    \item \textbf{Lab (45 min):} part 1: first request. Load the Hub's source catalog; find a source's enclosure and erosion flags; make a first request to one source's API.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 2
-        \item \fullcite{keegan2026public}, introduction through the framework (framing)
-        \item \fullcite{edwards2010vast}, selections (supplementary)
-        \item \fullcite{waterdesk2020colorado} (Hub case)
-        \item Hub: \texttt{README.md} and \texttt{docs/responsible-data/INSTALLED-BASE.md}
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \fullcite{zuger2023ai}
+    \item \fullcite{dadashpoor2021defining}
+    \item \fullcite{chambers2025beyond}
+    \item \fullcite{sackett2026cities}
+    \item \fullcite{slevin2026colorado}
 \end{itemize}
-
-\meeting{Thu, Jan 14}{Data rescue and data liberation}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} two opening moves. \textit{Rescue}: copying public data before it disappears. \textit{Liberation}: turning data that is technically public into data that people can use. Who does this work, for whom, and what it leaves out. \textbf{Cases:} EDGI and DataRefuge, and the rescue of federal environmental screening tools after their removal in 2025 (US); the closure of Canada's federal science libraries (non-US); the threat to Boulder's federal climate labs (local).
-    \item \textbf{Lab (45 min):} part 2: rescue and liberate. Capture an at-risk source from the Hub's catalog with the Wayback Machine. Read the Hub's contributing guide, code of conduct, and roles; claim a first issue and open a first pull request to the Hub.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{walker2018practicing} (framing)
-        \item \fullcite{dillon2017environmental}
-        \item \fullcite{aula2023stepping} (critical)
-        \item \fullcite{vera2019when} (supplementary)
-        \item \fullcite{edgi2025climate} and \fullcite{pedp2025data} (case)
-        \item \fullcite{dudley2014federal} (case)
-        \item \fullcite{stephenson2025noaa} (case)
-    \end{itemize}
+    \item \fullcite{washington2024defining}
+    \item \fullcite{cochran1974political}
+    \item \fullcite{fox2022pipelines}
+    \item \textit{Selections:} \fullcite{righter2005battle}
+    \item \fullcite{roy1999greater}
+    \item \fullcite{bolster2026court}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Complete the setup handout before Week 2.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Module 1: Journalism (Weeks 3--5)}
+\section{Week 2 (Jan 12, 14): Public interest data infrastructuring, rescue, and liberation}
 \begin{itemize}
-    \item \textbf{Hub work:} collect.
-    \item \textbf{Pressure $\rightarrow$ value:} Enclosure $\rightarrow$ openness.
-    \item \textbf{Anchor:} ProPublica, ``Sacrifice Zones'' (US).
-    \item \textbf{Counter-cases:} Forbidden Stories' ``Green Blood'' cross-border collaboration on mining; US embassy air-quality feeds and China's PM2.5 monitoring.
-    \item \textbf{Enclosure case:} PurpleAir's API pricing (US).
-    \item \textbf{Hub case:} Colorado water stories that cite sources in the Hub's catalog (the instructor's shortlist), and the catalog's sources flagged for enclosure (login-gated, vendor-mediated, or available only by records request).
+    \item \textbf{Tue, Jan 12:} Public interest data infrastructuring. \textit{Lab:} a first request to a source in the Hub's catalog.
+    \item \textbf{Thu, Jan 14:} Data rescue and data liberation. \textit{Lab:} capture an at-risk source with the Wayback Machine; open a first pull request to the Hub.
 \end{itemize}
-
-\subsection*{Week 3}
-\meeting{Tue, Jan 19}{Enclosure and the watchdog}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} who can observe? API shutdowns, paywalls, retired datasets, and when \textit{not} collecting is legitimate. Journalism's watchdog role, verification, and provenance.
-    \item \textbf{Lab (45 min):} reproduce a Colorado water story, part 1: choose a story from the shortlist; pull its data with a Hub pipeline and reproduce its headline number.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 3 (enclosure), Ch 6
-        \item \fullcite{bruns2019apicalypse} (framing)
-        \item \fullcite{younes2021poison} and \fullcite{younes2021how} (framing)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textit{Introduction through the framework:} \fullcite{keegan2026public}
+    \item \fullcite{walker2018practicing}
+    \item \fullcite{stephenson2025noaa}
+    \item \fullcite{beamer2025canary}
+    \item \fullcite{dhanesha2026trump}
 \end{itemize}
-
-\meeting{Thu, Jan 21}{Critique: self-reported data and data refusal}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} the limits of the industry self-reports that ``Sacrifice Zones'' rests on, and data refusal from below. \textbf{Case:} Forbidden Stories' ``Green Blood'' (non-US).
-    \item \textbf{Lab (45 min):} reproduce a Colorado water story, part 2: document where your numbers diverge from the story's and why.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{zong2024data} (critical)
-        \item \fullcite{demarchi2006assessing} (critical)
-        \item \fullcite{forbiddenstories2019green} (case)
-        \item \fullcite{mullane2026colorado} (Hub case)
-    \end{itemize}
+    \item \textit{Selections:} \fullcite{edwards2010vast}
+    \item \fullcite{dillon2017environmental}
+    \item \fullcite{vera2019when}
+    \item \fullcite{edgi2025climate}
+    \item \fullcite{pedp2025data}
+    \item \fullcite{waterdesk2020colorado}
+    \item \fullcite{nikiforuk2013whats}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 4}
-\meeting{Tue, Jan 26}{Openness: posting is not publishing}
+\section{Week 3 (Jan 19, 21): Journalism: enclosure and the watchdog}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} licensing as governance; what makes a public dataset reusable; agency data portals versus records available only by request.
-    \item \textbf{Lab (45 min):} a responsible collector, part 1: \texttt{robots.txt}, terms of service, API keys, and rate limiting, on a source from the Hub's catalog.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 3 (openness)
-        \item \fullcite{keegan2026public}, ``Openness'' and Case 1, ``Mining municipal archives''
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textbf{Tue, Jan 19:} Enclosure and the watchdog. \textit{Lab:} reproduce a Colorado water story, part 1.
+    \item \textbf{Thu, Jan 21:} Self-reported data and data refusal. \textit{Lab:} reproduce a Colorado water story, part 2: document divergences.
 \end{itemize}
-
-\meeting{Thu, Jan 28}{Enclosure cases}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} PurpleAir's API pricing (US); US embassy air-quality feeds and China's PM2.5 monitoring (non-US).
-    \item \textbf{Lab (45 min):} a responsible collector, part 2: collect a second catalog source to extend your Piece 1 finding, with a provenance file. Preview Module 2: draft the class's CORA requests to water bodies.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{purpleair2023api} (case)
-        \item \fullcite{jha2022us} (case)
-    \end{itemize}
-    \item \textbf{Due:} \due{class CORA requests filed, Fri, Jan 29}, so responses arrive before Week 7. Teams of students file the requests in their own names after the instructor approves each request's text.
+    \item \fullcite{bruns2019apicalypse}
+    \item \fullcite{zong2024data}
+    \item \fullcite{younes2021poison}
+    \item \fullcite{younes2021how}
+    \item \fullcite{song2025epa}
 \end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 5}
-\meeting{Tue, Feb 2}{The op-ed, with a guest}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{guest lecture} by a Colorado environmental journalist or editor. Hook, nut graf, argument, and ask; pitching; local outlets and who covers water; who gets published where. \textbf{Cases:} an op-ed by a Colorado air-quality scientist (US); an op-ed on Africa's air-pollution data gap (non-US).
-    \item \textbf{Workshop (45 min):} outline and pitch your Piece 1 op-ed.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 14
-        \item \fullcite{opedprojectndoped} (framing)
-        \item \fullcite{mcmillancottom2019thick}, selections (critical)
-        \item \fullcite{shearston2025colorado} (case)
-        \item \fullcite{wichmann2016africa} (case)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \fullcite{demarchi2006assessing}
+    \item \fullcite{parasie2013data}
+    \item \fullcite{forbiddenstories2019green}
+    \item \fullcite{mullane2026colorado}
+    \item \fullcite{lerner2025trumps}
 \end{itemize}
-
-\meeting{Thu, Feb 4}{Studio: Piece 1}
+\subsection*{Due}
 \begin{itemize}
-    \item \textbf{Studio (75 min):} finish Piece 1.
-    \item \textbf{Due:} \due{Piece 1, Fri, Feb 5, 11:59 p.m.}
+    \item Reading response, before Tuesday's class.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Module 2: Law (Weeks 6--8)}
+\section{Week 4 (Jan 26, 28): Journalism: openness}
 \begin{itemize}
-    \item \textbf{Hub work:} document.
-    \item \textbf{Pressure $\rightarrow$ value:} Exemption $\rightarrow$ oversight as rights, duties, and remedy.
-    \item \textbf{Anchors:} the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act (US); Colorado's lawsuit against the EPA over public access to air pollution records (US).
-    \item \textbf{Counter-cases:} \textit{Urgenda v.\ the Netherlands}; Chile's Water Code, which made water rights private property, and its 2022 reform.
-    \item \textbf{Hub case:} Colorado water law as data: water rights, decrees, and administrative calls in Colorado's Decision Support Systems (CDSS and HydroBase), plus the responses to the class's CORA requests. The request and response metadata (dates, outcomes, exemptions cited, fees) is data too.
+    \item \textbf{Tue, Jan 26:} Openness: posting is not publishing. \textit{Lab:} a responsible collector, part 1.
+    \item \textbf{Thu, Jan 28:} Enclosure cases: paid APIs and closed monitoring feeds. \textit{Lab:} a second catalog source and a provenance file; draft the class's CORA requests.
 \end{itemize}
-
-\subsection*{Week 6}
-\meeting{Tue, Feb 9}{Exemption: who must answer?}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} legal carve-outs, trade secrecy, and self-reporting regimes; the public trust doctrine; public interest lawyering and its two tiers.
-    \item \textbf{Lab (45 min):} part 1: a water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 4 (exemption), Ch 7
-        \item \fullcite{pasquale2015black}, selections (framing)
-        \item \fullcite{sax1970public} (supplementary)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textit{``Openness'' and Case 1, ``Mining municipal archives'':} \fullcite{keegan2026public}
+    \item \fullcite{jha2022us}
+    \item \fullcite{purpleair2023api}
+    \item \fullcite{guo2025us}
+    \item \fullcite{markus2026some}
 \end{itemize}
-
-\meeting{Thu, Feb 11}{Critique: who bears the harm?}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} environmental racism and the data that exposed it. \textbf{Cases:} the 2005 fracking exemption; Colorado's lawsuit over air pollution records (US).
-    \item \textbf{Lab (45 min):} part 2: an evidence ledger for one water right or administrative call: what you know, from where, and what you cannot learn.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{ucc1987toxic} (critical)
-        \item \fullcite{congress2005energy}, section 322, and \fullcite{wiseman2009untested} (case)
-        \item \fullcite{coloradosun2023colorado} (case)
-        \item \fullcite{warren2025requestatlas} (supplementary)
-    \end{itemize}
+    \item \fullcite{gurstein2011open}
+    \item \fullcite{warren2025requestatlas}
+    \item \fullcite{cartier2025air}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
+    \item The class CORA requests are filed Fri, Jan 29.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 7}
-\meeting{Tue, Feb 16}{Oversight as remedy}
+\section{Week 5 (Feb 2, 4): Journalism: the op-ed (studio)}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} routine auditability versus episodic audits; escalation pathways; discovery; courts as overseers of the state.
-    \item \textbf{Lab (45 min):} part 1: extract tables and text from the responses to the class's CORA requests.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 4 (oversight)
-        \item \fullcite{urgenda2019}, selections (case)
-        \item \fullcite{bauer2004siren}, selections (supplementary)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textbf{Tue, Feb 2:} The op-ed, with a guest. \textit{Lab:} workshop: outline and pitch your op-ed.
+    \item \textbf{Thu, Feb 4:} Studio: Piece 1.
 \end{itemize}
-
-\meeting{Thu, Feb 18}{Critique: who practices public interest law}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} \textit{Urgenda v.\ the Netherlands}; Chile's Water Code and its 2022 reform (non-US); records-based reporting on a Boulder County wildfire (local).
-    \item \textbf{Lab (45 min):} part 2: a data dictionary and a provenance file for your table, modeled on the Hub's; log the CORA exemptions cited.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{nielsen2006organization} (critical)
-        \item \fullcite{herrick2026boulder} (case)
-    \end{itemize}
+    \item \fullcite{opedprojectndoped}
+    \item \fullcite{harp2014where}
+    \item \fullcite{mitchell2026when}
+    \item \fullcite{seiden2026colorado}
 \end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 8}
-\meeting{Tue, Feb 23}{Testimony, with a guest, and studio for Piece 2}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{guest lecture} by a water lawyer or advocate who testifies. Written and oral testimony; the timed statement and the written addendum; anticipating questions; the format of a public hearing. \textbf{Cases:} LeeAnne Walters's 2016 House testimony on Flint (US); the Inuit petition to the Inter-American Commission on Human Rights (non-US).
-    \item \textbf{Studio (45 min):} Piece 2. Practice delivery in small groups.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 17
-        \item \fullcite{house2016examining}, testimony of LeeAnne Walters (framing)
-        \item \fullcite{nixon2011slow}, selections (critical)
-        \item \fullcite{wattcloutier2005petition}, summary (case)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textit{Selections:} \fullcite{mcmillancottom2019thick}
+    \item \fullcite{coppock2018long}
+    \item \fullcite{shearston2025colorado}
+    \item \fullcite{wichmann2016africa}
+    \item \fullcite{keegan2026boulders}
 \end{itemize}
-
-\meeting{Thu, Feb 25}{No class: Midsemester Reading Day}
+\subsection*{Due}
 \begin{itemize}
-    \item \textbf{Due:} \due{Piece 2, Fri, Feb 26, 11:59 p.m.}
+    \item Reading response, before Tuesday's class.
+    \item \due{Piece 1 (op-ed) due Fri, Feb 5.}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Module 3: Assurance (Weeks 9--10, 12)}
+\section{Week 6 (Feb 9, 11): Law: exemption and self-reported data}
 \begin{itemize}
-    \item \textbf{Hub work:} verify.
-    \item \textbf{Pressure $\rightarrow$ value:} Exemption through audit-washing $\rightarrow$ oversight through independent verification, testing, and incident learning.
-    \item \textbf{Anchors:} Volkswagen's diesel emissions and the independent road tests that exposed them (US); the Flint water crisis (US); Public Lab and civic monitoring after the 2010 Gulf oil spill (US).
-    \item \textbf{Counter-cases:} the verification of rainforest carbon offsets; the Walkerton, Ontario, water contamination and its public inquiry (Canada); Safecast's radiation monitoring after Fukushima (Japan).
-    \item \textbf{Local cases:} data manipulation at Colorado's public health laboratory; residents' own tap-water testing in Ca\~{n}on City.
-    \item \textbf{Hub case:} an agency's data product (for example, a basin snowpack report or a drought declaration), audited with Hub data. The Hub's own quality audits, which found a reconciliation that its documentation called done but that was stubbed, are the model.
+    \item \textbf{Tue, Feb 9:} Exemption: who must answer? \textit{Lab:} a water-rights table from CDSS.
+    \item \textbf{Thu, Feb 11:} Who self-reports, and who gets counted? \textit{Lab:} an evidence ledger.
 \end{itemize}
-
-\subsection*{Week 9}
-\meeting{Tue, Mar 2}{Accounting's public interest mandate, and audit-washing}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} independence, standards, and disclosure; what Enron and Arthur Andersen teach; audits as accountability theater; disputes over how to measure snowpack.
-    \item \textbf{Lab (45 min):} a disaggregated audit, part 1: reconcile a Hub pipeline against its agency source; break the differences down by basin, network, and decade.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 8
-        \item \fullcite{raji2020closing} (framing)
-        \item \fullcite{oyler2015artificial} (method model)
-        \item \fullcite{zou2021unwatched}, selections
-        \item \fullcite{baker2005what} (supplementary)
-        \item \fullcite{waterdesk2025scientists} (Hub case)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textit{Framing sections:} \fullcite{mu2026whats}
+    \item \fullcite{gabrys2016just}
+    \item \fullcite{coloradosun2023colorado}
+    \item \fullcite{coloradosun2025suncor}
+    \item \fullcite{kelly2025trump}
 \end{itemize}
-
-\meeting{Thu, Mar 4}{Critique: audit-washing}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} Volkswagen's diesel emissions (US); rainforest carbon offsets (non-US); Colorado's public health laboratory (local).
-    \item \textbf{Lab (45 min):} a disaggregated audit, part 2: an audit manifest, thresholds, and a changelog.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{goodman2022ai} (critical)
-        \item \fullcite{thompson2014inuse}, executive summary (case)
-        \item \fullcite{west2023action} (case)
-        \item \fullcite{greenfield2023revealed} (supplementary)
-        \item \fullcite{cpr2025culture} (case)
-    \end{itemize}
+    \item \textit{Selections:} \fullcite{pasquale2015black}
+    \item \fullcite{ucc1987toxic}
+    \item \textit{Section 322:} \fullcite{congress2005energy}
+    \item \fullcite{patterson2017unconventional}
+    \item \fullcite{konisky2021environmental}
+    \item \fullcite{sherwin2024us}
+    \item \fullcite{sax1970public}
+    \item \fullcite{cprnews2025chemicals}
+    \item \fullcite{coloradosun2024epa}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 10}
-\meeting{Tue, Mar 9}{Engineering's duty to the public}
+\section{Week 7 (Feb 16, 18): Law: oversight, courts, and evidence}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} safety codes, normalization of deviance, and incident review. \textbf{Cases:} the Flint water crisis (US); Walkerton, Ontario (non-US).
-    \item \textbf{Lab (45 min):} test the audit, part 1: shape, range, and regression tests; screen impossible values; a deliberate bug.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 10
-        \item \fullcite{petroski1992engineer}, selections, or \fullcite{vaughan1996challenger}, selections (framing)
-        \item \fullcite{hannaattisha2016elevated} (case)
-        \item \fullcite{oconnor2002report}, summary (case)
-        \item \fullcite{keegan2026public}, Case 2 (supplementary)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textbf{Tue, Feb 16:} Oversight as remedy. \textit{Lab:} tables from the responses to the class's CORA requests.
+    \item \textbf{Thu, Feb 18:} Who practices public interest law, and with what evidence? \textit{Lab:} a data dictionary, a provenance file, and a log of the exemptions cited.
 \end{itemize}
-
-\meeting{Thu, Mar 11}{Counter-records and civic technoscience}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} GovTech, civic tech, and community monitoring; who gets to produce official data, and what happens when residents produce their own. \textbf{Cases:} Public Lab after the Gulf oil spill (US); Safecast after Fukushima (non-US); tap-water testing in Ca\~{n}on City (local).
-    \item \textbf{Lab (45 min):} test the audit, part 2: continuous integration in the Hub; a post-incident review of one of the Hub's quality audits.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 12
-        \item \fullcite{miceli2022studying} (critical)
-        \item \fullcite{bharosa2022rise}
-        \item \fullcite{taylor2021public} (supplementary)
-        \item \fullcite{wylie2014institutions} (case)
-        \item \fullcite{brown2016safecast} (case)
-        \item \fullcite{coloradosun2026whos} (case)
-    \end{itemize}
+    \item \fullcite{cummings2009public}
+    \item \fullcite{callahan2025carbon}
+    \item \fullcite{jaijongkit2026boulders}
+    \item \fullcite{thakore2026colorado}
+    \item \fullcite{price2026under}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \fullcite{nielsen2006organization}
+    \item \fullcite{stuartsmith2021filling}
+    \item \fullcite{womble2017multimodel}
+    \item \textit{Selections:} \fullcite{urgenda2019}
+    \item \fullcite{herrick2026boulder}
+    \item \fullcite{yachnin2026supreme}
+    \item \fullcite{loomis2026feds}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 11}
-\meeting{Mar 16 and 18}{Spring Break: no class}
-
-\subsection*{Week 12}
-\meeting{Tue, Mar 23}{The audit, with a guest}
+\section{Week 8 (Feb 23): Law: testimony (studio)}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{guest lecture} by a public auditor or an environmental data journalist. The audit as a public document: scope, criteria, evidence, findings, an overall opinion, and the response of the audited party; independence; audits that verify versus audits that wash; naming the body that can act. \textbf{Cases:} a GAO audit of state drinking-water data (US); a European Court of Auditors audit of water use in agriculture (non-US).
-    \item \textbf{Workshop (45 min):} draft the scope, criteria, and opinion of your Piece 3 audit. Practice on a local claim: Boulder's reported cut in greenhouse gas emissions.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 8 (the audit), Ch 15 (writing for a named body)
-        \item \fullcite{gao2011drinking} (framing)
-        \item \fullcite{eca2021sustainable} (case)
-        \item \fullcite{power1997audit}, selections (critical)
-        \item \fullcite{testa2025boulder} (case)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textbf{Tue, Feb 23:} Testimony, with a guest. \textit{Lab:} studio: Piece 2.
+    \item \textbf{Thu, Feb 25:} No class: Midsemester Reading Day.
 \end{itemize}
-
-\meeting{Thu, Mar 25}{Studio: Piece 3}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Studio (75 min):} finish Piece 3.
-    \item \textbf{Due:} \due{Piece 3, Fri, Mar 26, 11:59 p.m.}
+    \item \fullcite{kakade2023environmental}
+    \item \textit{Testimony of LeeAnne Walters:} \fullcite{house2016examining}
+    \item \fullcite{sackett2026western}
 \end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Module 4: Planning (Weeks 13--15)}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Hub work:} sustain.
-    \item \textbf{Pressure $\rightarrow$ value:} Erosion $\rightarrow$ ownership: stewardship, collective governance, sovereignty, and refusal.
-    \item \textbf{Anchors:} the Colorado River and its post-2026 operating guidelines (US); federal research infrastructure in Boulder (NOAA, NIST, NCAR) and the threats to it (US).
-    \item \textbf{Counter-cases:} the ``Day Zero'' water crisis in Cape Town in 2018 (South Africa); M\={a}ori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles.
-    \item \textbf{Refusal case:} the Standing Rock water protectors and the Dakota Access Pipeline (US).
-    \item \textbf{Hub case:} your choice of a catalog source that is eroding (for example, USGS's retirement of its legacy NWIS web pages and APIs), a catalog source that has no Hub pipeline yet, or the Hub itself.
+    \item \textit{Selections:} \fullcite{nixon2011slow}
+    \item \fullcite{carroll2021all}
+    \item \textit{Summary:} \fullcite{wattcloutier2005petition}
 \end{itemize}
-
-\subsection*{Week 13}
-\meeting{Tue, Mar 30}{Erosion and the planner's conscience}
+\subsection*{Due}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} link rot, dataset deprecation, and infrastructure time; advocacy planning; who was missing from the room. \textbf{Case:} the Colorado River (US).
-    \item \textbf{Lab (45 min):} an erosion audit of the Hub's catalog, part 1: a link-rot audit of the catalog's links; recovery with the Wayback Machine.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 5 (erosion), Ch 9
-        \item \fullcite{davidoff1965advocacy} (framing)
-        \item \fullcite{gebru2021datasheets}
-        \item \fullcite{nost2021visualizing}
-        \item \fullcite{reclamation2026post}, executive summary, and \fullcite{mullane2026antiquated} (case)
-        \item \fullcite{kuhn2019science}, selections (supplementary)
-        \item \fullcite{keegan2026public}, Case 3 (supplementary)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
-\end{itemize}
-
-\meeting{Thu, Apr 1}{Critique: the genealogy of datasets}
-\begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} the threats to Boulder's federal research infrastructure (US); Cape Town's ``Day Zero'' (non-US).
-    \item \textbf{Lab (45 min):} part 2: a datasheet for your Piece 4 choice, modeled on the Hub's data card; a stakeholder map.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{denton2021genealogy} (critical)
-        \item \fullcite{stephenson2026nsf} (case)
-        \item \fullcite{millington2021day} (case)
-    \end{itemize}
+    \item Reading response, before Tuesday's class.
+    \item \due{Piece 2 (testimony) due Fri, Feb 26.}
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 14}
-\meeting{Tue, Apr 6}{Ownership, sovereignty, and refusal}
+\section{Week 9 (Mar 2, 4): Assurance: accounting and audit-washing}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} data trusts and stewardship obligations; Indigenous data sovereignty as a foundational challenge to the installed base; refusal as design; data justice.
-    \item \textbf{Lab (45 min):} part 1: a category audit of the catalog's themes and enclosure and erosion flags; tiered access with a threat model, using the Hub's governance tiers.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 5 (ownership), Ch 13
-        \item \fullcite{dignazio2020data}, selections (framing)
-        \item \fullcite{taylor2017what}
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textbf{Tue, Mar 2:} Accounting's public interest mandate. \textit{Lab:} a disaggregated audit, part 1: reconcile a Hub pipeline against its source.
+    \item \textbf{Thu, Mar 4:} Audit-washing. \textit{Lab:} a disaggregated audit, part 2: a manifest, thresholds, and a changelog.
 \end{itemize}
-
-\meeting{Thu, Apr 8}{Critique: Indigenous data governance and refusal}
+\subsection*{Readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{Cases:} M\={a}ori data sovereignty (Te Mana Raraunga) and the Te Awa Tupua (Whanganui River) settlement, the CARE Principles, and First Nations OCAP principles (non-US); the Standing Rock water protectors (US); tribal water access in Colorado (local).
-    \item \textbf{Lab (45 min):} part 2: a stewardship plan (retention, custody, and wind-down) or a refusal specification for your Piece 4 choice.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item \fullcite{carroll2020care} (critical)
-        \item \fullcite{garcia2020no} (supplementary)
-        \item \fullcite{odonnell2018creating} (case)
-        \item \fullcite{estes2019our}, selections (case)
-        \item \fullcite{mullane2026lawmakers} (case)
-    \end{itemize}
+    \item \fullcite{lee1995professionalization}
+    \item \fullcite{oyler2015artificial}
+    \item \fullcite{waterdesk2025scientists}
+    \item \fullcite{glinton2015how}
+    \item \fullcite{cpr2025culture}
 \end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection*{Week 15}
-\meeting{Tue, Apr 13}{The proposal, with a guest}
+\subsection*{Additional readings}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} \textbf{guest lecture} by a data steward, a program officer, or a planner who funds or writes proposals. The proposal as a planning genre: aims, approach, budget, and a data management plan; who funds stewardship, and who decides what gets funded.
-    \item \textbf{Workshop (45 min):} outline your Piece 4 proposal: aims, approach, and budget.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 16
-        \item \fullcite{michener2015ten} (framing)
-        \item \fullcite{frickel2010undone} (critical)
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \fullcite{baker2005what}
+    \item \fullcite{dellaportas2008reflections}
+    \item \fullcite{brouard2017professional}
+    \item \fullcite{zou2021unwatched}
+    \item \fullcite{raji2020closing}
+    \item \fullcite{goodman2022ai}
+    \item \textit{Executive summary:} \fullcite{thompson2014inuse}
+    \item \fullcite{west2023action}
+    \item \fullcite{greenfield2023revealed}
 \end{itemize}
-
-\meeting{Thu, Apr 15}{Studio: Piece 4}
+\subsection*{Due}
 \begin{itemize}
-    \item \textbf{Studio (75 min):} finish Piece 4.
-    \item \textbf{Due:} \due{Piece 4, Fri, Apr 16, 11:59 p.m.}
+    \item Reading response, before Tuesday's class.
 \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Closing: Apply (Week 16 and Finals)}
-
-\subsection*{Week 16}
-\meeting{Tue, Apr 20}{The limits of the framework}
+\section{Week 10 (Mar 9, 11): Assurance: engineering and counter-records}
 \begin{itemize}
-    \item \textbf{Seminar (30 min):} realist, critical, libertarian, positivist, and pessimist critiques; US-centrism; records over refusal; labor; the state as partner and threat; what the Hub leaves out.
-    \item \textbf{Studio (45 min):} plan your final project.
-    \item \textbf{Read:}
-    \begin{itemize}
-        \item Ch 20
-        \item \fullcite{keegan2026public}, ``Anticipating critiques'' and ``Discussion'' (framing)
-        \item one critical reading the class selects in Week 15
-    \end{itemize}
-    \item \textbf{Due:} reading response (about 150 words), before class.
+    \item \textbf{Tue, Mar 9:} Engineering's duty to the public. \textit{Lab:} test the audit, part 1: range and regression tests.
+    \item \textbf{Thu, Mar 11:} Counter-records and civic technoscience. \textit{Lab:} test the audit, part 2: continuous integration; a post-incident review of a Hub audit.
+\end{itemize}
+\subsection*{Readings}
+\begin{itemize}
+    \item \fullcite{masten2016flint}
+    \item \fullcite{wylie2014institutions}
+    \item \fullcite{clark2024ten}
+    \item \fullcite{coloradosun2026whos}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \fullcite{hannaattisha2016elevated}
+    \item \fullcite{roy2019citizen}
+    \item \textit{Selections:} \fullcite{petroski1992engineer}
+    \item \textit{Selections:} \fullcite{vaughan1996challenger}
+    \item \textit{Summary:} \fullcite{oconnor2002report}
+    \item \fullcite{canadianpress2025deadly}
+    \item \textit{Case 2:} \fullcite{keegan2026public}
+    \item \fullcite{miceli2022studying}
+    \item \fullcite{bharosa2022rise}
+    \item \fullcite{taylor2021public}
+    \item \fullcite{brown2016safecast}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
 \end{itemize}
 
-\meeting{Thu, Apr 22}{Hub showcase and final studio}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Week 11 (Mar 16, 18): Spring Break}
+No class: Spring Break. No readings.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Week 12 (Mar 23, 25): Assurance: the audit (studio)}
 \begin{itemize}
-    \item \textbf{Studio (75 min):} present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. Graduate students also present their chapter revision.
+    \item \textbf{Tue, Mar 23:} The audit, with a guest. \textit{Lab:} workshop: scope, criteria, and opinion of your audit.
+    \item \textbf{Thu, Mar 25:} Studio: Piece 3.
+\end{itemize}
+\subsection*{Readings}
+\begin{itemize}
+    \item \fullcite{power2000audit}
+    \item \fullcite{testa2025boulder}
+    \item \fullcite{ventrelli2025audit}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \textit{Selections:} \fullcite{power1997audit}
+    \item \fullcite{power2003auditing}
+    \item \fullcite{osa2025oil}
+    \item \fullcite{gao2011drinking}
+    \item \fullcite{eca2021sustainable}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
+    \item \due{Piece 3 (audit) due Fri, Mar 26.}
 \end{itemize}
 
-\subsection*{Finals}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Week 13 (Mar 30, Apr 1): Planning: erosion}
 \begin{itemize}
-    \item \textbf{Due:} \due{Final project, Thu, Apr 29, 11:59 p.m.} One piece, deepened and recast in a new genre: the Hub applied to a public interest task.
+    \item \textbf{Tue, Mar 30:} Erosion and the planner's conscience. \textit{Lab:} an erosion audit of the Hub's catalog, part 1: link rot and Wayback recovery.
+    \item \textbf{Thu, Apr 1:} The genealogy of datasets. \textit{Lab:} part 2: a datasheet and a stakeholder map.
+\end{itemize}
+\subsection*{Readings}
+\begin{itemize}
+    \item \fullcite{howe1992professional}
+    \item \fullcite{nost2021visualizing}
+    \item \fullcite{mullane2026antiquated}
+    \item \fullcite{stephenson2026nsf}
+    \item \fullcite{aldhous2025trump}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \fullcite{davidoff1965advocacy}
+    \item \fullcite{gebru2021datasheets}
+    \item \fullcite{denton2021genealogy}
+    \item \fullcite{millington2021day}
+    \item \textit{Executive summary:} \fullcite{reclamation2026post}
+    \item \textit{Selections:} \fullcite{kuhn2019science}
+    \item \textit{Case 3:} \fullcite{keegan2026public}
+    \item \fullcite{harvey2026all}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Week 14 (Apr 6, 8): Planning: ownership, sovereignty, and refusal}
+\begin{itemize}
+    \item \textbf{Tue, Apr 6:} Ownership, sovereignty, and refusal. \textit{Lab:} a category audit of the catalog; tiered access.
+    \item \textbf{Thu, Apr 8:} Indigenous data governance and refusal. \textit{Lab:} a stewardship plan or a refusal specification.
+\end{itemize}
+\subsection*{Readings}
+\begin{itemize}
+    \item \fullcite{carroll2020care}
+    \item \fullcite{taylor2017what}
+    \item \fullcite{mullane2026lawmakers}
+    \item \fullcite{mullane2025southern}
+    \item \fullcite{hassanein2025tribes}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \textit{Selections:} \fullcite{dignazio2020data}
+    \item \fullcite{kukutai2016indigenous}
+    \item \textit{Selections:} \fullcite{estes2019our}
+    \item \fullcite{garcia2020no}
+    \item \fullcite{odonnell2018creating}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Week 15 (Apr 13, 15): Planning: the proposal (studio)}
+\begin{itemize}
+    \item \textbf{Tue, Apr 13:} The proposal, with a guest. \textit{Lab:} workshop: outline your proposal.
+    \item \textbf{Thu, Apr 15:} Studio: Piece 4.
+\end{itemize}
+\subsection*{Readings}
+\begin{itemize}
+    \item \fullcite{michener2015ten}
+    \item \fullcite{tann2025can}
+    \item \fullcite{hurwitz2025trump}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \fullcite{frickel2010undone}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
+    \item \due{Piece 4 (proposal) due Fri, Apr 16.}
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Week 16 (Apr 20, 22): Closing: the limits of the framework}
+\begin{itemize}
+    \item \textbf{Tue, Apr 20:} The limits of the framework. \textit{Lab:} studio: plan your final project.
+    \item \textbf{Thu, Apr 22:} Hub showcase. \textit{Lab:} present your contributions to the Hub.
+\end{itemize}
+\subsection*{Readings}
+\begin{itemize}
+    \item \textit{``Anticipating critiques'' and ``Discussion'':} \fullcite{keegan2026public}
+    \item \textit{Default; the class may choose another critical reading:} \fullcite{aula2023stepping}
+    \item \fullcite{mandel2026women}
+    \item \fullcite{schwagerl2026why}
+\end{itemize}
+\subsection*{Additional readings}
+\begin{itemize}
+    \item \fullcite{moynihan2026from}
+    \item \fullcite{milan2019big}
+\end{itemize}
+\subsection*{Due}
+\begin{itemize}
+    \item Reading response, before Tuesday's class.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Finals (Apr 26 to 30)}
+\begin{itemize}
+    \item \due{Final project, Thu, Apr 29, 11:59 p.m.} One piece, deepened and recast in a new genre: the Hub applied to a public interest task.
 \end{itemize}
 
 \end{document}
+

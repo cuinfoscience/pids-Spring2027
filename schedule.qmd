@@ -3,71 +3,44 @@ title: "Schedule"
 subtitle: "Spring 2027 · Every meeting: about 30 minutes of seminar, then about 45 minutes of lab"
 ---
 
-Chapters ("Ch") refer to the course textbook, which is organized by theme and assigned out of order. Deadlines are 11:59 pm Mountain Time. The [syllabus](syllabus/syllabus.pdf) is canonical; the [course design specification](docs/course-design.md) has the full readings and cases for each meeting, and the course bibliography (`references.bib`) has the full citations. [Slides](slides/index.qmd) and [handouts](handouts/index.qmd) follow the same numbering. Candidate news stories, extension ideas, and guest leads are in [Environmental materials](docs/environmental-materials.md).
+Readings are assigned by the week: do them before Tuesday's class, and post your [reading response](handouts/common/reading-responses.qmd) on them. Each week has one or two scholarly readings and two or three news stories, many from Colorado newsrooms; studio weeks are lighter. The [syllabus](syllabus/syllabus.pdf) is canonical: it has the full citations and, for each week, a list of **additional readings** for students who want to go further. The course bibliography (`references.bib`) has every entry. Deadlines are 11:59 pm Mountain Time. [Slides](slides/index.qmd) and [handouts](handouts/index.qmd) follow the same numbering; the [course design specification](docs/course-design.md) has the seminar cases and lab plans for each meeting.
 
-One real project runs through the term: the **Colorado Environmental Data Hub** ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)), an open-source catalog of Colorado environmental data sources with four data pipelines (reservoir storage, streamflow, snowpack, and climate stations). Each module adds one kind of work on the Hub: you **collect** in journalism, **document** in law, **verify** in assurance, and **sustain** in planning, and your final project **applies** it. You contribute to the Hub through public pull requests. All cases are environmental.
+One real project runs through the term: the **Colorado Environmental Data Hub** ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)), an open-source catalog of Colorado environmental data sources with four data pipelines (reservoir storage, streamflow, snowpack, and climate stations). Each module adds one kind of work on the Hub: you **collect** in journalism (Weeks 3 to 5), **document** in law (Weeks 6 to 8), **verify** in assurance (Weeks 9, 10, and 12), and **sustain** in planning (Weeks 13 to 15), and your final project **applies** it. You contribute to the Hub through public pull requests.
 
-Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and cases, then about 45 minutes of **lab** on the Hub that follows a tutorial in the textbook or the Hub's documentation. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: start it on Tuesday, finish it on Thursday. A **reading response** (about 150 words) is due before every Tuesday class. In the last week of each module, Tuesday's seminar is a **guest lecture** by a practitioner of the module's genre, Tuesday's lab is a **workshop** on the genre, and the meeting before the piece is due is a full **studio**.
+Every meeting is a hybrid: about 30 minutes of **seminar** on the readings, then about 45 minutes of **lab** on the Hub. Each lab runs in two parts: start it on Tuesday, finish it on Thursday. In the last week of each module, Tuesday's seminar is a **guest lecture** by a practitioner of the module's genre, Tuesday's lab is a **workshop** on the genre, and the meeting before the piece is due is a full **studio**.
 
-## Opening: the contested public interest, rescue, and liberation (join the Hub)
-
-| Week | Date | Seminar | Lab | Read | Due |
+| Week | Date | Seminar | Lab | Readings for the week | Due |
 |---|---|---|---|---|---|
-| 1 | Thu Jan 7 | What is "the public interest," and who gets to say? Cases: Hetch Hetchy; the Narmada dams | Start the setup handout; clone the Hub and run one pipeline in demo mode | Ch 1; Washington and Cheung (2024); Stapleton et al. (2022); Righter (2005), selections; Roy (1999) | Setup handout, before Week 2 |
-| 2 | Tue Jan 12 | Public interest data infrastructuring | Part 1: first request to a source in the Hub's catalog | Ch 2; Keegan (2026); Edwards (2010), selections; The Water Desk (2020); the Hub's `README.md` and `INSTALLED-BASE.md` | Reading response |
-| 2 | Thu Jan 14 | Data rescue and data liberation. Cases: EDGI and DataRefuge; Canada's science library closures; Boulder's federal climate labs | Part 2: capture an at-risk source with the Wayback Machine; a first pull request to the Hub | Walker et al. (2018); Dillon et al. (2017); Aula and Bowles (2023); Vera et al. (2019); EDGI (2025) and Public Environmental Data Partners (2025); Dudley (2014); Stephenson (2025) | |
-
-## Module 1: Journalism (collect; enclosure → openness; op-ed)
-
-| Week | Date | Seminar | Lab | Read | Due |
-|---|---|---|---|---|---|
-| 3 | Tue Jan 19 | Enclosure and the watchdog | Reproduce a Colorado water story, part 1 | Ch 3 (enclosure), Ch 6; Bruns (2019); Younes et al. (2021), "Poison in the Air" and the methods story | Reading response |
-| 3 | Thu Jan 21 | Critique: self-reported data and data refusal. Case: "Green Blood" | Reproduce a Colorado water story, part 2: document divergences | Zong and Matias (2024); de Marchi and Hamilton (2006); Forbidden Stories (2019); Mullane (2026), *Colorado Sun*, on the Colorado River at Palisade | |
-| 4 | Tue Jan 26 | Openness: posting is not publishing | A responsible collector, part 1 | Ch 3 (openness); Keegan (2026), "Openness" and Case 1 | Reading response |
-| 4 | Thu Jan 28 | Enclosure cases: PurpleAir's API pricing; US embassy air-quality feeds and China | A responsible collector, part 2: a second catalog source and a provenance file; draft the class's CORA requests | PurpleAir (2023); Jha and La Nauze (2022) | **Class CORA requests filed Fri Jan 29** |
-| 5 | Tue Feb 2 | The op-ed, with a guest (a Colorado environmental journalist or editor) | **Workshop:** outline and pitch your op-ed | Ch 14; The OpEd Project, "Op-Ed Writing: The Basics"; McMillan Cottom (2019), *Thick*, selections; Shearston (2025); Wichmann (2016) | Reading response |
-| 5 | Thu Feb 4 | | **Studio:** Piece 1 | | **Piece 1 due Fri Feb 5** |
-
-## Module 2: Law (document; exemption → oversight; testimony)
-
-| Week | Date | Seminar | Lab | Read | Due |
-|---|---|---|---|---|---|
-| 6 | Tue Feb 9 | Exemption: who must answer? | Part 1: a water-rights table from CDSS | Ch 4 (exemption), Ch 7; Pasquale (2015), selections; Sax (1970) | Reading response |
-| 6 | Thu Feb 11 | Critique: who bears the harm? Cases: the 2005 fracking exemption; Colorado sues the EPA over air pollution records | Part 2: an evidence ledger | United Church of Christ Commission for Racial Justice (1987); Energy Policy Act of 2005, section 322, and Wiseman (2009); *Colorado Sun* (2023); Warren et al. (2025) | |
-| 7 | Tue Feb 16 | Oversight as remedy | Part 1: tables from the responses to the class's CORA requests | Ch 4 (oversight); *Urgenda* (2019), selections; Bauer (2004), selections | Reading response |
-| 7 | Thu Feb 18 | Critique: who practices public interest law. Cases: *Urgenda*; Chile's Water Code; a Boulder County wildfire | Part 2: a data dictionary and a provenance file; a log of the exemptions cited | Nielsen and Albiston (2006); Herrick (2026) | |
-| 8 | Tue Feb 23 | Testimony, with a guest (a water lawyer or advocate who testifies) | **Studio:** Piece 2 | Ch 17; LeeAnne Walters's House testimony (2016); Nixon (2011), selections; Watt-Cloutier (2005), summary | Reading response |
-| 8 | Thu Feb 25 | *No class: Midsemester Reading Day* | | | **Piece 2 due Fri Feb 26** |
-
-## Module 3: Assurance (verify; audit-washing → oversight; audit)
-
-| Week | Date | Seminar | Lab | Read | Due |
-|---|---|---|---|---|---|
-| 9 | Tue Mar 2 | Accounting's public interest mandate, and audit-washing | A disaggregated audit, part 1: reconcile a Hub pipeline against its source | Ch 8; Raji et al. (2020); Oyler et al. (2015); Zou (2021), selections; Baker (2005); The Water Desk (2025), on snowpack measurement | Reading response |
-| 9 | Thu Mar 4 | Critique: audit-washing. Cases: Volkswagen; rainforest carbon offsets; Colorado's public health laboratory | A disaggregated audit, part 2: a manifest, thresholds, and a changelog | Goodman and Tréhu (2022); Thompson et al. (2014), executive summary; West et al. (2023); Greenfield (2023); CPR News (2025) | |
-| 10 | Tue Mar 9 | Engineering's duty to the public. Cases: Flint; Walkerton | Test the audit, part 1: range and regression tests | Ch 10; Petroski (1992) or Vaughan (1996), selections; Hanna-Attisha et al. (2016); O'Connor (2002), summary; Keegan (2026), Case 2 | Reading response |
-| 10 | Thu Mar 11 | Counter-records and civic technoscience. Cases: Public Lab; Safecast; Cañon City tap water | Test the audit, part 2: continuous integration; a post-incident review of a Hub audit | Ch 12; Miceli et al. (2022); Bharosa (2022); Taylor (2021); Wylie et al. (2014); Brown et al. (2016); *Colorado Sun* (2026), on Cañon City | |
+| 1 | Thu Jan 7 | What is "the public interest," and who gets to say? | Start the setup handout; clone the Hub and run one pipeline in demo mode | Züger and Asghari (2023); Dadashpoor and Sheydayi (2021); Chambers (2025); Sackett (2026), *Aspen Journalism*, on the Shoshone water right; Slevin (2026), CPR News, on data center bills | Setup handout, before Week 2 |
+| 2 | Tue Jan 12 | Public interest data infrastructuring | A first request to a source in the Hub's catalog | Keegan (2026); Walker et al. (2018); Stephenson (2025), *Boulder Reporting Lab*, on Boulder's federal labs; Beamer (2025), *Inside Climate News*, on a rescued screening tool; Dhanesha (2026), *Nieman Lab*, on Climate.gov | Reading response |
+|  | Thu Jan 14 | Data rescue and data liberation | Capture an at-risk source with the Wayback Machine; open a first pull request to the Hub |  |  |
+| 3 | Tue Jan 19 | Enclosure and the watchdog | Reproduce a Colorado water story, part 1 | Bruns (2019); Zong and Matias (2024); Younes et al. (2021), *ProPublica*, "Poison in the Air", and its methods story; Song (2025), *ProPublica*, on self-reported emissions | Reading response |
+|  | Thu Jan 21 | Self-reported data and data refusal | Reproduce a Colorado water story, part 2: document divergences |  |  |
+| 4 | Tue Jan 26 | Openness: posting is not publishing | A responsible collector, part 1 | Keegan (2026); Jha and La Nauze (2022); PurpleAir (2023), on API pricing; Guo (2025), NBC News, on embassy air monitors; Markus (2026), CPR News, on a public records bill | Reading response |
+|  | Thu Jan 28 | Enclosure cases: paid APIs and closed monitoring feeds | A second catalog source and a provenance file; draft the class's CORA requests |  | **Class CORA requests filed Fri Jan 29** |
+| 5 | Tue Feb 2 | The op-ed, with a guest | **Workshop:** outline and pitch your op-ed | The OpEd Project, "Op-Ed Writing: The Basics"; Harp et al. (2014); Mitchell (2026), *Colorado Sun* opinion; Seiden (2026), *Colorado Sun* opinion | Reading response |
+|  | Thu Feb 4 |  | **Studio:** Piece 1 |  | **Piece 1 (op-ed) due Fri, Feb 5** |
+| 6 | Tue Feb 9 | Exemption: who must answer? | A water-rights table from CDSS | Mu et al. (2026), framing sections; Gabrys et al. (2016); The Colorado Sun (2023), on air pollution records; The Colorado Sun (2025), on Suncor's self-reported violations; Kelly (2025), *DeSmog*, on state environmental data | Reading response |
+|  | Thu Feb 11 | Who self-reports, and who gets counted? | An evidence ledger |  |  |
+| 7 | Tue Feb 16 | Oversight as remedy | Tables from the responses to the class's CORA requests | Cummings and Rhode (2009); Callahan and Mankin (2025); Jaijongkit (2026), *Boulder Reporting Lab*, on Boulder's climate suit; Thakore (2026), CPR News, on the Colorado River compact; Price and Lavelle (2026), *Inside Climate News*, on EPA enforcement | Reading response |
+|  | Thu Feb 18 | Who practices public interest law, and with what evidence? | A data dictionary, a provenance file, and a log of the exemptions cited |  |  |
+| 8 | Tue Feb 23 | Testimony, with a guest | **Studio:** Piece 2 | Kakade (2023); U.S. House Committee on Oversight (2016), testimony of LeeAnne Walters; Sackett (2026), *Aspen Journalism*, on a Colorado River oversight hearing | Reading response |
+|  | Thu Feb 25 | *No class: Midsemester Reading Day* |  |  | **Piece 2 (testimony) due Fri, Feb 26** |
+| 9 | Tue Mar 2 | Accounting's public interest mandate | A disaggregated audit, part 1: reconcile a Hub pipeline against its source | Lee (1995); Oyler et al. (2015); The Water Desk (2025), on measuring snowpack; Glinton (2015), NPR, on Volkswagen; CPR News (2025), on Colorado's public health lab | Reading response |
+|  | Thu Mar 4 | Audit-washing | A disaggregated audit, part 2: a manifest, thresholds, and a changelog |  |  |
+| 10 | Tue Mar 9 | Engineering's duty to the public | Test the audit, part 1: range and regression tests | Masten et al. (2016); Wylie et al. (2014); Clark and Maney (2024), *ProPublica*, on Flint; The Colorado Sun (2026), on Cañon City tap water | Reading response |
+|  | Thu Mar 11 | Counter-records and civic technoscience | Test the audit, part 2: continuous integration; a post-incident review of a Hub audit |  |  |
 | 11 | Mar 16, 18 | *Spring Break* | | | |
-| 12 | Tue Mar 23 | The audit, with a guest (a public auditor or an environmental data journalist) | **Workshop:** scope, criteria, and opinion of your audit | Ch 8 (the audit), Ch 15; GAO (2011); European Court of Auditors (2021); Power (1997), *The Audit Society*, selections; Testa (2025) | Reading response |
-| 12 | Thu Mar 25 | | **Studio:** Piece 3 | | **Piece 3 due Fri Mar 26** |
-
-## Module 4: Planning (sustain; erosion → ownership; proposal)
-
-| Week | Date | Seminar | Lab | Read | Due |
-|---|---|---|---|---|---|
-| 13 | Tue Mar 30 | Erosion and the planner's conscience. Case: the Colorado River | An erosion audit of the Hub's catalog, part 1: link rot | Ch 5 (erosion), Ch 9; Davidoff (1965); Gebru et al. (2021); Nost et al. (2021); Bureau of Reclamation (2026), executive summary, and Mullane (2026), on antiquated dams; Kuhn and Fleck (2019), selections; Keegan (2026), Case 3 | Reading response |
-| 13 | Thu Apr 1 | Critique: the genealogy of datasets. Cases: Boulder's federal research labs; Cape Town's "Day Zero" | Part 2: a datasheet; a stakeholder map | Denton et al. (2021); Stephenson (2026); Millington and Scheba (2021) | |
-| 14 | Tue Apr 6 | Ownership, sovereignty, and refusal | Part 1: a category audit of the catalog's flags; tiered access | Ch 5 (ownership), Ch 13; D'Ignazio and Klein (2020), selections; Taylor (2017) | Reading response |
-| 14 | Thu Apr 8 | Critique: Indigenous data governance and refusal. Cases: Te Awa Tupua, CARE, and OCAP; Standing Rock; tribal water access in Colorado | Part 2: a stewardship plan or a refusal specification | Carroll et al. (2020); Garcia et al. (2020); O'Donnell and Talbot-Jones (2018); Estes (2019), selections; Mullane (2026), on tribal water | |
-| 15 | Tue Apr 13 | The proposal, with a guest (a data steward, program officer, or planner) | **Workshop:** outline your proposal | Ch 16; Michener (2015); Frickel et al. (2010) | Reading response |
-| 15 | Thu Apr 15 | | **Studio:** Piece 4 | | **Piece 4 due Fri Apr 16** |
-
-## Closing (apply)
-
-| Week | Date | Seminar | Lab | Read | Due |
-|---|---|---|---|---|---|
-| 16 | Tue Apr 20 | The limits of the framework | **Studio:** plan your final project | Ch 20; Keegan (2026), "Anticipating critiques" and "Discussion"; one critical reading the class selects | Reading response |
-| 16 | Thu Apr 22 | | **Studio:** Hub showcase; present your contributions to the Hub | | |
+| 12 | Tue Mar 23 | The audit, with a guest | **Workshop:** scope, criteria, and opinion of your audit | Power (2000); Testa (2025), *Boulder Reporting Lab*, on Boulder's emissions claim; Ventrelli (2025), *Colorado Politics*, on an oil and gas audit | Reading response |
+|  | Thu Mar 25 |  | **Studio:** Piece 3 |  | **Piece 3 (audit) due Fri, Mar 26** |
+| 13 | Tue Mar 30 | Erosion and the planner's conscience | An erosion audit of the Hub's catalog, part 1: link rot and Wayback recovery | Howe (1992); Nost et al. (2021); Mullane (2026), *Colorado Sun*, on antiquated dams; Stephenson (2026), *Boulder Reporting Lab*, on NCAR; Aldhous (2025), *Inside Climate News*, on sea ice data | Reading response |
+|  | Thu Apr 1 | The genealogy of datasets | Part 2: a datasheet and a stakeholder map |  |  |
+| 14 | Tue Apr 6 | Ownership, sovereignty, and refusal | A category audit of the catalog; tiered access | Carroll et al. (2020); Taylor (2017); Mullane (2026), *Colorado Sun*, on tribal water access; Mullane (2025), *Colorado Sun*, on Southern Ute water; Hassanein (2025), *Stateline*, on tribal health data | Reading response |
+|  | Thu Apr 8 | Indigenous data governance and refusal | A stewardship plan or a refusal specification |  |  |
+| 15 | Tue Apr 13 | The proposal, with a guest | **Workshop:** outline your proposal | Michener (2015); Tann (2025), *Post Independent*, on snowpack measurement; Hurwitz (2025), *Grist*, on a rescued disaster database | Reading response |
+|  | Thu Apr 15 |  | **Studio:** Piece 4 |  | **Piece 4 (proposal) due Fri, Apr 16** |
+| 16 | Tue Apr 20 | The limits of the framework | **Studio:** plan your final project | Keegan (2026); Aula and Bowles (2023); Mandel (2026), *TIME*, on data rescue labor; Schwägerl (2026), *Yale e360*, on Germany's copies of US climate data | Reading response |
+|  | Thu Apr 22 | Hub showcase | Present your contributions to the Hub |  |  |
 | Finals | Thu Apr 29 | | | | **Final project due** |
 
-Guest lecturers are to be confirmed. Readings marked TBD will be announced before the week starts.
+Guest lecturers are to be confirmed.

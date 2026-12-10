@@ -15,7 +15,7 @@ description: "Assignment sheet for Portfolio Piece 2: combine Colorado water-rig
 
 ## The question
 
-Some actors are exempt from scrutiny by design: legal carve-outs, trade secrecy, and self-reporting regimes. In 2005, Congress exempted hydraulic fracturing from the Safe Drinking Water Act. In 2023, Colorado sued the EPA to stop public access to air pollution records. Public interest law answers exemption with procedure: rights to records, duties to answer, and remedies when the answer is no. The Colorado Open Records Act (CORA) is one such procedure.
+Some actors are exempt from scrutiny by design: legal carve-outs, trade secrecy, and self-reporting regimes. Refineries report their own violations, and local governments can switch off their own air monitors on bad-air days. In 2005, Congress exempted hydraulic fracturing from the Safe Drinking Water Act. In 2023, Colorado sued the EPA to stop public access to air pollution records. Public interest law answers exemption with procedure: rights to records, duties to answer, and remedies when the answer is no. The Colorado Open Records Act (CORA) is one such procedure.
 
 Colorado water law is also a body of records. Water rights, decrees, priority dates, and administrative calls decide who gets water in a dry year, and the state publishes them in Colorado's Decision Support Systems (CDSS and HydroBase). The records exist, but they are hard to read, hard to link, and easy to misread.
 
@@ -23,9 +23,9 @@ In this piece you work like a public interest lawyer, and your Hub work is to **
 
 ## Cases
 
-- **Anchors:** the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act (US); Colorado's lawsuit against the EPA over public access to air pollution records (US).
-- **Counter-cases:** *Urgenda v. the Netherlands*; Chile's Water Code, which made water rights private property, and its 2022 reform.
-- **Local case:** records-based reporting on a Boulder County wildfire (Herrick 2026, Boulder Reporting Lab).
+- **Anchors:** Colorado's lawsuit against the EPA over public access to air pollution records (US); the Suncor refinery's self-reported violations (Colorado).
+- **Courts and evidence:** Boulder's climate lawsuit at the US Supreme Court (Colorado); a possible Colorado River compact suit (US); the collapse of federal environmental enforcement (US).
+- **Testimony:** LeeAnne Walters's 2016 House testimony on Flint (US); a Colorado legislative oversight hearing on the Colorado River (Colorado).
 - **Hub case:** Colorado water law as data: water rights, decrees, and administrative calls in CDSS and HydroBase, plus the responses to the class's CORA requests. The request and response metadata (dates, outcomes, exemptions cited, fees) is data too.
 
 ## Where the records come from

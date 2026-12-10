@@ -84,7 +84,7 @@ Seminar that day: critique: self-reported data and data refusal.
     - the Hub commit you ran (`git rev-parse HEAD` in your Hub clone), the pipeline, and the exact command;
     - for each source, the `source_url`, `retrieved_at`, `sha256`, and `source_license` from the pipeline's `data/processed/provenance.csv`;
     - every filter and calculation you applied.
-9. **Who measured it?** In a Markdown cell, write a short paragraph: who collected the data behind the story, and what de Marchi and Hamilton's critique of self-reported data would ask of it. Name one thing the data cannot show.
+9. **Who measured it?** In a Markdown cell, write a short paragraph: who collected the data behind the story, and what this week's critique of self-reported data (Song 2025; Zong and Matias 2024) would ask of it. Name one thing the data cannot show.
 
 If you find a real problem in the Hub's data, open an issue with the Hub's **Data issue / known issue** form. That can become a Hub contribution.
 

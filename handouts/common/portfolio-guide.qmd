@@ -25,7 +25,7 @@ Each three-week module borrows one profession's methods (journalism, law, assura
 
 ## The weekly rhythm
 
-Every class meeting is a hybrid: about 30 minutes of **seminar**, then about 45 minutes of **lab** on the Hub. Tuesday's seminar takes up the week's framing reading, and your [reading response](reading-responses.qmd) is due before it; Thursday's seminar takes up the critical reading and the week's cases. Each lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs build most of each piece's technical artifact.
+Every class meeting is a hybrid: about 30 minutes of **seminar**, then about 45 minutes of **lab** on the Hub. Readings are assigned by the week: do them before Tuesday's class, when your [reading response](reading-responses.qmd) is due. The seminars take up the readings and the week's cases. Each lab runs in two parts, part 1 on Tuesday and part 2 on Thursday, and the labs build most of each piece's technical artifact.
 
 The last week of each module turns to the piece. Tuesday's seminar is a guest lecture by a practitioner of the module's genre, Tuesday's lab time becomes a workshop on the module's genre, and the meeting before the piece is due is a full studio for it. In Week 8 the Piece 2 studio follows Tuesday's seminar, because Thursday is the Midsemester Reading Day. Each piece is due on the Friday of that week.
 

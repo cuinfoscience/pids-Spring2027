@@ -4,7 +4,7 @@ subtitle: "About 150 words, before each Tuesday's class"
 description: "What a reading response is, when it is due, how it is graded, and what a good one does."
 ---
 
-Before each Tuesday's class, post a short **reading response** of about 150 words on the week's framing reading. Tuesday's seminar (the first 30 minutes of the meeting) takes up the framing reading and draws on what you wrote, so a response posted after class has started cannot do its job.
+Before each Tuesday's class, post a short **reading response** of about 150 words on the week's readings. Tuesday's seminar (the first 30 minutes of the meeting) takes up the readings and draws on what you wrote, so a response posted after class has started cannot do its job.
 
 <!-- TODO: verify with instructor. Say where responses are posted (for
 example, a Canvas discussion) and whether a late response can still count. -->
@@ -15,14 +15,14 @@ Reading responses are graded **complete or incomplete** as part of participation
 
 ## What a good response does
 
-1. **Engages the framing reading.** Pick one claim, concept, or case from the reading and do something with it: test it against this week's environmental case or your own work on the Hub, push on an assumption, or connect it to an earlier week. Do not summarize; everyone has read it.
+1. **Engages a reading.** Pick one claim, concept, or case from one of the week's scholarly readings and do something with it: test it against this week's environmental case or your own work on the Hub, push on an assumption, or connect it to an earlier week. Do not summarize; everyone has read it.
 2. **Poses one question for the seminar.** Ask something the group could argue about for ten minutes, one the reading raises but does not settle. "What did the author mean by X?" is a weaker question than "If X is right, what follows for Y?"
 
 Keep it to about 150 words. Quote briefly and cite the page or section.
 
 ## When they are due
 
-A response is due before class (12:30 pm) on every Tuesday the class meets. The syllabus names the framing reading for each week; where a week's readings are not marked, respond to that Tuesday's assigned reading.
+A response is due before class (12:30 pm) on every Tuesday the class meets. The syllabus lists each week's readings; respond to any of them. You may bring in a news story from the same week as your case.
 
 | Tuesday | Seminar |
 |---|---|

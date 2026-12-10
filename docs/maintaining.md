@@ -4,7 +4,7 @@ title: "Maintaining the course materials"
 
 ## Source of truth
 
-`syllabus/syllabus.tex` ([PDF](../syllabus/syllabus.pdf)) is canonical. Where any other file disagrees with it, the syllabus wins. [`course-design.md`](course-design.md) expands the syllabus into a working design (dates, modules, cases, readings, assessments, and the textbook reading map), and the other artifacts follow both:
+`syllabus/syllabus.tex` ([PDF](../syllabus/syllabus.pdf)) is canonical. Where any other file disagrees with it, the syllabus wins. [`course-design.md`](course-design.md) expands the syllabus into a working design (dates, modules, seminars, labs, cases, readings, assessments, and open items), and the other artifacts follow both:
 
 | Artifact | Derives |
 |---|---|
@@ -29,7 +29,7 @@ When something changes (a date, a case, a weight, a reading), edit `syllabus/syl
 - [x] Decide whether a Hub pull request that is not merged counts. (Decided: a substantive pull request counts when the student responds to review, merged or not; in `handouts/common/hub-contributions.qmd`.)
 - [ ] Decide the minimum number and size of Hub contributions.
 - [ ] Resolve point (4) of the syllabus's AI policy, which still mentions "the memo accompanying the final project" (the reflection memo was removed).
-- [x] Choose the readings for the genre weeks 8, 12, and 15. (Done in the redesign; [#7](https://github.com/cuinfoscience/pids-Spring2027/issues/7) closed. Power (1997) is the Week 12 critical reading.)
+- [x] Choose the readings for the genre weeks 8, 12, and 15. (Done in the redesign; [#7](https://github.com/cuinfoscience/pids-Spring2027/issues/7) closed. Since the December 10 reading revision, Power (2000) is the Week 12 reading and Power (1997) an additional reading.)
 - [ ] Choose the page ranges for every reading marked "selections."
 - [ ] Check that the readings in the slides and the schedule match the syllabus's week-level reading lists.
 - [ ] Resolve the `TODO` notes in slides and handouts (`grep -rn "TODO" slides handouts`).

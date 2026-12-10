@@ -12,7 +12,7 @@ Handouts are the reference pages for the course: how to set up, what each portfo
 | Handout | Purpose |
 |---|---|
 | [Getting set up](common/setup.qmd) | Install Python, `uv`, Jupyter, git, and Quarto; clone the Hub and run one pipeline in demo mode; create your portfolio repository. Do it before Tue Jan 12. |
-| [Reading responses](common/reading-responses.qmd) | About 150 words on the week's framing reading, due before each Tuesday's class; graded complete or incomplete as part of participation. |
+| [Reading responses](common/reading-responses.qmd) | About 150 words on the week's readings, due before each Tuesday's class; graded complete or incomplete as part of participation. |
 | [Portfolio guide](common/portfolio-guide.qmd) | How the four pieces and the final project work: what every piece contains, submission, late work, and the AI policy. |
 | [Hub contributions](common/hub-contributions.qmd) | The required pull requests to the Colorado Environmental Data Hub: kinds of contribution by module, the Hub's contributing rules, issue and pull request skeletons, and review. |
 | [Graduate chapter revision](common/graduate-chapter-revision.qmd) | INFO 5871 only: a major revision of a chapter of the companion book, proposed in an issue and made in a pull request. |
@@ -35,7 +35,7 @@ Handouts are the reference pages for the course: how to set up, what each portfo
 
 ## Labs
 
-Every class meeting is a hybrid: about 30 minutes of seminar, then about 45 minutes of lab on the Hub. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday.
+Every class meeting is a hybrid: about 30 minutes of seminar, then about 45 minutes of lab on the Hub. Readings are assigned by the week; do them before Tuesday's class. Each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday.
 
 | Lab | Part 1 | Part 2 | Purpose |
 |---|---|---|---|
