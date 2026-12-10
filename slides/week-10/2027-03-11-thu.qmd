@@ -19,9 +19,9 @@ By the end of class you can:
 |  | **Seminar (30 min)** |
 | 5 | GovTech, civic tech, and community monitoring |
 | 5 | Case: Public Lab after the Gulf oil spill (US) |
-| 5 | Case: Safecast after Fukushima (non-US) |
+| 5 | Case: Safecast after Fukushima (non-US, additional reading) |
 | 5 | Case: tap-water testing in Cañon City (local) |
-| 10 | Discussion: Miceli, Posada, and Yang (2022) |
+| 10 | Discussion: Wylie et al. (2014) and the cases |
 |  | **Lab, part 2 (45 min): CI and a post-incident review** |
 | 20 | The Hub's CI: red on the bug, green on the fix |
 | 15 | Post-incident review of a Hub audit finding |
@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Module:** M3, Assurance (Weeks 9, 10, and 12)
 - **Hub work:** **verify**
 - **Hub case:** the Hub's quality audits (`audits/qa/`) and its CI (`.github/workflows/pipelines-ci.yml`)
 - **Local case:** residents' own tap-water testing in Cañon City (The Colorado Sun 2026)
@@ -41,14 +41,14 @@ By the end of class you can:
 
 ## Who gets to produce official data?
 
-- **GovTech** (Bharosa 2022): technology built for and sold to government. **Civic tech:** technology built by residents, often outside it.
-- Taylor (2021): private and civic actors increasingly do public work without public values or public accountability.
+- **GovTech:** technology built for and sold to government. **Civic tech:** technology built by residents, often outside it.
 - **Community monitoring:** residents measure their own air, water, or radiation and publish it.
 - A **counter-record** is evidence produced by the people a system affects, not by its operator.
+- Tuesday's Flint readings: officials "used testing methods that concealed hazards" (Clark and Maney 2024). That is where a counter-record starts.
 - Prompt: **When a resident's measurement and an agency's disagree, what would make you trust either one?**
 
 ::: {.notes}
-Source: Book Ch 12. Taylor (2021) is supplementary.
+Background (additional readings): Bharosa (2022) on GovTech; Taylor (2021) on private and civic actors doing public work without public values or public accountability.
 :::
 
 ## US anchor: Public Lab after the Gulf oil spill
@@ -64,11 +64,11 @@ Source: Book Ch 12. Taylor (2021) is supplementary.
 Quote Wylie et al. for the organization's history and methods; do not add details from memory.
 :::
 
-## Non-US counter-case: Safecast after Fukushima
+## Counter-case (additional reading): Safecast after Fukushima
 
 ::: {.case-nonus}
 - After the 2011 Fukushima Daiichi nuclear disaster, volunteers built and carried radiation detectors and published the readings as open data.
-- Brown et al. (2016): Safecast's measurements were extensive, open, and checked against official data, and the project shaped public understanding where official information was trusted less.
+- Brown et al. (2016, additional reading): Safecast's measurements were extensive, open, and checked against official data, and the project shaped public understanding where official information was trusted less.
 - Prompt: **Safecast published everything, including its method. Is openness a substitute for official certification, or a different kind of verification?**
 :::
 
@@ -89,15 +89,16 @@ TODO: quote Brown et al.'s own summary of how Safecast data compared with offici
 Summary from docs/research/news-cpr-sun.md (SUN-8); check it against the article before class. The "14 of 249 samples" figure is from search excerpts, not the article page: do not state it until verified. The Sun's June 16, 2026 follow-up reported samples unsafe to drink. Byline unconfirmed. Community water-testing data is listed as a candidate new Hub source in docs/environmental-materials.md.
 :::
 
-## Discussion: the critical reading
+## Discussion: the readings
 
-**Critical:** Miceli, Posada, and Yang (2022), "Studying up machine learning data" · **Read:** Bharosa (2022) · **Supplementary:** Taylor (2021)
+**Readings:** Wylie et al. (2014), The Colorado Sun (2026), Clark and Maney (2024)
 
-1. Miceli et al. ask us to "study up": to look at who has power over data, not only at bias in it. In your snowpack audit, who produced the data, and who decided what "normal" means?
-2. Should the Hub accept community-collected data alongside agency data? What would its governance (`docs/governance/GOVERNANCE.md`) have to say first?
+1. Wylie et al. describe residents building their own tools for environmental research. In your snowpack audit, who produced the data, and who decided what "normal" means? Could a community produce it differently?
+2. Flint now meets stricter sampling rules, yet distrust lingers (Clark and Maney 2024). Would residents' own counter-records help rebuild trust, or only add a second number?
+3. Should the Hub accept community-collected data alongside agency data? What would its governance (`docs/governance/GOVERNANCE.md`) have to say first?
 
 ::: {.notes}
-Whole class, 10 minutes. Prompt 2 previews Module 4 (sustain).
+Whole class, 10 minutes. Prompt 3 previews Module 4 (sustain). For prompt 1, Miceli et al. (2022, additional reading) call this "studying up": looking at who has power over data, not only at bias in it.
 :::
 
 ## Lab goal, part 2
@@ -139,7 +140,7 @@ git push
 ```
 
 ::: {.notes}
-TODO: verify before class that `pipelines-ci` runs on a pull request between two branches of a fork (the workflow triggers on `pull_request` with a `paths` filter on `pipelines/**`; forks may need Actions enabled first). If it does not, push to the fork's `main` instead, since the workflow also runs on pushes to `main`. The docstring of `basin_percent_normal` in `pipelines/snowpack/src/snowpack/audit.py` says the normal is the station's median SWE for that day over 1991–2020; cite the code, not memory.
+TODO: verify before class that `pipelines-ci` runs on a pull request between two branches of a fork (the workflow triggers on `pull_request` with a `paths` filter on `pipelines/**`; forks may need Actions enabled first). If it does not, push to the fork's `main` instead, since the workflow also runs on pushes to `main`. The docstring of `basin_percent_normal` in `pipelines/snowpack/src/snowpack/audit.py` says the normal is the station's median SWE for that day over 1991 to 2020; cite the code, not memory.
 :::
 
 ## Step 5: post-incident review {.smaller .scrollable}
@@ -150,12 +151,12 @@ Write `labs/week-10/post-incident-review.md` (one page) on **one** finding from 
 2. **Timeline (UTC):** from the audit, the `CHANGELOG.md`, and the commit history.
 3. **Impact:** which outputs or claims were wrong, and for how long.
 4. **Contributing factors:** plural, mechanisms not people.
-5. **What we are changing:** specific, assigned, dated; check `docs/planning/ROADMAP.md` (issues #38–#40) for what is already planned.
+5. **What we are changing:** specific, assigned, dated; check `docs/planning/ROADMAP.md` (issues #38 to #40) for what is already planned.
 
 - No blame, only mechanisms. Then add a `CHANGELOG.md` entry for your tests, your CI run, and the review.
 
 ::: {.notes}
-As of December 2026, the audit records: `docs/survey-notes.md` claimed the reconcile was done; `data/audit/reconcile.json` came from placeholder values; the notebook's `expected` block was commented out; README test counts were stale (17 vs. 30). #38–#40 are still open in the ROADMAP and the first Dataverse publish (#36) is blocked on them. Students can use `git log` in their fork to build the timeline.
+As of December 2026, the audit records: `docs/survey-notes.md` claimed the reconcile was done; `data/audit/reconcile.json` came from placeholder values; the notebook's `expected` block was commented out; README test counts were stale (17 vs. 30). #38 to #40 are still open in the ROADMAP and the first Dataverse publish (#36) is blocked on them. Students can use `git log` in their fork to build the timeline.
 :::
 
 ## Common pitfalls
@@ -182,14 +183,10 @@ git push
 ## Before next time (Tue Mar 23, after spring break)
 
 - **No class Mar 16 and 18** (spring break).
-- **Read:** Book Ch 8 (the audit) and Ch 15 (writing for a named body).
-- **Read (framing):** U.S. Government Accountability Office (2011), *Drinking Water: Unreliable State Data Limit EPA's Ability to Target Enforcement Priorities*.
-- **Read (case):** European Court of Auditors (2021), *Sustainable Water Use in Agriculture*.
-- **Read (critical):** Power (1997), *The Audit Society: Rituals of Verification*, selections.
-- **Read (case):** Testa (2025), Boulder Reporting Lab, "Boulder has cut greenhouse gas emissions nearly in half since 2005."
+- **Read:** the Week 12 readings (see the schedule): Power (2000), Testa (2025), Ventrelli (2025).
 - **Post your reading response** (about 150 words) before class.
 - Choose your Piece 3 audience: a **named** body that can act on your findings. Tuesday's seminar is a guest lecture.
 
 ::: {.notes}
-TODO: post the selections from Power (1997) before spring break. TODO: confirm the Week 12 guest (a public auditor or environmental data journalist); nobody has been contacted.
+TODO: confirm the Week 12 guest (a public auditor or environmental data journalist); nobody has been contacted.
 :::

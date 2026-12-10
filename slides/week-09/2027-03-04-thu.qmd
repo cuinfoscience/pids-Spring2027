@@ -7,7 +7,7 @@ subtitle: "Week 9 · Thu March 4, 2027 · Module 3: Assurance"
 
 By the end of class you can:
 
-1. Recognize **audit-washing** (Goodman and Tréhu 2022) in a certification, a test, or a lab's quality record.
+1. Recognize **audit-washing** in a certification, a test, or a lab's quality record, and connect it to Lee (1995): a profession that protects the public interest in a self-interested way.
 2. Explain how independent road tests exposed Volkswagen's diesel emissions, and what that says about self-certified compliance.
 3. Compare rainforest carbon offsets and Colorado's public health laboratory as cases where verification failed.
 4. Commit thresholds **before** checking a second date, then wrap your snowpack audit in workpapers: a thresholds file, a manifest, and a changelog.
@@ -18,9 +18,9 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 10 | Case: Volkswagen's diesel emissions and the road tests (US) |
-| 5 | Case: rainforest carbon offsets (non-US) |
+| 5 | Case: rainforest carbon offsets (non-US, additional readings) |
 | 5 | Case: Colorado's public health laboratory (local) |
-| 10 | Discussion: Goodman and Tréhu (2022) |
+| 10 | Discussion: Lee (1995) and the cases |
 |  | **Lab, part 2 (45 min): manifest, thresholds, and changelog** |
 | 10 | Write `thresholds.yaml` and commit it first |
 | 15 | Run the comparison on the second date: pass, fail, or too few stations |
@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Module:** M3, Assurance (Weeks 9, 10, and 12)
 - **Hub work:** **verify**
 - **Hub case:** NRCS basin snowpack figures, checked against the Hub's `snowpack` pipeline
 - **Local case:** data manipulation at Colorado's public health laboratory (CPR News 2025)
@@ -42,18 +42,18 @@ By the end of class you can:
 ## US anchor: Volkswagen's diesel emissions
 
 ::: {.case-us}
-- Thompson et al. (2014): a West Virginia University team measured nitrogen oxide emissions from light-duty diesel cars **on the road**, not on a lab test cycle.
-- Some cars emitted far more on the road than the US standard allowed; on the official lab test, they passed.
-- Regulators later found software that detected the lab test (a "defeat device").
+- Glinton (2015), NPR: a small West Virginia University team, hired by the ICCT, put a portable emissions system in a car trunk and drove real roads.
+- The gap between the on-road data and the official lab test exposed a "defeat device": software that detected the lab test.
+- Regulators' own compliance testing had missed it.
 - **Audit-washing in hardware:** the certification was real, and it certified the wrong thing.
 - Prompt: **What made the road tests independent? Who paid for them, and who did not?**
 :::
 
 ::: {.notes}
-TODO: quote the executive summary's own findings (which vehicles, by how much) before class; do not state figures from memory. TODO: verify the date and form of EPA's notice of violation before mentioning it.
+Thompson et al. (2014, additional reading) is the WVU technical report behind the story. TODO: quote its executive summary's own findings (which vehicles, by how much) before stating figures; do not state figures from memory. TODO: verify the date and form of EPA's notice of violation before mentioning it.
 :::
 
-## Non-US counter-case: rainforest carbon offsets
+## Counter-case (additional readings): rainforest carbon offsets
 
 ::: {.case-nonus}
 - A carbon offset is a certified claim that a project avoided emissions, for example by protecting a forest that would otherwise be cut.
@@ -80,16 +80,16 @@ Quote West et al.'s own summary of findings; the Guardian headline gives the "mo
 Summary from docs/research/news-cpr-sun.md (CPR-10); check it against the article before class. Byline unconfirmed. Pair with The Colorado Sun (Dec 26, 2024) on the suspension of drinking-water testing at the state chemistry lab. The redacted report is also a Module 2 callback: what the obtained records did and did not show.
 :::
 
-## Discussion: the critical reading
+## Discussion: the readings
 
-**Critical:** Goodman and Tréhu (2022), "AI audit-washing and accountability"
+**Readings:** Lee (1995), Glinton (2015), CPR News (2025)
 
-1. Goodman and Tréhu worry about audits that credential anything. Which features of today's three cases invited audit-washing, and which exposed it?
+1. Lee argues the profession used the public interest argument to protect its own economic interest. Which features of today's three cases invited audit-washing, and which exposed it?
 2. Is a thin certification worse than none? Who benefits from each?
 3. The Hub's 2026-06-22 QA audit found a reconciliation that its documentation called done but that was stubbed. Is that audit-washing, or an honest error? What is the difference?
 
 ::: {.notes}
-Pairs on prompt 1 (5 min), then whole class. The Hub audit is at `audits/qa/2026-06-22-qa-audit.md` in the Hub repository.
+Pairs on prompt 1 (5 min), then whole class. The term "audit-washing" comes from Goodman and Tréhu (2022, additional reading), who worry about audits that credential anything. The Hub audit is at `audits/qa/2026-06-22-qa-audit.md` in the Hub repository.
 :::
 
 ## Lab goal, part 2
@@ -137,7 +137,7 @@ diff["verdict"] = diff.apply(verdict, axis=1)
 
 ## Workpapers: manifest and changelog {.smaller .scrollable}
 
-1. `manifest.yaml`: the Hub commit (`git rev-parse HEAD`), the pipeline command you ran, `retrieved_at` from `data/processed/provenance.csv`, the target dates, the NRCS report (title, date, URL, retrieval date), the normals baseline (1991–2020), the hash of `uv.lock`, the date, and the analyst.
+1. `manifest.yaml`: the Hub commit (`git rev-parse HEAD`), the pipeline command you ran, `retrieved_at` from `data/processed/provenance.csv`, the target dates, the NRCS report (title, date, URL, retrieval date), the normals baseline (1991 to 2020), the hash of `uv.lock`, the date, and the analyst.
 2. `CHANGELOG.md`: a dated entry for this run, in the Hub's style ("Keep a Changelog," as in the Hub's own `CHANGELOG.md`): inputs, findings, decisions. Every later change to data, code, or thresholds gets a new entry.
 3. **Checkpoint 3:** rerunning from a fresh clone of your fork, at the commit in your manifest, gives the same table.
 
@@ -174,14 +174,6 @@ git push
 
 ## Before next time (Tue Mar 9)
 
-- **Read:** Book Ch 10.
-- **Read (framing):** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996), *The Challenger Launch Decision*, selections.
-- **Read (case):** Hanna-Attisha et al. (2016), "Elevated blood lead levels in children associated with the Flint drinking water crisis."
-- **Read (case):** O'Connor (2002), *Report of the Walkerton Inquiry, Part One*, summary.
-- **Supplementary:** Keegan (2026), Case 2.
+- **Read:** the Week 10 readings (see the schedule): Masten et al. (2016), Wylie et al. (2014), Clark and Maney (2024), The Colorado Sun (2026).
 - **Post your reading response** (about 150 words) before class.
 - Make sure your Hub fork is pushed to GitHub and `uv run pytest` passes in `pipelines/snowpack`.
-
-::: {.notes}
-TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term.
-:::

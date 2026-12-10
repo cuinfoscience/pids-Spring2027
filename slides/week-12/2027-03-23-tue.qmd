@@ -8,7 +8,7 @@ subtitle: "Week 12 · Tue March 23, 2027 · Module 3: Assurance"
 By the end of class you can:
 
 1. Name the parts of an audit as a public document: scope, criteria, evidence, findings, an overall opinion, and the response of the audited party.
-2. Tell an audit that verifies from an audit that washes, and say what independence requires.
+2. Use Power (2000) to tell an audit that verifies from an audit that washes, and say what independence requires.
 3. Draft a scope, criteria, and an overall opinion for a real local claim: Boulder's reported cut in greenhouse gas emissions.
 4. Draft the scope, criteria, and overall opinion of your Piece 3 audit, and name the body that can act on it.
 
@@ -17,9 +17,9 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | The audit as a public document: the GAO and the European Court of Auditors |
+| 5 | The audit as a public document: the State Auditor (Ventrelli 2025), the GAO, and the ECA |
 | 20 | Guest lecture: a public auditor or an environmental data journalist (to be confirmed) |
-| 5 | Q&A: audits that verify and audits that wash |
+| 5 | Q&A: audits that verify and audits that wash (Power 2000) |
 |  | **Workshop (45 min): scope, criteria, and opinion** |
 | 10 | Practice claim: Boulder's reported cut in greenhouse gas emissions |
 | 10 | Your scope: what you audited, and what you did not |
@@ -30,11 +30,11 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M3, Assurance (Weeks 9–10, 12), final week
+- **Module:** M3, Assurance (Weeks 9, 10, and 12), final week
 - **Hub work:** **verify**
 - **Hub case:** an agency's data product (for example, a basin snowpack report or a drought declaration), audited with Hub data
 - **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
-- **Genre:** **Audit**: 1,000–2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations
+- **Genre:** **Audit**: 1,000 to 2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm** (studio Thursday)
 
 ## The audit as a public document
@@ -51,13 +51,27 @@ By the end of class you can:
 - Recommendations follow from findings. Each one goes to a body that can act.
 
 ::: {.notes}
-Source: Book Ch 8 (the audit) and Ch 15 (writing for a named body). Piece 3 requires scope and criteria, methods, findings, an overall opinion, and recommendations. The audited party's response is part of the genre to discuss; it is not a piece requirement. TODO: check this slide's labels against Book Ch 8 and align the wording.
+Piece 3 requires scope and criteria, methods, findings, an overall opinion, and recommendations. The audited party's response is part of the genre to discuss; it is not a piece requirement.
 :::
 
-## US case: the GAO audits state drinking-water data
+## Local case: the State Auditor audits oil and gas reporting
+
+::: {.case-local}
+- Ventrelli (2025), Colorado Politics: a Colorado State Auditor audit of agency data. This is the Piece 3 genre, done by the public body whose job it is.
+- The audit cross-checked three agencies' data. Production data and severance tax data do not reconcile; about 8,700 production reports were never filed.
+- More than half of sampled operators sent no emissions data to CDPHE in 2023, though they filed it with ECMC. The state cannot tell whether it is meeting its greenhouse gas goals.
+- Mark the parts in the news story: scope, criteria, findings, recommendations, the agencies' responses.
+- Prompt: **Which finding came from reconciling two sources? Could your Piece 3 audit make the same move with Hub data?**
+:::
+
+::: {.notes}
+The underlying report is Colorado Office of the State Auditor (2025), Report No. 2464P (additional reading). TODO: check the figures against the report before class. It pairs with the Boulder emissions claim in today's workshop.
+:::
+
+## US case (additional reading): the GAO audits state drinking-water data
 
 ::: {.case-us}
-- U.S. Government Accountability Office (2011), *Drinking Water: Unreliable State Data Limit EPA's Ability to Target Enforcement Priorities and Communicate Water Systems' Performance* (GAO-11-381). This is today's framing reading.
+- U.S. Government Accountability Office (2011), *Drinking Water: Unreliable State Data Limit EPA's Ability to Target Enforcement Priorities and Communicate Water Systems' Performance* (GAO-11-381). A model of the genre.
 - An audit of **data**, not of water: the GAO asked whether the violation data states report to the EPA can support enforcement and public reporting.
 - Mark the parts: scope, criteria, findings, the overall conclusion, recommendations, and the EPA's response.
 - Prompt: **Which parts let you check the auditor's work, and which ask you to trust it?**
@@ -67,7 +81,7 @@ Source: Book Ch 8 (the audit) and Ch 15 (writing for a named body). Piece 3 requ
 TODO: before class, pull the report's stated objectives, scope and methodology, main findings, recommendations, and the agency comments section, with page numbers. Do not quote figures from memory. Link to Week 10: Flint and Walkerton were failures of drinking-water data as well as of pipes.
 :::
 
-## Non-US case: the European Court of Auditors on water in agriculture
+## Non-US case (additional reading): the European Court of Auditors on water in agriculture
 
 ::: {.case-nonus}
 - European Court of Auditors (2021), *Sustainable Water Use in Agriculture: CAP Funds More Likely to Promote Greater Rather than More Efficient Water Use*, Special Report 20/2021.
@@ -77,7 +91,7 @@ TODO: before class, pull the report's stated objectives, scope and methodology, 
 :::
 
 ::: {.notes}
-TODO: pull the report's audit questions, criteria, main observations, and the Commission's replies (published with ECA special reports), with page numbers. Compare with the GAO: both publish the audited party's response.
+TODO: pull the report's audit questions, criteria, main observations, and the Commission's replies (published with ECA special reports), with page numbers. Compare with the GAO and the State Auditor: each publishes the audited party's response.
 :::
 
 ## Guest lecture
@@ -87,19 +101,22 @@ TODO: pull the report's audit questions, criteria, main observations, and the Co
 - Write down one question about **independence** and one about **naming the body that can act**.
 
 ::: {.notes}
-TODO: confirm the guest, the guest's title, and the time. Nobody has been contacted yet. Leads are in docs/environmental-materials.md. Send the guest the GAO and ECA readings and Testa (2025) in advance. If the guest cannot come, run the GAO and ECA cases as a 20-minute jigsaw instead.
+TODO: confirm the guest, the guest's title, and the time. Nobody has been contacted yet. Leads are in docs/environmental-materials.md. Send the guest the Week 12 readings (Power 2000, Testa 2025, Ventrelli 2025) and the GAO and ECA reports in advance. If the guest cannot come, run the State Auditor, GAO, and ECA cases as a 20-minute jigsaw instead.
 :::
 
-## Q&A: verify or wash?
+## Q&A: verify or wash? {.smaller}
+
+**Readings:** Power (2000), Ventrelli (2025)
 
 - **Verifies:** criteria set in advance; evidence an outsider can re-examine; an opinion that can be adverse; disclosure to people who did not pay for it (Week 9).
-- **Washes:** criteria chosen by the audited party; evidence summarized but not shown; an opinion that can only be favorable (Goodman and Tréhu 2022, Week 9).
-- **Power (1997):** audit spreads as a ritual of verification. It makes an organization auditable, and it can replace the trust it claims to check.
+- **Washes:** criteria chosen by the audited party; evidence summarized but not shown; an opinion that can only be favorable (audit-washing, Week 9).
+- **Power (2000)** revisits his *Audit Society* thesis: an audit explosion; audits as rituals of verification; auditability standing in for accountability.
+- Ask of any audit: does it hold the body to account, or only make it auditable?
 - **Hub case:** the Hub's own QA audit (`audits/qa/2026-06-22-qa-audit.md`) states its auditor ("automated audit (Claude) + maintainer review"), its scope, and its checklists as criteria. It found the reservoir reconciliation stubbed while the docs called it done. Is that audit independent?
 - Question to pose: **What in your audit could be adverse? If nothing could, is it an audit?**
 
 ::: {.notes}
-Critical reading: Power (1997), *The Audit Society: Rituals of Verification*, selections. TODO: choose the selections and add a short quote here. Draw on reading responses.
+Critical reading: Power (2000), "The audit society: Second thoughts," his own article-length restatement and reassessment of Power (1997, additional reading). TODO: add a short quote from Power (2000) here. Draw on reading responses.
 :::
 
 ## Practice claim: Boulder's greenhouse gas cut {.smaller .scrollable}
@@ -153,6 +170,6 @@ Circulate. Check that each opinion follows from the criteria, not from the stude
 
 ## Before next time (Thu Mar 25, studio)
 
-- Bring a **full draft** of the audit (scope and criteria, methods, findings, an overall opinion, recommendations; 1,000–2,000 words).
+- Bring a **full draft** of the audit (scope and criteria, methods, findings, an overall opinion, recommendations; 1,000 to 2,000 words).
 - Bring your audit repository (manifest and thresholds), runnable from its README.
 - Draft the README, including a disclosure of any AI use.

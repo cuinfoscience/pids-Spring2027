@@ -421,7 +421,7 @@ Readings are assigned by the week, as in the syllabus: each week lists one or tw
 
 **Thu, Mar 11: Counter-records and civic technoscience.**
 
-- *Seminar (30 min):* GovTech, civic tech, and community monitoring; who gets to produce official data, and what happens when residents produce their own. **Cases:** Public Lab after the Gulf oil spill (US); Safecast after Fukushima (non-US); tap-water testing in Cañon City (local).
+- *Seminar (30 min):* GovTech, civic tech, and community monitoring; who gets to produce official data, and what happens when residents produce their own. **Cases:** Public Lab after the Gulf oil spill (US); Safecast after Fukushima (non-US, additional reading); tap-water testing in Cañon City (local).
 - *Lab (45 min):* test the audit, part 2: continuous integration in the Hub; a post-incident review of one of the Hub's quality audits.
 
 **Readings for the week** (before Tuesday's class):
