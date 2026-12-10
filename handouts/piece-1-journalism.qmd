@@ -6,7 +6,7 @@ description: "Assignment sheet for Portfolio Piece 1: reproduce one finding from
 
 | | |
 |---|---|
-| **Module** | 1: Journalism (Weeks 3–5) |
+| **Module** | 1: Journalism (Weeks 3 to 5) |
 | **Hub work** | Collect |
 | **Pressure → value** | Enclosure → openness |
 | **Genre** | Op-ed, with a pitch |
@@ -15,7 +15,7 @@ description: "Assignment sheet for Portfolio Piece 1: reproduce one finding from
 
 ## The question
 
-Journalism's public interest role is to watch power and to show its work. ProPublica's "Sacrifice Zones" mapped cancer-causing industrial air pollution, and it published how it built the map (Younes et al. 2021), so that anyone could check the finding. That is openness as a practice, not a slogan. But the map rests on what companies report about themselves, and self-reported data has limits (de Marchi and Hamilton 2006). Meanwhile, the agencies and vendors whose data watchdogs need are closing doors: API price changes, login walls, retired datasets, and records you can get only by request. That is enclosure.
+Journalism's public interest role is to watch power and to show its work. ProPublica's "Sacrifice Zones" mapped cancer-causing industrial air pollution, and it published how it built the map (Younes et al. 2021), so that anyone could check the finding. That is openness as a practice, not a slogan. But the map rests on what companies report about themselves, and self-reported data has limits: ProPublica later found that companies' own emissions estimates understated real emissions (Song 2025). Meanwhile, the agencies and vendors whose data watchdogs need are closing doors: API price changes, login walls, retired datasets, and records you can get only by request. That is enclosure.
 
 In this piece you work like a data journalist, and your Hub work is to **collect**. You **reproduce one finding** from a Colorado water story with data from a Hub pipeline, **extend it with a second source** from the Hub's catalog that you collected responsibly, document where every number came from, and **argue in an op-ed** for what should be opened, kept open, or published differently.
 
@@ -89,9 +89,9 @@ A pull request is not a required part of this piece, but this piece often produc
 
 ### Public text: op-ed and pitch
 
-- A **750-word op-ed** (aim for 700–800) for a **named local outlet**: for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun. Read that outlet's opinion submission guidelines and follow them.
+- A **750-word op-ed** (aim for 700 to 800) for a **named local outlet**: for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun. Read that outlet's opinion submission guidelines and follow them.
 - A **pitch** to that outlet's opinion editor: one paragraph with the argument in one sentence, why now, why you, and the word count.
-- Structure from Book Ch 14 (op-eds): a hook, a nut graf, an argument built on your evidence, and a concrete **ask** of a body or official that can act: for example, an agency that could open a dataset, keep one alive, or publish it with better documentation.
+- The structure of an op-ed: a hook, a nut graf, an argument built on your evidence, and a concrete **ask** of a body or official that can act: for example, an agency that could open a dataset, keep one alive, or publish it with better documentation.
 
 You are not required to submit the op-ed to the outlet. If you want to, talk with the instructor first.
 <!-- TODO: instructor decision pending. The rule to ask before submitting an
@@ -105,14 +105,14 @@ op-ed for real is not yet in the course design. -->
 
 Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
 
-| When | In class | Book | What you should have done by the end of it |
+| When | In class | Read | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Jan 19 | Seminar: Enclosure and the watchdog. [Lab: reproduce a Colorado water story](labs/lab-week-03.qmd), part 1 | Ch 3 (enclosure), Ch 6 | Reading response on Bruns (2019) or Younes et al. (2021) posted. Chose a story from the shortlist; pulled its data with a Hub pipeline; reproduced its headline number, or know what blocks you. |
-| **Thu Jan 21** | Seminar: Critique: self-reported data and data refusal. [Lab: reproduce a Colorado water story](labs/lab-week-03.qmd), part 2 | Hub: the pipeline's `README.md` | Read Zong and Matias (2024) and de Marchi and Hamilton (2006). Logged where your numbers diverge from the story's, and why. Committed to your story. |
-| Tue Jan 26 | Seminar: Openness: posting is not publishing. [Lab: a responsible collector](labs/lab-week-04.qmd), part 1 | Ch 3 (openness) | Reading response posted. Picked your second catalog source and recorded its `enclosure_flag` and its license or terms; checked `robots.txt` and the terms of service; know whether it needs an API key. Your collector identifies itself and rate-limits. |
+| Tue Jan 19 | Seminar: Enclosure and the watchdog. [Lab: reproduce a Colorado water story](labs/lab-week-03.qmd), part 1 | Week 3 readings | Reading response posted. Chose a story from the shortlist; pulled its data with a Hub pipeline; reproduced its headline number, or know what blocks you. |
+| **Thu Jan 21** | Seminar: Critique: self-reported data and data refusal. [Lab: reproduce a Colorado water story](labs/lab-week-03.qmd), part 2 | Hub: the pipeline's `README.md` | Logged where your numbers diverge from the story's, and why. Committed to your story. |
+| Tue Jan 26 | Seminar: Openness: posting is not publishing. [Lab: a responsible collector](labs/lab-week-04.qmd), part 1 | Week 4 readings | Reading response posted. Picked your second catalog source and recorded its `enclosure_flag` and its license or terms; checked `robots.txt` and the terms of service; know whether it needs an API key. Your collector identifies itself and rate-limits. |
 | **Thu Jan 28** | Seminar: Enclosure cases. [Lab: a responsible collector](labs/lab-week-04.qmd), part 2 | Hub: `provenance.csv` in a pipeline | Collected your second source, with a provenance file. Helped draft the class's CORA requests to water bodies (this previews Piece 2; see the [CORA requests handout](module-2/cora-requests.qmd)). |
 | Fri Jan 29 | | | The class CORA requests are filed. |
-| Tue Feb 2 | Seminar: The op-ed, with a guest. Workshop: outline and pitch your Piece 1 op-ed | Ch 14 | Reading response posted. Chose your outlet and read its submission rules. Drafted your hook, nut graf, ask, and pitch. |
+| Tue Feb 2 | Seminar: The op-ed, with a guest. Workshop: outline and pitch your Piece 1 op-ed | Week 5 readings | Reading response posted. Chose your outlet and read its submission rules. Drafted your hook, nut graf, ask, and pitch. |
 | **Thu Feb 4** | Studio: Piece 1 (full meeting) | | Full draft of the op-ed and pitch; artifact runs from a fresh clone. Trade drafts with a classmate. |
 | **Fri Feb 5** | | | **Submit by 11:59 pm.** |
 
@@ -124,7 +124,7 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 - [ ] Every source has a provenance record with URL, retrieval time, hash, license or terms, and transformations.
 - [ ] Your collection code identifies itself, respects `robots.txt`, rate-limits, and keeps API keys out of the repository.
 - [ ] No article text or journalist records were added to the Hub.
-- [ ] `public-text.md` holds the op-ed (700–800 words) and the pitch, and names the outlet.
+- [ ] `public-text.md` holds the op-ed (700 to 800 words) and the pitch, and names the outlet.
 - [ ] The op-ed makes a concrete ask of a named body or official.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-1/` at your final commit.
 

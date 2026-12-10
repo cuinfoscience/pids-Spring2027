@@ -21,7 +21,7 @@ By the end of class you can:
 | 5 | Stewardship obligations |
 | 5 | Indigenous data sovereignty as a foundational challenge |
 | 5 | Refusal as design; data justice |
-| 10 | Discussion: *Data Feminism* and Taylor (2017) |
+| 10 | Discussion: Taylor (2017) and Hassanein (2025) |
 |  | **Lab, part 1 (45 min): a category audit; tiered access with a threat model** |
 | 20 | Category audit of the catalog's themes and flags |
 | 10 | Tiered access: the Hub's governance tiers |
@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M4, Planning (Weeks 13–15)
+- **Module:** M4, Planning (Weeks 13 to 15)
 - **Hub work:** **sustain**
 - **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** Erosion → **Ownership** (stewardship, collective governance, sovereignty, refusal)
@@ -47,7 +47,7 @@ By the end of class you can:
 - Question to pose: **Who owns your Piece 4 choice in each sense? Who owns the Hub?**
 
 ::: {.notes}
-Source: Book Ch 5 (ownership). The Hub is MIT-licensed, hosted on GitHub, maintained by CUPIDS Lab, and (per its data card) funded via CU with no external grant recorded. Ask who would hold it if the lab stopped. TODO: add one real data-trust example with a source, or omit.
+The Hub is MIT-licensed, hosted on GitHub, maintained by CUPIDS Lab, and (per its data card) funded via CU with no external grant recorded. Ask who would hold it if the lab stopped. TODO: add one real data-trust example with a source, or omit.
 :::
 
 ## Stewardship obligations
@@ -60,28 +60,30 @@ Source: Book Ch 5 (ownership). The Hub is MIT-licensed, hosted on GitHub, mainta
 | **Wind-down** | How does it end without destroying the evidence? | `data-management-plan.md`, "Retention & secure disposal" |
 | **Access** | Open, tiered, or refused? Who decides? | `GOVERNANCE.md`, "Access tiers" |
 
-- "My GitHub account" is not a custody plan (Book Ch 5).
+- "My GitHub account" is not a custody plan.
 
-## Indigenous data sovereignty: a foundational challenge
+## Indigenous data sovereignty: a foundational challenge {.smaller}
 
 - The installed base assumes the state or the institution keeps the record.
+- Hassanein (2025), Stateline: tribes send data to federal and state agencies but rarely get it back, and the 2025 federal removal of racial and ethnic health datasets made that worse.
 - Indigenous data sovereignty asks **whose authority** makes a record legitimate at all: not "keep more records" but "who decides whether records exist and how they are kept."
 - The Hub's governance says: "No Indigenous data is implicated today; if any source in scope changes that, apply the CARE Principles alongside these tiers."
 - Prompt: **Is that true of a water catalog in a state with two Ute reservations and tribal water rights in the Colorado River basin? Who decides when it "changes"?**
-- Thursday's cases: Te Awa Tupua and Te Mana Raraunga (Aotearoa New Zealand), CARE, OCAP, Standing Rock, and tribal water access in Colorado.
+- Thursday's cases: Te Awa Tupua and Te Mana Raraunga (Aotearoa New Zealand), CARE, OCAP, Standing Rock, tribal water access in Colorado and the Southern Ute Tribe's water, and tribes' fight for their own health data.
 
 ::: {.notes}
-The quoted line is from the Hub's `docs/governance/GOVERNANCE.md` (verified December 2026); `data-management-plan.md` and `INSTALLED-BASE.md` say the same. Keep the case detail for Thursday; today, establish why this is foundational rather than an extra principle.
+The quoted line is from the Hub's `docs/governance/GOVERNANCE.md` (verified December 2026); `data-management-plan.md` and `INSTALLED-BASE.md` say the same. Keep the case detail for Thursday; today, establish why this is foundational rather than an extra principle. Hassanein (2025) is the plainest account of the point: the people described by the data are not the people who get it back.
 :::
 
 ## Refusal as design; data justice
 
-A refusal specification answers (Book Ch 13):
+A refusal specification answers:
 
 1. What would you **not collect**, and why? 2. What would you **collect differently**? 3. What would you collect **only under community governance**? 4. **Who decides** when the spec changes, by what process, with what **appeals**?
 
 - A refusal spec without a decision process is a wish list, not a governance document.
 - **Data justice** (Taylor 2017): asks for whom data systems work, alongside privacy.
+- Garcia et al. (2020) (additional reading): refusal as a feminist data practice.
 - Openness, oversight, and ownership can conflict: a source can be open, documented, and linkable, and still harm the people it describes.
 
 ::: {.notes}
@@ -90,24 +92,24 @@ TODO: confirm Taylor's framing (and any "pillars") from the text before presenti
 
 ## Discussion: the readings
 
-**Framing:** D'Ignazio and Klein (2020), *Data Feminism*, selections **Read:** Taylor (2017), "What is data justice?"
+**Readings:** Taylor (2017); Carroll et al. (2020); Hassanein (2025)
 
-1. *Data Feminism* asks us to examine power and to count what is missing. What does the Hub's catalog count, and what does it miss?
+1. Taylor (2017) asks for whom data systems work. Whom does the Hub's catalog work for, and whom does it miss?
 2. This course has treated records as the remedy for enclosure, exemption, and erosion. When are records the harm?
 3. For Piece 4: is your choice one to steward or one to refuse (in part)? Hold your answer until Thursday's cases.
 
 ::: {.notes}
-Draw on reading responses. Prompt 2 anticipates the Week 16 critique "records over refusal."
+Draw on reading responses. For prompt 2, Hassanein (2025) gives a case where records held by others are part of the harm. Prompt 2 anticipates the Week 16 critique "records over refusal." D'Ignazio and Klein (2020), *Data Feminism*, is an additional reading this week; mention it as background on counting what is missing.
 :::
 
 ## Lab goal: a category audit; tiered access with a threat model
 
-- **Part 1 (today):** a category audit of the catalog's themes and enclosure and erosion flags (Book Ch 13); tiered access with a threat model, using the Hub's governance tiers (Book Ch 5). Everyone does both.
+- **Part 1 (today):** a category audit of the catalog's themes and enclosure and erosion flags; tiered access with a threat model, using the Hub's governance tiers. Everyone does both.
 - **Part 2 (Thursday):** a stewardship plan (retention, custody, and wind-down) **or** a refusal specification for your Piece 4 choice.
 - Handout: [Lab, Week 14](../../handouts/labs/lab-week-14.qmd). Work in `labs/week-14/`.
 - **Checkpoint 0:** read the catalog's controlled vocabularies in the Hub's `docs/reference/DATA-DICTIONARY.md` and its `flag_legend`.
 
-## Step 1: category audit of the catalog (Book Ch 13) {.smaller .scrollable}
+## Step 1: category audit of the catalog {.smaller .scrollable}
 
 ```python
 import json
@@ -134,7 +136,7 @@ src["verification_status"].value_counts()
 Code tested on the catalog in December 2026. What students should find: `erosion_flag` is "partial" for 51 of 56 sources, so the flag barely separates sources; 9 sources are `needs_followup`; no source is run by a tribal government, and the one mention of tribes is a note that Colorado EnviroScreen "excludes tribal-jurisdiction areas." Do not give these away before students run the code.
 :::
 
-## Step 2: tiered access, with the Hub's tiers (Book Ch 5) {.smaller .scrollable}
+## Step 2: tiered access, with the Hub's tiers {.smaller .scrollable}
 
 The Hub's `docs/governance/GOVERNANCE.md` defines three tiers:
 
@@ -184,9 +186,6 @@ git push
 
 ## Before next time (Thu Apr 8)
 
-- **Read (critical):** Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance."
-- **Read (case):** O'Donnell and Talbot-Jones (2018), "Creating legal rights for rivers: lessons from Australia, New Zealand, and India."
-- **Read (case):** Estes (2019), *Our History Is the Future*, selections.
-- **Read (case):** Mullane (2026), The Colorado Sun, "Colorado lawmakers step in, again, to urge federal action on stalled tribal water access."
-- **Supplementary:** Garcia et al. (2020), "No: Critical refusal as feminist data practice."
-- Skim the Book Ch 13 tutorial on the refusal specification, and the Hub's `docs/responsible-data/data-management-plan.md`.
+- Finish the Week 14 readings, especially Carroll et al. (2020), Mullane (2025), and Hassanein (2025) for Thursday's cases.
+- Skim the Hub's `docs/responsible-data/data-management-plan.md`.
+- Optional: Garcia et al. (2020) (additional reading), if you lean toward a refusal specification.

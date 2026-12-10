@@ -8,7 +8,7 @@ subtitle: "Week 2 · Thu January 14, 2027 · Opening: the contested public inter
 By the end of class you can:
 
 1. Define **data rescue** and **data liberation**, and say who does each, for whom, and what each leaves out.
-2. Compare EDGI, DataRefuge, and the 2025 rescue of federal screening tools (US) with the closure of Canada's federal science libraries (non-US), and connect both to the threat to Boulder's federal climate labs (local).
+2. Compare EDGI, DataRefuge, the 2025 rescue of a federal screening tool, and Climate.gov rebuilt as Climate.us (US) with the closure of Canada's federal science libraries (non-US), and connect them to the threat to Boulder's federal climate labs (local).
 3. Capture an at-risk source from the Hub's catalog with the Wayback Machine and record the capture.
 4. Read the Hub's contributing rules, claim a first issue, and open your first pull request to the Hub.
 
@@ -18,8 +18,8 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 5 | Two opening moves: rescue and liberation |
-| 10 | Cases: EDGI, DataRefuge, and the 2025 rescue (US); Canada's science libraries (non-US); Boulder's federal climate labs (local) |
-| 15 | Discussion: Walker et al. (2018), Dillon et al. (2017), Aula and Bowles (2023), Vera et al. (2019) |
+| 10 | Cases: EDGI, DataRefuge, the 2025 rescue, and Climate.us (US); Canada's science libraries (non-US); Boulder's federal climate labs (local) |
+| 15 | Discussion: Walker et al. (2018), Beamer (2025), Dhanesha (2026), Stephenson (2025) |
 |  | **Lab, part 2 (45 min): rescue and liberate; a first Hub pull request** |
 | 5 | Finish part 1 if needed (catalog notebook pushed) |
 | 10 | Rescue: capture an at-risk catalog source with the Wayback Machine |
@@ -30,48 +30,61 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2); the lab ends with the "setup and first Hub pull request" deliverable
+- **Module:** Opening (Weeks 1 to 2); the lab ends with the "setup and first Hub pull request" deliverable
 - **Hub work:** **join**: your first public pull request to the Hub
-- **Cases:** EDGI, DataRefuge, and the 2025 screening-tool rescue (US); Canada's federal science library closures (non-US); Boulder's federal climate labs (local)
+- **Cases:** EDGI, DataRefuge, and the 2025 screening-tool rescue (US); Climate.gov rebuilt as Climate.us (US); Canada's federal science library closures (non-US); Boulder's federal climate labs (local)
 - **Pressure → value:** preview of erosion → ownership and enclosure → openness
 - **Genre:** none yet; the pull request is your first public contribution
 - **Due next:** first Hub pull request opened; **reading response** before Tuesday (every Tuesday from now on); Piece 1 **Fri Feb 5**
 
 ## Two opening moves
 
-- **Rescue:** copy public data before it disappears. Volunteers archived federal environmental data after the 2016 election (Walker et al. 2018; Dillon et al. 2017), and again in 2025.
+- **Rescue:** copy public data before it disappears. Volunteers archived federal environmental data after the 2016 election (Walker et al. 2018), and again in 2025 (Beamer 2025).
 - **Liberation:** turn data that is technically public into data that people can use: tidy, documented, joined, and re-runnable. The Hub's four pipelines are liberation.
 - Rescue answers **erosion**; liberation answers **enclosure** by unusable form.
 - Questions to pose: **Who does this work, for whom, and what does it leave out?** A copy of a file is not a copy of the people, instruments, and funding that made it.
 
 ::: {.notes}
-The Hub's pipeline READMEs place them in "the civic data-liberation tradition" and add "Open data ≠ information justice." Read that line aloud; it previews Aula and Bowles (2023) and Vera et al. (2019). Keep to 5 minutes.
+The Hub's pipeline READMEs place them in "the civic data-liberation tradition" and add "Open data ≠ information justice." Read that line aloud; Vera et al. (2019), an additional reading, develops it, and Week 16 returns to the critique of "data for good." Keep to 5 minutes.
 :::
 
 ## US case: EDGI, DataRefuge, and the 2025 rescue
 
 ::: {.case-us}
-- After the 2016 election, EDGI and DataRefuge organized volunteers to archive federal environmental data and monitor agency websites (Walker et al. 2018; Dillon et al. 2017).
-- In 2025, federal environmental justice tools were taken down. The Hub's catalog records that EPA removed EJScreen in February 2025 and points to archived copies.
-- Public Environmental Data Partners (2025) now host restored copies of removed screening tools; EDGI (2025) documents the wider suppression of environmental information.
+- After the 2016 election, EDGI and DataRefuge organized volunteers to archive federal environmental data and monitor agency websites (Walker et al. 2018).
+- In 2025, the White House took down the Climate and Economic Justice Screening Tool (CEJST) the day after the inauguration. Volunteer data scientists had a working, unofficial copy up within about 48 hours (Beamer 2025).
+- The coalition had flagged more than 200 federal data resources as at risk. The Hub's catalog records that EPA removed EJScreen in February 2025 and points to archived copies.
 - Prompt: **A rescued copy has no agency behind it. Who keeps it current, and who answers for it?**
 :::
 
 ::: {.notes}
-Sources: Environmental Data & Governance Initiative (2025), "Climate of Suppression"; Public Environmental Data Partners (2025), "Data + Screening Tools" (screening-tools.com). The Hub's catalog record is `pollution-fed-epa-ejscreen-removed` (erosion_flag "yes"; its note says to cite archived copies with provenance and names Colorado EnviroScreen as an independent state alternative). TODO: the EDGI report's date and byline are marked unverified in references.bib; confirm before citing details.
+Source: Beamer (2025), Inside Climate News. TODO: check the coalition's name in the article before class: a summary called it the "Public Environmental Data Project," but its own site says "Public Environmental Data Partners." Background (additional readings): Dillon et al. (2017); Environmental Data & Governance Initiative (2025), "Climate of Suppression"; Public Environmental Data Partners (2025), "Data + Screening Tools" (screening-tools.com), which the lab can use. The Hub's catalog record is `pollution-fed-epa-ejscreen-removed` (erosion_flag "yes"; its note says to cite archived copies with provenance and names Colorado EnviroScreen as an independent state alternative). TODO: the EDGI report's date and byline are marked unverified in references.bib; confirm before citing details.
 :::
 
-## Non-US case: Canada's federal science libraries
+## US case: Climate.gov becomes Climate.us
+
+::: {.case-us}
+- Former NOAA staff rebuilt Climate.gov, which the Trump administration shut down, as the nonprofit Climate.us (Dhanesha 2026).
+- In six months: $530,000 raised; three staff where NOAA had 10; a fiscal sponsor.
+- They estimate $1.8 million a year to restore 60 to 70% of the old program.
+- Prompt: **Rescue became liberation, at a price. Who pays for it now, and what is in the missing 30 to 40%?**
+:::
+
+::: {.notes}
+Source: Dhanesha (2026), Nieman Lab, Sep 10, 2026. Ask who the site now answers to: a funder, a fiscal sponsor, its readers? Week 16 returns to the labor and funding behind rescue.
+:::
+
+## Counter-case (additional reading): Canada's federal science libraries
 
 ::: {.case-nonus}
-- Under the Harper government, Canadian federal departments closed or consolidated libraries, including science libraries (Dudley 2014).
+- Under the Harper government, Canadian federal departments closed or consolidated libraries, including science libraries (Nikiforuk 2013).
 - Critics argued that the losses were not only books and reports, but the shared memory of public science.
 - No volunteer copy could replace a working library with staff.
 - Prompt: **Was this erosion, enclosure, or both? Who could have rescued it, and who had the authority to stop it?**
 :::
 
 ::: {.notes}
-TODO: add dates and the departments affected from Dudley (2014) before class; do not state counts until verified. Point out: this is the counter-case to "rescue": some losses cannot be copied.
+Nikiforuk (2013), The Tyee, is an additional reading. TODO: add dates and the departments affected from Nikiforuk (2013) before class; do not state counts until verified. Point out: this is the counter-case to "rescue": some losses cannot be copied.
 :::
 
 ## Local case: Boulder's federal climate labs
@@ -86,16 +99,16 @@ TODO: add dates and the departments affected from Dudley (2014) before class; do
 The story is from July 1, 2025. TODO: check what happened to the request before class and update the slide (for example, with docs/environmental-materials.md section 2 leads). Module 4 returns to Boulder's federal research infrastructure.
 :::
 
-## Discussion: framing and critical readings
+## Discussion: rescue and liberation
 
-**Framing:** Walker et al. (2018), "From DataRescue to Data Together" **Read:** Dillon et al. (2017) **Critical:** Aula and Bowles (2023), "Stepping back from data and AI for good" **Supplementary:** Vera et al. (2019)
+**Readings:** Walker et al. (2018); Beamer (2025); Dhanesha (2026); Stephenson (2025)
 
 1. Walker et al. describe a move from rescue to "Data Together." What changes when the goal is shared stewardship, not a backup copy?
-2. Aula and Bowles ask us to step back from "data for good." Step back from what, toward what? Apply it to data rescue.
-3. Vera et al. call some data practices "extractive." Could a rescue or a liberation pipeline be extractive? For whom?
+2. Volunteers copied CEJST in about 48 hours (Beamer); rebuilding Climate.gov takes about $1.8 million a year (Dhanesha). What is the difference between saving a file and sustaining a program?
+3. Who does rescue work, for whom, and what does it leave out? Could a rescue or a liberation pipeline take from the people it claims to serve?
 
 ::: {.notes}
-Pairs for 5 minutes on prompt 1 or 2, then whole class. Prompt 3 bridges to the lab: students are about to join a project that liberates other people's data.
+Pairs for 5 minutes on prompt 1 or 2, then whole class. Prompt 3 bridges to the lab: students are about to join a project that liberates other people's data. Vera et al. (2019), an additional reading, calls some data practices "extractive"; mention it for students who want more.
 :::
 
 ## Lab goal: rescue, then join
@@ -183,9 +196,7 @@ TODO: seed and post the list of good first issues before class (course-design.md
 
 ## Before next time (Tue Jan 19)
 
-- **Read:** Book Ch 3 (enclosure) and Ch 6.
-- **Read (framing):** Bruns (2019), "After the 'APIcalypse.'"
-- **Read (framing):** Younes et al. (2021), "Poison in the Air," and its methods note, "How we created the most detailed map ever of cancer-causing industrial air pollution" (ProPublica, "Sacrifice Zones").
+- **Read:** the Week 3 readings (see the schedule): Bruns (2019); Zong and Matias (2024); Younes et al. (2021), "Poison in the Air," and its methods note; Song (2025).
 - **Post your reading response** (about 150 words) before class.
 - Look over the instructor's shortlist of Colorado water stories for Piece 1; Tuesday's lab starts reproducing one.
 - Check that your Hub clone still runs: `uv sync` in `pipelines/streamflow`.

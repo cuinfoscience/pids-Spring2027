@@ -40,7 +40,7 @@ Each presenter, in order:
 2. **Why:** the gap you found, and the evidence that it was a gap.
 3. **What the Hub still gets wrong:** one honest limitation, ideally tied to a critique from Tuesday.
 
-- **INFO 5871:** also present your major revision of a textbook chapter.
+- **INFO 5871:** also present your chapter revision.
 - Audience: write one question or idea per presenter in the shared notes doc.
 - TODO: time per presenter = 45 minutes ÷ enrollment (set the timer to match).
 

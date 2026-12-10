@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. Describe the threats to Boulder's federal research infrastructure, and say what happens to data when an institution is restructured.
 2. Use Cape Town's "Day Zero" to ask who carries the cost when a shared resource runs short.
-3. Use Denton et al. (2021) to ask how a dataset came to be, and what was not written down.
+3. Use Nost et al. (2021) and this week's cases to ask how a dataset came to be, and what was not written down.
 4. Write a datasheet for your Piece 4 choice, modeled on the Hub's data card, and a stakeholder map that records who was missing from the room.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -18,8 +18,8 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 10 | US case: Boulder's federal research infrastructure (NOAA, NIST, NCAR) |
-| 10 | Non-US case: Cape Town's "Day Zero" |
-| 10 | Discussion: Denton et al. (2021) |
+| 10 | Counter-case (additional reading): Cape Town's "Day Zero" |
+| 10 | Discussion: the genealogy of datasets |
 |  | **Lab, part 2 (45 min): a datasheet; a stakeholder map** |
 | 20 | The datasheet, modeled on the Hub's data card |
 | 20 | The stakeholder map and "who was missing" |
@@ -28,7 +28,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M4, Planning (Weeks 13–15)
+- **Module:** M4, Planning (Weeks 13 to 15)
 - **Hub work:** **sustain**
 - **Cases today:** Boulder's federal research labs (US); Cape Town's "Day Zero" (South Africa)
 - **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
@@ -49,35 +49,35 @@ By the end of class you can:
 From the course's review of the story (docs/research/news-brl-waterdesk.md): an NSF Dear Colleague Letter sought input on restructuring NCAR (about 830 employees) and on public or private ownership of the Mesa Lab, with feedback due March 13, 2026. NCAR is federally funded and operated by UCAR; state the relationship accurately. TODO: check what has happened since (the Sun reported on June 1, 2026 that a federal judge blocked the breakup; confirm before class). Students can search the catalog's `agency` field for NOAA, NIST, and NCAR sources.
 :::
 
-## Non-US counter-case: Cape Town's "Day Zero"
+## Counter-case (additional reading): Cape Town's "Day Zero"
 
 ::: {.case-nonus}
 - In 2018, Cape Town announced a "Day Zero": the date when the city would turn off most household taps. The city avoided it by cutting demand.
-- Millington and Scheba (2021): the crisis was about infrastructure and inequality, not only rainfall. Who was asked to cut, how the cuts were enforced, and who could buy their way out differed by neighborhood.
+- Millington and Scheba (2021) (additional reading): the crisis was about infrastructure and inequality, not only rainfall. Who was asked to cut, how the cuts were enforced, and who could buy their way out differed by neighborhood.
 - A countdown is a planning tool and a data product. Its numbers shaped behavior.
 - Prompt: **Who decided what the "Day Zero" number meant, and who carried the cost of avoiding it?**
 :::
 
 ::: {.notes}
-TODO: pick two specific examples from Millington and Scheba (2021) with page numbers (for example, how restrictions and devices were applied in different neighborhoods) and check them before stating them. Link to the Colorado River on Tuesday: a shortage plan is a plan about who cuts first.
+TODO: pick two specific examples from Millington and Scheba (2021) with page numbers (for example, how restrictions and devices were applied in different neighborhoods) and check them before stating them. Millington and Scheba (2021) is an additional reading this week, so keep the case short and do not assume students have read it. Link to the Colorado River on Tuesday: a shortage plan is a plan about who cuts first.
 :::
 
-## Discussion: the critical reading
+## Discussion: the genealogy of datasets
 
-**Critical:** Denton et al. (2021), "On the genealogy of machine learning datasets"
+**Readings:** Nost et al. (2021); Stephenson (2026); Aldhous (2025)
 
-1. Denton et al. reconstruct how a dataset was made, after the fact. What would have to be written down when a catalog source is made, so that its genealogy is not archaeology?
+1. Nost et al. reconstruct how federal environmental agency websites changed, after the fact. What would have to be written down when a catalog source is made, so that its genealogy is not archaeology?
 2. A Wayback capture preserves the page. Does it preserve the genealogy?
-3. Tuesday's link-rot audit showed what is gone. Whose decisions, and whose absence, does that loss record?
+3. NCAR may be restructured; NSIDC's products move to "basic" support. Whose decisions, and whose absence, would a datasheet for those sources need to record?
 
 ::: {.notes}
-Pairs on prompt 1 (4 min), whole class on 2 and 3.
+Pairs on prompt 1 (4 min), whole class on 2 and 3. Denton et al. (2021), an additional reading this week, does this kind of reconstruction for ImageNet; mention it as background for students who want the critical history. Tie prompt 3 back to Tuesday's link-rot audit: what is gone, and what is still online but no longer kept.
 :::
 
 ## Lab goal, part 2
 
 - **Part 1 (Tuesday):** a link-rot audit of the catalog's links and Wayback recovery.
-- **Part 2 (today):** a datasheet for your Piece 4 choice, modeled on the Hub's data card (Gebru et al. 2021; Book Ch 5), and a stakeholder map (Book Ch 9).
+- **Part 2 (today):** a datasheet for your Piece 4 choice, modeled on the Hub's data card (Gebru et al. 2021, additional reading), and a stakeholder map.
 - Handout: [Lab, Week 13](../../handouts/labs/lab-week-13.qmd).
 - **Checkpoint 0:** Tuesday's `linkrot.csv` and `recovered.csv` are pushed.
 
@@ -102,7 +102,7 @@ The Hub's `docs/responsible-data/data-card.md` has these sections. Write `labs/w
 Start from the catalog entry: `agency`, `license`, `update_cadence`, `temporal_coverage`, `links`, and the flag notes give the first draft of several sections. For "the Hub itself," the data card already exists: students write what it leaves out (for example, it records "funding via CU (no external grant recorded)"). A blank maintenance section is a finding: no named maintainer means no plan for erosion.
 :::
 
-## The stakeholder map (Book Ch 9) {.smaller .scrollable}
+## The stakeholder map {.smaller .scrollable}
 
 1. In `labs/week-13/stakeholders.yaml`, list who produces the source, who uses it, who is described by it, who funds it, who decides its future, and who mirrors it.
 2. For each: `interests` (including in whether the source survives), `power: {formal, informal}`, `access: {in_the_room, documents_produced}`.
@@ -149,8 +149,6 @@ git push
 
 ## Before next time (Tue Apr 6)
 
-- **Read:** Book Ch 5 (ownership) and Ch 13.
-- **Read (framing):** D'Ignazio and Klein (2020), *Data Feminism*, selections.
-- **Read:** Taylor (2017), "What is data justice?"
+- **Read:** the Week 14 readings (see the schedule): Carroll et al. (2020); Taylor (2017); Mullane (2026); Mullane (2025); Hassanein (2025).
 - **Post your reading response** (about 150 words) before class.
 - Skim the Hub's `docs/governance/GOVERNANCE.md` (its access tiers) and `docs/reference/DATA-DICTIONARY.md` (the catalog's controlled vocabularies).

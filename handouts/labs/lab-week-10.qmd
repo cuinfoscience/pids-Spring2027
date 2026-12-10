@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 10: Test the audit"
-subtitle: "Part 1: Tuesday, March 9 · Part 2: Thursday, March 11, 2027 · Module 3: Assurance · Book Ch 10, Ch 12"
+subtitle: "Part 1: Tuesday, March 9 · Part 2: Thursday, March 11, 2027 · Module 3: Assurance"
 description: "Write range and regression tests for a Hub pipeline, screen impossible values, test zeros against missing values, and catch a deliberate bug (part 1); then run the tests in the Hub's continuous integration and write a post-incident review of one of the Hub's QA audits (part 2)."
 ---
 
@@ -18,8 +18,7 @@ Seminar that day: engineering's duty to the public. Cases: the Flint water crisi
 
 ### Before part 1
 
-- Read Book Ch 10 (engineering), and selections from Petroski (1992) or Vaughan (1996) (framing).
-- Read Hanna-Attisha et al. (2016) and the summary of O'Connor (2002) (cases). Keegan (2026), Case 2, is supplementary.
+- Do the Week 10 readings on the [schedule](../../schedule.qmd).
 - Read `audits/qa/2026-06-22-qa-audit.md`, section 1, and the three ROADMAP rows for #38, #39, and #40.
 - Set up the pipeline at home and confirm the tests pass:
 
@@ -48,8 +47,7 @@ Seminar that day: counter-records and civic technoscience. Cases: Public Lab aft
 
 ### Before part 2
 
-- Read Book Ch 12 (GovTech and civic tech), Miceli, Posada, and Yang (2022) (critical), and Bharosa (2022). Taylor (2021) is supplementary.
-- Read Wylie et al. (2014), Brown et al. (2016), and The Colorado Sun, "Who's testing the tap water in Cañon City?" (cases).
+- Finish the Week 10 readings.
 - Read `.github/workflows/pipelines-ci.yml` and `.github/workflows/README.md` in the Hub.
 
 ### Steps

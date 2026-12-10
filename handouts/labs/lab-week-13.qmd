@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 13: An erosion audit of the Hub's catalog"
-subtitle: "Part 1: Tuesday, March 30 · Part 2: Thursday, April 1, 2027 · Module 4: Planning · Book Ch 5, Ch 9"
+subtitle: "Part 1: Tuesday, March 30 · Part 2: Thursday, April 1, 2027 · Module 4: Planning"
 description: "Audit link rot across the Hub catalog's URLs and recover what you can from the Wayback Machine (part 1), then write a datasheet for your Piece 4 choice, modeled on the Hub's data card, and map its stakeholders (part 2)."
 ---
 
@@ -18,9 +18,7 @@ Seminar that day: erosion and the planner's conscience. Case: the Colorado River
 
 ### Before part 1
 
-- Read Book Ch 5 (erosion), through its tutorial "a link-rot audit with Wayback recovery," and Book Ch 9 (planning).
-- Read Davidoff (1965) (framing), Gebru et al. (2021), and Nost et al. (2021).
-- Read the executive summary of U.S. Bureau of Reclamation (2026) and Mullane (2026), "Antiquated dams are compounding the Colorado River crisis," in *The Colorado Sun* (case). Selections from Kuhn and Fleck (2019) and Keegan (2026), Case 3, are supplementary.
+- Do the Week 13 readings on the [schedule](../../schedule.qmd).
 - Read the catalog's schema in `docs/reference/DATA-DICTIONARY.md`, especially the nested `links` object, the `erosion_flag`, and the known issue "Flags are point-in-time."
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
@@ -42,14 +40,14 @@ pd.DataFrame(rows).to_csv("path/to/your-portfolio/labs/week-13/urls.csv", index=
 
 Run it from the root of your Hub clone, and change the output path to your portfolio repository. Note the catalog's `compiled_date`. A few sources have an empty `links` object: list them, because a source with no URL cannot rot and cannot be checked.
 
-### 2. The link-rot audit (Book Ch 5 tutorial, Step 2)
+### 2. The link-rot audit
 
 1. Use the tutorial's `classify_url` on every URL, with a `User-Agent` that identifies the course and a pause between requests. Do not download large files: the tutorial's `stream=True` matters for `download` links.
 2. Classify each result: ok, redirected on the same host, redirected off-site, client error, server error, timeout, DNS failure, or other. Record the **date and time** of each check.
 3. Look harder at redirects and 200s. A redirect to a generic landing page, a "soft 404," or a notice that a product is retired returns a success code and gives you nothing. Open a sample of every category in a browser before you report a number.
 4. Summarize by `tier`, `link_kind`, and `erosion_flag`. Does the catalog's flag predict what you found? Name each source whose flag now looks wrong, in either direction.
 
-### 3. Wayback recovery (Book Ch 5 tutorial, Step 3)
+### 3. Wayback recovery
 
 For each rotted or redirected URL, use the tutorial's `find_capture` (the Wayback Machine's Availability API) to find the closest capture, and `capture_history` to date when the page changed. Record the capture URL and date, and whether it holds what the original did. A landing page without its data is not a recovery. List what could not be recovered.
 
@@ -61,9 +59,8 @@ Seminar that day: critique: the genealogy of datasets. Cases: the threats to Bou
 
 ### Before part 2
 
-- Read Denton et al. (2021), "On the genealogy of machine learning datasets" (critical).
-- Read Stephenson (2026), "NSF asks how to dismantle Boulder's NCAR," in *Boulder Reporting Lab*, and Millington and Scheba (2021) (cases).
-- Read the Hub's data card, `docs/responsible-data/data-card.md`, and the stakeholder-map section of Book Ch 9.
+- Finish the Week 13 readings.
+- Read the Hub's data card, `docs/responsible-data/data-card.md`.
 - Choose your Piece 4 option and source, and write it in `labs/week-13/README.md` with two sentences on why.
 
 ### 4. The datasheet (modeled on the Hub's data card)
@@ -71,13 +68,13 @@ Seminar that day: critique: the genealogy of datasets. Cases: the threats to Bou
 Write `labs/week-13/datasheet.md` for your Piece 4 choice. Use the data card's sections: Overview; Motivation and intended use; Provenance and collection; Composition; Recommended and out-of-scope uses; Sensitive attributes and fairness; Known limitations and caveats; Maintenance and governance; Citation. Where a question from Gebru et al. (2021) has no home in the data card, add it. Then add two things the data card does not have:
 
 - **What is now missing,** from Tuesday's audit: dead links, recovered captures, and what could not be recovered.
-- **The erosion fields** from the Book Ch 5 tutorial, Step 5: `mandate`, `steward_of_record`, `collection_status`, `access_status`, `known_mirrors`, `last_verified_capture`, and `discontinuation_notice`. Where you cannot find an answer, say where you looked.
+- **The erosion fields**: `mandate`, `steward_of_record`, `collection_status`, `access_status`, `known_mirrors`, `last_verified_capture`, and `discontinuation_notice`. Where you cannot find an answer, say where you looked.
 
 If you chose a catalog source, start from its catalog entry (`agency`, `license`, `update_cadence`, `enclosure_flag`, `erosion_flag`, and their notes). If you chose the Hub itself, start from the data card and say what it leaves out.
 
-### 5. The stakeholder map (Book Ch 9)
+### 5. The stakeholder map
 
-Write `labs/week-13/stakeholders.yaml` in the structure of the Book Ch 9 example: for each party, its `role`, `interests`, `power` (formal and informal), and `access` (whether it is `in_the_room`). Include who produces the data, who uses it, who is described by it, who funds it, and who decides its future. If you chose the Hub, read `docs/governance/ROLES.md` and the design partners and beneficiaries in `docs/governance/CHARTER.md`. Then write a short companion section in the same file: **who was missing from the room,** and how your proposal could compensate. The funders and deciders you list are candidates for the body your Piece 4 proposal addresses.
+Write `labs/week-13/stakeholders.yaml` with one entry for each party: for each party, its `role`, `interests`, `power` (formal and informal), and `access` (whether it is `in_the_room`). Include who produces the data, who uses it, who is described by it, who funds it, and who decides its future. If you chose the Hub, read `docs/governance/ROLES.md` and the design partners and beneficiaries in `docs/governance/CHARTER.md`. Then write a short companion section in the same file: **who was missing from the room,** and how your proposal could compensate. The funders and deciders you list are candidates for the body your Piece 4 proposal addresses.
 
 ## Deliverable
 
@@ -101,4 +98,4 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning.qmd). Next week you audit the catalog's categories, design tiered access, and decide whether your choice needs a stewardship plan or a refusal specification.
+[Piece 4](../piece-4-planning.qmd). Next week you audit the catalog's categories, design tiered access, and decide whether your choice needs a stewardship plan or a refusal specification. Before Tuesday, do the Week 14 readings on the [schedule](../../schedule.qmd) and post your reading response.

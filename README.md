@@ -2,29 +2,29 @@
 
 Course materials for **INFO 4871 / INFO 5871: Public Interest Data Science**, University of Colorado Boulder, Spring 2027.
 
-- **Meets:** Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027), in [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824)
+- **Meets:** Tuesdays and Thursdays, 12:30 to 1:45 pm (January 7 to April 22, 2027), in [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824)
 - **Instructor:** Brian Keegan, Ph.D. · <brian.keegan@colorado.edu>
-- **Office hours:** Tuesdays and Thursdays, 11:00 am–12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office)
-- **Textbook:** the open-source [Public Interest Data Science book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)
+- **Office hours:** Tuesdays and Thursdays, 11:00 am to 12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office)
+- **Readings:** week-level scholarly and news readings (see the syllabus); no required textbook. The open-source [Public Interest Data Science book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) is an optional resource
 - **Shared project:** the Colorado Environmental Data Hub, [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data) (MIT License)
 - **Website:** <https://cuinfoscience.github.io/pids-Spring2027/> (published from `main` by GitHub Actions)
 
 ## Design at a glance
 
-Four three-week modules, with an environmental theme throughout. The opening weeks introduce data rescue and data liberation alongside public interest data infrastructuring. One real project, the Colorado Environmental Data Hub, runs through the term: students collect, document, verify, sustain, and apply its data, and contribute to it through pull requests. Each module borrows one public interest lineage and ends in one portfolio piece: a technical artifact made with Hub data plus a public text in the lineage's genre. The final project deepens one piece and recasts it in a new genre. Every meeting pairs about 30 minutes of seminar (Tuesday: the framing reading; Thursday: the critical reading and the week's cases) with about 45 minutes of lab, and each lab runs in two parts (start Tuesday, finish Thursday).
+Four three-week modules, with an environmental theme throughout. The opening weeks introduce data rescue and data liberation alongside public interest data infrastructuring. One real project, the Colorado Environmental Data Hub, runs through the term: students collect, document, verify, sustain, and apply its data, and contribute to it through pull requests. Each module borrows one public interest lineage and ends in one portfolio piece: a technical artifact made with Hub data plus a public text in the lineage's genre. The final project deepens one piece and recasts it in a new genre. Every meeting pairs about 30 minutes of seminar on the week's readings and cases with about 45 minutes of lab, and each lab runs in two parts (start Tuesday, finish Thursday).
 
 | Module | Weeks | Lineage | Hub work | Pressure → value | Genre |
 |---|---|---|---|---|---|
-| Opening | 1–2 | All five | Join | All six, introduced | |
-| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Law | Document | Exemption → oversight | Testimony |
-| M3 | 9–10, 12 | Assurance (accounting + engineering) | Verify | Audit-washing → oversight | Audit |
-| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal |
+| Opening | 1 to 2 | All five | Join | All six, introduced | |
+| M1 | 3 to 5 | Journalism | Collect | Enclosure → openness | Op-ed |
+| M2 | 6 to 8 | Law | Document | Exemption → oversight | Testimony |
+| M3 | 9, 10, 12 | Assurance (accounting + engineering) | Verify | Audit-washing → oversight | Audit |
+| M4 | 13 to 15 | Planning | Sustain | Erosion → ownership | Proposal |
 | Closing | 16 | | Apply | Limits of the framework | |
 
-The Piece 3 audit and the Piece 4 proposal are each 1,000–2,000 words. In the last week of each module, Tuesday's seminar is a guest lecture (guests to be confirmed).
+The Piece 3 audit and the Piece 4 proposal are each 1,000 to 2,000 words. In the last week of each module, Tuesday's seminar is a guest lecture (guests to be confirmed).
 
-Grading: participation including reading responses (due before each Tuesday), lab work, and pull requests to the Hub (15%; INFO 5871 students also submit a major revision of a textbook chapter), four pieces (4 × 15%), final project (25%).
+Grading: participation including reading responses (due before each Tuesday), lab work, and pull requests to the Hub (15%; INFO 5871 students also submit a major revision of a chapter of the companion book), four pieces (4 × 15%), final project (25%).
 
 **[`syllabus/syllabus.tex`](syllabus/syllabus.tex) is canonical.** Change it first, then [`docs/course-design.md`](docs/course-design.md) (the expanded design), then the slides, handouts, and site pages.
 

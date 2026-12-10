@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 3: Reproduce a Colorado water story"
-subtitle: "Part 1: Tuesday, January 19 · Part 2: Thursday, January 21, 2027 · Module 1: Journalism · Book Ch 3, Ch 6"
+subtitle: "Part 1: Tuesday, January 19 · Part 2: Thursday, January 21, 2027 · Module 1: Journalism"
 description: "Choose a Colorado water story from the instructor's shortlist, pull its data with a Hub pipeline, and reproduce its headline number (part 1); then document where your numbers diverge from the story's and why, and start a provenance file (part 2)."
 ---
 
@@ -18,7 +18,7 @@ Seminar that day: enclosure and the watchdog.
 
 ### Before part 1
 
-- Read Book Ch 3 (enclosure) and Ch 6 (journalism), Bruns (2019), and Younes et al. (2021), "Poison in the Air" and "How we created the most detailed map ever of cancer-causing industrial air pollution." Read the methods piece as a model of how a newsroom shows its work.
+- Do the Week 3 readings on the [schedule](../../schedule.qmd).
 - Choose a story from the shortlist. Read it closely.
 - In the Hub, read the `README.md`, `docs/data-dictionary.md`, and `docs/filter-pivot-recipes.md` of the pipeline that covers your story's source.
 - Post your [reading response](../common/reading-responses.qmd) before class.
@@ -66,8 +66,7 @@ Seminar that day: critique: self-reported data and data refusal.
 
 ### Before part 2
 
-- Read Zong and Matias (2024), "Data refusal from below," and de Marchi and Hamilton (2006), on the accuracy of self-reported Toxics Release Inventory data.
-- Read the cases: Forbidden Stories (2019), "Green Blood," and Mullane (2026), the Hub case.
+- Finish the Week 3 readings.
 - Skim the Hub's quality audits: `audits/qa/2026-06-22-qa-audit.md` (reservoir storage) and `audits/qa/2026-06-23-pipelines-qa.md` (streamflow, snowpack, climate stations).
 
 ### Steps
@@ -85,7 +84,7 @@ Seminar that day: critique: self-reported data and data refusal.
     - the Hub commit you ran (`git rev-parse HEAD` in your Hub clone), the pipeline, and the exact command;
     - for each source, the `source_url`, `retrieved_at`, `sha256`, and `source_license` from the pipeline's `data/processed/provenance.csv`;
     - every filter and calculation you applied.
-9. **Who measured it?** In a Markdown cell, write a short paragraph: who collected the data behind the story, and what de Marchi and Hamilton's critique of self-reported data would ask of it. Name one thing the data cannot show.
+9. **Who measured it?** In a Markdown cell, write a short paragraph: who collected the data behind the story, and what this week's critique of self-reported data (Song 2025; Zong and Matias 2024) would ask of it. Name one thing the data cannot show.
 
 If you find a real problem in the Hub's data, open an issue with the Hub's **Data issue / known issue** form. That can become a Hub contribution.
 
@@ -107,4 +106,4 @@ Do not commit the Hub's data files to your portfolio; your provenance file says 
 
 ## Connects to
 
-[Piece 1](../piece-1-journalism.qmd). Next week's lab collects a second catalog source to extend this finding. Before Tuesday, read Book Ch 3 (openness) and Keegan (2026), "Openness" and Case 1, "Mining municipal archives," and post your reading response.
+[Piece 1](../piece-1-journalism.qmd). Next week's lab collects a second catalog source to extend this finding. Before Tuesday, do the Week 4 readings on the [schedule](../../schedule.qmd) and post your reading response.

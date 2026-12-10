@@ -8,9 +8,10 @@ subtitle: "Week 13 · Tue March 30, 2027 · Module 4: Planning"
 By the end of class you can:
 
 1. Explain erosion as the slow loss of evidence: link rot, dataset deprecation, and **project time** versus **infrastructure time**.
-2. Apply Davidoff's advocacy planning to a data decision: whose interests, which room, who is missing.
+2. Use Howe (1992) to ask how a planner, or a data steward, justifies discretion in the public interest: whose interests, which room, who is missing.
 3. Use the Colorado River's post-2026 guidelines to ask who plans for a shared resource, and on whose evidence.
-4. Run a link-rot audit of the Hub's catalog, recover broken links with the Wayback Machine, and say what could not be recovered.
+4. Use reduced support for CU Boulder's sea ice and snow data to see erosion that comes through maintenance, not deletion.
+5. Run a link-rot audit of the Hub's catalog, recover broken links with the Wayback Machine, and say what could not be recovered.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -18,8 +19,8 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 5 | Module 4 launch: **sustain**, and what Piece 4 asks of you |
-| 7 | Erosion: link rot, dataset deprecation, infrastructure time |
-| 5 | The planner's conscience: advocacy planning |
+| 7 | Erosion: link rot, dataset deprecation, infrastructure time; local case: NSIDC's sea ice and snow data |
+| 5 | The planner's conscience: Howe (1992) |
 | 8 | Case: the Colorado River and its post-2026 guidelines |
 | 5 | Discussion: who was missing from the room? |
 |  | **Lab, part 1 (45 min): an erosion audit of the Hub's catalog** |
@@ -31,16 +32,17 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M4, Planning (Weeks 13–15)
+- **Module:** M4, Planning (Weeks 13 to 15)
 - **Hub work:** **sustain**
 - **Anchors:** the Colorado River's post-2026 guidelines (today); Boulder's federal research labs (Thursday)
+- **Local case today:** reduced support for CU Boulder's sea ice and snow data (NSIDC)
 - **Hub case:** your choice: an eroding catalog source (for example, USGS's retirement of its legacy NWIS web pages and APIs), a catalog source with no Hub pipeline yet, or the Hub itself
 - **Pressure → value:** **Erosion → Ownership** (stewardship, collective governance, sovereignty, refusal)
-- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan
+- **Genre:** **Proposal**: 1,000 to 2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm**
 
 ::: {.notes}
-Module 4 cases: anchors the Colorado River (today) and Boulder's federal research infrastructure (Thursday); counter-cases Cape Town's "Day Zero" (Thursday) and Te Awa Tupua with Te Mana Raraunga, CARE, and OCAP (Week 14 Thursday); refusal case Standing Rock (Week 14 Thursday); local case tribal water access in Colorado (Week 14 Thursday).
+Module 4 cases: anchors the Colorado River (today) and Boulder's federal research infrastructure (Thursday); local case NSIDC's sea ice and snow data (today); counter-cases Cape Town's "Day Zero" (Thursday) and Te Awa Tupua with Te Mana Raraunga, CARE, and OCAP (Week 14 Thursday); refusal case Standing Rock (Week 14 Thursday); local case tribal water access in Colorado and the Southern Ute Tribe's water (Week 14 Thursday); tribes' fight for their own health data (Week 14 Thursday). Students read the whole week's list before today's class: Howe (1992), Nost et al. (2021), Mullane (2026), Stephenson (2026), and Aldhous (2025).
 :::
 
 ## Piece 4: sustain one thing
@@ -66,7 +68,7 @@ The labs in Weeks 13 and 14 build the technical artifact step by step: link-rot 
 - Question to pose: **Whose job description includes keeping this source alive in ten years?**
 
 ::: {.notes}
-Source: Book Ch 5 (erosion). Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is supplementary today. TODO: pick one figure from Nost et al. (2021) to show, with its caption.
+Keegan (2026), Case 3, *sustaining archives in the Anthropocene*, is an additional reading this week. Harvey (2026), E&E News, is an additional reading that inventories federal climate data that were altered, deleted, or restricted, and the rescue efforts. TODO: pick one figure from Nost et al. (2021) to show, with its caption.
 :::
 
 ## Hub case: erosion inside the Hub
@@ -82,19 +84,38 @@ Source: Book Ch 5 (erosion). Keegan (2026), Case 3, *sustaining archives in the 
 Verified in the Hub clone (December 2026). TODO: re-check the status of USGS's retirement of its legacy NWIS pages and APIs before this class (open item in course-design.md Section 9), and check whether the streamflow pipeline has moved to the new API. If it has, the case becomes "what it took to move it."
 :::
 
-## The planner's conscience
+## Local case: CU Boulder's sea ice and snow data
 
-- **Davidoff (1965):** there is no single, neutral public interest. There are many publics with conflicting interests. Planners should make the conflicts visible and advocate for publics that are not served.
-- Arnstein's ladder of participation: from manipulation to citizen control (Book Ch 9).
+::: {.case-local}
+- Aldhous (2025), Inside Climate News: NOAA cost cuts pushed CU Boulder's National Snow and Ice Data Center (NSIDC) to reduce snow, sea ice, and glacier products, including the Sea Ice Index, to "basic" support.
+- The products stay online, but they may not be maintained.
+- Erosion here comes through maintenance and staffing, not deletion. A link that still works is not a source that is still kept.
+- Prompt: **Would your link-rot audit catch this? What would?**
+:::
+
+::: {.notes}
+Aldhous (2025) is dated May 7, 2025. NSIDC's own decommissioning notice also covers SNODAS, a snow product relevant to the Hub's snowpack theme; the article does not name SNODAS, so cite the notice, not the article, for that. TODO: check the current status of the NSIDC products before class.
+:::
+
+## The planner's conscience {.smaller}
+
+- **Howe (1992):** how do planners justify their **administrative discretion** in a democracy?
+- Four ideas of the public interest that planners actually hold: **pluralist aggregation**, the **economic or analytical** approach, the **common interest**, and **good reasons**.
+- Howe ties these ideas to the roles planners take: **technician**, **politician**, or a **hybrid**.
+- Davidoff (1965) (additional reading): there is no single, neutral public interest; planners should advocate for publics that are not served. Arnstein's ladder of participation runs from manipulation to citizen control.
 - For data work: a catalog, a category, and a stakeholder list are each a **theory** of whose interests count. Name it and defend it.
-- Question to pose: **What would an advocate data steward do differently from a neutral one?**
+- Question to pose: **Which of Howe's ideas would you use to justify what you sustain in Piece 4, and what you let erode?**
+
+::: {.notes}
+Howe gives the module's public interest reading for planning. Ask students which role they take as a data steward: technician, politician, or hybrid. TODO: pick one short passage from Howe (1992) to show, with a page number.
+:::
 
 ## US anchor: the Colorado River after 2026
 
 ::: {.case-us}
-- U.S. Bureau of Reclamation (2026), *Post-2026 Operational Guidelines and Strategies for Lake Powell and Lake Mead*, Final EIS: the rules for operating the two largest reservoirs on the river after the 2007 guidelines expire.
+- U.S. Bureau of Reclamation (2026) (additional reading), *Post-2026 Operational Guidelines and Strategies for Lake Powell and Lake Mead*, Final EIS: the rules for operating the two largest reservoirs on the river after the 2007 guidelines expire.
 - Mullane (2026), The Colorado Sun: a report by six longtime river experts says aging dams now make shortages worse, through evaporation and lost hydropower, and calls for an independent study of the options.
-- Kuhn and Fleck (2019): the river's planners ignored inconvenient science about how much water the river carries.
+- Kuhn and Fleck (2019) (additional reading): the river's planners ignored inconvenient science about how much water the river carries.
 - Prompt: **Whose evidence counted in the plan? Whose evidence will be there in 2050?**
 :::
 
@@ -104,10 +125,10 @@ From the bib entry: Notice of Availability of the Final EIS published July 31, 2
 
 ## Discussion: who was missing from the room?
 
-**Framing:** Davidoff (1965) **Read:** Gebru et al. (2021); Nost et al. (2021) **Case:** U.S. Bureau of Reclamation (2026); Mullane (2026)
+**Readings:** Howe (1992); Nost et al. (2021); Mullane (2026); Aldhous (2025)
 
 1. Who was in the room for the post-2026 guidelines? Who was consulted, and who was missing?
-2. Davidoff wants planners to advocate. Who advocates for a data source that nobody owns?
+2. Howe's planners justify discretion by an idea of the public interest. Which idea would justify keeping a data source that nobody owns, like an NSIDC product on "basic" support? Who would advocate for it?
 3. Is preserving a source always good? When might erosion be a form of justice?
 
 ::: {.notes}
@@ -118,7 +139,7 @@ TODO: list the parties to the post-2026 process from the Final EIS (states, trib
 
 How much of the catalog's public record still works, and what can be recovered?
 
-- **Part 1 (today):** a link-rot audit of the catalog's links; recovery with the Wayback Machine (Book Ch 5).
+- **Part 1 (today):** a link-rot audit of the catalog's links; recovery with the Wayback Machine.
 - **Part 2 (Thursday):** a datasheet for your Piece 4 choice, modeled on the Hub's data card; a stakeholder map.
 - Handout: [Lab, Week 13](../../handouts/labs/lab-week-13.qmd). Work in `labs/week-13/` in your portfolio repository.
 - **Checkpoint 0:** your Hub clone is up to date and the catalog loads.
@@ -158,7 +179,7 @@ urls.to_csv("labs/week-13/urls.csv", index=False)
 
 - Note which sources have **no** links at all, and whether your Piece 4 choice is among them.
 
-## Step 2: the link-rot audit (Book Ch 5) {.smaller .scrollable}
+## Step 2: the link-rot audit {.smaller .scrollable}
 
 ```python
 import time
@@ -243,7 +264,6 @@ git push
 
 ## Before next time (Thu Apr 1)
 
-- **Read (critical):** Denton et al. (2021), "On the genealogy of machine learning datasets."
-- **Read (case):** Stephenson (2026), Boulder Reporting Lab, "NSF asks how to dismantle Boulder's NCAR."
-- **Read (case):** Millington and Scheba (2021), "Day Zero and the infrastructures of climate change."
-- Skim the Hub's `docs/responsible-data/data-card.md` and the Book Ch 9 tutorial on stakeholder maps.
+- Finish the Week 13 readings, especially Stephenson (2026) for Thursday's case.
+- Skim the Hub's `docs/responsible-data/data-card.md`.
+- Optional: Gebru et al. (2021) (additional reading), the datasheet template behind Thursday's lab.

@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. Distinguish **formal openness** from **durable legibility**, with an example from the Hub's catalog.
 2. Read a source's license as a governance decision, and treat an unstated license as restricted until confirmed.
-3. Compare agency data portals with records available only by request, using the catalog's enclosure flags.
+3. Compare agency data portals with records available only by request, using the catalog's enclosure flags and Colorado's failed 2026 records bill (Markus 2026).
 4. Check `robots.txt`, terms of service, and API-key rules for a catalog source, and fetch from it politely with the Hub's shared library.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -20,7 +20,7 @@ By the end of class you can:
 | 5 | Posting is not publishing: formal openness vs. durable legibility |
 | 5 | Licensing as governance |
 | 5 | What makes a dataset reusable: the Hub's data dictionaries and provenance |
-| 5 | Agency portals vs. records available only by request |
+| 5 | Agency portals vs. records available only by request; Markus (2026) |
 | 10 | Discussion: Keegan (2026), "Openness" and Case 1 |
 |  | **Lab, part 1 (45 min): a responsible collector** |
 | 5 | Goal and setup; choose your second catalog source |
@@ -32,7 +32,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M1, Journalism (Weeks 3–5)
+- **Module:** M1, Journalism (Weeks 3 to 5)
 - **Hub work:** **collect**: today, a responsible collector for a second catalog source
 - **Hub case:** catalog sources flagged for enclosure: login-gated, vendor-mediated, or records-request only
 - **Pressure → value:** Enclosure → **Openness** (today: the value, defined operationally)
@@ -47,7 +47,7 @@ By the end of class you can:
 - The Hub's data dictionary: "a dataset without this file is a private spreadsheet."
 
 ::: {.notes}
-Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusable) covers four of the five; Ch 3 adds legibility to publics. The quote is the first line of the Hub's `docs/reference/DATA-DICTIONARY.md`. Show a CDSS or USGS data page and ask what a newcomer would need to use it.
+FAIR (findable, accessible, interoperable, reusable) covers much of durable legibility; this course adds legibility to publics, not only to machines and experts. The quote is the first line of the Hub's `docs/reference/DATA-DICTIONARY.md`. Show a CDSS or USGS data page and ask what a newcomer would need to use it.
 :::
 
 ## Licensing as governance
@@ -63,7 +63,7 @@ Source: Book Ch 3 (openness). FAIR (findable, accessible, interoperable, reusabl
 - Question to pose: **Who does a non-commercial clause actually stop?**
 
 ::: {.notes}
-Source: Book Ch 3 (openness). US federal government works are generally public domain (the catalog records USGS and NRCS this way); state and local sources vary. The Hub itself is MIT-licensed. The rule is from the `license` row of the Hub's DATA-DICTIONARY.md. Normalizing licenses is one of the Hub's open good-first issues.
+US federal government works are generally public domain (the catalog records USGS and NRCS this way); state and local sources vary. The Hub itself is MIT-licensed. The rule is from the `license` row of the Hub's DATA-DICTIONARY.md. Normalizing licenses is one of the Hub's open good-first issues.
 :::
 
 ## What makes a dataset reusable
@@ -76,7 +76,7 @@ Source: Book Ch 3 (openness). US federal government works are generally public d
 - Piece 1 requires a **provenance file**; you started one last Thursday and extend it Thursday.
 
 ::: {.notes}
-Sources: Book Ch 3 (openness) for the README and datasheet; Gebru et al. (2021) for datasheets (Week 13 reading). The Hub's `docs/responsible-data/data-card.md` is its dataset-level summary; we use it in Module 4.
+Gebru et al. (2021) is the source for datasheets (a Week 13 additional reading). The Hub's `docs/responsible-data/data-card.md` is its dataset-level summary; we use it in Module 4.
 :::
 
 ## Hub case: portals vs. records by request
@@ -88,23 +88,24 @@ From the Hub's catalog (`enclosure_flag.note`):
 - **Denver Water:** "Login/account-gated, request-limited, some data withheld."
 - **Southeastern Colorado Water Conservancy District:** "No machine-readable open data; records-request only."
 - Keegan (2026), Case 1, *mining municipal archives*: what would it take to make records like these linkable and interpretable?
+- Markus (2026): in 2026 a bill to lengthen CORA response times failed for the third straight year. Local governments cite request volume; advocates cite high costs, delays, and denials.
 - Prompt: **For your Piece 1 extension, which kind of source fits your question, and what will you have to document?**
 :::
 
 ::: {.notes}
-Notes quoted from the catalog as compiled in June 2026; flags are point-in-time. Records available only by request lead straight into Module 2: on Thursday the class drafts shared CORA requests to water bodies.
+Notes quoted from the catalog as compiled in June 2026; flags are point-in-time. Records available only by request lead straight into Module 2: on Thursday the class drafts shared CORA requests to water bodies, and Markus (2026) is Thursday's local case too. Source: Markus (2026), Colorado Capitol News Alliance, read on the KUNC copy (Mar 8, 2026).
 :::
 
 ## Discussion: the readings
 
-**Read:** Book Ch 3 (openness) · Keegan (2026), "Openness" · Keegan (2026), Case 1, "Mining municipal archives"
+**Readings:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives"; Markus (2026)
 
 1. Keegan treats openness as linkability plus interpretability plus continuity. Which of the three is weakest for the Colorado water source you are using for Piece 1?
 2. Case 1 is speculative. What would a public interest version of "mining municipal archives" need so that it did not become surveillance of the people named in those records?
-3. Bring back last week's critical reading (Zong and Matias 2024): is there anything in water records that should **not** be made more linkable?
+3. Bring back Zong and Matias (2024) from Week 3: is there anything in water records that should **not** be made more linkable?
 
 ::: {.notes}
-Draw on reading responses. No separate critical reading this session; prompt 3 supplies the critical turn. Possible answers to prompt 3: domestic well owners, small water-right holders, tribal data governed by the tribe.
+Draw on reading responses. Prompt 3 supplies the critical turn. Possible answers to prompt 3: domestic well owners, small water-right holders, tribal data governed by the tribe.
 :::
 
 ## Lab goal: a responsible collector
@@ -138,7 +139,7 @@ rp.can_fetch(UA, "/Rest/GET/api/v2/")
 ```
 
 ::: {.notes}
-Verified in December 2026 for the CDSS REST API host: `can_fetch` returns True for the API path. The catalog records the CDSS license as "Public/as-is (indemnification disclaimer; no warranty)." A terms-of-service violation can carry civil risk and bans even when it is not a crime (Book Ch 3); Module 2 returns to this.
+Verified in December 2026 for the CDSS REST API host: `can_fetch` returns True for the API path. The catalog records the CDSS license as "Public/as-is (indemnification disclaimer; no warranty)." A terms-of-service violation can carry civil risk and bans even when it is not a crime; Module 2 returns to this.
 :::
 
 ## API keys: where they go
@@ -197,7 +198,6 @@ git push
 
 ## Before next time (Thu Jan 28)
 
-- **Case:** PurpleAir (2023), "API Pricing" (the announcement on PurpleAir's community forum).
-- **Case:** Jha and La Nauze (2022), "US embassy air-quality tweets led to global health benefits."
+- Finish the Week 4 readings; Thursday's seminar starts from PurpleAir (2023), Jha and La Nauze (2022), Guo (2025), and Markus (2026).
 - Bring one idea for a record a Colorado water body holds that is not online; Thursday we draft the class's CORA requests.
 - Thursday you collect your second source and finish its provenance file.

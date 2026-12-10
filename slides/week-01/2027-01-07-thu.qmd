@@ -8,9 +8,10 @@ subtitle: "Week 1 · Thu January 7, 2027 · Opening: the contested public intere
 By the end of class you can:
 
 1. State two competing definitions of "the public interest" and name who benefits from each.
-2. Use one US case (the Hetch Hetchy dam) and one non-US case (the Narmada dams) to show how "the public interest" can include and exclude.
-3. Describe the course design: hybrid meetings (seminar, then lab), four modules, four genres, one shared project (the Colorado Environmental Data Hub), and one final project.
-4. Start the setup handout, clone the Hub, and run one Hub pipeline in demo mode.
+2. Use two Colorado cases (the Shoshone water right and the data center bills) to show how "the public interest" can include and exclude, and whose numbers count.
+3. Apply Züger and Asghari's five-part test for "public interest" technology to a real case.
+4. Describe the course design: hybrid meetings (seminar, then lab), four modules, four genres, one shared project (the Colorado Environmental Data Hub), and one final project.
+5. Start the setup handout, clone the Hub, and run one Hub pipeline in demo mode.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -18,8 +19,8 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 5 | Welcome, names, and why you are here |
-| 5 | "The public interest" as a contested term: emancipatory and exclusionary histories |
-| 10 | Case pair: Hetch Hetchy (US) and the Narmada dams (India); Washington and Cheung (2024), Stapleton et al. (2022) |
+| 5 | "The public interest" as a contested term: Dadashpoor and Sheydayi (2021), Züger and Asghari (2023), Chambers (2025) |
+| 10 | Colorado cases: the Shoshone water right (Sackett 2026) and the data center bills (Slevin 2026); Hetch Hetchy and Narmada as history; discussion |
 | 10 | Course overview: modules, the Hub, hybrid meetings, reading responses, the portfolio, the final project |
 |  | **Lab (45 min): start the setup handout; join the Hub** |
 | 5 | What the setup handout installs, and why |
@@ -30,9 +31,9 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2): the contested public interest, rescue, and liberation
+- **Module:** Opening (Weeks 1 to 2): the contested public interest, rescue, and liberation
 - **Hub work:** **join** (clone the Hub today; your first pull request next Thursday)
-- **Cases:** the Hetch Hetchy dam (US); the Narmada dams (India)
+- **Cases:** the Shoshone water right (Colorado); the 2027 data center bills (Colorado); the Hetch Hetchy dam and the Narmada dams as history (additional readings)
 - **Pressure → value:** all six introduced next week (enclosure, exemption, erosion → openness, oversight, ownership)
 - **Genre:** none yet; four genres ahead (op-ed, testimony, audit, proposal)
 - **Due next:** complete the setup handout and post your first **reading response** (about 150 words) before Tue Jan 12; Piece 1 due **Fri Feb 5**
@@ -51,18 +52,58 @@ Open with a short personal story about why the instructor teaches this course. T
 
 ## "The public interest" is contested
 
-- **Aggregative** view: the public interest is the sum of individual interests (whose are counted? how are they weighed?).
-- **Unitary / common-good** view: some interests belong to the public as a whole (who speaks for it?).
-- **Procedural** view: the public interest is whatever comes out of a fair process (fair to whom?).
+- Dadashpoor and Sheydayi (2021) review how planning has defined the term: there is no single settled definition. They sort the definitions into four groups:
+    - **Ethics:** what planners owe, as a duty or for its outcomes.
+    - **Normative substance:** what a good plan should contain.
+    - **Procedure:** whatever comes out of a fair process (fair to whom?).
+    - **Political discourse:** whatever the political context makes it.
+- The groups differ on what the public interest is, **who defines it**, how, and what it is used for.
 - Emancipatory history: used to win regulation, disclosure, and access for people without market power.
 - Exclusionary history: used to justify displacement and decisions made *for* communities rather than *with* them.
 - Question to pose: **Who gets to say what the public interest is, and who gets to say no?**
 
 ::: {.notes}
-Keep this brisk (5 minutes); the readings carry the detail. TODO: verify that the three-way typology matches how Washington and Cheung (2024) and Book Ch 1 frame definitions; adjust labels if the readings use different terms.
+Keep this brisk (5 minutes, with the next slide); the readings carry the detail. The four groups follow the review's conclusion (definitions based on planning ethics, normative planning substance, planning procedure, and political discourse). TODO: pick one example definition from each group in the review's Table 1. Züger and Asghari (2023) also review the theory (Bozeman's normative, consensualist, and process accounts, after Cochran). Cochran (1974) and Washington and Cheung (2024) are additional readings with more of the history.
 :::
 
-## US case: the Hetch Hetchy dam
+## Who decides, and who claims to speak for it?
+
+- **Züger and Asghari (2023):** in public interest theory, the public interest is settled through a legitimate process.
+- Their five-part test for "public interest" technology: **public justification**; **equality**; **deliberation and co-design**; **technical safeguards**; **openness to validation**.
+- **Chambers (2025):** interviews with advocacy technologists in nonprofits and civil society (not government or Big Tech): who claims to do "public interest technology," and how they act as critics and translators.
+- Prompt: **Which part of the five-part test would the Hub pass today? Which would it fail?**
+
+::: {.notes}
+Züger and Asghari write about AI; the test travels to any data system, and the course returns to it. Chambers answers, with interviews, the question of who in practice claims the label. Keep to 2 minutes; the discussion slide picks both up.
+:::
+
+## Colorado case: the Shoshone water right
+
+::: {.case-local}
+- The Colorado River District wants to add an instream-flow use to the Shoshone hydropower plant's senior water right, to keep water in the river (Sackett 2026).
+- Sixty-three parties filed: Front Range cities, Western Slope towns, and a river-advocacy group.
+- The fight is over numbers. How much water has Shoshone used in the past? The District says about 845,000 acre-feet a year; Front Range providers call that an enlargement; the river group calls it a floor.
+- Prompt: **Who gets a seat at the table, and whose numbers count?**
+:::
+
+::: {.notes}
+Source: Sackett (2026), Aspen Journalism, Feb 4, 2026 (updated Mar 9, 2026). The river-advocacy group is Save the World's Rivers. The administrative calls the story describes are recorded in Colorado's Decision Support Systems (CDSS), which Module 2 uses as its Hub case. TODO: check for developments in the water court case since March 2026 before class.
+:::
+
+## Colorado case: the data center bills
+
+::: {.case-local}
+- Colorado lawmakers will try again in 2027 to regulate data centers (Slevin 2026).
+- The failed 2026 compromise would have required data centers to report their annual energy and water use to the state.
+- The sides disagree about whose interest governs: jobs in coal-transition towns, ratepayers, local control, or water.
+- Prompt: **Who should have to produce environmental data about a data center, and who gets to read it?**
+:::
+
+::: {.notes}
+Source: Slevin (2026), Colorado Capitol News Alliance, first published by CPR News on Nov 30, 2026 and republished by KUNC on Dec 2, 2026. The legislature convenes Jan 11, 2027, so this case is live during the term. It is a dispute about who must produce environmental data, which previews exemption in Module 2. TODO: add the 2027 bill number and status once a bill is introduced.
+:::
+
+## Historical case (additional reading): the Hetch Hetchy dam
 
 ::: {.case-us}
 - San Francisco wanted the Hetch Hetchy Valley, inside Yosemite National Park, for a dam and a city water supply.
@@ -72,10 +113,10 @@ Keep this brisk (5 minutes); the readings carry the detail. TODO: verify that th
 :::
 
 ::: {.notes}
-Use Righter (2005), selections. TODO: confirm the dates (Congress approved the project in 1913; the dam was finished later) and any figures against Righter before putting them on the slide; leave them off if not verified. Ask who lived in and used the valley before the park and the dam: neither side of the famous debate spoke for them. Connect forward: water supply and water rights return in Module 2 (Colorado water law as data) and Module 4 (the Colorado River).
+Show this slide and the next one only if time allows (about 2 minutes together). Righter (2005), selections, is an additional reading. A Colorado echo: Bolster and Myskow (2026), also an additional reading, on Denver Water's dam expansion in Boulder County, which a federal appeals court allowed to continue in 2026. TODO: confirm the dates (Congress approved the project in 1913; the dam was finished later) and any figures against Righter before putting them on the slide; leave them off if not verified. Ask who lived in and used the valley before the park and the dam: neither side of the famous debate spoke for them. Connect forward: water supply and water rights return in Module 2 (Colorado water law as data) and Module 4 (the Colorado River).
 :::
 
-## Non-US case: the Narmada dams (India)
+## Counter-case (additional reading): the Narmada dams (India)
 
 ::: {.case-nonus}
 - A large dam program on the Narmada River, justified by water and power for millions of people.
@@ -86,16 +127,16 @@ Use Righter (2005), selections. TODO: confirm the dates (Congress approved the p
 :::
 
 ::: {.notes}
-TODO: add a short, sourced timeline (the Narmada Bachao Andolan, the World Bank's role, the Supreme Court of India's rulings). Verify dates and figures against Roy (1999) and a second source before presenting; Roy's numbers on displacement are contested, which is itself a point about who counts. Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
+TODO: add a short, sourced timeline (the Narmada Bachao Andolan, the World Bank's role, the Supreme Court of India's rulings). Verify dates and figures against Roy (1999) and a second source before presenting; Roy's numbers on displacement are contested, which is itself a point about who counts. Fox (2022), an additional reading, shows the same exclusionary use of "public interest" in Canadian pipeline assessment. Point out: this is the first of many non-US counter-cases. The framework we use was built largely in the US; each module tests it somewhere else.
 :::
 
-## Discussion: framing and critical readings
+## Discussion: the week's readings
 
-**Read:** Book Ch 1 **Framing:** Washington and Cheung (2024), "Towards defining the public interest in technology" **Critical:** Stapleton et al. (2022), "Who has an interest in 'public interest technology'?" **Cases:** Righter (2005), selections; Roy (1999)
+**Readings:** Züger and Asghari (2023); Dadashpoor and Sheydayi (2021); Chambers (2025); Sackett (2026); Slevin (2026)
 
-1. Washington and Cheung try to define the term. What does a definition make possible, and what does it close off?
-2. Stapleton et al. ask whose interests the label serves. Apply their question to Hetch Hetchy or to the Narmada dams.
-3. Is "public interest data science" a field, a profession, a movement, or a marketing term? What evidence would settle it?
+1. Dadashpoor and Sheydayi review many definitions. What does a definition make possible, and what does it close off?
+2. Apply Züger and Asghari's five-part test to the Shoshone case or to the data center bills. Which part fails first?
+3. Chambers asks who, in practice, claims to work in the public interest. Is "public interest data science" a field, a profession, a movement, or a marketing term? What evidence would settle it?
 
 ::: {.notes}
 Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then cold-call two pairs. Students may not have done the reading on day one; give a 1-minute summary of each before the prompts.
@@ -105,17 +146,17 @@ Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then 
 
 | Module | Weeks | Lineage | Hub work | Pressure → value | Genre |
 |---|---|---|---|---|---|
-| Opening | 1–2 | All | Join | All six, introduced | n/a |
-| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Law | Document | Exemption → oversight (remedy) | Testimony |
-| M3 | 9–10, 12 | Assurance | Verify | Audit-washing → oversight (verification) | Audit |
-| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal |
+| Opening | 1 to 2 | All | Join | All six, introduced | n/a |
+| M1 | 3 to 5 | Journalism | Collect | Enclosure → openness | Op-ed |
+| M2 | 6 to 8 | Law | Document | Exemption → oversight (remedy) | Testimony |
+| M3 | 9 to 10, 12 | Assurance | Verify | Audit-washing → oversight (verification) | Audit |
+| M4 | 13 to 15 | Planning | Sustain | Erosion → ownership | Proposal |
 | Closing | 16 | Limits of the framework | Apply | n/a | n/a |
 
 - **Every meeting is a hybrid:** about 30 minutes of **seminar** (readings and cases), then about 45 minutes of **lab** (hands-on work on the Hub).
-- **Tuesday's seminar** takes up the week's framing reading; **Thursday's** takes up the critical reading and the week's cases. Each lab runs in **two parts**: start Tuesday, finish Thursday.
+- **Readings are assigned by the week:** read the whole week's list before Tuesday. **Tuesday's seminar** usually starts from the scholarly readings; **Thursday's** from the news stories and cases. Each lab runs in **two parts**: start Tuesday, finish Thursday.
 - Last week of each module: Tuesday's seminar is a **guest practitioner**, Tuesday's lab becomes a **genre workshop**, and the meeting before the piece is due is a full **studio**.
-- Each module: a national anchor case, a non-US counter-case, and a Hub case that your portfolio piece uses. All cases are environmental.
+- Each module: a national anchor case, a counter-case (usually outside the US), and a Hub case that your portfolio piece uses. All cases are environmental.
 
 ::: {.notes}
 Emphasize range and depth: the anchors and counter-cases give range across the term; the Hub gives depth in one place. Module 3 straddles spring break (labs before; the audit workshop and studio after). Week 8 is the exception: the Piece 2 studio follows a 30-minute seminar on Tuesday, because Thursday is a reading day. Guests are not yet confirmed; say "a practitioner of the genre."
@@ -141,8 +182,8 @@ Each piece is a **technical artifact** plus a **public text** in the module's ge
 
 1. **Journalism (collect):** reproduce one finding from a Colorado water story on the instructor's shortlist with Hub pipeline data; extend it with a second catalog source and a provenance file; a 750-word op-ed for a named local outlet, with a pitch.
 2. **Law (document):** water-rights records from Colorado's Decision Support Systems plus the responses to the class's CORA requests, as a documented table; about 1,000 words of testimony for a public hearing.
-3. **Assurance (verify):** audit an agency's data product with Hub data; an **audit** of 1,000–2,000 words for a named body that can act.
-4. **Planning (sustain):** an eroding catalog source, a new pipeline for a catalog source, or the Hub itself: an erosion evaluation and a stewardship plan or refusal specification; a **proposal** of 1,000–2,000 words to a named funder or public body.
+3. **Assurance (verify):** audit an agency's data product with Hub data; an **audit** of 1,000 to 2,000 words for a named body that can act.
+4. **Planning (sustain):** an eroding catalog source, a new pipeline for a catalog source, or the Hub itself: an erosion evaluation and a stewardship plan or refusal specification; a **proposal** of 1,000 to 2,000 words to a named funder or public body.
 
 **Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre, applying the Hub. Due **Thu Apr 29, 11:59 pm**.
 
@@ -156,7 +197,7 @@ Grading: participation 15%, four pieces at 15% each, final project 25%. No midte
 - **Lab work** committed to your repository is also graded complete/incomplete.
 - **Hub contributions:** participation includes **required pull requests to the Hub**, reviewed under its contributing guide, code of conduct, roles, and code owners.
 - Hub pull requests are **public** (MIT License). If you have concerns about public attribution, email the instructor.
-- **INFO 5871:** graduate students also submit a **major revision of a chapter** of the course textbook.
+- **INFO 5871:** graduate students also submit a **major revision of a chapter** of the companion book (see the graduate chapter revision handout).
 
 ::: {.notes}
 A substantive pull request counts when the student responds to its review, whether or not it is merged. How many are required is still to be decided; say the instructor will announce it. Point to the Hub contributions handout (handouts/common/hub-contributions.qmd) and the graduate chapter revision handout (handouts/common/graduate-chapter-revision.qmd). TODO: confirm where reading responses are posted (Canvas discussion or another channel) and say so here.
@@ -165,7 +206,7 @@ A substantive pull request counts when the student responds to its review, wheth
 ## Logistics
 
 - Attendance is required; tell the instructor in advance if you cannot attend.
-- Classroom: CLRE 104. Office hours: Tuesdays and Thursdays, 11:00 am–12:00 pm MT, INFO 203.
+- Classroom: CLRE 104. Office hours: Tuesdays and Thursdays, 11:00 am to 12:00 pm MT, INFO 203.
 - Generative AI policy, in-class confidentiality, and CU Boulder required statements: see the syllabus.
 - TODO: communication channel.
 
@@ -231,9 +272,6 @@ TODO: confirm how students report setup problems before Tuesday (office hours, a
 ## Before next time (Tue Jan 12)
 
 - **Complete the setup handout**, including the Hub demo run.
-- **Read:** Book Ch 2.
-- **Read (framing):** Keegan (2026), "Public interest data infrastructuring," introduction through the framework.
-- **Supplementary:** Edwards (2010), *A Vast Machine*, selections.
-- **Hub case:** The Water Desk (2020), "The Colorado River is awash in data vital to its management, but making sense of it all is a challenge."
-- **Hub:** skim `README.md` and `docs/responsible-data/INSTALLED-BASE.md`.
+- **Read:** the Week 2 readings (see the schedule): Keegan (2026), introduction through the framework; Walker et al. (2018); Stephenson (2025); Beamer (2025); Dhanesha (2026).
+- **Lab prep:** skim the Hub's `README.md`.
 - **Post your reading response** (about 150 words) before class.

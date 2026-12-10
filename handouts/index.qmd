@@ -12,10 +12,10 @@ Handouts are the reference pages for the course: how to set up, what each portfo
 | Handout | Purpose |
 |---|---|
 | [Getting set up](common/setup.qmd) | Install Python, `uv`, Jupyter, git, and Quarto; clone the Hub and run one pipeline in demo mode; create your portfolio repository. Do it before Tue Jan 12. |
-| [Reading responses](common/reading-responses.qmd) | About 150 words on the week's framing reading, due before each Tuesday's class; graded complete or incomplete as part of participation. |
+| [Reading responses](common/reading-responses.qmd) | About 150 words on the week's readings, due before each Tuesday's class; graded complete or incomplete as part of participation. |
 | [Portfolio guide](common/portfolio-guide.qmd) | How the four pieces and the final project work: what every piece contains, submission, late work, and the AI policy. |
 | [Hub contributions](common/hub-contributions.qmd) | The required pull requests to the Colorado Environmental Data Hub: kinds of contribution by module, the Hub's contributing rules, issue and pull request skeletons, and review. |
-| [Graduate chapter revision](common/graduate-chapter-revision.qmd) | INFO 5871 only: a major revision of a textbook chapter, proposed in an issue and made in a pull request. |
+| [Graduate chapter revision](common/graduate-chapter-revision.qmd) | INFO 5871 only: a major revision of a chapter of the companion book, proposed in an issue and made in a pull request. |
 
 ## Portfolio pieces and final project
 
@@ -23,8 +23,8 @@ Handouts are the reference pages for the course: how to set up, what each portfo
 |---|---|---|
 | [Piece 1: Journalism](piece-1-journalism.qmd) | **Collect.** Reproduce a Colorado water story from the shortlist with Hub data, extend it with a second catalog source and a provenance file, and write an op-ed. | Fri Feb 5 |
 | [Piece 2: Law](piece-2-law.qmd) | **Document.** Turn water-rights records from CDSS and the responses to the class's CORA requests into a documented table, and write testimony for a public hearing. | Fri Feb 26 |
-| [Piece 3: Assurance](piece-3-assurance.qmd) | **Verify.** Audit an agency's data product with Hub data, with a manifest, thresholds, and tests, and write it up as an audit of 1,000–2,000 words for a named body that can act. | Fri Mar 26 |
-| [Piece 4: Planning](piece-4-planning.qmd) | **Sustain.** Choose an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself; write a datasheet and a stewardship plan or a refusal specification, and a proposal of 1,000–2,000 words to a named funder or public body. | Fri Apr 16 |
+| [Piece 3: Assurance](piece-3-assurance.qmd) | **Verify.** Audit an agency's data product with Hub data, with a manifest, thresholds, and tests, and write it up as an audit of 1,000 to 2,000 words for a named body that can act. | Fri Mar 26 |
+| [Piece 4: Planning](piece-4-planning.qmd) | **Sustain.** Choose an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself; write a datasheet and a stewardship plan or a refusal specification, and a proposal of 1,000 to 2,000 words to a named funder or public body. | Fri Apr 16 |
 | [Final project](final-project.qmd) | **Apply.** Deepen one piece and recast it in a new genre: the Hub applied to a public interest task. | Thu Apr 29 |
 
 ## Module 2
@@ -35,7 +35,7 @@ Handouts are the reference pages for the course: how to set up, what each portfo
 
 ## Labs
 
-Every class meeting is a hybrid: about 30 minutes of seminar, then about 45 minutes of lab on the Hub. Tuesday's seminar takes up the week's framing reading; Thursday's takes up the critical reading and the week's cases. Each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday.
+Every class meeting is a hybrid: about 30 minutes of seminar, then about 45 minutes of lab on the Hub. Readings are assigned by the week; do them before Tuesday's class. Each lab runs in two parts: part 1 on Tuesday, part 2 on Thursday.
 
 | Lab | Part 1 | Part 2 | Purpose |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 7: From CORA responses to a documented table"
-subtitle: "Part 1: Tuesday, February 16 · Part 2: Thursday, February 18, 2027 · Module 2: Law · Book Ch 4, Ch 7"
+subtitle: "Part 1: Tuesday, February 16 · Part 2: Thursday, February 18, 2027 · Module 2: Law"
 description: "Extract tables and text from the responses to the class's CORA requests (part 1); then write a data dictionary and a provenance file for your table, modeled on the Hub's, and log the CORA exemptions cited (part 2)."
 ---
 
@@ -16,14 +16,12 @@ Seminar that day: oversight as remedy.
 
 ### Before part 1
 
-- Read Book Ch 4 (oversight).
-- Read Hoge Raad der Nederlanden (2019), the *Urgenda* decision of the Supreme Court of the Netherlands, selections. Bauer (2004), selections, is supplementary.
-- Re-read the Book Ch 7 tutorial, part 2, "From a county PDF to a table."
+- Do the Week 7 readings on the [schedule](../../schedule.qmd).
 - Get the responses to the class's CORA requests. The instructor will announce where they are posted. Put the files you will use in `labs/week-07/data/original/`, and do not edit them.
 - Install the PDF library the tutorial uses: `pip install pdfplumber` (or `uv add pdfplumber` in a `uv` project).
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### Steps (Book Ch 7 tutorial, part 2)
+### Steps
 
 1. **Hash every raw file** (SHA-256) and record the hashes, so anyone can confirm they have the same documents.
 2. **Build the request table first.** One row per class request: the water body, the records requested, the date filed, the date of each reply, any extension, the outcome (records released, partly released, denied, no records), the fees, and the exemptions cited. Count working days from filing to response. Agencies typically have 3 working days and can extend by up to 7 more.
@@ -42,8 +40,7 @@ Seminar that day: critique: who practices public interest law.
 
 ### Before part 2
 
-- Read Nielsen and Albiston (2006), "The organization of public interest practice."
-- Read the case: Herrick (2026), on the Boulder County wildfire that ignited during Xcel's power restoration.
+- Finish the Week 7 readings.
 - In the Hub, read `docs/reference/DATA-DICTIONARY.md` and one pipeline's `docs/data-dictionary.md` (for example, `pipelines/snowpack/docs/data-dictionary.md`).
 
 ### 7. A data dictionary, modeled on the Hub's
@@ -83,4 +80,4 @@ Do not commit personal information about private individuals that appears in the
 
 ## Connects to
 
-[Piece 2](../piece-2-law.qmd), which documents water-rights records plus these CORA responses as a table. Next Tuesday (February 23) is the testimony seminar, with a guest, followed by the studio for Piece 2. Thursday, February 25, is the Midsemester Reading Day, so that Tuesday studio is your only one. Piece 2 is due **Friday, February 26**. Before Tuesday, read Book Ch 17, the U.S. House Committee on Oversight and Government Reform (2016) hearing, testimony of LeeAnne Walters, Nixon (2011), selections, and Watt-Cloutier (2005), summary, and post your reading response. Bring a one-paragraph draft of what you will ask the hearing body to do.
+[Piece 2](../piece-2-law.qmd), which documents water-rights records plus these CORA responses as a table. Next Tuesday (February 23) is the testimony seminar, with a guest, followed by the studio for Piece 2. Thursday, February 25, is the Midsemester Reading Day, so that Tuesday studio is your only one. Piece 2 is due **Friday, February 26**. Before Tuesday, do the Week 8 readings on the [schedule](../../schedule.qmd) and post your reading response. Bring a one-paragraph draft of what you will ask the hearing body to do.

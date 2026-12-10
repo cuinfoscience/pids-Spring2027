@@ -31,7 +31,7 @@ By the end of studio you have:
 - **Hub work:** **verify**
 - **Hub case:** an agency's data product, audited with Hub data
 - **Pressure → value:** Exemption (audit-washing) → Oversight (independent verification)
-- **Genre:** **Audit**: 1,000–2,000 words for a named body that can act
+- **Genre:** **Audit**: 1,000 to 2,000 words for a named body that can act
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**
 
 ## Piece 3 checklist {.smaller .scrollable}
@@ -39,7 +39,7 @@ By the end of studio you have:
 Piece 3 is a **technical artifact** plus a **public text**:
 
 1. **Technical artifact**: an audit of an agency's data product (for example, a basin snowpack report or a drought declaration) with **Hub data**: a disaggregated audit with a **manifest** and **thresholds**.
-2. **Public text**: an **audit** of 1,000–2,000 words for a **named body that can act**, with:
+2. **Public text**: an **audit** of 1,000 to 2,000 words for a **named body that can act**, with:
    - [ ] **scope and criteria**
    - [ ] **methods**
    - [ ] **findings**
@@ -50,7 +50,7 @@ Piece 3 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required. Tests, CI, and a changelog from the Week 9 and 10 labs make the audit stronger, but they are not piece requirements. The M3 cases (Volkswagen, rainforest carbon offsets, Colorado's public health lab, Flint, Walkerton, the GAO and ECA audits) are useful comparisons for the audit text.
+The syllabus's piece description is the checklist; nothing beyond it is required. Tests, CI, and a changelog from the Week 9 and 10 labs make the audit stronger, but they are not piece requirements. The M3 cases (Volkswagen, rainforest carbon offsets, Colorado's public health lab, Flint, Walkerton, the State Auditor's oil and gas audit, the GAO and ECA audits) are useful comparisons for the audit text.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -72,7 +72,7 @@ Then the author shows the full draft: where was the missing answer hiding?
 - Do the numbers in the text match the numbers the code produces?
 
 ::: {.notes}
-The skeleton test is adapted from Book Ch 15 (writing for a named body). TODO: confirm the skeleton test's wording against Book Ch 15. Live pulls from CDSS are throttled without a key; reviewers may need to use the author's committed extract or a pipeline's demo mode (for example, `uv run python -m snowpack.pipeline --mode demo --fresh` in `pipelines/snowpack/`). The README should say which.
+Live pulls from CDSS are throttled without a key; reviewers may need to use the author's committed extract or a pipeline's demo mode (for example, `uv run python -m snowpack.pipeline --mode demo --fresh` in `pipelines/snowpack/`). The README should say which.
 :::
 
 ## Help queue
@@ -103,11 +103,6 @@ TODO: confirm the file-naming convention.
 ## Before next time (Tue Mar 30)
 
 - **Submit Piece 3** by Fri Mar 26, 11:59 pm.
-- **Read:** Book Ch 5 (erosion) and Ch 9.
-- **Read (framing):** Davidoff (1965), "Advocacy and pluralism in planning."
-- **Read:** Gebru et al. (2021), "Datasheets for datasets."
-- **Read:** Nost et al. (2021), "Visualizing changes to US federal environmental agency websites, 2016–2020."
-- **Read (case):** U.S. Bureau of Reclamation (2026), *Post-2026 Operational Guidelines and Strategies for Lake Powell and Lake Mead*, Final EIS, executive summary; and Mullane (2026), The Colorado Sun, "Antiquated dams are compounding the Colorado River crisis."
-- **Supplementary:** Kuhn and Fleck (2019), *Science Be Dammed*, selections; Keegan (2026), Case 3.
+- **Read:** the Week 13 readings (see the schedule): Howe (1992), Nost et al. (2021), Mullane (2026), Stephenson (2026), Aldhous (2025).
 - **Post your reading response** (about 150 words) before class.
 - Pull the latest Hub `main` in your clone before Tuesday's lab.

@@ -380,7 +380,7 @@ The most important point: **much of the water record is already public in CDSS, 
 | Abandonment lists (2020, 2021) | Yes | DWR water rights page, PDFs and statewide spreadsheet [DWR-WR] | **No** |
 | Active SWSPs | Yes | CIM report [DWR-SWSP] | **No** |
 | ISF rights and recommendations | Yes | CWCB pages and CIM [CWCB-ISF; CWCB-ISFA] | **No** |
-| Water court applications and decrees | Partly (resumes are published) | Water courts [WC; SYN 30] | **Probably not:** court records are generally governed by court rules, not CORA (background; **check** with Book Ch 7 before any request) |
+| Water court applications and decrees | Partly (resumes are published) | Water courts [WC; SYN 30] | **Probably not:** court records are generally governed by court rules, not CORA (background; **check** against the statute, C.R.S. 24-72-202, before any request) |
 | Procedures for reviewing provisional diversion records, and for correcting HydroBase | Not found in the sources | DWR | **Candidate** (narrow: written procedures in effect in a date range) |
 | Records of the Division 2 futile call review that began in 2024 | Not found | DWR Division 2 | **Candidate** (narrow: evaluation criteria and summary results, not e-mail) |
 | Cease-and-desist orders issued in one division in one year | Not found | DWR division office | **Candidate** (counts and orders; check privacy of named users) |
@@ -444,7 +444,7 @@ What the sources do not settle, and what the instructor should check before the 
 1. **Colorado River status.** The CWCB page read shows nothing after March 2026. What did Reclamation decide for post-2026 operations of Powell and Mead, and is there a Record of Decision? Check CWCB and Reclamation before Weeks 6 and 13.
 2. **Abandonment timeline under HB25-1014.** Will draft lists for Divisions 1 to 3 appear during Spring 2027, and what is public now? [DWR-WR]
 3. **Diversion units.** Is `dataValue` in `divrecmonth` and `divrecyear` really cfs, as the help says, or acre-feet? Check `measUnits` on a real pull. [CDSS-EP divrecmonth]
-4. **Which records CORA can reach.** Are water court files and mutual ditch company records outside CORA? Check Book Ch 7 and the statute before the Week 4 drafting lab.
+4. **Which records CORA can reach.** Are water court files and mutual ditch company records outside CORA? Check the statute (C.R.S. 24-72-202 and 24-72-204) before the Week 4 drafting lab.
 5. **Out-of-date facts in the 2016 Synopsis and older documents:**
    - Number of water districts (78 in 2016). Check `referencetables/waterdistrict`.
    - Ground water management districts: 13 [SYN 11] vs 14 [DWR-DES].

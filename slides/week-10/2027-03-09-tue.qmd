@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. State the engineer's duty to hold public safety paramount and what it implies for public water data.
 2. Explain **normalization of deviance** and how incident review reverses it.
-3. Compare the Flint water crisis and the Walkerton, Ontario, contamination as failures of verification.
+3. Use Masten et al. (2016) to reconstruct what went wrong in Flint, and compare it with Walkerton, Ontario, as a failure of verification.
 4. Write range and regression tests for your snowpack audit, and watch a test catch a bug you introduce on purpose.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -19,8 +19,8 @@ By the end of class you can:
 |  | **Seminar (30 min)** |
 | 5 | The engineer's duty to the public; safety codes |
 | 5 | Normalization of deviance; incident review |
-| 10 | Cases: the Flint water crisis (US); Walkerton, Ontario (non-US) |
-| 10 | Discussion: Petroski or Vaughan; Hanna-Attisha et al. (2016) |
+| 10 | Cases: the Flint water crisis, ten years on (US); Walkerton, Ontario (non-US) |
+| 10 | Discussion: Masten et al. (2016); Clark and Maney (2024) |
 |  | **Lab, part 1 (45 min): test the audit** |
 | 5 | Run the Hub's tests; read how it screens impossible values |
 | 15 | Range tests on the pipeline's output |
@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M3, Assurance (Weeks 9–10, 12)
+- **Module:** M3, Assurance (Weeks 9, 10, and 12)
 - **Hub work:** **verify**
 - **Hub case:** your snowpack audit, and the Hub's own quality audits (`audits/qa/`), which found impossible values that nothing had screened
 - **Pressure → value:** Exemption (audit-washing) → **Oversight (testing, incident learning)**
@@ -40,7 +40,7 @@ By the end of class you can:
 
 ## The engineer's duty to the public
 
-- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client (Book Ch 10).
+- Engineering codes of ethics put the public's safety, health, and welfare **paramount**, above the client.
 - The duty survives the contract: signing off on an unsafe design is a breach toward the people who use it.
 - Data work inherits a weaker version: you cannot stamp a dataset, but a deadline does not overrule the public's exposure to a wrong number about its water.
 - Question to pose: **What is the data equivalent of refusing to sign the drawings?**
@@ -51,33 +51,34 @@ TODO: quote the exact canon from the current NSPE Code of Ethics with a citation
 
 ## Normalization of deviance; incident review
 
-- Vaughan (1996) on the *Challenger* launch decision: anomalies outside the design spec became "acceptable," flight by flight. Each decision was defensible; the drift was collective.
+- Vaughan (1996, additional reading) on the *Challenger* launch decision: anomalies outside the design spec became "acceptable," flight by flight. Each decision was defensible; the drift was collective.
 - Pipeline version: a check fails, someone comments it out, the docs still say "done," and a public number is wrong for months. The Hub's 2026-06-22 audit found exactly this shape.
-- **Incident review** (Book Ch 10), five sections: summary · timeline (UTC) · impact · contributing factors · what we are changing.
+- **Incident review**, five sections: summary · timeline (UTC) · impact · contributing factors · what we are changing.
 - Thursday you write one for a Hub audit finding.
 
 ::: {.notes}
-Petroski (1992) is the alternative framing reading: engineers learn from failure. TODO: add one image related to the Challenger investigation with source and license.
+Petroski (1992, additional reading): engineers learn from failure. Masten et al. (2016) is an incident review in the water profession's own journal; point to it as a model. TODO: add one image related to the Challenger investigation with source and license.
 :::
 
 ## US anchor: the Flint water crisis
 
 ::: {.case-us}
 - After Flint switched its water source in 2014, residents reported discolored, foul water; official assurances said it was safe.
-- Hanna-Attisha et al. (2016): a pediatrician's team compared children's blood lead levels before and after the switch, by neighborhood, and found the share with elevated levels rose, most in the areas with the highest water lead.
-- An **independent recomputation** from records the state already held, disaggregated by place.
-- Prompt: **Why did a hospital's analysis move officials when residents' complaints had not?**
+- Masten et al. (2016), an engineering post-incident review: the source switch, the missing corrosion control, and the sampling and compliance decisions that hid the lead.
+- Clark and Maney (2024), ten years on: officials "used testing methods that concealed hazards" and were slow to change course. The city now meets stricter 2018 Michigan sampling rules; distrust and anger linger.
+- Background (additional reading): Hanna-Attisha et al. (2016), a pediatrician's team's counter-record built from children's blood lead levels.
+- Prompt: **Which sampling decision would an independent test have caught?**
 :::
 
 ::: {.notes}
-Quote the paper's own figures before stating any numbers. LeeAnne Walters's House testimony (Week 8) is the same crisis from a resident's side.
+Quote Masten et al.'s own account before stating any dates or numbers; do not add details from memory. LeeAnne Walters's House testimony (Week 8) is the same crisis from a resident's side.
 :::
 
-## Non-US counter-case: Walkerton, Ontario (2000)
+## Counter-case (additional reading): Walkerton, Ontario (2000)
 
 ::: {.case-nonus}
 - In May 2000, E. coli contaminated the town water supply of Walkerton, Ontario. People died and thousands fell ill.
-- O'Connor (2002), the public inquiry: operators had not treated or monitored the water as required and had made false entries in records; provincial oversight had been weakened.
+- O'Connor (2002, additional reading), the public inquiry: operators had not treated or monitored the water as required and had made false entries in records; provincial oversight had been weakened.
 - The inquiry is a public **incident review**: a timeline, contributing factors at every level, and recommendations that changed the law.
 - Prompt: **Which failure would a test have caught: the operators', the lab's, or the province's?**
 :::
@@ -88,21 +89,21 @@ TODO: verify the death and illness counts and the main findings against the inqu
 
 ## Discussion: the readings
 
-**Framing:** Petroski (1992), *To Engineer Is Human*, selections, **or** Vaughan (1996), *The Challenger Launch Decision*, selections · **Cases:** Hanna-Attisha et al. (2016); O'Connor (2002) · **Supplementary:** Keegan (2026), Case 2
+**Readings:** Masten et al. (2016), Clark and Maney (2024)
 
-1. Petroski argues engineers learn from failure. Who learned from Flint and Walkerton, and who paid for the lesson?
-2. Which tests would have made the drift Vaughan describes visible earlier, in a water system or in a data pipeline?
-3. Keegan (2026), Case 2, imagines infrastructure for records that the measured produce about themselves. What would the Hub need to accept such records? (Thursday takes this up as counter-records.)
+1. Masten et al. trace the source switch, the missing corrosion control, and the sampling decisions. Where was the duty to hold public safety paramount dropped, and by whom?
+2. Which tests would have made that drift visible earlier, in a water system or in a data pipeline?
+3. Clark and Maney (2024): Flint now meets stricter sampling rules, yet distrust lingers. What does a compliant number not repair? (Thursday takes up counter-records.)
 
 ::: {.notes}
-TODO: confirm which framing reading (Petroski or Vaughan) is assigned this term. Draw on reading responses.
+Draw on reading responses. Prompt 2 links Masten et al. to normalization of deviance (Vaughan 1996, additional reading).
 :::
 
 ## Lab goal: test the audit
 
 Tests are how you earn the right to publish a number.
 
-- **Part 1 (today):** range and regression tests for the snowpack audit; a deliberate bug (Book Ch 10).
+- **Part 1 (today):** range and regression tests for the snowpack audit; a deliberate bug.
 - **Part 2 (Thursday):** continuous integration in the Hub; a post-incident review of a Hub audit finding.
 - **Handout:** [Lab, Week 10](../../handouts/labs/lab-week-10.qmd)
 - Setup: your Hub fork, pushed to GitHub; a branch named `week-10` off `main`.
@@ -116,7 +117,7 @@ Tests are how you earn the right to publish a number.
 - Prompt: **Which is worse: an impossible value that reaches the output, or a real zero turned into "missing"?** (Hub issue #39)
 
 ::: {.notes}
-Figures are from `audits/qa/2026-06-22-qa-audit.md`; #38–#40 are still open in the Hub's `docs/planning/ROADMAP.md` as of December 2026. A student who wants to work on #40 as a Hub contribution should check the issue first and follow `CONTRIBUTING.md`.
+Figures are from `audits/qa/2026-06-22-qa-audit.md`; #38 to #40 are still open in the Hub's `docs/planning/ROADMAP.md` as of December 2026. A student who wants to work on #40 as a Hub contribution should check the issue first and follow `CONTRIBUTING.md`.
 :::
 
 ## Step 1: range tests {.smaller .scrollable}
@@ -208,11 +209,5 @@ git push -u origin demo/median-bug
 
 ## Before next time (Thu Mar 11)
 
-- **Read:** Book Ch 12.
-- **Read (critical):** Miceli, Posada, and Yang (2022), "Studying up machine learning data."
-- **Read:** Bharosa (2022), "The rise of GovTech."
-- **Read (case):** Wylie et al. (2014), "Institutions for civic technoscience."
-- **Read (case):** Brown et al. (2016), "Safecast: successful citizen-science for radiation measurement and communication after Fukushima."
-- **Read (case):** The Colorado Sun (2026), "Who's testing the tap water in Cañon City? Not the EPA or CDPHE."
-- **Supplementary:** Taylor (2021), "Public actors without public values."
+- Finish the Week 10 readings. Thursday's cases use Wylie et al. (2014) and The Colorado Sun (2026).
 - Read the Hub's `.github/workflows/pipelines-ci.yml` and `audits/qa/2026-06-22-qa-audit.md`.

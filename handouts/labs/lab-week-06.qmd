@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 6: A water-rights table and an evidence ledger"
-subtitle: "Part 1: Tuesday, February 9 · Part 2: Thursday, February 11, 2027 · Module 2: Law · Book Ch 4, Ch 7"
+subtitle: "Part 1: Tuesday, February 9 · Part 2: Thursday, February 11, 2027 · Module 2: Law"
 description: "Build a water-rights table in SQLite from Colorado's Decision Support Systems (CDSS): rights, decrees, priority dates, and structures (part 1); then build an evidence ledger for one water right or administrative call (part 2)."
 ---
 
@@ -16,8 +16,7 @@ Seminar that day: exemption: who must answer?
 
 ### Before part 1
 
-- Read Book Ch 4 (exemption) and Ch 7 (law), including the Ch 7 tutorial on a CORA tracker in SQLite. You reuse its SQLite patterns here.
-- Read Pasquale (2015), selections. Sax (1970) is supplementary.
+- Do the Week 6 readings on the [schedule](../../schedule.qmd).
 - Read the CDSS REST API help page (<https://dwr.state.co.us/rest/get/help>), the catalog's `documentation` link for `water-state-cdss-dwr`.
 - Choose your scope: one water district, or one stream. Keep it small.
 - Post your [reading response](../common/reading-responses.qmd) before class.
@@ -26,7 +25,7 @@ Seminar that day: exemption: who must answer?
 
 CDSS throttles requests made without an API key. The Hub's pipeline docs record HTTP 403 throttles on keyless bursts, and a daily data limit (the API returns `"Error: Exceeded Daily Data Limit"`). So pull one district or one structure, not the state, pause between requests, and save every response so you never pull it twice. Use the free CDSS API key you registered for in the [setup handout](../common/setup.qmd). Keep it out of git: read it from the `CDSS_API_KEY` environment variable, as the Hub does, and send it in the `Token` request header, not as an `apiKey=` URL argument. A key in the URL ends up in every URL you save.
 
-### Steps (Book Ch 7 tutorial, part 1)
+### Steps
 
 1. **Pull the records.** In `labs/week-06/water-rights.ipynb`, write one paged helper for the API:
 
@@ -82,12 +81,10 @@ Seminar that day: critique: who bears the harm?
 
 ### Before part 2
 
-- Read Commission for Racial Justice, United Church of Christ (1987), *Toxic Wastes and Race in the United States*.
-- Read the cases: United States Congress (2005), the Energy Policy Act of 2005, section 322, with Wiseman (2009); and The Colorado Sun (2023), "Colorado sues EPA to stop public access to air pollution records."
+- Finish the Week 6 readings.
 - Optional: Warren et al. (2025), "RequestAtlas."
-- Read the Book Ch 4 section on the evidence ledger.
 
-### Steps (Book Ch 4)
+### Steps
 
 6. **Choose one water right or one administrative call** from your district. For calls, the API has `administrativecalls/active` and `administrativecalls/historical`, with fields such as `callNumber`, `dateTimeSet`, `dateTimeReleased`, `waterSourceName`, `priorityWdid`, `priorityDate`, and `priorityAdminNumber`. Filter calls by `division`, not `waterDistrict`.
 7. **Find every public record about it:** its CDSS records (a decree's `caseNumber` and `comments`, a call's dates), the water court case, documents in DWR's Laserfiche WebLink (the catalog's `enclosure_flag.note` says some permanent records are only there), and news coverage.
@@ -115,4 +112,4 @@ Do not commit keys. Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 2](../piece-2-law.qmd). The evidence ledger is lab work, not a required part of the piece, but it is a good source of evidence for your testimony. Before Tuesday, read Book Ch 4 (oversight), Hoge Raad der Nederlanden (2019), the *Urgenda* decision of the Supreme Court of the Netherlands, selections, and Bauer (2004), selections (supplementary), and post your reading response.
+[Piece 2](../piece-2-law.qmd). The evidence ledger is lab work, not a required part of the piece, but it is a good source of evidence for your testimony. Before Tuesday, do the Week 7 readings on the [schedule](../../schedule.qmd) and post your reading response.

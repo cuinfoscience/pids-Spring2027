@@ -8,9 +8,10 @@ subtitle: "Week 9 · Tue March 2, 2027 · Module 3: Assurance"
 By the end of class you can:
 
 1. Name the institutional features that make a financial audit public-interested: independence, standards, disclosure, a credential that can be revoked.
-2. Use the Enron and Arthur Andersen collapse to explain how audit independence fails, and how audits become accountability theater.
-3. Explain why scientists dispute how to measure snowpack, and what that means for anyone who audits a snowpack number.
-4. Reconcile the Hub's snowpack pipeline against NRCS's basin figures, and break the differences down by basin, network, and decade.
+2. Use Lee (1995) to explain how a profession can protect the public interest in a self-interested way.
+3. Use the Enron and Arthur Andersen collapse to explain how audit independence fails, and how audits become accountability theater.
+4. Explain why scientists dispute how to measure snowpack, and what that means for anyone who audits a snowpack number.
+5. Reconcile the Hub's snowpack pipeline against NRCS's basin figures, and break the differences down by basin, network, and decade.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
@@ -18,10 +19,10 @@ By the end of class you can:
 |---:|---|
 |  | **Seminar (30 min)** |
 | 5 | Module 3 launch: the Hub verb is **verify**; what Piece 3 asks of you |
-| 5 | Accounting's public interest mandate: independence, standards, disclosure |
+| 5 | Accounting's public interest mandate (Lee 1995): independence, standards, disclosure |
 | 5 | Enron and Arthur Andersen; audits as accountability theater |
 | 5 | Measuring snowpack: what is in dispute (Hub case) |
-| 10 | Discussion: Raji et al. (2020), Oyler et al. (2015), Zou (2021), and The Water Desk (2025) |
+| 10 | Discussion: Lee (1995), Oyler et al. (2015), and The Water Desk (2025) |
 |  | **Lab, part 1 (45 min): a disaggregated audit** |
 | 10 | Run the snowpack pipeline live |
 | 10 | Our basin percent of normal on one date |
@@ -32,15 +33,15 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M3, Assurance: accounting and engineering (Weeks 9–10, 12)
+- **Module:** M3, Assurance: accounting and engineering (Weeks 9, 10, and 12)
 - **Hub work:** **verify**
 - **Hub case:** an agency's data product (for example, an NRCS basin snowpack report or a drought declaration), audited with Hub data. The Hub's own quality audits are the model.
 - **Pressure → value:** **Exemption through audit-washing → Oversight through independent verification**
-- **Genre:** **Audit**: 1,000–2,000 words for a named body that can act (scope and criteria, methods, findings, an overall opinion, recommendations)
+- **Genre:** **Audit**: 1,000 to 2,000 words for a named body that can act (scope and criteria, methods, findings, an overall opinion, recommendations)
 - **Piece 3 due:** **Fri Mar 26, 11:59 pm**. Lab work before spring break; the audit workshop and studio after it.
 
 ::: {.notes}
-Module 3 cases: anchors Volkswagen's diesel emissions (Thursday), the Flint water crisis (Week 10 Tuesday), and Public Lab after the Gulf oil spill (Week 10 Thursday); counter-cases rainforest carbon offsets (Thursday), Walkerton, Ontario (Week 10 Tuesday), and Safecast after Fukushima (Week 10 Thursday); local cases Colorado's public health laboratory (Thursday) and tap-water testing in Cañon City (Week 10 Thursday). TODO: choose the agency data products students may audit for Piece 3 (open item in course-design.md section 9).
+Module 3 cases: anchors Volkswagen's diesel emissions (Thursday), the Flint water crisis (Week 10 Tuesday), and Public Lab after the Gulf oil spill (Week 10 Thursday); counter-cases (additional readings) rainforest carbon offsets (Thursday), Walkerton, Ontario (Week 10 Tuesday), and Safecast after Fukushima (Week 10 Thursday); local cases Colorado's public health laboratory (Thursday) and tap-water testing in Cañon City (Week 10 Thursday). TODO: choose the agency data products students may audit for Piece 3 (open item in course-design.md section 9).
 :::
 
 ## Accounting's public interest mandate
@@ -50,10 +51,12 @@ Module 3 cases: anchors Volkswagen's diesel emissions (Thursday), the Flint wate
 - **Disclosure:** the opinion and its basis are published to people who did not pay for it.
 - **Workpapers:** dated, attributable records a reviewer can reconstruct a year later.
 - **A credential that can be revoked.**
-- Baker (2005): the profession invokes "the public interest" while serving paying clients. A public-interested audit protects *all those affected*, not the entity that pays.
+- Lee (1995): from its Victorian origins in the UK and US, the profession has used the public interest argument "continuously as a means of protecting their economic self-interest."
+- That is audit-washing at the scale of a whole profession.
+- A public-interested audit protects *all those affected*, not the entity that pays.
 
 ::: {.notes}
-Source: Book Ch 8 (accounting) and Baker (2005, supplementary).
+Lee (1995) is a readable historical narrative; ask students where the mandate served the public and where it served the profession. Baker (2005, additional reading) makes a similar point about AICPA, FASB, and PwC rhetoric.
 :::
 
 ## Enron and Arthur Andersen
@@ -65,14 +68,14 @@ Source: Book Ch 8 (accounting) and Baker (2005, supplementary).
 - Question to pose: **Who checks the numbers an agency publishes about water, and who pays them?**
 
 ::: {.notes}
-TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified. Thursday's critical reading (Goodman and Tréhu 2022) names this "audit-washing"; preview the term only.
+TODO: verify the specific facts you present (dates, the role of consulting revenue, the Sarbanes-Oxley Act and PCAOB) against a cited source. Keep the slide at this level of generality unless verified. Goodman and Tréhu (2022, additional reading) name this "audit-washing"; preview the term only. Thursday's cases take it up.
 :::
 
 ## Hub case: measuring snowpack
 
 - The Water Desk (2025): scientists dispute whether a few high-elevation "hotspot" stations can predict runoff as well as airborne lidar mapping; airborne-survey advocates object to the study's method.
 - A **SNOTEL** snow pillow measures one point. A basin "percent of normal" sums many points and compares them to a 30-year baseline.
-- The Hub's `snowpack` pipeline computes the same headline number NRCS publishes: `audit.basin_percent_normal`, the sum of current SWE over the sum of each station's 1991–2020 median for that day.
+- The Hub's `snowpack` pipeline computes the same headline number NRCS publishes: `audit.basin_percent_normal`, the sum of current SWE over the sum of each station's 1991 to 2020 median for that day.
 - Prompt: **If experts disagree on how to measure snowpack, what can an independent audit of a snowpack report claim?**
 
 ::: {.notes}
@@ -81,14 +84,14 @@ Summary from docs/research/news-brl-waterdesk.md (WD-1); check it against the ar
 
 ## Discussion: the readings
 
-**Framing:** Raji et al. (2020), "Closing the AI accountability gap" · **Read:** Oyler et al. (2015), "Artificial amplification of warming trends" · Zou (2021), "Unwatched pollution," selections · **Hub case:** The Water Desk (2025) · **Supplementary:** Baker (2005)
+**Readings:** Lee (1995), Oyler et al. (2015), The Water Desk (2025)
 
-1. Raji et al. design an *internal* audit with stages (scoping, mapping, artifact collection, testing, reflection). Which stages fit an external audit of an agency's snowpack report?
-2. Oyler et al. broke SNOTEL temperatures down by elevation and by sensor period, and a famous trend shrank to almost nothing. Zou split EPA readings into monitored and unmonitored days. What could one statewide snowpack percentage hide?
+1. Lee argues the profession protected the public interest in a self-interested way. Who pays for a snowpack number, who checks it, and whose interest does each serve?
+2. Oyler et al. broke SNOTEL temperatures down by elevation and by sensor period, and a famous trend shrank to almost nothing. What could one statewide snowpack percentage hide?
 3. Your Piece 3 audit will be external and unpaid. What gives it authority with the body you address?
 
 ::: {.notes}
-Draw on reading responses. Pairs on prompt 1, then whole class. Prompt 2 sets up today's disaggregation by basin, network, and decade. Oyler et al. (2015) audit SNOTEL, the same NRCS network as today's lab: the 1991-2012 minimum-temperature trend at high elevations falls from about +1.16 C to about +0.11 C per decade once sensor changes are accounted for (from the abstract; TODO: check against the full text). Zou (2021): pollution is worse on days the one-in-six-day monitors do not sample, which is audit-washing by schedule.
+Draw on reading responses. Pairs on prompt 1, then whole class. Prompt 2 sets up today's disaggregation by basin, network, and decade. Oyler et al. (2015) audit SNOTEL, the same NRCS network as today's lab: the 1991-2012 minimum-temperature trend at high elevations falls from about +1.16 C to about +0.11 C per decade once sensor changes are accounted for (from the abstract; TODO: check against the full text). Background only: Zou (2021, additional reading) finds pollution is worse on days the one-in-six-day monitors do not sample, which is audit-washing by schedule.
 :::
 
 ## Lab goal: a disaggregated audit
@@ -188,9 +191,5 @@ git push
 
 ## Before next time (Thu Mar 4)
 
-- **Read (critical):** Goodman and Tréhu (2022), "AI audit-washing and accountability."
-- **Read (case):** Thompson et al. (2014), *In-Use Emissions Testing of Light-Duty Diesel Vehicles in the United States*, executive summary.
-- **Read (case):** West et al. (2023), "Action needed to make carbon offsets from forest conservation work for climate change mitigation."
-- **Read (case):** CPR News (2025), "'A culture of fear,' outdated equipment and data manipulation. How the Colorado public health lab unraveled."
-- **Supplementary:** Greenfield (2023), The Guardian, "Revealed: more than 90% of rainforest carbon offsets by biggest certifier are worthless."
+- Finish the Week 9 readings. Thursday's cases use Glinton (2015) and CPR News (2025).
 - Do not compare your second date yet; Thursday you commit thresholds first.
