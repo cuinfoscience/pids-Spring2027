@@ -31,7 +31,7 @@ By the end of studio you have:
 - **Hub work:** **sustain**
 - **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** Erosion → Ownership
-- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body
+- **Genre:** **Proposal**: 1,000 to 2,000 words to a named funder or public body
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm**
 
 ## Piece 4 checklist {.smaller .scrollable}
@@ -39,7 +39,7 @@ By the end of studio you have:
 Piece 4 is a **technical artifact** plus a **public text**:
 
 1. **Technical artifact**: choose one: an eroding catalog source, a catalog source with no Hub pipeline yet, or the Hub itself. **Evaluate its erosion**, **plus** either a **stewardship plan** or a **refusal specification**.
-2. **Public text**: a **proposal** of 1,000–2,000 words to a **named funder or public body** to steward, recover, or build it, with:
+2. **Public text**: a **proposal** of 1,000 to 2,000 words to a **named funder or public body** to steward, recover, or build it, with:
    - [ ] **aims**
    - [ ] **approach**
    - [ ] **budget**
@@ -49,7 +49,7 @@ Piece 4 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required. The M4 cases (the Colorado River, Boulder's federal labs, Cape Town, Te Awa Tupua with CARE and OCAP, Standing Rock, tribal water access in Colorado) are useful for the plan or specification but are not a separate requirement. If a student wrote a refusal specification, the proposal still asks to steward, recover, or build, and the refusal governs its aims and data management plan.
+The syllabus's piece description is the checklist; nothing beyond it is required. The M4 cases (the Colorado River, NSIDC's sea ice and snow data, Boulder's federal labs, Cape Town, Te Awa Tupua with CARE and OCAP, Standing Rock, tribal water access in Colorado and the Southern Ute Tribe's water, tribes' health data, Colorado's snowpack program, and Climate Central's disaster database) are useful for the plan or specification but are not a separate requirement. If a student wrote a refusal specification, the proposal still asks to steward, recover, or build, and the refusal governs its aims and data management plan.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -71,7 +71,7 @@ The syllabus's piece description is the checklist; nothing beyond it is required
 Note anything that breaks, and any section left blank without a reason.
 
 ::: {.notes}
-TODO: check whether Book Ch 16 has a reviewer checklist for proposals, and align the Round 1 questions with it. Students who chose "a new pipeline" may also show a sketch of the pipeline's `data/lookups/sources.yaml`, following the four existing Hub pipelines.
+Round 1 question 4 follows Michener (2015). Tann (2025) is a good model for question 3: who pays for each line. Students who chose "a new pipeline" may also show a sketch of the pipeline's `data/lookups/sources.yaml`, following the four existing Hub pipelines.
 :::
 
 ## Help queue
@@ -102,8 +102,6 @@ TODO: confirm the file-naming convention. Remind students to collect the links t
 ## Before next time (Tue Apr 20)
 
 - **Submit Piece 4** by Fri Apr 16, 11:59 pm.
-- **Read:** Book Ch 20.
-- **Read (framing):** Keegan (2026), "Anticipating critiques" and "Discussion."
-- **Read (critical):** the reading the class chose on Tuesday.
+- **Read:** the Week 16 readings (see the schedule): Keegan (2026), "Anticipating critiques" and "Discussion"; Aula and Bowles (2023), or the reading the class chose on Tuesday; Mandel (2026); Schwägerl (2026).
 - **Post your reading response** (about 150 words) before class.
 - Decide which piece you will take forward for the final project. Tuesday includes a planning studio.

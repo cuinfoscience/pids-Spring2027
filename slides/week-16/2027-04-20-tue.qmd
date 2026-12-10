@@ -7,8 +7,8 @@ subtitle: "Week 16 · Tue April 20, 2027 · Closing: Apply"
 
 By the end of class you can:
 
-1. State the realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring, and apply one to your own work.
-2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, and the state as partner and threat.
+1. State the realist, critical, libertarian, positivist, and pessimist critiques of public interest data infrastructuring, test them against Aula and Bowles (2023), and apply one to your own work.
+2. Name four blind spots the course has carried: US-centrism, records over refusal, thin treatment of labor, and the state as partner and threat, with the volunteer labor behind data rescue and Germany's backups of US climate data as cases.
 3. Say what the Hub leaves out, and why that matters for your final project.
 4. Sketch your final-project plan: which piece, how you will deepen it with the Hub, and which genre you will recast it in.
 
@@ -17,10 +17,10 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 12 | Five critiques (Keegan 2026, "Anticipating critiques") |
-| 5 | Four blind spots of this course |
+| 10 | Five critiques (Keegan 2026, "Anticipating critiques") |
+| 7 | Four blind spots of this course: Mandel (2026); Schwägerl (2026) |
 | 5 | What the Hub leaves out |
-| 8 | Discussion: Keegan (2026) and the class-chosen critical reading |
+| 8 | Discussion: Keegan (2026) and Aula and Bowles (2023) |
 |  | **Studio (45 min): plan your final project** |
 | 5 | Final project, in one slide |
 | 10 | Write your plan: the piece, the deepening, the recast |
@@ -52,16 +52,18 @@ By the end of class you can:
 Quotations and responses follow Keegan (2026), "Anticipating critiques." The paper treats critiques "as design constraints on the installed base," each naming a failure mode (missing identifiers, absent provenance, weak retention, unsafe access, ineffective escalation). Run a quick jigsaw: five groups, one critique each, 4 minutes to prepare, about 1.5 minutes each to report: the critique, the strongest example from our cases, the best response. Ask each group to test its critique on the Hub: does the Hub pass the "critical" test (identifiers, provenance, retention, access tiers, escalation)?
 :::
 
-## Four blind spots of this course
+## Four blind spots of this course {.smaller}
 
-- **US-centrism:** the framework was built in US institutions. Each non-US counter-case (the Narmada dams, Chile's Water Code, Walkerton, Cape Town, Te Awa Tupua) tested whether it travels.
+- **US-centrism:** the framework was built in US institutions. Each non-US counter-case (Canada's science libraries, Walkerton, Safecast after Fukushima, Cape Town, Te Awa Tupua) tested whether it travels.
+  - **Non-US case:** Schwägerl (2026), Yale e360: German institutions (the German Climate Computing Center; a German Research Foundation program of about $35 million) are building backups of US climate data before the next IPCC cycle, and argue for distributed, global copies. Is a Colorado Hub that depends on federal APIs a single point of failure?
 - **Records over refusal:** we mostly treated more and better records as the remedy. Week 14 pressed on this.
-- **Thin treatment of labor:** volunteer data rescue (Week 2), hand-measured snow courses, and one maintainer holding most of the Hub's roles (`ROLES.md`, "GAP-CHECK").
-- **The state as partner and threat:** CORA, testimony, audits, and proposals assume a state that answers. The NOAA and NCAR cases, the EJScreen removal, and Standing Rock show a state that withdraws or harms.
-- Prompt: **Which blind spot most affects the piece you are taking forward?**
+- **Thin treatment of labor:** hand-measured snow courses, and one maintainer holding most of the Hub's roles (`ROLES.md`, "GAP-CHECK").
+  - **US case:** Mandel (2026), TIME: the dozen-plus, mostly women-led groups that rescued the climate justice screening tool, data.gov, and Climate.gov run on volunteers and thin donor support. Laid-off staff lost their health insurance. Interviewees say this is the government's job, not volunteers'.
+- **The state as partner and threat:** CORA, testimony, audits, and proposals assume a state that answers. The NOAA, NCAR, and NSIDC cases, the removal of the federal climate justice screening tool (Week 2), and Standing Rock show a state that withdraws or harms.
+- Prompt: **What does the framework's reliance on rescue and liberation cost, and who pays? Which blind spot most affects the piece you are taking forward?**
 
 ::: {.notes}
-Ask students to keep one blind spot in view as they plan the final project. TODO: check the list of counter-cases against the final schedule in course-design.md Section 5.
+Ask students to keep one blind spot in view as they plan the final project. Mandel (2026) returns to Week 2's rescue cases on purpose, as a bookend. Counter-cases checked against course-design.md Section 5 (December 2026): the Narmada dams are now an additional reading in Week 1, and the Chile case was dropped. Moynihan (2026) and Milan and Tréré (2019), additional readings, press on the state as partner and threat and on US-centrism.
 :::
 
 ## What the Hub leaves out
@@ -76,16 +78,16 @@ Ask students to keep one blind spot in view as they plan the final project. TODO
 TODO: update this slide the week of class from the Hub's current ROADMAP and audits (issues may have closed during the term, some through student pull requests). Thursday's showcase asks each student what the Hub still gets wrong.
 :::
 
-## Discussion: framing and critical readings
+## Discussion: the readings
 
-**Framing:** Keegan (2026), "Anticipating critiques" and "Discussion" **Critical:** the reading the class chose in Week 15 (TODO: insert title)
+**Readings:** Keegan (2026); Aula and Bowles (2023); Mandel (2026); Schwägerl (2026)
 
-1. Which of the five critiques does the class-chosen reading make most forcefully? Does Keegan's response hold?
+1. Aula and Bowles (2023) step back from "data and AI for good." Which of the five critiques do they make most forcefully? Does Keegan's response hold?
 2. Across the four modules (collect, document, verify, sustain), where did the framework help you see something you would otherwise have missed? Where did it get in the way?
 3. If you could change one thing about the Hub after this term, which critique would shape the change?
 
 ::: {.notes}
-Whole-class discussion; draw on reading responses. Prompt 3 connects to Thursday's Hub showcase.
+Whole-class discussion; draw on reading responses. Aula and Bowles (2023) is the default critical reading: a critical review of "data and AI for good" that names realist, critical, and labor critiques. If the class swapped it in Week 15, use the chosen reading in prompt 1. TODO: pick one passage from Aula and Bowles (2023) to show, with a page number. Prompt 3 connects to Thursday's Hub showcase.
 :::
 
 ## Final project, in one slide

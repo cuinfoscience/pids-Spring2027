@@ -8,7 +8,7 @@ subtitle: "Week 15 · Tue April 13, 2027 · Module 4: Planning"
 By the end of class you can:
 
 1. Name the parts of a proposal as a planning genre: aims, approach, budget, and a data management plan.
-2. Ask who funds stewardship, who decides what gets funded, and what science is left undone.
+2. Ask who funds stewardship and who decides what gets funded, using Colorado's snowpack measurement program and Climate Central's rescue of NOAA's disaster database.
 3. Name the funder or public body your Piece 4 proposal addresses and what it funds.
 4. Outline your Piece 4 proposal: aims, approach, budget, and a data management plan modeled on the Hub's.
 
@@ -17,25 +17,25 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | The proposal as a planning genre |
+| 5 | The proposal as a planning genre; local case: Colorado's snowpack program |
 | 20 | Guest lecture: a data steward, a program officer, or a planner (to be confirmed) |
-| 5 | Q&A: who funds stewardship? |
+| 5 | Q&A: who funds stewardship? US case: Climate Central's disaster database |
 |  | **Workshop (45 min): outline your Piece 4 proposal** |
 | 5 | Name your funder or public body |
 | 10 | Aims |
 | 10 | Approach |
 | 10 | Budget and data management plan |
-| 5 | Vote: the class's critical reading for Week 16 |
+| 5 | Week 16's critical reading: keep Aula and Bowles (2023) or swap |
 | 5 | Exit ticket and studio prep |
 | **75** | |
 
 ## Where we are
 
-- **Module:** M4, Planning (Weeks 13–15), final week
+- **Module:** M4, Planning (Weeks 13 to 15), final week
 - **Hub work:** **sustain**
 - **Hub case:** your Piece 4 choice: an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself
 - **Pressure → value:** Erosion → **Ownership**
-- **Genre:** **Proposal**: 1,000–2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan
+- **Genre:** **Proposal**: 1,000 to 2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan
 - **Piece 4 due:** **Fri Apr 16, 11:59 pm** (studio Thursday)
 
 ## The proposal as a planning genre
@@ -51,7 +51,21 @@ By the end of class you can:
 - Your erosion evaluation is the **need**. Your stewardship plan or refusal specification is the start of the **approach** and the **data management plan**.
 
 ::: {.notes}
-Source: Book Ch 16 (Research Proposals) and Michener (2015). TODO: check this slide's labels against Book Ch 16 and align the wording.
+Source: Michener (2015) for the data management plan row.
+:::
+
+## Local case: Colorado's snowpack measurement program {.smaller}
+
+::: {.case-local}
+- Tann (2025), Post Independent: HB25-1115 created a statewide snowpack measurement and forecasting program at the **Colorado Water Conservation Board** (CWCB), using lidar flights alongside SNOTEL.
+- A proposal on its way through a public body, with the genre's hard parts in view: no new money for flights in a tight budget year; about $250,000 over two years for staff and data systems, from funds already earmarked for the CWCB.
+- The lidar flights are still paid for by regional utilities and districts (Denver Water, Northern Water, and the Colorado River District at $500,000 over three years).
+- The Hub's snowpack pipeline relies on SNOTEL, the network this program supplements.
+- Prompt: **Read it as a proposal: what are the aims, who pays for each line, and who holds the data?**
+:::
+
+::: {.notes}
+Tann (2025) is dated February 7, 2025, before the bill passed. For context: the bill was signed May 15, 2025. The CWCB is also a plausible named funder or public body for students' Piece 4 proposals.
 :::
 
 ## Guest lecture
@@ -61,13 +75,15 @@ Source: Book Ch 16 (Research Proposals) and Michener (2015). TODO: check this sl
 - Write down one question about **who funds stewardship** and one about **who decides what gets funded**.
 
 ::: {.notes}
-TODO: confirm the guest, the guest's title, and the time. Nobody has been contacted yet. Leads are in docs/environmental-materials.md. Send the guest Michener (2015), Frickel et al. (2010), and a short description of the Hub in advance. If the guest cannot come, run the Hub's data management plan as a 20-minute close reading instead.
+TODO: confirm the guest, the guest's title, and the time. Nobody has been contacted yet. Leads are in docs/environmental-materials.md. Send the guest Michener (2015), Tann (2025), Hurwitz (2025), and a short description of the Hub in advance. If the guest cannot come, run the Hub's data management plan as a 20-minute close reading instead.
 :::
 
-## Q&A: who funds stewardship?
+## Q&A: who funds stewardship? {.smaller}
 
 - Stewardship runs on **infrastructure time**; most funding runs on **project time** (Week 13).
-- Frickel et al. (2010): **undone science** is research that civil society asks for and that nobody funds. Which of your erosion findings are undone science?
+- **US case:** Hurwitz (2025), Grist: NOAA stopped updating its Billion-Dollar Weather and Climate Disasters database in May 2025. The nonprofit Climate Central hired the database's former NOAA lead, Adam Smith, and relaunched it in October 2025.
+- Ask the guest: how durable is a nonprofit rescue (Smith calls it "triaging")? Should the government hold the data in the first place?
+- Frickel et al. (2010) (additional reading): **undone science** is research that civil society asks for and that nobody funds. Which of your erosion findings are undone science?
 - **Hub case:** the Hub's data card records "funding via CU (no external grant recorded)," and its `ROLES.md` shows one maintainer holding most roles. Who would fund the Hub's next five years, and why?
 - If you wrote a **refusal specification**, your proposal still asks to steward, recover, or build, and the refusal governs it: the aims and the data management plan say what will not be collected, kept, linked, or released.
 
@@ -107,15 +123,15 @@ TODO: provide a short verified list of candidate funders and public bodies, with
 Circulate; check that every budget line traces to a step in the approach. TODO: decide whether to post a budget template or ceiling (open item in the Piece 4 handout).
 :::
 
-## Vote: Week 16 critical reading
+## Week 16's critical reading: keep or swap
 
 - Week 16's framing reading is Keegan (2026), "Anticipating critiques" and "Discussion."
-- The class chooses **one critical reading** to pair with it.
-- Candidates: TODO (the instructor offers three or four options).
-- Vote now; the winner is posted tonight.
+- The critical reading paired with it is **Aula and Bowles (2023)** by default: a critical review of "data and AI for good."
+- The class may swap it for one of Week 16's additional readings: Moynihan (2026), on civic tech and DOGE (the state as partner and threat), or Milan and Tréré (2019), on data from the South(s) (US-centrism).
+- Vote now; the result is posted tonight. With no vote to swap, Aula and Bowles (2023) stands.
 
 ::: {.notes}
-TODO: prepare the candidate list. Choose readings that press on US-centrism, records over refusal, labor, or the state as partner and threat.
+The Week 16 news readings, Mandel (2026) and Schwägerl (2026), stay required whatever the class chooses. Whatever wins, the count stays at two scholarly readings.
 :::
 
 ## Exit ticket
@@ -124,6 +140,6 @@ TODO: prepare the candidate list. Choose readings that press on US-centrism, rec
 
 ## Before next time (Thu Apr 15, studio)
 
-- Bring a **full draft** of your proposal (aims, approach, budget, a data management plan; 1,000–2,000 words).
+- Bring a **full draft** of your proposal (aims, approach, budget, a data management plan; 1,000 to 2,000 words).
 - Bring your erosion evaluation and your stewardship plan or refusal specification, runnable from the README.
 - Draft the README, including a disclosure of any AI use.
