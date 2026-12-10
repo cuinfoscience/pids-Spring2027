@@ -1,5 +1,5 @@
 ---
-title: "Critique: who practices public interest law"
+title: "Who practices public interest law, and with what evidence?"
 subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law"
 ---
 
@@ -7,9 +7,9 @@ subtitle: "Week 7 · Thu February 18, 2027 · Module 2: Law"
 
 By the end of class you can:
 
-1. Compare *Urgenda* and Chile's Water Code as non-US cases of law shaping who controls water and climate.
-2. Use Nielsen and Albiston (2006) to predict which environmental harms get litigated, and by whom.
-3. Read records-based reporting on a Boulder County wildfire for the records it relied on.
+1. Use Cummings and Rhode (2009) to say where public interest law is practiced, and what litigation can and cannot do.
+2. Explain how attribution science builds a "but for" chain from named firms' emissions to dollar losses (Callahan and Mankin 2025).
+3. Analyze three US cases: Boulder's climate suit at the Supreme Court, a possible Colorado River compact suit, and EPA enforcement under the Trump administration.
 4. Write a data dictionary and a provenance file for your table, modeled on the Hub's, and log the CORA exemptions cited.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,9 +17,10 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Cases: *Urgenda*; Chile's Water Code and its 2022 reform (non-US) |
-| 5 | Case: records behind a Boulder County wildfire story (local) |
-| 15 | Discussion: Nielsen and Albiston (2006) |
+| 5 | Who practices public interest law (Cummings and Rhode 2009) |
+| 5 | Attribution science as evidence (Callahan and Mankin 2025) |
+| 10 | Cases: Boulder's climate suit (local); a Colorado River compact suit (US); EPA enforcement (US) |
+| 10 | Discussion: the week's readings and cases |
 |  | **Lab, part 2 (45 min): document the table** |
 | 15 | A data dictionary, modeled on the Hub's |
 | 10 | A provenance file |
@@ -29,63 +30,87 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M2, Law (Weeks 6–8)
+- **Module:** M2, Law (Weeks 6 to 8)
 - **Hub work:** **document**
 - **Hub case:** water rights in CDSS plus the class's CORA responses, now as tables
-- **Local case:** records-based reporting on a Boulder County wildfire (Herrick 2026)
+- **Local case:** Boulder's climate suit at the US Supreme Court (Jaijongkit 2026)
 - **Pressure → value:** Exemption → **Oversight (remedy)**
 - **Genre:** testimony; the dictionary, provenance file, and exemptions log make your table citable at a hearing
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## Non-US counter-case: *Urgenda v. the Netherlands*
+## Who practices public interest law?
 
-::: {.case-nonus}
-- A Dutch foundation and hundreds of citizens sued their own state over its climate target.
-- The Supreme Court of the Netherlands (2019) upheld the order to cut emissions by at least 25% below 1990 levels by the end of 2020.
-- Public interest law as **oversight of the state**: the remedy was a duty, not a disclosure.
-- Prompt: **Is there a US or Colorado forum where a claim like this could be brought? What records would it need?**
-:::
-
-::: {.notes}
-Tuesday read the judgment for remedy; today, read the case for who brought it and how it was organized. TODO: verify the number of co-plaintiffs before stating it.
-:::
-
-## Non-US counter-case: Chile's Water Code
-
-::: {.case-nonus}
-- Chile's 1981 Water Code made water rights private property, separate from land and freely traded.
-- Bauer (2004): international agencies held Chile up as a model; Bauer shows the costs, including weak public oversight of who holds water.
-- A 2022 reform changed the code, putting human consumption first and limiting new rights in time.
-- Compare Colorado: rights are also private and decreed, and their records are public in CDSS.
-- Prompt: **Does a public registry of private rights make a water market accountable? To whom?**
-:::
+- Cummings and Rhode (2009): what litigation can and cannot do for social change.
+- **Practice sites:** legal services, pro bono, private public interest firms, and clinics.
+- Their advice: pair litigation with mobilization, and with "adequate systems of evaluation and accountability."
+- They criticize "bucks and acres" metrics (recall Tuesday's enforcement counts).
+- Prompt: **Which practice site could take a case about the water body your class asked? Who would pay?**
 
 ::: {.notes}
-TODO: verify the 2022 reform's main provisions (priority for human consumption, time-limited new rights) and the law's number against a primary or reliable secondary source before class. Keep the slide at this level of generality unless verified.
+Assigned: the Introduction and Part I (pp. 603 to 628); Part II on strategic philanthropy is optional. Nielsen and Albiston (2006), an additional reading, is an empirical study of how public interest practice is organized. Recall Week 6 Tuesday's two tiers.
 :::
 
-## Local case: the records behind a wildfire story
+## Attribution science as evidence
+
+- Callahan and Mankin (2025), a peer-reviewed Perspective in *Nature*: a **"but for" chain** from named firms' emissions to dollar losses from extreme heat.
+- They discuss US suits by California cities, New York City, and Rhode Island; the dismissal of New York's case; *Held v. Montana*; and federal displacement of state common-law claims.
+- **Displacement** is the question now before the Supreme Court in Boulder's case.
+- Prompt: **If Boulder's case survives, what evidence would a trial court need? Who has the data to build it?**
+
+::: {.notes}
+Stuart-Smith et al. (2021), an additional reading, reviews how courts treated scientific evidence across 73 lawsuits in 14 jurisdictions. Womble (2017), also additional, is a short piece on groundwater models as evidence in US courts.
+:::
+
+## Local case: Boulder's climate suit at the Supreme Court
 
 ::: {.case-local}
-- Herrick (2026), Boulder Reporting Lab: fire chiefs told the state Public Utilities Commission that a Sunshine Canyon fire started along a downed line during power restoration after a windstorm shutoff.
-- The story rests on records: a Sheriff's case report, a PUC proceeding on planned shutoffs, and county dispatch records.
-- Prompt: **Which of these records could a member of the public request? Which are already public in a docket?**
+- Jaijongkit (2026), Boulder Reporting Lab: Boulder's climate lawsuit against Suncor and Exxon has reached the US Supreme Court, with cases nationwide at stake.
+- The question: does federal law block Boulder's state-law claims?
+- Justice Alito is recused, so a 4-4 split is possible. A decision is expected by summer 2027.
+- Comparison (additional reading): in *Urgenda* (2019), citizens sued their own state; here a county sues companies.
+- Prompt: **If the Court blocks the claims, where else could Boulder's evidence go: a legislature, an agency, a hearing?**
 :::
 
 ::: {.notes}
-Summary from docs/research/news-brl-waterdesk.md (BRL-9); check it against the article before class. Do not suggest students file requests with the Sheriff or a District Attorney (open item in course-design.md section 9).
+TODO: check the case's status before class; if the Court has ruled, swap in the decision coverage. This is not Week 6's Suncor refinery story. Herrick (2026), an additional reading, is records-based reporting on a Boulder County wildfire, if students want a local records case.
 :::
 
-## Discussion: the critical reading
+## US case: a possible Colorado River compact suit
 
-**Critical:** Nielsen and Albiston (2006), "The organization of public interest practice: 1975–2004"
+::: {.case-us}
+- Thakore (2026), CPR News: if the Colorado River compact heads to the Supreme Court, "everybody loses," experts say.
+- A suit could turn on whether the 10-year flow past Lee Ferry falls below **82.5 million acre-feet**.
+- That number shifts to **81.5** depending on how Mexico's deliveries are counted: an **accounting choice**.
+- Colorado's attorney recalls the state's losses in the Arkansas and Republican River compact cases.
+- Prompt: **Who decides how the flow is counted? What would you need to recompute it yourself?**
+:::
 
-1. Nielsen and Albiston describe how public interest practice is organized and funded. What does that predict about which environmental harms get litigated?
-2. *Urgenda* was brought by an organized coalition. Who in Colorado could bring a challenge about the water body your class asked, and who would pay?
+::: {.notes}
+Students can recompute the 10-year flow with the Hub's streamflow pipeline. TODO: confirm that the pipeline covers the Lee Ferry gage before class. Additional readings: Yachnin (2026) on *Nebraska v. Colorado* under the 1923 South Platte River Compact, and Loomis (2026) on the Nevada and Arizona suit over the federal shortage plan. Week 8 follows the same numbers into a legislative hearing.
+:::
+
+## US case: EPA enforcement collapses
+
+::: {.case-us}
+- Price and Lavelle (2026), Inside Climate News: 16 EPA civil judicial cases in the first year after January 20, 2025, 76 percent fewer than in the first year of the Biden administration (Environmental Integrity Project).
+- EPA rebuts the reading; cases take years to show up in the record.
+- Prompt: **When the federal overseer retreats, who practices public interest law? States, cities, nonprofits, residents? With what evidence?**
+:::
+
+::: {.notes}
+Tuesday used this story to ask what a case count measures. Today, ask who fills the gap, using Cummings and Rhode's practice sites.
+:::
+
+## Discussion: the readings and cases
+
+**Readings:** Cummings and Rhode (2009), Callahan and Mankin (2025), Jaijongkit (2026), Thakore (2026), Price and Lavelle (2026)
+
+1. Cummings and Rhode map where public interest law is practiced. Which site would bring each of today's three cases, and who pays?
+2. Callahan and Mankin build a long chain of evidence; Thakore's case turns on one accounting choice. Which evidence is easier for a court to test?
 3. Your testimony speaks at a hearing, not in court. What can testimony do that litigation cannot, and the reverse?
 
 ::: {.notes}
-Small groups, 8 minutes; whole class, 7 minutes.
+Small groups, 5 minutes; whole class, 5 minutes. Prompt 3 sets up Week 8's testimony studio.
 :::
 
 ## Lab goal, part 2
@@ -176,9 +201,6 @@ git push
 
 ## Before next time (Tue Feb 23)
 
-- **Read:** Book Ch 17.
-- **Read (framing):** U.S. House Committee on Oversight and Government Reform (2016), *Examining Federal Administration of the Safe Drinking Water Act in Flint, Michigan*, testimony of LeeAnne Walters.
-- **Read (critical):** Nixon (2011), *Slow Violence and the Environmentalism of the Poor*, selections.
-- **Read (case):** Watt-Cloutier (2005), petition to the Inter-American Commission on Human Rights, summary.
+- **Read:** the Week 8 readings (see the schedule): Kakade (2023), U.S. House Committee on Oversight and Government Reform (2016) (testimony of LeeAnne Walters), Sackett (2026).
 - **Post your reading response** (about 150 words) before class.
 - **Bring a draft** of your testimony (about 1,000 words). Tuesday is a guest lecture plus a 45-minute studio, with delivery practice.

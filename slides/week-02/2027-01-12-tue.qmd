@@ -19,7 +19,7 @@ By the end of class you can:
 |  | **Seminar (30 min)** |
 | 10 | Three pressures and three values |
 | 10 | The installed base: six elements; the Hub's `INSTALLED-BASE.md`; a quick diagnosis |
-| 10 | Environmental data as infrastructure; lineages and modules; discussion of Keegan (2026), Edwards (2010), and The Water Desk (2020), drawing on your reading responses |
+| 10 | Environmental data as infrastructure; lineages and modules; discussion of Keegan (2026) and Stephenson (2025), drawing on your reading responses |
 |  | **Lab, part 1 (45 min): first request** |
 | 5 | Setup check: the Hub demo run from Thursday |
 | 15 | Load the catalog; count sources by tier, theme, and flag |
@@ -32,7 +32,7 @@ By the end of class you can:
 
 - **Module:** Opening (Weeks 1–2)
 - **Hub work:** **join**: today you read the Hub's catalog; Thursday you open your first pull request
-- **Hub case:** The Water Desk (2020): Colorado River data is plentiful but hard to make sense of; the Hub's `README.md` and `INSTALLED-BASE.md`
+- **Hub case:** the Hub's catalog, `README.md`, and `INSTALLED-BASE.md`
 - **Pressure → value:** all three pressures and all three values, introduced today
 - **Genre:** none yet
 - **Lab:** first request (part 1 today); rescue and liberate, and a first Hub pull request (part 2, Thursday)
@@ -51,7 +51,7 @@ Reading responses are graded complete/incomplete as part of participation. Thank
 - Question to pose: **Which pressure have you personally run into?**
 
 ::: {.notes}
-Book Ch 2 frames the three pressures; Book Ch 3, 4, and 5 take each up in depth. The catalog examples are `water-local-secwcd` (enclosure_flag "yes": "No machine-readable open data; records-request only") and `pollution-fed-epa-ejscreen-removed` (erosion_flag "yes"). Show the two records in the JSON file. TODO: add one image per pressure that you can source and license.
+Keegan (2026) frames the three pressures; Modules 1, 2, and 4 take each up in depth. The catalog examples are `water-local-secwcd` (enclosure_flag "yes": "No machine-readable open data; records-request only") and `pollution-fed-epa-ejscreen-removed` (erosion_flag "yes"). Show the two records in the JSON file. TODO: add one image per pressure that you can source and license.
 :::
 
 ## Three values
@@ -79,7 +79,7 @@ Stress that each value is defined operationally in this course. "Openness" as a 
 - Later elements presuppose earlier ones: no remedy over records that cannot be linked.
 
 ::: {.notes}
-Source: Book Ch 2, following Keegan (2026) and Star and Ruhleder (1994) on the installed base. Mapping to values (Book Ch 2): openness ~ linkability, interpretability, part of continuity; oversight ~ safe scrutiny, authority; ownership ~ remedy and stewardship of continuity.
+Source: Keegan (2026), following Star and Ruhleder (1994) on the installed base. Mapping to values: openness ~ linkability, interpretability, part of continuity; oversight ~ safe scrutiny, authority; ownership ~ remedy and stewardship of continuity.
 :::
 
 ## The Hub's own installed base
@@ -88,10 +88,10 @@ The Hub's `docs/responsible-data/INSTALLED-BASE.md` turns the same framework int
 
 - "Enclosure → Openness," "Exemption → Oversight," "Erosion → Ownership," each tied to files and practices in the repository.
 - Six elements as requirements: jurisdictional linkability; provenance-in-practice; stewardship continuity; legitimate visibility / tiered access; contestable oversight; remedy / escalation.
-- Prompt: **Compare the Hub's six names with the six in Book Ch 2. What changed when the framework became a to-do list for a repository?**
+- Prompt: **Compare the Hub's six names with the six in Keegan (2026). What changed when the framework became a to-do list for a repository?**
 
 ::: {.notes}
-Put the file on screen. Point out that it says the Hub is "unusually on-point" for the framework: its subject is Colorado environmental data that is eroding and enclosing, so the values are both its duties and its topic. Students read this file for today.
+Put the file on screen. Point out that it says the Hub is "unusually on-point" for the framework: its subject is Colorado environmental data that is eroding and enclosing, so the values are both its duties and its topic. This file is not an assigned reading; give students a minute to skim it on screen.
 :::
 
 ## Diagnose it: USGS streamflow data
@@ -110,13 +110,13 @@ Quotes are from the record's `erosion_flag.note` in the catalog (compiled June 2
 
 ## Environmental data as infrastructure
 
-- Edwards (2010): knowledge of the climate depends on a vast, aging network of instruments, records, and models; moving data across it takes work ("data friction").
-- The Water Desk (2020): the Colorado River is "awash in data," but making sense of it is a challenge: many agencies, many formats, many gaps.
+- Infrastructure is people, instruments, and funding, not only files. Stephenson (2025): a federal budget request would eliminate NOAA's Boulder climate labs and cut hundreds of jobs.
+- Edwards (2010, additional reading): knowledge of the climate depends on a vast, aging network of instruments, records, and models; moving data across it takes work ("data friction").
 - The Hub is one answer: a catalog of where the data lives, and pipelines that liberate four water datasets into one documented form.
-- Prompt: **Who pays the friction cost today: agencies, reporters, water users, or the public?**
+- Prompt: **If a lab that produces the data closes, which installed-base element breaks first? Who pays the friction cost today?**
 
 ::: {.notes}
-Edwards (2010), selections; TODO: name the pages once chosen (course-design.md section 9). Keep this to 3 minutes and move to the lineage map.
+Edwards (2010), selections, and Pitzer (2020), "The Colorado River is awash in data vital to its management, but making sense of it all is a challenge," are additional readings; use the Pitzer headline as a one-line example of too much data, not too little. Thursday returns to Stephenson (2025) as the local rescue case. Keep this to 3 minutes and move to the lineage map.
 :::
 
 ## Lineages, modules, and Hub work {.smaller}
@@ -135,12 +135,12 @@ Edwards (2010), selections; TODO: name the pages once chosen (course-design.md s
 The course design names "five lineages" (journalism, law, accounting, engineering, planning); accounting and engineering are taught together as assurance. Present this slide in 2 minutes; spend the rest of the block on the discussion slide.
 :::
 
-## Discussion: framing, supplementary, and Hub case
+## Discussion: the framework
 
-**Framing:** Keegan (2026), introduction through the framework **Supplementary:** Edwards (2010), selections **Hub case:** The Water Desk (2020)
+**Readings:** Keegan (2026), introduction through the framework; Stephenson (2025)
 
 1. Keegan argues that values become durable only in an installed base. What is lost if we treat "public interest" as a property of a dashboard or a dataset instead?
-2. The Water Desk describes too much data, not too little. Is that an enclosure problem, an erosion problem, or something the framework misses?
+2. Stephenson reports a plan to eliminate Boulder's federal climate labs. Is that enclosure, exemption, or erosion? Which installed-base element would fail first?
 3. The Hub's `INSTALLED-BASE.md` applies the framework to itself. Is that accountability, or a checklist that looks like it?
 
 ::: {.notes}
@@ -226,9 +226,5 @@ Verified in December 2026: this returns the Colorado River near Cameo station, w
 
 ## Before next time (Thu Jan 14)
 
-- **Read (framing):** Walker et al. (2018), "Practicing environmental data justice: from DataRescue to Data Together."
-- **Read:** Dillon et al. (2017), "Environmental data justice and the Trump administration."
-- **Read (critical):** Aula and Bowles (2023), "Stepping back from data and AI for good."
-- **Supplementary:** Vera et al. (2019), "When data justice and environmental justice meet."
-- **Cases:** Environmental Data & Governance Initiative (2025), "Climate of Suppression," and Public Environmental Data Partners (2025), "Data + Screening Tools"; Dudley (2014), "Federal library closures and the Harper government's 'monoculture of the mind'"; Stephenson (2025), Boulder Reporting Lab, "NOAA budget request would eliminate Boulder climate labs."
-- **Hub:** read `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `docs/governance/ROLES.md`.
+- Finish the Week 2 readings; Thursday's seminar starts from Walker et al. (2018), Beamer (2025), and Dhanesha (2026).
+- **Lab prep:** read `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `docs/governance/ROLES.md`.

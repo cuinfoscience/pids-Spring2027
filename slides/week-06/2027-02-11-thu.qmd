@@ -1,5 +1,5 @@
 ---
-title: "Critique: who bears the harm?"
+title: "Who self-reports, and who gets counted?"
 subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law"
 ---
 
@@ -7,9 +7,9 @@ subtitle: "Week 6 · Thu February 11, 2027 · Module 2: Law"
 
 By the end of class you can:
 
-1. Use the United Church of Christ's *Toxic Wastes and Race* (1987) to ask who bears environmental harm, and how data exposed it.
-2. Analyze the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act as a legal carve-out.
-3. Analyze Colorado's lawsuit against the EPA over air pollution records as a case where the state resists disclosure.
+1. Use Gabrys et al. (2016) to ask whose data counts as evidence, and who bears the harm when it is missing.
+2. Analyze Colorado's lawsuit against the EPA over air pollution records as a case where the state resists disclosure.
+3. Analyze Suncor's self-reported hours over its limits, and state fights over environmental data after federal rollbacks.
 4. Build an evidence ledger (what each source tells us, what it does not) for one water right or administrative call.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,11 +17,12 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: the 2005 fracking exemption (US) |
-| 10 | Case: Colorado sues the EPA over air pollution records (US) |
-| 10 | Discussion: *Toxic Wastes and Race* (1987); RequestAtlas |
+| 5 | Environmental data justice: whose data counts? (Gabrys et al. 2016) |
+| 10 | Cases: Colorado sues the EPA over air pollution records (US); Suncor's self-reported hours (local) |
+| 5 | Case: state fights over environmental data (US) |
+| 10 | Discussion: Gabrys et al. (2016) and the week's cases |
 |  | **Lab, part 2 (45 min): the evidence ledger** |
-| 5 | The ledger's shape (Book Ch 4) |
+| 5 | The ledger's shape |
 | 25 | Build your ledger for one water right or administrative call |
 | 10 | Mark the gaps; which could the CORA responses fill? |
 | 5 | Commit your work and exit ticket |
@@ -29,25 +30,23 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M2, Law (Weeks 6–8)
+- **Module:** M2, Law (Weeks 6 to 8)
 - **Hub work:** **document**
 - **Hub case:** water rights, decrees, and administrative calls in CDSS and HydroBase; the class's CORA responses arrive by about Feb 12
 - **Pressure → value:** **Exemption** → Oversight (remedy)
 - **Genre:** testimony; the table and the ledger can become exhibits for your testimony
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm**
 
-## US anchor: the 2005 fracking exemption
+## Whose data counts?
 
-::: {.case-us}
-- The Energy Policy Act of 2005, section 322, changed the Safe Drinking Water Act's definition of "underground injection" so that it excludes fluids injected for hydraulic fracturing (other than diesel fuels).
-- Wiseman (2009): fracking expanded fast while federal rules stepped back, leaving most oversight to the states.
-- A **legal exemption**: the activity is lawful, and the federal drinking-water program does not ask about it.
-- What follows is a **data gap**: no federal permit file, so no federal record of what was injected, where, or when.
-- Prompt: **When a statute removes the duty to report, who is left to produce the record?**
-:::
+- Gabrys et al. (2016): residents living near fracking sites in the US measured their own air with the Citizen Sense project.
+- Their data fell short of regulatory-grade standards, but were **"just good enough"**: to start conversations with regulators, make claims about polluting processes, and argue for more official monitoring.
+- **Environmental data justice** asks two questions: whose measurements count as evidence, and who bears the harm when the record is missing.
+- Background: *Toxic Wastes and Race* (United Church of Christ 1987, additional reading) assembled data that no agency had published as one table.
+- Prompt: **What would make residents' data "good enough" for a regulator? For a court? For a hearing?**
 
 ::: {.notes}
-Read section 322 aloud from the statute text before class and quote it exactly; do not paraphrase beyond the slide. TODO: if you mention later state disclosure rules (for example, chemical disclosure registries), verify each and add a source. Candidate extra reading: CPR (Jun 2, 2025) on fracking chemicals underreported under a new state law (docs/environmental-materials.md).
+Tuesday's Mu et al. (2026) showed official monitors going quiet; today residents measure for themselves. The fieldwork site (Pennsylvania) was confirmed from Citizen Sense project pages, not from the article's full text. TODO: check the site and the quoted phrase against the article before class. Show the key findings table of *Toxic Wastes and Race* instead of assigning the whole report; quote the report's own words for its main finding. TODO: pick the table and copy its wording exactly.
 :::
 
 ## US anchor: Colorado sues the EPA over air pollution records
@@ -60,24 +59,53 @@ Read section 322 aloud from the statute text before class and quote it exactly; 
 :::
 
 ::: {.notes}
-Verify the parties, the records at issue, and the state's stated reasons from the article before class; do not add details from memory. The Sun's follow-up (Sep 10, 2024), "EPA lets Colorado off the hook again in air pollution open records, environmentalists say," is a candidate update (docs/research/news-cpr-sun.md). TODO: check the case's current status.
+Verify the parties, the records at issue, and the state's stated reasons from the article before class; do not add details from memory. The Sun's follow-up (Sep 10, 2024), "EPA lets Colorado off the hook again in air pollution open records, environmentalists say," is an additional reading (The Colorado Sun 2024). TODO: check the case's current status.
 :::
 
-## Discussion: critical and supplementary readings
+## Local case: Suncor's self-reported hours over its limits
 
-**Critical:** United Church of Christ Commission for Racial Justice (1987), *Toxic Wastes and Race in the United States* · **Supplementary:** Warren et al. (2025), "RequestAtlas"
-
-1. Pasquale (Tuesday) asked for transparency. *Toxic Wastes and Race* asks who lives next to the harm. What did the report have to assemble that no agency had published as one table?
-2. The fracking exemption and the Colorado lawsuit both shape what can be counted. Who bears the cost of what is not counted?
-3. One requester sees a delay; many requests show a **pattern** (Warren et al. 2025). What pattern could our class's CORA requests show?
+::: {.case-local}
+- The Colorado Sun (2025): Suncor's refinery violated pollution limits for 900 hours during its 2022-23 shutdown.
+- The 900 hours come from **Suncor's own reports**, analyzed by the group 350 Colorado.
+- For about 100 of those hours, emissions ran at 30 times permit limits.
+- Most went unpenalized under the permits' "start-up, shutdown and malfunction" exemption.
+- Self-reporting plus an exemption: the record exists, and still no one must answer for it.
+- Prompt: **The company reported its own violations. Why did that not lead to fines? Who could have acted?**
+:::
 
 ::: {.notes}
-Pairs for prompt 1 (5 min), whole class for 2 and 3. Quote the report's own words for its main finding rather than summarizing from memory. TODO: summarize RequestAtlas's main contribution in one line after re-reading it.
+coloradosun.com blocked automated fetches; the details come from search snippets of the Sun page. TODO: check every number and the exemption's wording against the article before class. This is about the refinery's exceedances, not Boulder's climate suit against Suncor (Week 7).
+:::
+
+## US case: state fights over environmental data
+
+::: {.case-us}
+- Kelly (2025), DeSmog: as federal oversight unwinds, states become battlegrounds for environmental data.
+- **Colorado:** under the 2022 fracking chemical disclosure law, 439 of 1,114 covered wells had disclosures (39 percent). Trade-secret entries appear on FracFocus; about $37 million in fines went uncollected.
+- **Louisiana:** the 2024 Community Air Monitoring Reliability Act penalizes community groups for publishing air data; some groups have stopped.
+- Background (additional reading): the Energy Policy Act of 2005, section 322, excluded fluids injected for hydraulic fracturing (other than diesel fuels) from the Safe Drinking Water Act's "underground injection," leaving disclosure to the states.
+- Prompt: **Colorado has reports that are not filed; Louisiana has community data that may not be published. Which gap is harder to close?**
+:::
+
+::: {.notes}
+If you project section 322, quote it exactly from the statute text; do not paraphrase beyond the slide. CPR News (2025), an additional reading, is a Colorado-outlet version of the disclosure story.
+:::
+
+## Discussion: the readings
+
+**Readings:** Gabrys et al. (2016), The Colorado Sun (2023), The Colorado Sun (2025), Kelly (2025)
+
+1. Gabrys et al. call residents' data "just good enough." Louisiana now penalizes groups that publish such data. Who decides whose data counts?
+2. Suncor reported its own violations; Colorado sued to limit access to air records. Who bears the cost of what is not counted, or not seen?
+3. Which of today's gaps could a records request fill, and which could only new measurement fill?
+
+::: {.notes}
+Pairs for prompt 1 (5 min), whole class for prompts 2 and 3. Prompt 3 sets up the lab: mark which ledger gaps the CORA responses might fill.
 :::
 
 ## Lab goal: the evidence ledger
 
-> "An absence that has a citation is an absence you can litigate." (Book Ch 4)
+A documented absence is evidence too.
 
 - **Part 1 (Tuesday):** the water-rights table in SQLite.
 - **Part 2 (today):** an evidence ledger for **one** water right or administrative call, in `labs/week-06/evidence-ledger.ipynb`.
@@ -98,7 +126,7 @@ Pairs for prompt 1 (5 min), whole class for 2 and 3. Quote the report's own word
 All three CDSS endpoints were checked against the live API in December 2026. The CDSS catalog entry's `enclosure_flag` note says some permanent records are only on Laserfiche WebLink: that is a ledger row in itself.
 :::
 
-## Build the evidence ledger (Book Ch 4) {.smaller .scrollable}
+## Build the evidence ledger {.smaller .scrollable}
 
 1. Choose one water right from your table, or one active administrative call.
 2. For each source: `source`, `date`, `type`, `what_it_tells_us`, `what_it_doesnt`.
@@ -136,8 +164,6 @@ git push
 
 ## Before next time (Tue Feb 16)
 
-- **Read:** Book Ch 4 (oversight).
-- **Read (case):** Supreme Court of the Netherlands (2019), *The State of the Netherlands v. Urgenda*, selections.
-- **Supplementary:** Bauer (2004), *Siren Song: Chilean Water Law as a Model for International Reform*, selections.
+- **Read:** the Week 7 readings (see the schedule): Cummings and Rhode (2009), Callahan and Mankin (2025), Jaijongkit (2026), Thakore (2026), Price and Lavelle (2026).
 - **Post your reading response** (about 150 words) before class.
 - Read the [class CORA requests handout](../../handouts/module-2/cora-requests.qmd); install `pdfplumber`. Tuesday's lab starts from the responses.

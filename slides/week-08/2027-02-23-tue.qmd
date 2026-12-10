@@ -9,17 +9,18 @@ By the end of class you can:
 
 1. Explain why the **written** statement is the testimony and the **oral** statement is the advertisement for it.
 2. Structure a timed oral statement (3 or 5 minutes) and a written addendum for the record.
-3. Describe, from a practitioner, how water testimony works in a real hearing.
-4. Practice delivering your Piece 2 testimony in a small group, on time, and get structured feedback.
+3. Use Kakade (2023) to name the kinds of community evidence and what makes them count in a hearing.
+4. Describe, from a practitioner, how water testimony works in a real hearing.
+5. Practice delivering your Piece 2 testimony in a small group, on time, and get structured feedback.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 5 | Testimony in brief: written vs. oral; the timed statement |
+| 5 | Testimony in brief: written vs. oral; the timed statement; community evidence (Kakade 2023) |
 | 20 | Guest lecture and questions: a water lawyer or advocate who testifies |
-| 5 | Cases: LeeAnne Walters on Flint (US); the Inuit petition (non-US) |
+| 5 | Cases: LeeAnne Walters on Flint (US); a Colorado River oversight hearing (local) |
 |  | **Studio (45 min): Piece 2** |
 | 5 | Piece 2 checklist |
 | 30 | Practice delivery in small groups |
@@ -33,7 +34,7 @@ The guest has not been confirmed. Leads are in docs/environmental-materials.md s
 
 ## Where we are
 
-- **Module:** M2, Law (Weeks 6–8), final session
+- **Module:** M2, Law (Weeks 6 to 8), final session
 - **Hub work:** **document**
 - **Hub case:** water rights in CDSS plus the class's CORA responses, as one documented table
 - **Pressure → value:** Exemption → **Oversight (remedy)**
@@ -47,25 +48,32 @@ The guest has not been confirmed. Leads are in docs/environmental-materials.md s
 - The clock starts when the chair says "you may begin."
 - Question for the guest: **What belongs only in writing (tables, citations, methods), and what only works aloud (a person, a place, a number)?**
 
-::: {.notes}
-Source: Book Ch 17 (testimony).
-:::
-
 ## The timed statement {.smaller .scrollable}
 
 | 5-minute version | 3-minute version (adapt) |
 |---|---|
-| 0:00–0:30 who you are; the item; your position | 0:00–0:20 |
-| 0:30–1:30 a concrete case or finding (person, place, number) | 0:20–1:00 |
-| 1:30–3:00 the core argument, two or three beats | 1:00–2:00 |
-| 3:00–4:00 what the proposal does well and should fix | 2:00–2:30 |
-| 4:00–4:45 the ask, in one sentence, maybe twice | 2:30–2:50 |
-| 4:45–5:00 thank the chair; stop | 2:50–3:00 |
+| 0:00 to 0:30 who you are; the item; your position | 0:00 to 0:20 |
+| 0:30 to 1:30 a concrete case or finding (person, place, number) | 0:20 to 1:00 |
+| 1:30 to 3:00 the core argument, two or three beats | 1:00 to 2:00 |
+| 3:00 to 4:00 what the proposal does well and should fix | 2:00 to 2:30 |
+| 4:00 to 4:45 the ask, in one sentence, maybe twice | 2:30 to 2:50 |
+| 4:45 to 5:00 thank the chair; stop | 2:50 to 3:00 |
 
 **Written addendum:** identification · summary of the problem · your finding (with the table, its data dictionary, and code links) · analysis · response to likely objections · the ask · contact and availability.
 
 ::: {.notes}
-Five-minute structure from Book Ch 17. The three-minute adaptation is a suggestion; tell students to match the body's actual time limit.
+The three-minute adaptation is a suggestion; tell students to match the body's actual time limit.
+:::
+
+## Community evidence (Kakade 2023)
+
+- Kakade (2023) defines **community evidence**: lay witness testimony, photos and videos, demographic data from tools like EJScreen, and citizen science.
+- She traces how it fared in US permit hearings and cases: *Friends of Buckingham* (4th Cir. 2020), *Rise St. James* (Louisiana), *San Antonio Bay Estuarine Waterkeeper v. Formosa Plastics*, and a Flint permit challenge.
+- She ends with reforms.
+- For Piece 2: **which kind of community evidence is your table, and what would make a board treat it as evidence?**
+
+::: {.notes}
+Assigned: the Introduction and the parts on the types of community evidence and their challenges. TODO: pick one case outcome from the article to summarize in class; do not describe outcomes from memory. Carroll and Bsumek (2021), an additional reading, is a communication study of public hearings.
 :::
 
 ## Guest lecture
@@ -94,7 +102,7 @@ Answer in **three sentences**: direct response · evidence or reasoning · link 
 If you do not know: say so and offer to follow up in writing.
 
 ::: {.notes}
-Source: Book Ch 17 (testimony). Use this slide if the guest runs short, or in the studio. Some public-comment formats do not include questions; prepare anyway.
+Use this slide if the guest runs short, or in the studio. Some public-comment formats do not include questions; prepare anyway.
 :::
 
 ## US case: LeeAnne Walters on Flint (2016)
@@ -102,25 +110,27 @@ Source: Book Ch 17 (testimony). Use this slide if the guest runs short, or in th
 ::: {.case-us}
 - A Flint resident who testified to the U.S. House Committee on Oversight and Government Reform in 2016.
 - Her testimony is a resident's record: what she saw at her own tap, what she tested, and whom she told.
+- In Kakade's terms: lay witness testimony backed by her own sampling.
 - Watch for: how she introduces evidence, how she names who failed to act, and what she asks for.
 - Prompt: **What made this testimony credible to members of Congress? What did it rely on that an expert's testimony would not?**
 :::
 
 ::: {.notes}
-TODO: verify the hearing date and pick a 60–90 second passage from the transcript (U.S. House Committee on Oversight and Government Reform 2016). Module 3 returns to Flint as an engineering case in Week 10.
+TODO: verify the hearing date and pick a 60 to 90 second passage from the transcript (U.S. House Committee on Oversight and Government Reform 2016). Module 3 returns to Flint as an engineering case in Week 10.
 :::
 
-## Non-US case: the Inuit petition (2005)
+## Local case: a Colorado River oversight hearing
 
-::: {.case-nonus}
-- Watt-Cloutier (2005): a petition to the Inter-American Commission on Human Rights, on behalf of Inuit in the United States and Canada, arguing that harms from climate change violated their human rights.
-- A petition is written testimony to a body with **no power to compel** the party it names.
-- Nixon (2011): **slow violence**, harm that is gradual and out of sight, is hard to bring before a hearing built for events.
-- Prompt: **How do you testify about slow harm, such as a falling water table or a lost water right, at a hearing about one decision?**
+::: {.case-local}
+- Sackett (2026), Aspen Journalism: Western Slope lawmakers take Colorado River managers to task at the legislature's Water Resources and Agriculture Review Committee.
+- State officials testify; lawmakers ask about litigation risk and missed deadlines.
+- Contested numbers: **81.3 versus 82.5 million acre-feet**, and Colorado's **51.75 percent** share.
+- Week 7's compact story, now before a legislature instead of a court.
+- Prompt: **If you testified at this hearing, which number would you bring, and how would you show where it came from?**
 :::
 
 ::: {.notes}
-TODO: verify what the Commission did with the petition before stating it in class.
+TODO: before class, check in the article what the 51.75 percent share is a share of, and the hearing date. Counter-case (additional reading): Watt-Cloutier (2005), a petition to the Inter-American Commission on Human Rights, is written testimony to a body with no power to compel the party it names; compare it with testimony to a legislature. Nixon (2011, additional reading) names "slow violence," harm that is gradual and out of sight.
 :::
 
 ## Studio: Piece 2 checklist
@@ -158,11 +168,6 @@ TODO: confirm office hours or an online help channel for the reading day (Thu Fe
 
 - **No class Thu Feb 25** (Midsemester Reading Day): finish Piece 2.
 - **Submit Piece 2** by **Fri Feb 26, 11:59 pm**.
-- **Read:** Book Ch 8.
-- **Read (framing):** Raji et al. (2020), "Closing the AI accountability gap."
-- **Read:** Oyler et al. (2015), "Artificial amplification of warming trends across the mountains of the western United States."
-- **Read:** Zou (2021), "Unwatched pollution," selections.
-- **Read (Hub case):** The Water Desk (2025), "Scientists clash over how to track the West's vital snowpack."
-- **Supplementary:** Baker (2005), "What is the meaning of 'the public interest'?"
+- **Read:** the Week 9 readings (see the schedule): Lee (1995), Oyler et al. (2015), The Water Desk (2025), Glinton (2015), CPR News (2025).
 - **Post your reading response** (about 150 words) before class.
 - In your fork of the Hub: `cd pipelines/snowpack && uv sync && uv run pytest`. Tuesday's lab reconciles the snowpack pipeline against NRCS.

@@ -8,7 +8,7 @@ subtitle: "Week 3 · Tue January 19, 2027 · Module 1: Journalism"
 By the end of class you can:
 
 1. Explain enclosure as a shift in *who can observe*: API shutdowns, paywalls, retired datasets, and records available only by request.
-2. Argue when *not* collecting data is legitimate.
+2. Argue when *not* collecting data is legitimate, using Zong and Matias's "data refusal from below."
 3. Name four verification standards journalism uses, and find them in ProPublica's "Sacrifice Zones" methods note.
 4. Choose a Colorado water story from the shortlist, pull its data with a Hub pipeline, and reproduce its headline number.
 
@@ -20,7 +20,7 @@ By the end of class you can:
 | 5 | Module 1 launch: what Piece 1 asks of you |
 | 10 | Enclosure: who can observe? When is *not* collecting legitimate? |
 | 10 | The watchdog: verification and provenance; anchor case, "Sacrifice Zones" |
-| 5 | Discussion: Bruns (2019) and Younes et al. (2021) |
+| 5 | Discussion: Bruns (2019), Zong and Matias (2024), and Younes et al. (2021) |
 |  | **Lab, part 1 (45 min): reproduce a Colorado water story** |
 | 5 | What "reproduce" means |
 | 5 | Choose a story from the shortlist |
@@ -33,7 +33,7 @@ By the end of class you can:
 
 - **Module:** M1, Journalism (Weeks 3–5)
 - **Hub work:** **collect**
-- **Anchor:** ProPublica, "Sacrifice Zones" (US). **Counter-cases:** Forbidden Stories' "Green Blood" (Thursday); US embassy air-quality feeds and #BeijingAir (Week 4). **Enclosure case:** PurpleAir's API pricing (Week 4)
+- **Anchor:** ProPublica, "Sacrifice Zones" (US). **Counter-cases:** Forbidden Stories' "Green Blood" (Thursday, additional reading); US embassy air-quality feeds and #BeijingAir (Week 4). **Enclosure case:** PurpleAir's API pricing (Week 4)
 - **Hub case:** Colorado water stories on the instructor's shortlist; catalog sources flagged for enclosure
 - **Pressure → value:** **Enclosure → Openness**
 - **Genre:** **Op-ed** (750 words, for a named local outlet, plus a pitch)
@@ -52,23 +52,23 @@ The shortlist of eight stories is in the Piece 1 handout; the answer key with th
 - Responses: diversify your sources, plan for access to be withdrawn, archive what you rely on, and know when to refuse.
 
 ::: {.notes}
-Book Ch 3 has a "try these retrievals from ten years ago" list; use two items from it as a quick poll. Counts are from the catalog as of December 2026 (compiled June 2026). The two "yes" sources are Denver Water's GIS data ("Login/account-gated, request-limited, some data withheld") and the Southeastern Colorado Water Conservancy District ("records-request only").
+Quick poll: has anyone gone back to a link or dataset they used a few years ago and found it gone or locked? Counts are from the catalog as of December 2026 (compiled June 2026). The two "yes" sources are Denver Water's GIS data ("Login/account-gated, request-limited, some data withheld") and the Southeastern Colorado Water Conservancy District ("records-request only").
 :::
 
 ## When is *not* collecting legitimate?
 
-- Agencies and platforms refuse researchers; researchers and communities can refuse too.
+- Agencies and platforms refuse researchers; researchers and communities can refuse too: **data refusal from below** (Zong and Matias 2024).
 - `robots.txt`, terms of service, and community norms are signals to weigh, not just obstacles.
 - The Hub refuses on purpose: its roadmap **blocks** ingesting news article text or journalist records until its copyright, privacy, and codebook gates are met.
 - Prompt: **Name a dataset you could collect but should not. What is the test?**
 
 ::: {.notes}
-Keep this tension live: enclosure is bad when it shuts out the public; refusal can be good when it protects people. What distinguishes them? Thursday's critical reading (Zong and Matias 2024, "Data refusal from below") takes this up directly; plant the question today. The Hub's news corpus is out of scope for this course for the same reason.
+Keep this tension live: enclosure is bad when it shuts out the public; refusal can be good when it protects people. What distinguishes them? Students have read Zong and Matias (2024); start the argument here, and Thursday takes it further. The Hub's news corpus is out of scope for this course for the same reason.
 :::
 
 ## The watchdog, operationalized
 
-Four standards journalism uses that academic data work often lacks (Book Ch 6):
+Four standards journalism uses that academic data work often lacks:
 
 - **Sourcing:** every claim traces to a document, dataset, or named person.
 - **Corroboration:** claims that matter rest on more than one independent piece of evidence.
@@ -78,7 +78,7 @@ Four standards journalism uses that academic data work often lacks (Book Ch 6):
 Provenance is the floor, not a virtue.
 
 ::: {.notes}
-Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.) We will use right of reply as a model for audits in Module 3.
+Ask: which of these does peer review provide? We will use right of reply as a model for audits in Module 3.
 :::
 
 ## Anchor case: ProPublica, "Sacrifice Zones"
@@ -86,7 +86,7 @@ Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.) W
 ::: {.case-us}
 - Younes et al. (2021), "Poison in the Air": a national map of cancer-causing industrial air pollution, and the places where the risk concentrates.
 - The methods note explains how they built the map from EPA data and what the data can and cannot show.
-- The underlying emissions start as **industry self-reports**: Thursday we ask what that means.
+- The underlying emissions start as **industry self-reports**: Thursday we ask what that means, with Song (2025), ProPublica's own follow-up.
 - Prompt: **Which of the four standards does the methods note meet most clearly? Which one is hardest to meet with self-reported data?**
 :::
 
@@ -94,15 +94,16 @@ Ask: which of these does peer review provide? (Book Ch 6 argues: mostly none.) W
 Sources: Younes, Kofman, Shaw, and Song (2021), "Poison in the Air," and Younes, Shaw, and Kofman (2021), "How we created the most detailed map ever of cancer-causing industrial air pollution," ProPublica. TODO: confirm from the methods note which EPA datasets and models the map uses (for example, the Toxics Release Inventory and an EPA risk model) before naming them on the slide. Show the methods note, not only the map.
 :::
 
-## Discussion: the framing readings
+## Discussion: the week's readings
 
-**Framing:** Bruns (2019), "After the 'APIcalypse'" · Younes et al. (2021), "Poison in the Air," and the methods note
+**Readings:** Bruns (2019); Zong and Matias (2024); Younes et al. (2021), "Poison in the Air," and the methods note
 
 1. Bruns describes researchers losing access. What made ProPublica's analysis possible, and could it be done if EPA withdrew the data?
-2. Which journalism standard (sourcing, corroboration, right of reply, documentation) does the "Sacrifice Zones" methods note meet most clearly?
+2. Zong and Matias treat refusal as a design choice. When is a gap in the record an enclosure, and when is it a refusal?
+3. Which journalism standard (sourcing, corroboration, right of reply, documentation) does the "Sacrifice Zones" methods note meet most clearly?
 
 ::: {.notes}
-Draw on two or three reading responses. Keep to 5 minutes; the lab is where students test a story themselves.
+Draw on two or three reading responses; pick one or two prompts. Keep to 5 minutes; the lab is where students test a story themselves.
 :::
 
 ## Lab goal: reproduce a Colorado water story
@@ -184,8 +185,6 @@ git push
 
 ## Before next time (Thu Jan 21)
 
-- **Read (critical):** Zong and Matias (2024), "Data refusal from below."
-- **Read (critical):** de Marchi and Hamilton (2006), "Assessing the accuracy of self-reported data: an evaluation of the Toxics Release Inventory."
-- **Case:** Forbidden Stories (2019), "Green Blood."
-- **Hub case:** Mullane (2026), The Colorado Sun, "Colorado River hits 'bleak' new low in Palisade."
+- Finish the Week 3 readings; Thursday's seminar starts from Song (2025) and Zong and Matias (2024).
+- **Lab prep:** skim Mullane (2026), The Colorado Sun, "Colorado River hits 'bleak' new low in Palisade" (additional reading), Thursday's worked example.
 - Finish part 1 of the lab if you did not reach Checkpoint 1.

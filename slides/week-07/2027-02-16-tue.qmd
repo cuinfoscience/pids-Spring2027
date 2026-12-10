@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. Distinguish **routine auditability** from **episodic audits** and say why the difference matters for remedy.
 2. Name three kinds of remedy (restorative, structural, financial) and the escalation pathway each needs.
-3. Explain discovery, and courts as overseers of the state, using *Urgenda*.
+3. Explain discovery and courts as overseers, and use EPA enforcement data (Price and Lavelle 2026) as a measure of oversight.
 4. Inventory, hash, and extract tables and text from the responses to the class's CORA requests, and record each request's metadata as data.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,10 +17,11 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Routine auditability vs. episodic audits |
+| 5 | Routine auditability vs. episodic audits |
 | 5 | Remedy and escalation pathways |
 | 5 | Discovery; courts as overseers of the state |
-| 10 | Discussion: Book Ch 4 (oversight) and *Urgenda* |
+| 5 | Enforcement data as a measure of oversight (Price and Lavelle 2026) |
+| 10 | Discussion: Cummings and Rhode (2009) and Price and Lavelle (2026) |
 |  | **Lab, part 1 (45 min): from CORA responses to tables** |
 | 10 | The request log: dates, outcomes, fees |
 | 10 | Inventory and hash the responses |
@@ -31,7 +32,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M2, Law (Weeks 6–8)
+- **Module:** M2, Law (Weeks 6 to 8)
 - **Hub work:** **document**
 - **Hub case:** water rights in CDSS, plus the responses to the class's CORA requests; the request and response metadata (dates, outcomes, exemptions cited, fees) is data too
 - **Pressure → value:** Exemption → **Oversight (remedy)**
@@ -46,13 +47,13 @@ By the end of class you can:
 - Question to pose: **Which of the records our class requested should be routine? What would it take?**
 
 ::: {.notes}
-Source: Book Ch 4 (oversight). The Hub's monthly CI refresh (`.github/workflows/monthly-data-refresh.yml`) is a concrete example of making access routine.
+The Hub's monthly CI refresh (`.github/workflows/monthly-data-refresh.yml`) is a concrete example of making access routine.
 :::
 
 ## Remedy and escalation
 
 - Oversight depends on two elements the record cannot supply: **authority** (someone who can act) and **remedy** (a path for people harmed).
-- Remedy types (Book Ch 4): **restorative** (restore what was lost), **structural** (change the rule or the system), **financial** (damages).
+- Remedy types: **restorative** (restore what was lost), **structural** (change the rule or the system), **financial** (damages).
 - An **escalation pathway** names the trigger, who is notified, the deadline, and the remedy. (Recall `escalation.yaml` from Week 2.)
 - Without it: "an archive of grievances, not a correction mechanism."
 - Prompt: **For the water body your class asked, who can act on what the records show? What remedy exists today?**
@@ -64,31 +65,42 @@ Thursday's lab logs the exemptions cited in the responses; Week 8's testimony as
 ## Discovery; courts as overseers of the state
 
 - **Discovery** in litigation compels production under oath that no records request would dislodge. But material is often under a protective order: usable in the case, not releasable.
-- Courts can also act as **overseers of the state itself**: a citizen group sues its government over what the government has failed to do.
-- *Urgenda* (Supreme Court of the Netherlands 2019): the court upheld an order that the Dutch state cut greenhouse gas emissions by at least 25% below 1990 levels by the end of 2020.
-- Prompt: **Urgenda won with public data about emissions. What did the court need to see, and who had produced it?**
+- Courts can also act as **overseers of the state itself**: residents sue their government over what it has failed to do. *Held v. Montana*, discussed in Callahan and Mankin (2025), is a US example.
+- Comparison (additional reading): in *Urgenda* (Supreme Court of the Netherlands 2019), the court upheld an order that the Dutch state cut emissions by at least 25% below 1990 levels by the end of 2020.
+- Prompt: **When a court oversees an agency, what record does it need, and who produces it?**
 
 ::: {.notes}
-Verify the order's wording against the selections you assign before class. Thursday pairs *Urgenda* with Chile's Water Code as non-US counter-cases.
+Keep *Urgenda* to one line; it is an additional reading. TODO: check what Callahan and Mankin (2025) say about *Held v. Montana* before describing its outcome. Thursday's cases are all US: Boulder's climate suit, a possible Colorado River compact suit, and EPA enforcement.
+:::
+
+## Enforcement data as a measure of oversight
+
+- Price and Lavelle (2026), Inside Climate News: the Environmental Integrity Project counted **16** EPA civil judicial cases in the first year after January 20, 2025, **76 percent** fewer than in the first year of the Biden administration.
+- The story includes EPA's rebuttal, and the caveat that cases take years to show up in the record.
+- A case count is a proxy for oversight. Cummings and Rhode (2009) criticize "bucks and acres" metrics and call for "adequate systems of evaluation and accountability."
+- Prompt: **What does a count of enforcement cases capture, and what does it miss?**
+
+::: {.notes}
+Thursday returns to this story as a case: who enforces when the federal overseer retreats? TODO: quote Cummings and Rhode's "bucks and acres" passage with its page number before class.
 :::
 
 ## Discussion: the readings
 
-**Read:** Book Ch 4 (oversight) · Supreme Court of the Netherlands (2019), *Urgenda*, selections · **Supplementary:** Bauer (2004), *Siren Song*
+**Readings:** Cummings and Rhode (2009), Price and Lavelle (2026)
 
-1. *Urgenda*'s remedy was structural: a target, not damages. When is a structural remedy better than disclosure?
-2. Read the judgment as a document: what evidence did the court rely on, and what did it never need?
-3. Bauer (2004) shows a water law built on private rights. What kind of remedy does that design leave to people without rights?
+1. Cummings and Rhode pair litigation with mobilization and with systems of evaluation and accountability. Which of these does a CORA request supply, and which does it lack?
+2. Price and Lavelle measure oversight by counting cases. If you had to measure oversight of a Colorado water agency, what would you count?
+3. Which remedy (restorative, structural, financial) fits what our class's records show? When is a structural remedy better than disclosure?
 
 ::: {.notes}
-Draw on reading responses. Prompt 3 sets up Thursday's case on Chile's Water Code.
+Draw on reading responses. Prompt 1 sets up Thursday's question: who practices public interest law, and with what evidence?
 :::
 
 ## Lab goal: from CORA responses to a table
 
 Turn what the agencies sent back into **a table you can cite**: every row traces to a file and a page.
 
-- **Part 1 (today):** a request log, an inventory, and extracted tables from the class's CORA responses (Book Ch 7).
+- **Part 1 (today):** a request log, an inventory, and extracted tables from the class's CORA responses.
 - **Part 2 (Thursday):** a data dictionary and a provenance file, modeled on the Hub's; a log of the CORA exemptions cited.
 - **Handouts:** [Lab, Week 7](../../handouts/labs/lab-week-07.qmd) · [Class CORA requests](../../handouts/module-2/cora-requests.qmd)
 - Setup: `pandas`, `pdfplumber`; optional for scans: `poppler` (`pdftoppm`) and `tesseract`. The responses, unedited, in `labs/week-07/data/raw/`.
@@ -151,7 +163,7 @@ The Hub's provenance files record a `sha256` for every extract for the same reas
 ## Step 3: extract text and tables {.smaller .scrollable}
 
 1. Born-digital pages: `page.extract_text()` and `page.extract_tables()`; save each table with file and page number.
-2. Scanned pages only: `pdftoppm -r 300`, then `tesseract` (Book Ch 7); note which rows came from OCR.
+2. Scanned pages only: `pdftoppm -r 300`, then `tesseract`; note which rows came from OCR.
 3. Build **one table** in which every row records its source file and page; parse dates and amounts in code.
 4. **Spot-check ten rows** against the PDFs by hand; record the result.
 5. **Checkpoint 2:** a tidy table with `source_file` and `page` columns, and a recorded spot check.
@@ -194,6 +206,5 @@ git push
 
 ## Before next time (Thu Feb 18)
 
-- **Read (critical):** Nielsen and Albiston (2006), "The organization of public interest practice: 1975–2004."
-- **Read (case):** Herrick (2026), Boulder Reporting Lab, "Boulder County wildfire ignited during Xcel's power restoration after windstorm shutoff, fire chief says."
+- Finish the Week 7 readings.
 - Skim the Hub's `pipelines/streamflow/docs/data-dictionary.md`; Thursday you write one like it for your table.

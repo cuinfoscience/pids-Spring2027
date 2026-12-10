@@ -9,7 +9,7 @@ By the end of class you can:
 
 1. Distinguish **legal exemption** from **practical exemption**, with one environmental example of each.
 2. Explain how legal carve-outs, trade secrecy, and self-reporting regimes keep polluters and agencies from answering.
-3. State the public trust doctrine (Sax 1970) and describe public interest lawyering's two tiers.
+3. Use Mu et al. (2026) to explain how a regulated party can shape the record that judges it, and describe public interest lawyering's two tiers.
 4. Build a water-rights table in SQLite from Colorado's Decision Support Systems (CDSS): rights, decrees, priority dates, and structures.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -19,8 +19,8 @@ By the end of class you can:
 |  | **Seminar (30 min)** |
 | 5 | Module 2 launch: the Hub verb is **document** |
 | 10 | Exemption: legal carve-outs, trade secrecy, self-reporting |
-| 5 | The public trust doctrine; public interest lawyering and its two tiers |
-| 10 | Discussion: Pasquale (2015) and Sax (1970) |
+| 5 | Monitors switched off on bad-air days (Mu et al. 2026); public interest lawyering's two tiers |
+| 10 | Discussion: Mu et al. (2026) and Kelly (2025) |
 |  | **Lab, part 1 (45 min): a water-rights table** |
 | 5 | Colorado water law as data: what CDSS holds |
 | 15 | Pull the net-amount rights for one water district |
@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M2, Law (Weeks 6–8)
+- **Module:** M2, Law (Weeks 6 to 8)
 - **Hub work:** **document**
 - **Hub case:** Colorado water law as data: water rights, decrees, and administrative calls in CDSS and HydroBase, plus the responses to the class's CORA requests (filed Fri Jan 29)
 - **Pressure → value:** **Exemption → Oversight** (as rights, duties, and remedy)
@@ -39,7 +39,7 @@ By the end of class you can:
 - **Piece 2 due:** **Fri Feb 26, 11:59 pm** (technical artifact: water-rights records plus CORA responses, as a documented table)
 
 ::: {.notes}
-Module 2 cases: anchors the 2005 fracking exemption and Colorado's lawsuit against the EPA over air pollution records (Thursday); counter-cases *Urgenda* and Chile's Water Code (Week 7 Tuesday and Thursday); records-based reporting on a Boulder County wildfire (Week 7 Thursday); testimony cases in Week 8. The CORA responses arrive by about Feb 12 and are used in the Week 7 lab.
+Module 2 cases: Colorado's lawsuit against the EPA over air pollution records, Suncor's self-reported hours over its limits, and state fights over environmental data (Thursday); Boulder's climate suit at the Supreme Court, a possible Colorado River compact suit, and the EPA enforcement collapse (Week 7 Thursday); LeeAnne Walters's Flint testimony and a Colorado River oversight hearing (Week 8). The 2005 fracking exemption and *Urgenda* are additional readings. The CORA responses arrive by about Feb 12 and are used in the Week 7 lab.
 :::
 
 ## Exemption: who must answer?
@@ -48,22 +48,24 @@ Module 2 cases: anchors the 2005 fracking exemption and Colorado's lawsuit again
 - **Legal exemption:** a statute carves an activity out of a rule; a trade-secret claim keeps an ingredient list out of a public file; a records law exempts a category of document.
 - **Self-reporting regimes:** the regulated party measures itself and reports to the regulator. The public sees only what the reporter chose to file.
 - **Practical exemption:** the law may require disclosure, but the route is slow, fragmented, and expensive. Fragmentation is the weapon.
-- The **black box society** (Pasquale 2015): the people who are measured cannot see the measurer.
+- The **black box society** (Pasquale 2015, additional reading): the people who are measured cannot see the measurer.
 - Question to pose: **When a regulator relies on a company's own reports, who is answerable for an error in them?**
 
 ::: {.notes}
-Source: Book Ch 4 (exemption). Thursday's case, the 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act, is a legal carve-out; keep the details for Thursday. TODO: add one image of a heavily redacted public record (with source) to make practical exemption concrete.
+The 2005 exemption of hydraulic fracturing from the Safe Drinking Water Act (additional reading) is a legal carve-out; Thursday's case on state fights over environmental data (Kelly 2025) picks it up. TODO: add one image of a heavily redacted public record (with source) to make practical exemption concrete.
 :::
 
-## The public trust doctrine
+## Self-monitoring: who switches off the monitor?
 
-- Sax (1970): some resources (navigable waters, shorelines) are held by the state **in trust** for the public. The state cannot simply give them away.
-- The doctrine gives courts a way to ask a state to **account** for how it manages a shared resource.
-- Colorado treats water as a public resource but allocates its use through private, decreed rights ("first in time, first in right").
-- Prompt: **If water is a public resource, what records about its use should the public be able to see without asking?**
+- Under the Clean Air Act, local governments run the air monitors that judge their own compliance.
+- Mu et al. (2026) ask: do monitors go offline on days when the same governments forecast bad air?
+- Their test uses a second public record, air-quality alerts, across more than 1,300 US monitors.
+- Finding: clusters of **strategic shutdowns** in 14 metro areas.
+- If monitors go quiet on forecast bad-air days, the record is thinnest when the air is worst.
+- Prompt: **What other self-reported record could you check against an independent public one?**
 
 ::: {.notes}
-Sax (1970) is supplementary. Keep the legal claim general; the point is the link between trust, accounting, and records. TODO: confirm how Book Ch 7 describes Colorado's prior appropriation system before class, and do not go beyond it.
+Assigned: the introduction, the institutional background, and the conclusion; the econometrics can be skimmed. The method is the lesson for the lab: a gap shows up when you line up two records. TODO: if you name any of the 14 metro areas, take them from the paper. Background on the public trust doctrine: Sax (1970), additional reading.
 :::
 
 ## The lineage: public interest lawyering
@@ -74,18 +76,19 @@ Sax (1970) is supplementary. Keep the legal claim general; the point is the link
 - Our tools in this module aim at the **second tier**: records that a small advocate can read, cite, and bring to a hearing.
 
 ::: {.notes}
-Source: Book Ch 7. Nielsen and Albiston (2006) is the critical reading in Week 7.
+Week 7 Thursday returns to this: "Who practices public interest law, and with what evidence?"
 :::
 
-## Discussion: framing and supplementary readings
+## Discussion: the readings
 
-**Framing:** Pasquale (2015), *The Black Box Society*, selections · **Supplementary:** Sax (1970), "The public trust doctrine in natural resource law"
+**Readings:** Mu et al. (2026), Kelly (2025)
 
-1. Pasquale's remedy is largely transparency. When the measurer is the polluter, who should be made transparent to whom?
-2. Sax asks courts to hold the state to account for a shared resource. Which Colorado water records would a court, or a hearing, need to do that?
+1. In Mu et al., the governments that run the monitors are judged by them. When the measurer is the measured, who should check the record, and with what data?
+2. Kelly (2025): under Colorado's 2022 fracking chemical disclosure law, only 439 of 1,114 covered wells had disclosures (39 percent). Is a disclosure law with 39 percent compliance a legal exemption or a practical one?
+3. Which Colorado water records would a court, or a hearing, need in order to hold the state to account?
 
 ::: {.notes}
-Draw on reading responses. Pairs for prompt 1 (3 min), whole class for prompt 2. Thursday's critical reading (United Church of Christ 1987) asks who bears the harm in the first place; plant that question.
+Draw on reading responses. Pairs for prompt 1 (3 min), whole class for prompts 2 and 3. Thursday asks whose data counts and who bears the harm when it is missing (Gabrys et al. 2016); plant that question.
 :::
 
 ## Lab goal: a water-rights table
@@ -117,7 +120,7 @@ The CDSS REST API (`https://dwr.state.co.us/Rest/GET/api/v2`) serves three recor
 All three endpoints and field names were checked against the live API in December 2026. The `structures/` record also has `associatedContacts`, which holds personal names: do not keep that column. `decreedUnits` came back as `C` or `A` for Water District 6; TODO: confirm the code meanings and the `decreedUses` codes in the CDSS help pages (`https://dwr.state.co.us/rest/get/help`) before class.
 :::
 
-## Pull and load (Book Ch 7) {.smaller .scrollable}
+## Pull and load {.smaller .scrollable}
 
 1. Pick one water district (for example, Water District 6, Boulder Creek).
 2. Pull its net-amount rights in one request (`pageSize` up to 5000; check `PageCount` and use `pageIndex` if it is more than 1).
@@ -184,8 +187,5 @@ git push
 
 ## Before next time (Thu Feb 11)
 
-- **Read (critical):** United Church of Christ Commission for Racial Justice (1987), *Toxic Wastes and Race in the United States*.
-- **Read (case):** Energy Policy Act of 2005 (US Congress 2005), section 322, and Wiseman (2009), "Untested waters."
-- **Read (case):** The Colorado Sun (2023), "Colorado sues EPA to stop public access to air pollution records."
-- **Supplementary:** Warren et al. (2025), "RequestAtlas."
+- Finish the Week 6 readings.
 - Keep your `water_rights.sqlite` from today; Thursday's ledger starts from one row in it.
