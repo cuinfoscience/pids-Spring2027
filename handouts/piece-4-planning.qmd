@@ -43,9 +43,9 @@ A piece is a **technical artifact** plus a **public text**. Both go in `piece-4/
 
 ### Technical artifact
 
-1. **An evaluation of erosion** (Book Ch 5, erosion and ownership): for example, a link-rot audit of the source's landing pages, documentation, API endpoints, and download links (start from the catalog's `links`), dated, with what can and cannot be recovered from the Wayback Machine. For a new pipeline, evaluate the source the pipeline would pull from. For the Hub itself, evaluate what it depends on: its upstream sources, its people, its funding, and its scheduled refresh. The Week 13 lab walks through a link-rot audit of the catalog and a stakeholder map you may use as evidence.
+1. **An evaluation of erosion**: for example, a link-rot audit of the source's landing pages, documentation, API endpoints, and download links (start from the catalog's `links`), dated, with what can and cannot be recovered from the Wayback Machine. For a new pipeline, evaluate the source the pipeline would pull from. For the Hub itself, evaluate what it depends on: its upstream sources, its people, its funding, and its scheduled refresh. The Week 13 lab walks through a link-rot audit of the catalog and a stakeholder map you may use as evidence.
 2. **A datasheet** for your subject, modeled on the Hub's data card (`docs/responsible-data/data-card.md`) and on Gebru et al. (2021): motivation and intended use, provenance and collection, composition, recommended and out-of-scope uses, known limitations, and maintenance and governance.
-3. **Either a stewardship plan or a refusal specification** (Book Ch 5 and Ch 13, critical data studies, data justice, and refusal):
+3. **Either a stewardship plan or a refusal specification**:
    - A **stewardship plan** covers tiered access with a threat model, retention, custody, and wind-down: who keeps this, how, for how long, and what happens when they stop. The access tiers in the Hub's `docs/governance/GOVERNANCE.md` and its `docs/responsible-data/data-management-plan.md` are models.
    - A **refusal specification** states what should not be collected, kept, linked, or released, for whom, why, and how the refusal is enforced and revisited.
 
@@ -55,7 +55,7 @@ If your evaluation finds broken links or an out-of-date erosion flag in the cata
 
 ### Public text: proposal
 
-A **proposal of 1,000–2,000 words** to a **named funder or public body** to **steward, recover, or build** your subject (Book Ch 16). Name the funder or body and say why it is the right one: what it funds or holds, and why your subject falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
+A **proposal of 1,000–2,000 words** to a **named funder or public body** to **steward, recover, or build** your subject. Name the funder or body and say why it is the right one: what it funds or holds, and why your subject falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
 
 The proposal has four parts:
 
@@ -79,13 +79,13 @@ funders or public bodies, a budget template or ceiling, and whether real submiss
 
 Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
 
-| When | In class | Book | What you should have done by the end of it |
+| When | In class | Read | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Mar 30 | Seminar: Erosion and the planner's conscience. [Lab: an erosion audit of the Hub's catalog](labs/lab-week-13.qmd), part 1 | Ch 5 (erosion), Ch 9 | Reading response on Davidoff (1965) posted. Link-rot audit of the catalog run and dated; Wayback recovery attempted. Subject chosen. |
-| **Thu Apr 1** | Seminar: Critique: the genealogy of datasets. [Lab: a datasheet and a stakeholder map](labs/lab-week-13.qmd), part 2 | Hub: `docs/responsible-data/data-card.md` | Read Denton et al. (2021). Datasheet for your subject started; stakeholder map drafted. |
-| Tue Apr 6 | Seminar: Ownership, sovereignty, and refusal. [Lab: a category audit and tiered access](labs/lab-week-14.qmd), part 1 | Ch 5 (ownership), Ch 13 | Reading response posted. Category audit of the catalog's themes and flags done; tiered access and threat model drafted with the Hub's governance tiers. |
-| **Thu Apr 8** | Seminar: Critique: Indigenous data governance and refusal. [Lab: stewardship plan or refusal specification](labs/lab-week-14.qmd), part 2 | Hub: `docs/responsible-data/data-management-plan.md` | Read Carroll et al. (2020). Stewardship plan or refusal specification committed. Candidate funder or public body chosen. |
-| Tue Apr 13 | Seminar: The proposal, with a guest. Workshop: outline your Piece 4 proposal | Ch 16 | Reading response posted. Aims, approach, and budget outlined. |
+| Tue Mar 30 | Seminar: Erosion and the planner's conscience. [Lab: an erosion audit of the Hub's catalog](labs/lab-week-13.qmd), part 1 | Week 13 readings | Reading response posted. Link-rot audit of the catalog run and dated; Wayback recovery attempted. Subject chosen. |
+| **Thu Apr 1** | Seminar: Critique: the genealogy of datasets. [Lab: a datasheet and a stakeholder map](labs/lab-week-13.qmd), part 2 | Hub: `docs/responsible-data/data-card.md` | Datasheet for your subject started; stakeholder map drafted. |
+| Tue Apr 6 | Seminar: Ownership, sovereignty, and refusal. [Lab: a category audit and tiered access](labs/lab-week-14.qmd), part 1 | Week 14 readings | Reading response posted. Category audit of the catalog's themes and flags done; tiered access and threat model drafted with the Hub's governance tiers. |
+| **Thu Apr 8** | Seminar: Critique: Indigenous data governance and refusal. [Lab: stewardship plan or refusal specification](labs/lab-week-14.qmd), part 2 | Hub: `docs/responsible-data/data-management-plan.md` | Stewardship plan or refusal specification committed. Candidate funder or public body chosen. |
+| Tue Apr 13 | Seminar: The proposal, with a guest. Workshop: outline your Piece 4 proposal | Week 15 readings | Reading response posted. Aims, approach, and budget outlined. |
 | **Thu Apr 15** | Studio: Piece 4 (full meeting) | | Full draft of the proposal, with its data management plan; artifact runs from a fresh clone. |
 | **Fri Apr 16** | | | **Submit by 11:59 pm.** |
 

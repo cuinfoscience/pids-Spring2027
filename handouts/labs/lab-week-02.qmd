@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 2: First request, first rescue, first pull request"
-subtitle: "Part 1: Tuesday, January 12 · Part 2: Thursday, January 14, 2027 · Opening · Book Ch 2"
+subtitle: "Part 1: Tuesday, January 12 · Part 2: Thursday, January 14, 2027 · Opening"
 description: "Load the Hub's source catalog, read a source's enclosure and erosion flags, and make a first request to its API (part 1); capture an at-risk catalog source with the Wayback Machine, claim a Hub issue, and open your first pull request to the Hub (part 2)."
 ---
 
@@ -17,8 +17,7 @@ Seminar that day: public interest data infrastructuring.
 ### Before part 1
 
 - Finish the [setup handout](../common/setup.qmd). Bring any error you could not fix, with its full text.
-- Read Book Ch 2 (the installed base) and Keegan (2026), from the introduction through the framework. Edwards (2010) is supplementary.
-- Read The Water Desk (2020), "The Colorado River is awash in data vital to its management, but making sense of it all is a challenge."
+- Do the Week 2 readings on the [schedule](../../schedule.qmd).
 - In the Hub, read `README.md` and `docs/responsible-data/INSTALLED-BASE.md`. Skim `docs/reference/DATA-DICTIONARY.md`, which defines every catalog field.
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
@@ -98,8 +97,6 @@ Seminar that day: data rescue and data liberation.
 
 ### Before part 2
 
-- Read Walker et al. (2018), Dillon et al. (2017), and Aula and Bowles (2023). Vera et al. (2019) is supplementary.
-- Read the cases: EDGI (2025) and Public Environmental Data Partners (2025); Dudley (2014); Stephenson (2025).
 - In the Hub, read `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `docs/governance/ROLES.md`, and `.github/PULL_REQUEST_TEMPLATE.md`.
 - Read the course handout on [Hub contributions](../common/hub-contributions.qmd).
 
@@ -107,7 +104,7 @@ Seminar that day: data rescue and data liberation.
 
 In your notebook, keep the catalog sources whose `erosion_flag.status` is `yes` or `partial`. Choose one that has a `links.landing_page`. Read its `erosion_flag.note`: what threatens it, and when?
 
-### 7. Rescue: capture it with the Wayback Machine (Book Ch 5 tutorial)
+### 7. Rescue: capture it with the Wayback Machine
 
 1. **Check what is already saved.** Ask the Wayback Machine's Availability API for the closest capture:
 
@@ -179,4 +176,4 @@ Labs are graded complete or incomplete.
 
 ## Looking ahead
 
-Next week you reproduce a Colorado water story with a Hub pipeline. Before Tuesday, read Book Ch 3 (enclosure) and Ch 6 (journalism), Bruns (2019), and Younes et al. (2021), "Poison in the Air" and its methods piece, and post your reading response.
+Next week you reproduce a Colorado water story with a Hub pipeline. Before Tuesday, do the Week 3 readings on the [schedule](../../schedule.qmd) and post your reading response.

@@ -4,7 +4,7 @@ subtitle: "A practical guide for Module 2 and Piece 2"
 description: "What CORA is, how the class drafts and files a few shared requests to Colorado water bodies, how to track them, what metadata to record, how to read exemptions, and the ethics of reusing records that name people."
 ---
 
-Piece 2 asks you to **document** Colorado water law as data. You work with two kinds of records. The first is water rights, decrees, and administrative calls from Colorado's Decision Support Systems (CDSS and HydroBase), which you load in the [Week 6 lab](../labs/lab-week-06.qmd). The second is the responses to a **few shared requests that the class files together** under the Colorado Open Records Act. This guide covers the second kind: how the class drafts and files the requests, how you track them, and how you turn the responses and their metadata into evidence. Book Chapter 7 (law), on CORA and its tutorials, covers the legal and analytical side, and Chapter 4 (exemption and oversight) covers exemptions and remedy; read them too.
+Piece 2 asks you to **document** Colorado water law as data. You work with two kinds of records. The first is water rights, decrees, and administrative calls from Colorado's Decision Support Systems (CDSS and HydroBase), which you load in the [Week 6 lab](../labs/lab-week-06.qmd). The second is the responses to a **few shared requests that the class files together** under the Colorado Open Records Act. This guide covers the second kind: how the class drafts and files the requests, how you track them, and how you turn the responses and their metadata into evidence.
 
 > **Where the facts come from.** The general CORA rules below come from the
 > statute. Each agency has its own procedures, portal, and fees. Before the
@@ -16,7 +16,7 @@ one's CORA page and portal (course design, Section 9). -->
 
 ## What CORA is
 
-The **Colorado Open Records Act** (CORA), C.R.S. 24-72-200.1 et seq., makes the records of Colorado state and local governments open to public inspection unless a specific exception applies. It covers state agencies, and it covers local public bodies such as cities, counties, and special districts. It is Colorado's counterpart to the federal Freedom of Information Act, and it differs from FOIA in ways that matter: shorter deadlines, a different list of exceptions, and fees for staff time. Book Chapter 7 explains why those differences matter.
+The **Colorado Open Records Act** (CORA), C.R.S. 24-72-200.1 et seq., makes the records of Colorado state and local governments open to public inspection unless a specific exception applies. It covers state agencies, and it covers local public bodies such as cities, counties, and special districts. It is Colorado's counterpart to the federal Freedom of Information Act, and it differs from FOIA in ways that matter: shorter deadlines, a different list of exceptions, and fees for staff time.
 
 Three things to keep in mind:
 
@@ -136,7 +136,7 @@ When a response does not say something (for example, which exception it relies o
 When a released record is redacted or a record is withheld, the agency should say why. In the exemptions log you make in part 2 of the [Week 7 lab](../labs/lab-week-07.qmd):
 
 1. Record each ground the agency cited, **verbatim**, and which documents and pages it applied to.
-2. Match each ground to the provision of CORA (or another statute) it invokes, using Book Chapter 7. If you cannot tell which provision a ground invokes, log that.
+2. Match each ground to the provision of CORA (or another statute) it invokes, using the grounds for denial in C.R.S. 24-72-204. If you cannot tell which provision a ground invokes, log that.
 3. Check whether non-exempt portions were released. A whole document withheld for a reason that seems to apply to only part of it is worth noting.
 4. Count: which grounds are cited, for which kinds of records, by which agency?
 5. **Ask what remedy exists.** CORA provides for review by a court when a requester is denied. In this course you **document** that path, who holds it, and what it would cost; you do not pursue it.

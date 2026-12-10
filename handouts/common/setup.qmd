@@ -14,7 +14,7 @@ Every class meeting is about 30 minutes of seminar and about 45 minutes of lab. 
 | 2 | **Jupyter** | Notebooks hold code, notes, and results in one file |
 | 3 | **git**, plus GitHub Desktop or the `gh` CLI | Records your work and sends it to GitHub |
 | 4 | **A free GitHub account** | Holds your portfolio and your pull requests to the Hub |
-| 5 | **Quarto 1.4 or newer** | Renders your public texts (INFO 5871: and the textbook) |
+| 5 | **Quarto 1.4 or newer** | Renders your public texts (INFO 5871: and the companion book) |
 | 6 | **Your repositories** | Your fork of the Hub and your own portfolio (INFO 5871: and your fork of the book) |
 
 ---
@@ -151,9 +151,9 @@ Your setup works if the tests pass and the last command finishes without an erro
 
 Last, open the catalog. It is a plain JSON file: `docs/planning/colorado_environmental_data_sources.json`. Skim it in your editor or browser; you load it with `pandas` in the Week 2 lab.
 
-### 6b. The textbook
+### 6b. The companion book (optional)
 
-The course textbook, [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book), is open source. You read it online. Its chapters have the tutorials that the labs follow.
+The book [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) is an open-source, optional resource. It is not assigned. You can read it online.
 
 **INFO 5871 only:** you revise a chapter this term (see [Graduate chapter revision](graduate-chapter-revision.qmd)), so fork and clone the book too, and check that it builds. The build takes a few minutes the first time:
 

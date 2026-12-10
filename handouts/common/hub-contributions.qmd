@@ -4,9 +4,9 @@ subtitle: "Your required pull requests to the Colorado Environmental Data Hub"
 description: "Why and how to contribute to the Colorado Environmental Data Hub: kinds of contribution by module, the Hub's rules, issue and pull request skeletons, pull request mechanics, and review."
 ---
 
-The **Colorado Environmental Data Hub** is an open-source CUPIDS Lab repository at [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data), under the MIT License. It has a documented catalog of Colorado environmental data sources (`docs/planning/colorado_environmental_data_sources.json`) and four data pipelines under `pipelines/`: `reservoir-storage`, `streamflow`, `snowpack`, and `climate-stations`, plus a shared `_core` library. This term we use the Hub and improve it together. **Pull requests to the Hub are required** and count toward participation. They replace the textbook contributions of earlier terms. This page explains how to propose, open, and review a contribution.
+The **Colorado Environmental Data Hub** is an open-source CUPIDS Lab repository at [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data), under the MIT License. It has a documented catalog of Colorado environmental data sources (`docs/planning/colorado_environmental_data_sources.json`) and four data pipelines under `pipelines/`: `reservoir-storage`, `streamflow`, `snowpack`, and `climate-stations`, plus a shared `_core` library. This term we use the Hub and improve it together. **Pull requests to the Hub are required** and count toward participation. They replace the book contributions of earlier terms. This page explains how to propose, open, and review a contribution.
 
-Graduate students (INFO 5871) also submit a **major revision of a textbook chapter**; see the [graduate chapter revision](graduate-chapter-revision.qmd) handout.
+Graduate students (INFO 5871) also submit a **major revision of a chapter of the companion book**; see the [graduate chapter revision](graduate-chapter-revision.qmd) handout.
 
 ## Why you, and why now
 

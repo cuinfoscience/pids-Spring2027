@@ -9,7 +9,6 @@ description: "Apply the Colorado Environmental Data Hub to a public interest tas
 | **Hub work** | Apply |
 | **Weight** | 25% of the course grade |
 | **Due** | **Thursday, April 29, 2027, 11:59 pm** (finals period is April 26–30) |
-| **Book** | Ch 20 (the limits of the framework); the genre chapter for your new genre |
 | **Folder** | `final-project/` in your portfolio repository |
 
 ## The idea
@@ -22,7 +21,7 @@ Take the analysis further in at least one of these ways:
 
 - **New data:** a second Hub pipeline or catalog source, a longer record, more stations or gauges, or records from your own CORA request (see below).
 - **A second jurisdiction:** run the same method, or test the same claim, in another basin, state, or country.
-- **A comparison with the counter-case:** set your case against the module's non-US counter-case.
+- **A comparison with another case:** set your case against one of the module's other cases, in the US or abroad.
 - **A fix for gaps you found:** build something your piece showed was missing. Often this is a Hub contribution: a new station in a pipeline's seed, a corrected catalog entry, a test that catches the problem you found, or a first version of a new pipeline. See [Hub contributions](common/hub-contributions.qmd).
 
 Your final README says which you chose and points to the new work. Stay within the Hub's catalog and its four pipelines: the Hub's planned news corpus is out of scope.
@@ -36,7 +35,7 @@ final-project CORA requests: approval, latest filing date, and who pays fees (co
 
 ## Recast
 
-Rewrite the piece in **one of the course's other genres**: any of the four except the one the piece was first written in. For example, turn the Piece 3 audit into an op-ed, or the Piece 2 testimony into a proposal. The genres are op-ed (Book Ch 14), testimony (Ch 17), audit (Ch 8 and Ch 15), and proposal (Ch 16).
+Rewrite the piece in **one of the course's other genres**: any of the four except the one the piece was first written in. For example, turn the Piece 3 audit into an op-ed, or the Piece 2 testimony into a proposal. The genres are op-ed (Module 1), testimony (Module 2), audit (Module 3), and proposal (Module 4).
 
 The recast text must be written for a **named audience** that fits the new genre, and it must follow the length and form conventions taught for that genre. A recast is not a trimmed copy of the original: the audience, the ask, and the evidence you foreground should all change.
 
@@ -55,7 +54,7 @@ The README names the Hub commit and pipelines you used, and links any Hub pull r
 
 | When | What |
 |---|---|
-| **Tue Apr 20** | Seminar: The limits of the framework (Book Ch 20). Studio: plan your final project. Have chosen your piece, how you will deepen it, and your new genre. |
+| **Tue Apr 20** | Seminar: The limits of the framework. Studio: plan your final project. Have chosen your piece, how you will deepen it, and your new genre. |
 | **Thu Apr 22** | Hub showcase and final studio. Present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. Bring your recast draft. |
 | Apr 23–28 | Finish the deepened artifact and the recast text. |
 | **Thu Apr 29** | **Submit by 11:59 pm.** |
@@ -78,7 +77,7 @@ The final project is graded out of 100 points.
 | **Reproducibility and provenance** | 20 | The artifact runs from a fresh clone. The README names the Hub commit and pipelines. Each new source has a provenance record, its license or terms were checked, and no personal information about private individuals is committed. |
 | **Recast: genre and audience** | 25 | The text is in a different course genre, for a named audience that fits that genre. It follows the genre's length and form. Its ask and its evidence change for the new audience; it is not a trimmed copy of the original. |
 | **Evidence and argument** | 15 | Each claim in the recast text follows from the artifact, and the numbers in the text match the numbers the artifact produces. The text states its uncertainty honestly. |
-| **Limits** | 10 | The project names what the Hub, the data, or the method cannot show, and what that means for the audience's decision (Book Ch 20). |
+| **Limits** | 10 | The project names what the Hub, the data, or the method cannot show, and what that means for the audience's decision. |
 | **README and disclosure** | 5 | The README is complete (see the folder layout above) and ends with an AI-use disclosure. |
 
 Late work loses one letter grade for each day after the deadline without an approved excuse. See the [portfolio guide](common/portfolio-guide.qmd) for the AI policy.

@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 14: Stewardship plan or refusal specification"
-subtitle: "Part 1: Tuesday, April 6 · Part 2: Thursday, April 8, 2027 · Module 4: Planning · Book Ch 5, Ch 13"
+subtitle: "Part 1: Tuesday, April 6 · Part 2: Thursday, April 8, 2027 · Module 4: Planning"
 description: "Audit the categories of the Hub's catalog (themes, tiers, and enclosure and erosion flags) and design tiered access with a threat model using the Hub's governance tiers (part 1), then write either a stewardship plan (retention, custody, and wind-down) or a refusal specification for your Piece 4 choice (part 2)."
 ---
 
@@ -16,26 +16,25 @@ Seminar that day: ownership, sovereignty, and refusal.
 
 ### Before part 1
 
-- Read Book Ch 5 (ownership), through its tutorial "tiering a federal mirror," and Book Ch 13 (critical data studies, data justice, and refusal), through its category audit.
-- Read selections from D'Ignazio and Klein (2020) (framing) and Taylor (2017).
+- Do the Week 14 readings on the [schedule](../../schedule.qmd).
 - Read the Hub's `docs/governance/GOVERNANCE.md` (access tiers, retention schedule, and the section "Sensitive data: affordances ship with duties").
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
-### 1. A category audit of the catalog (Book Ch 13)
+### 1. A category audit of the catalog
 
 The catalog (`docs/planning/colorado_environmental_data_sources.json`) sorts every source into categories that someone chose. Its top level lists them: `themes`, `tiers`, and a `flag_legend` that defines `enclosure_flag`, `erosion_flag`, and `verification_status`. The controlled vocabularies are also in `docs/reference/DATA-DICTIONARY.md`. In `labs/week-14/category-audit.ipynb`:
 
-1. **Count.** Tabulate `themes` (a source can have more than one), `tier`, `enclosure_flag.status`, `erosion_flag.status`, and `verification_status`. Adapt the Book Ch 13 `audit_field` function. Note that the flags are objects: `{"status": ..., "note": ...}`.
+1. **Count.** Tabulate `themes` (a source can have more than one), `tier`, `enclosure_flag.status`, `erosion_flag.status`, and `verification_status`. Write a short function, `audit_field`, that counts the values of one field across the catalog. Note that the flags are objects: `{"status": ..., "note": ...}`.
 2. **Find the residual category.** For each field, which value does the most work as "other" or "it depends"? Read the `note` text behind that value. Does the note say more than the status does?
 3. **Ask who defined it.** Who chose the six themes, the three tiers, and the yes, partial, and no scale, and when (see `compiled_date` and the data dictionary's note that flags are point-in-time)? Whom does each category describe, and who is merged or left out? For example: is there a tier for tribal governments? Search the notes for sources that exclude tribal lands.
 4. **Ask what it makes easy or hard to see.** Which finding about erosion or enclosure would you miss if you trusted the status alone?
 5. **Note where the people described had a say** (the CARE Principles' "authority to control"). `GOVERNANCE.md` says that no Indigenous data is implicated today. Test that claim against your audit.
 
-### 2. Tiered access with a threat model (Book Ch 5 tutorial)
+### 2. Tiered access with a threat model
 
 Everyone does this step, whichever path you take on Thursday: a refusal specification needs to know what it is protecting, too.
 
-6. **Tiered access.** Use the Hub's three tiers from `GOVERNANCE.md`: **Public**, **Restricted**, and **Sensitive** (provisioned but empty today). Write `labs/week-14/access_policy.yaml` for your Piece 4 choice, in the structure of the Book Ch 5 example: which data goes in which tier, who may access it, how access is granted, and how it is revoked and appealed. If your choice is a catalog source, start from its catalog `license` and `enclosure_flag`.
+6. **Tiered access.** Use the Hub's three tiers from `GOVERNANCE.md`: **Public**, **Restricted**, and **Sensitive** (provisioned but empty today). Write `labs/week-14/access_policy.yaml` for your Piece 4 choice: which data goes in which tier, who may access it, how access is granted, and how it is revoked and appealed. If your choice is a catalog source, start from its catalog `license` and `enclosure_flag`.
 7. **A threat model** in `labs/week-14/threat-model.md`: assets, actors and motivations, attack paths, current mitigations, and gaps. Include the threats this module is about, not only security ones: an agency that retires a dataset, a host that changes its terms, a grant that ends, a vendor that encloses the data.
 
 Commit and push before you leave.
@@ -46,25 +45,23 @@ Seminar that day: critique: Indigenous data governance and refusal. Cases: Māor
 
 ### Before part 2
 
-- Read Carroll et al. (2020), "The CARE Principles for Indigenous Data Governance" (critical).
-- Read O'Donnell and Talbot-Jones (2018), selections from Estes (2019), and Mullane (2026), "Colorado lawmakers step in, again, to urge federal action on stalled tribal water access," in *The Colorado Sun* (cases). Garcia et al. (2020), "No," is supplementary.
-- Read the Book Ch 5 section "a stewardship plan in YAML" and the Book Ch 13 refusal specification.
+- Finish the Week 14 readings.
 
 ### 3. Choose your path
 
 Use the category audit, the threat model, your stakeholder map, and the CARE Principles to decide. Write the decision and one paragraph of reasons in `labs/week-14/README.md`.
 
-### 4a. If you choose a stewardship plan (Book Ch 5)
+### 4a. If you choose a stewardship plan
 
-Write `labs/week-14/stewardship-plan.md`, with the YAML block from the Book Ch 5 example (`stewardship_plan.yaml`) and prose that explains each field. Model it on the Hub's own plans: the retention schedule in `GOVERNANCE.md`, the section "Retention & secure disposal" in `docs/responsible-data/data-management-plan.md`, and the section "What survives the pilot" in `docs/governance/CHARTER.md`. It builds on Tuesday's tiered access and threat model, and adds:
+Write `labs/week-14/stewardship-plan.md`, with a YAML block (`stewardship_plan.yaml`) and prose that explains each field. Model it on the Hub's own plans: the retention schedule in `GOVERNANCE.md`, the section "Retention & secure disposal" in `docs/responsible-data/data-management-plan.md`, and the section "What survives the pilot" in `docs/governance/CHARTER.md`. It builds on Tuesday's tiered access and threat model, and adds:
 
 - **Retention:** what is kept, for how long, and why, and what happens when formats, platforms, or hosts change. Include fixity: how you prove a copy has not changed (the Hub's pipelines record a `sha256` for each extract in `provenance.csv`).
 - **Custody:** who holds the data, which mirrors hold copies, who takes over, and who holds the custodian accountable.
 - **Wind-down:** the condition under which you stop, and what you do then.
 
-### 4b. If you choose a refusal specification (Book Ch 13)
+### 4b. If you choose a refusal specification
 
-Write `labs/week-14/refusal-spec.md` in the structure of the Book Ch 13 example:
+Write `labs/week-14/refusal-spec.md` in this structure:
 
 - **What is refused:** which fields, linkages, releases, or uses (`would_not_collect`, `collect_differently`, `collect_under_community_governance`).
 - **For whom and by whom:** whose interests the refusal protects, and who decided.
@@ -94,4 +91,4 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 4](../piece-4-planning.qmd). Next Tuesday (April 13) is the proposal seminar, with a guest, and a workshop where you outline your aims, approach, and budget. Before then, pick a candidate funder or public body (your stakeholder map is a good place to start) and read what it says it funds.
+[Piece 4](../piece-4-planning.qmd). Next Tuesday (April 13) is the proposal seminar, with a guest, and a workshop where you outline your aims, approach, and budget. Before then, do the Week 15 readings on the [schedule](../../schedule.qmd) and post your reading response. Also pick a candidate funder or public body (your stakeholder map is a good place to start) and read what it says it funds.

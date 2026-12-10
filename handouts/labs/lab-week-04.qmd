@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 4: A responsible collector, a second source, and the class CORA requests"
-subtitle: "Part 1: Tuesday, January 26 · Part 2: Thursday, January 28, 2027 · Module 1: Journalism · Book Ch 3"
+subtitle: "Part 1: Tuesday, January 26 · Part 2: Thursday, January 28, 2027 · Module 1: Journalism"
 description: "Build a responsible collector for a source in the Hub's catalog: robots.txt, terms, API keys, and rate limits (part 1); collect that second source to extend your Piece 1 finding, with a provenance file, and draft the class's CORA requests to water bodies (part 2)."
 ---
 
@@ -16,8 +16,7 @@ Seminar that day: openness: posting is not publishing.
 
 ### Before part 1
 
-- Read Book Ch 3 (openness), including the tutorial "A responsible scraper, from scratch."
-- Read Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
+- Do the Week 4 readings on the [schedule](../../schedule.qmd).
 - Choose your second source from the Hub's catalog (see step 1).
 - Post your [reading response](../common/reading-responses.qmd) before class.
 
@@ -30,7 +29,7 @@ Seminar that day: openness: posting is not publishing.
     - **Terms of use and license.** What may you copy, keep, and publish?
     - **Keys.** Does the source need a key, or limit requests made without one? Never commit a key. The Hub reads keys from the environment or from a git-ignored file (for CDSS, `CDSS_API_KEY` or `dwr_api.json`), and so should you.
     - **Rate limits.** What limits does the source document? The Hub records CDSS's in its pipeline docs: keyless requests are throttled.
-3. **Build the collector** (Book Ch 3 tutorial). Model it on the Hub's shared fetch code in `pipelines/_core/src/co_pipeline_core/fetch.py`. Your collector:
+3. **Build the collector.** Model it on the Hub's shared fetch code in `pipelines/_core/src/co_pipeline_core/fetch.py`. Your collector:
     - sends a `User-Agent` that names you and the course (see `user_agent()` in `pipelines/_core/src/co_pipeline_core/config.py` for the Hub's own);
     - respects `robots.txt` as you decided in step 2;
     - pauses between requests (the Hub's pipelines use a rate-limit setting, such as `SNOWPACK_RATE_LIMIT`, default 0.3 seconds);
@@ -47,7 +46,6 @@ Seminar that day: enclosure cases.
 
 ### Before part 2
 
-- Read the cases: PurpleAir (2023), "API pricing," and Jha and La Nauze (2022), on US embassy air-quality tweets.
 - Read the handout on the [class CORA requests](../module-2/cora-requests.qmd).
 
 ### Collect the second source
@@ -87,4 +85,4 @@ Do not commit keys. Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 1](../piece-1-journalism.qmd) (this is your second source) and [Piece 2](../piece-2-law.qmd) (the class's CORA responses). Next week has no lab: Tuesday is the op-ed seminar with a guest and a workshop, and Thursday is the studio for Piece 1, due **Friday, February 5**. Before Tuesday, read Book Ch 14, The OpEd Project, "Op-ed writing: the basics," McMillan Cottom (2019), selections, Shearston (2025), and Wichmann (2016), and post your reading response.
+[Piece 1](../piece-1-journalism.qmd) (this is your second source) and [Piece 2](../piece-2-law.qmd) (the class's CORA responses). Next week has no lab: Tuesday is the op-ed seminar with a guest and a workshop, and Thursday is the studio for Piece 1, due **Friday, February 5**. Before Tuesday, do the Week 5 readings on the [schedule](../../schedule.qmd) and post your reading response.

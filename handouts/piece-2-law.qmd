@@ -58,7 +58,7 @@ If your work shows a gap in the Hub's own documentation (for example, a CDSS fie
 
 ### Public text: testimony
 
-**Written testimony of about 1,000 words** for a **public hearing** before a body that can act on what you found: for example, a committee of the Colorado General Assembly, the Colorado Water Conservation Board, a board of county commissioners, or a city council. Name the body and the hearing (or the kind of hearing) you are writing for, and follow the format of written testimony (Book Ch 17, testimony): who you are, what you are asking for, the evidence, and the specific action the body can take.
+**Written testimony of about 1,000 words** for a **public hearing** before a body that can act on what you found: for example, a committee of the Colorado General Assembly, the Colorado Water Conservation Board, a board of county commissioners, or a city council. Name the body and the hearing (or the kind of hearing) you are writing for, and follow the format of written testimony: who you are, what you are asking for, the evidence, and the specific action the body can take.
 
 You are not required to testify at a real hearing. If you want to, talk with the instructor first.
 <!-- TODO: instructor decision pending. The rule to ask before testifying for
@@ -72,15 +72,15 @@ real is not yet in the course design. -->
 
 Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
 
-| When | In class | Book | What you should have done by the end of it |
+| When | In class | Read | What you should have done by the end of it |
 |---|---|---|---|
-| **Thu Jan 28** | Seminar: Enclosure cases. [Lab, Week 4](labs/lab-week-04.qmd), part 2: draft the class's CORA requests | Ch 7 | You helped draft the class's CORA requests to water bodies. |
+| **Thu Jan 28** | Seminar: Enclosure cases. [Lab, Week 4](labs/lab-week-04.qmd), part 2: draft the class's CORA requests | [CORA requests handout](module-2/cora-requests.qmd) | You helped draft the class's CORA requests to water bodies. |
 | **Fri Jan 29** | | | **The class CORA requests are filed.** |
-| Tue Feb 9 | Seminar: Exemption: who must answer? [Lab: a water-rights table](labs/lab-week-06.qmd), part 1 | Ch 4 (exemption), Ch 7 | Reading response on Pasquale (2015) posted. A water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures. |
-| **Thu Feb 11** | Seminar: Critique: who bears the harm? [Lab: an evidence ledger](labs/lab-week-06.qmd), part 2 | Ch 4 and Ch 7 tutorials | Read the United Church of Christ Commission for Racial Justice (1987) report. Evidence ledger started for one water right or call. Chose the rights, structures, or stretch of river your testimony is about. |
-| Tue Feb 16 | Seminar: Oversight as remedy. [Lab: from CORA responses to a table](labs/lab-week-07.qmd), part 1 | Ch 4 (oversight) | Reading response posted. CORA responses saved in `data/raw/`; extraction notebook produces a table; request metadata logged. |
-| **Thu Feb 18** | Seminar: Critique: who practices public interest law. [Lab: a data dictionary and a provenance file](labs/lab-week-07.qmd), part 2 | Hub: `docs/reference/DATA-DICTIONARY.md` | Read Nielsen and Albiston (2006). Documented table, data dictionary, and provenance file drafted. Exemptions cited are logged. |
-| **Tue Feb 23** | Seminar: Testimony, with a guest. Studio: Piece 2 | Ch 17 | Reading response posted. Draft written testimony; chose the hearing body and the ask; practiced delivery in a small group. |
+| Tue Feb 9 | Seminar: Exemption: who must answer? [Lab: a water-rights table](labs/lab-week-06.qmd), part 1 | Week 6 readings | Reading response posted. A water-rights table in SQLite from CDSS: rights, decrees, priority dates, and structures. |
+| **Thu Feb 11** | Seminar: Critique: who bears the harm? [Lab: an evidence ledger](labs/lab-week-06.qmd), part 2 | Hub: CDSS documentation | Evidence ledger started for one water right or call. Chose the rights, structures, or stretch of river your testimony is about. |
+| Tue Feb 16 | Seminar: Oversight as remedy. [Lab: from CORA responses to a table](labs/lab-week-07.qmd), part 1 | Week 7 readings | Reading response posted. CORA responses saved in `data/raw/`; extraction notebook produces a table; request metadata logged. |
+| **Thu Feb 18** | Seminar: Critique: who practices public interest law. [Lab: a data dictionary and a provenance file](labs/lab-week-07.qmd), part 2 | Hub: `docs/reference/DATA-DICTIONARY.md` | Documented table, data dictionary, and provenance file drafted. Exemptions cited are logged. |
+| **Tue Feb 23** | Seminar: Testimony, with a guest. Studio: Piece 2 | Week 8 readings | Reading response posted. Draft written testimony; chose the hearing body and the ask; practiced delivery in a small group. |
 | Thu Feb 25 | No class: Midsemester Reading Day | | Finish the piece. |
 | **Fri Feb 26** | | | **Submit by 11:59 pm.** |
 

@@ -17,7 +17,7 @@ Your grade in this course comes from a portfolio you build across the term, plus
 
 All deadlines are 11:59 p.m. Mountain Time.
 
-Participation includes [reading responses](reading-responses.qmd) posted before each Tuesday's class (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and required pull requests to the Colorado Environmental Data Hub (see [Hub contributions](hub-contributions.qmd)). Graduate students (INFO 5871) also submit a [major revision of a chapter](graduate-chapter-revision.qmd) of the textbook.
+Participation includes [reading responses](reading-responses.qmd) posted before each Tuesday's class (graded complete or incomplete), substantive discussion, lab work committed to your repository (graded complete or incomplete), and required pull requests to the Colorado Environmental Data Hub (see [Hub contributions](hub-contributions.qmd)). Graduate students (INFO 5871) also submit a [major revision of a chapter](graduate-chapter-revision.qmd) of the companion book.
 
 ## The logic of the portfolio
 

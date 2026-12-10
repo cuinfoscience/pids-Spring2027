@@ -1,6 +1,6 @@
 ---
 title: "Lab, Week 9: A disaggregated audit"
-subtitle: "Part 1: Tuesday, March 2 · Part 2: Thursday, March 4, 2027 · Module 3: Assurance · Book Ch 8"
+subtitle: "Part 1: Tuesday, March 2 · Part 2: Thursday, March 4, 2027 · Module 3: Assurance"
 description: "Reconcile a Hub pipeline against its agency source and break the differences down by basin, network, and decade (part 1), then wrap the audit in a manifest, thresholds, and a changelog (part 2)."
 ---
 
@@ -20,8 +20,7 @@ Seminar that day: accounting's public interest mandate, and audit-washing.
 
 ### Before part 1
 
-- Read Book Ch 8 (accounting and auditing), Raji et al. (2020), Oyler et al. (2015), which models a disaggregated audit of the same NRCS station network you audit today, and selections from Zou (2021). Baker (2005) is supplementary.
-- Read The Water Desk, "Scientists clash over how to track the West's vital snowpack" (the Hub case).
+- Do the Week 9 readings on the [schedule](../../schedule.qmd).
 - Set up the pipeline at home, and confirm the offline tests and the demo pass:
 
   ```bash
@@ -83,8 +82,7 @@ Seminar that day: critique: audit-washing. Cases: Volkswagen's diesel emissions;
 
 ### Before part 2
 
-- Read Goodman and Tréhu (2022), "AI audit-washing and accountability" (critical).
-- Read the executive summary of Thompson et al. (2014), West et al. (2023), and CPR News, "How the Colorado public health lab unraveled" (cases). Greenfield (2023) in *The Guardian* is supplementary.
+- Finish the Week 9 readings.
 - Skim the Hub's own audit record in `audits/qa/` and its checklist in `docs/responsible-data/data-bulletproofing-checklist.md`. That is the standard you hold your audit to.
 
 ### Steps
@@ -115,4 +113,4 @@ Labs are graded complete or incomplete.
 
 ## Connects to
 
-[Piece 3](../piece-3-assurance.qmd). Next week you test the Hub's pipelines and run the tests in continuous integration. Begin noting which body that can act should receive your audit.
+[Piece 3](../piece-3-assurance.qmd). Next week you test the Hub's pipelines and run the tests in continuous integration. Before Tuesday, do the Week 10 readings on the [schedule](../../schedule.qmd) and post your reading response. Begin noting which body that can act should receive your audit.

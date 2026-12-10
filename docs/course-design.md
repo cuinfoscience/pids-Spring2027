@@ -4,7 +4,7 @@ subtitle: "INFO 4871/5871 Public Interest Data Science, Spring 2027"
 bibliography: ../references.bib
 ---
 
-This document expands the syllabus into a working design for the course. The syllabus (`syllabus/syllabus.tex`) is canonical: where this file, the slide outlines (`slides/`), the handouts (`handouts/`), or the site pages disagree with it, the syllabus wins. Change the syllabus first, then update this file, then propagate to the slides, handouts, and site. The companion textbook ([Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)) is organized thematically and is assigned out of order (Section 8).
+This document expands the syllabus into a working design for the course. The syllabus (`syllabus/syllabus.tex`) is canonical: where this file, the slide outlines (`slides/`), the handouts (`handouts/`), or the site pages disagree with it, the syllabus wins. Change the syllabus first, then update this file, then propagate to the slides, handouts, and site. The companion book ([Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)) is an optional resource and is not assigned (Section 8).
 
 # 1. Course facts
 
@@ -45,7 +45,7 @@ By the end of the course, students will be able to:
 4. **Write** for non-academic audiences in four genres: op-ed, testimony, audit, and proposal.
 5. **Critique** their own interventions: whose interests they serve, whom they could harm, which communities were not consulted, and where the framework itself fails.
 
-Graduate students (INFO 5871) also submit a **major revision of a chapter** of the course textbook (Section 6).
+Graduate students (INFO 5871) also submit a **major revision of a chapter** of the companion book (Section 6).
 
 # 4. Structure: the module map
 
@@ -82,7 +82,7 @@ The Hub's `docs/responsible-data/INSTALLED-BASE.md` already uses the course fram
 
 **Scope.** Students work with the catalog and the four pipelines. The Hub's planned journalist-to-citation news corpus is **out of scope**: the Hub's `ROADMAP.md` blocks ingesting article text or journalist records until its codebook, fair-use review, and privacy gates are met. Reading a published news story to reproduce its finding (Piece 1) does not ingest it into the Hub.
 
-**Contributions.** Students contribute through **pull requests to the Hub's repository**, under its `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `ROLES.md`, and `CODEOWNERS` review rules. These contributions replace the textbook contributions in participation. Pull requests are public. Students disclose any AI use in the pull request description (Section 7). A pull request counts when it is substantive and the student responds to its review, whether or not a maintainer merges it. How many pull requests are required is still to be decided (Section 9).
+**Contributions.** Students contribute through **pull requests to the Hub's repository**, under its `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `ROLES.md`, and `CODEOWNERS` review rules. These contributions replace the book contributions in participation. Pull requests are public. Students disclose any AI use in the pull request description (Section 7). A pull request counts when it is substantive and the student responds to its review, whether or not a maintainer merges it. How many pull requests are required is still to be decided (Section 9).
 
 **Class CORA requests.** In Week 4, the class drafts a small number of shared CORA requests to water bodies, and the class files them by **Fri, Jan 29**. Agencies typically have 3 working days to respond and can extend by up to 7 more, so responses arrive by about Feb 12, before the Week 7 lab. **Teams of students** (about 3 to 5 each) file the requests **in their own names**, after the instructor approves each request's text. All students use the responses. The instructor decides each fee estimate case by case when it arrives; a team never pays a fee or a deposit without the instructor's approval. The target agencies are still to be decided (Section 9).
 
@@ -91,7 +91,7 @@ The Hub's `docs/responsible-data/INSTALLED-BASE.md` already uses the course fram
 Every meeting is a hybrid of two parts:
 
 - **Seminar (about 30 minutes).** Discussion of the readings and the cases. Tuesday's seminar takes up the week's **framing** reading; Thursday's takes up the **critical** reading and the week's cases (a US case and a non-US counter-case).
-- **Lab (about 45 minutes).** Hands-on work on the Hub that follows a tutorial in the course textbook or the Hub's documentation. Each lab runs in **two parts**: students start it on Tuesday and finish it on Thursday.
+- **Lab (about 45 minutes).** Hands-on work on the Hub that follows its handout and the Hub's documentation. Each lab runs in **two parts**: students start it on Tuesday and finish it on Thursday.
 
 Before each Tuesday, students post a **reading response** (about 150 words) that the seminar draws on. Reading responses are graded complete/incomplete within participation (Section 6).
 
@@ -500,8 +500,8 @@ All deadlines are 11:59 pm Mountain Time. There is no midterm and no final exam.
 - **Attendance and discussion.** Attendance is required, because the course depends on cumulative, hands-on practice in labs, case discussions, and writing workshops. Tell the instructor by e-mail when you will miss class.
 - **Reading responses.** Post a reading response (about 150 words) before each Tuesday class. Responses are graded complete/incomplete.
 - **Labs.** Commit lab work to your repository. Labs are graded complete/incomplete.
-- **Hub contributions.** Participation includes **required contributions to the Hub**: pull requests to the Hub's repository, reviewed under its contributing and review rules (Section 4). These replace the textbook contributions of earlier drafts.
-- **INFO 5871 only.** Graduate students also submit a **major revision of a chapter** of the textbook. Expectations and grading are still to be decided (Section 9).
+- **Hub contributions.** Participation includes **required contributions to the Hub**: pull requests to the Hub's repository, reviewed under its contributing and review rules (Section 4). These replace the book contributions of earlier drafts.
+- **INFO 5871 only.** Graduate students also submit a **major revision of a chapter** of the companion book. Expectations and grading are still to be decided (Section 9).
 
 ## Portfolio pieces (4 × 15%)
 
@@ -532,41 +532,11 @@ Without an approved excuse, late portfolio pieces and the final project lose one
 
 # 7. Policies
 
-The generative AI policy, in-class confidentiality (with the note that textbook pull requests and public texts submitted to outlets, hearings, oversight bodies, or funders are public), and the CU Boulder required statements (accommodations, honor code, classroom behavior, harassment and discrimination, religious observance, preferred names and pronouns) are as stated in the syllabus. Under the AI policy, students disclose any AI use in the piece or deliverable where it occurred, including the tool and its purpose; **the piece's README** is the place for this disclosure, and **the pull request description** is the place for a Hub contribution. The Hub's own `AGENTS.md` and `.skills/` give guidance to AI agents that work in the repository; the course AI policy still applies to students' pull requests. Hub pull requests and graduate chapter revisions are public (MIT License for the Hub).
+The generative AI policy, in-class confidentiality (with the note that Hub pull requests, book pull requests, and public texts submitted to outlets, hearings, oversight bodies, or funders are public), and the CU Boulder required statements (accommodations, honor code, classroom behavior, harassment and discrimination, religious observance, preferred names and pronouns) are as stated in the syllabus. Under the AI policy, students disclose any AI use in the piece or deliverable where it occurred, including the tool and its purpose; **the piece's README** is the place for this disclosure, and **the pull request description** is the place for a Hub contribution. The Hub's own `AGENTS.md` and `.skills/` give guidance to AI agents that work in the repository; the course AI policy still applies to students' pull requests. Hub pull requests and graduate chapter revisions are public (MIT License for the Hub).
 
-# 8. Companion textbook map
+# 8. Companion book (optional)
 
-The textbook is thematic, with 20 chapters in five parts. The course assigns chapters out of order, following the modules.
-
-| Part | Chapters |
-|---|---|
-| I. Pressures and Values | 1 Introduction; 2 The Installed Base; 3 Enclosure and Openness; 4 Exemption and Oversight; 5 Erosion and Ownership |
-| II. Lineages | 6 Journalism; 7 Law; 8 Accounting and Auditing; 9 Planning; 10 Engineering |
-| III. Adjacent Conversations | 11 PIT and Data for Good; 12 GovTech and Civic Tech; 13 Critical Data Studies, Data Justice, and Refusal |
-| IV. Genres | 14 Op-Eds; 15 Reports; 16 Research Proposals; 17 Testimony; 18 Public Comments; 19 Archival Deposits |
-| V. Closing | 20 The Limits of the Framework |
-
-## Reading map by module
-
-| Module | Week | Chapters assigned |
-|---|---|---|
-| Opening | 1 | Thu: Ch 1 |
-| Opening | 2 | Tue: Ch 2 |
-| M1 Journalism | 3 | Tue: Ch 3 (enclosure), Ch 6 |
-| M1 Journalism | 4 | Tue: Ch 3 (openness) |
-| M1 Journalism | 5 | Tue: Ch 14 |
-| M2 Law | 6 | Tue: Ch 4 (exemption), Ch 7 |
-| M2 Law | 7 | Tue: Ch 4 (oversight) |
-| M2 Law | 8 | Tue: Ch 17 |
-| M3 Assurance | 9 | Tue: Ch 8 |
-| M3 Assurance | 10 | Tue: Ch 10; Thu: Ch 12 |
-| M3 Assurance | 12 | Tue: Ch 8 (the audit), Ch 15 |
-| M4 Planning | 13 | Tue: Ch 5 (erosion), Ch 9 |
-| M4 Planning | 14 | Tue: Ch 5 (ownership), Ch 13 |
-| M4 Planning | 15 | Tue: Ch 16 |
-| Closing | 16 | Tue: Ch 20 |
-
-Each pressure-and-value chapter (Ch 3, 4, 5) is read in two sittings within its module: the pressure first, the value later. Ch 8 is also read twice: in Week 9 for accounting and auditing, and again in Week 12 for the audit as a genre. Ch 11 (PIT and Data for Good), Ch 18 (Public Comments), and Ch 19 (Archival Deposits) are not assigned in the schedule. Ch 11 was dropped from Week 2 when that Thursday became data rescue and liberation; its critique of data for good survives in Aula and Bowles (2023).
+The book [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) is an open-source, optional resource. The course does not assign its chapters, and the syllabus, schedule, slides, and handouts do not point to them. Every lab is self-contained: it follows the Hub's documentation and the steps in its handout. Graduate students (INFO 5871) still revise one chapter of the book (Section 6), and the [graduate chapter revision](../handouts/common/graduate-chapter-revision.qmd) handout explains how.
 
 # 9. Open items to verify before the term
 

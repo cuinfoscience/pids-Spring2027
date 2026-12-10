@@ -1,10 +1,10 @@
 ---
 title: "Graduate chapter revision"
-subtitle: "INFO 5871 only: a major revision of a textbook chapter"
-description: "What counts as a major revision of a chapter of the course textbook, how it differs from the Hub contributions every student makes, and how to propose, open, and land it as an issue and a pull request."
+subtitle: "INFO 5871 only: a major revision of a chapter of the companion book"
+description: "What counts as a major revision of a chapter of the companion book, how it differs from the Hub contributions every student makes, and how to propose, open, and land it as an issue and a pull request."
 ---
 
-Every student makes required pull requests to the Colorado Environmental Data Hub (see [Hub contributions](hub-contributions.qmd)). Graduate students in INFO 5871 also submit a **major revision of a chapter** of the course textbook, [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book). This page explains what that means and how to do it.
+Every student makes required pull requests to the Colorado Environmental Data Hub (see [Hub contributions](hub-contributions.qmd)). Graduate students in INFO 5871 also submit a **major revision of a chapter** of the course's open-source companion book, [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book). This page explains what that means and how to do it.
 
 ## What counts as a major revision
 
@@ -27,7 +27,7 @@ revision" and how the chapter revision is assessed within participation. -->
 
 | | Every student (INFO 4871 and 5871) | INFO 5871 chapter revision |
 |---|---|---|
-| **Where** | The Hub ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)) | The textbook ([cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)) |
+| **Where** | The Hub ([CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data)) | The companion book ([cuinfoscience/Public-Interest-Data-Science-Book](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book)) |
 | **Scope** | Focused pull requests of any useful size: fixes, tests, documentation, catalog corrections, reviews | One chapter, substantially revised |
 | **Starting point** | Something in the Hub that failed you in a lab or a piece | Something in a chapter that failed you, plus a judgment about what the whole chapter should teach |
 | **Proposal** | An issue for anything beyond a small fix | An issue with a one-page proposal, approved before you draft |
@@ -56,7 +56,7 @@ What is different from a Hub contribution is the proposal and the checks.
 
 ### 1. Choose a chapter
 
-Pick a chapter you have worked through in the course, ideally one that a lab or a piece made you read closely. Search the book's [open issues](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/issues) and [pull requests](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/pulls) first, so you do not duplicate someone else's work.
+Pick a chapter whose topic matches a module, a lab, or a piece you worked on closely in the course. Search the book's [open issues](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/issues) and [pull requests](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/pulls) first, so you do not duplicate someone else's work.
 
 ### 2. Propose it in an issue
 

@@ -48,17 +48,17 @@ A piece is a **technical artifact** plus a **public text**. Both go in `piece-3/
 
 ### Technical artifact
 
-A small, self-contained audit pipeline (Book Ch 8, accounting and auditing) with:
+A small, self-contained audit pipeline with:
 
 1. **A disaggregated audit.** Reconcile the agency's product against Hub data: recompute the product's numbers (or the parts you can) and compare them with what the agency published. Break the differences down by the groups that matter for the product: for example, by basin, by network (SNOTEL or snow course), and by decade. Report the count behind each figure (for example, the number of stations reporting in each basin), so small cells are visible.
 2. **A manifest** (`manifest.yaml`) recording the agency product and its date or version, the Hub pipeline and the Hub commit you ran, the data vintage (from the pipeline's `provenance.csv`), any random seed, and the library versions.
 3. **Thresholds** (`thresholds.yaml`) stating, before you look at the comparison, what difference would count as a finding, and why. These are the criteria your written audit applies.
 
-The labs add more: a changelog (Week 9), and shape, range, and regression tests, continuous integration, and a post-incident review of one of the Hub's quality audits (Week 10, Book Ch 10, engineering). Keep them if you built them; they are not required parts of the piece, but they make your audit easier to trust.
+The labs add more: a changelog (Week 9), and shape, range, and regression tests, continuous integration, and a post-incident review of one of the Hub's quality audits (Week 10). Keep them if you built them; they are not required parts of the piece, but they make your audit easier to trust.
 
 ### Public text: the audit
 
-A **written audit of 1,000–2,000 words** for a **named body that can act** on your findings: for example, the agency that publishes the product, a board or committee that oversees it, or a body that relies on it to make decisions. Name the body and say why it is the right one: what power it has over the product you audited. The Hub's quality audits in `audits/qa/` show one way to lay out scope, checklists, a verdict for each item, and the evidence behind it. The audit has five parts (Book Ch 8 on the audit, and Ch 15 on writing for a named body):
+A **written audit of 1,000–2,000 words** for a **named body that can act** on your findings: for example, the agency that publishes the product, a board or committee that oversees it, or a body that relies on it to make decisions. Name the body and say why it is the right one: what power it has over the product you audited. The Hub's quality audits in `audits/qa/` show one way to lay out scope, checklists, a verdict for each item, and the evidence behind it. The audit has five parts:
 
 1. **Scope and criteria.** What you audited (the product, the data, the period) and what you did not. The criteria you audited against: your thresholds, and where each comes from (a statute, a standard, the agency's own stated method, or your own stated reasoning). Say who you are and what your relationship is to the product, because independence is part of what makes an audit credible.
 2. **Methods.** How you tested the product against the criteria, what evidence you used, and what you could not test. Say what the Hub data can and cannot check. Link to the artifact and its manifest so a reader can rerun your work.
@@ -76,14 +76,14 @@ A real audit also gives the audited party a chance to respond. You do not need t
 
 Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and each lab runs in two parts, Tuesday and Thursday. Post a [reading response](common/reading-responses.qmd) before each Tuesday's class.
 
-| When | In class | Book | What you should have done by the end of it |
+| When | In class | Read | What you should have done by the end of it |
 |---|---|---|---|
-| Tue Mar 2 | Seminar: Accounting's public interest mandate, and audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 1 | Ch 8 | Reading response on Raji et al. (2020) posted. Reconciled a Hub pipeline against its agency source; broke the differences down by basin, network, and decade. Chose the product you will audit. |
-| **Thu Mar 4** | Seminar: Critique: audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 2 | Hub: `audits/qa/` | Read Goodman and Tréhu (2022). Thresholds committed before you look at the comparison; manifest and changelog committed. Picked the body you might address. |
-| Tue Mar 9 | Seminar: Engineering's duty to the public. [Lab: test the audit](labs/lab-week-10.qmd), part 1 | Ch 10 | Reading response posted. Shape, range, and regression tests pass; impossible values screened; deliberate bug caught. |
-| **Thu Mar 11** | Seminar: Counter-records and civic technoscience. [Lab: test the audit](labs/lab-week-10.qmd), part 2 | Ch 12 | Read Miceli, Posada, and Yang (2022). Continuous integration green; post-incident review of a Hub quality audit written. Any product not on the list cleared with the instructor. |
+| Tue Mar 2 | Seminar: Accounting's public interest mandate, and audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 1 | Week 9 readings | Reading response posted. Reconciled a Hub pipeline against its agency source; broke the differences down by basin, network, and decade. Chose the product you will audit. |
+| **Thu Mar 4** | Seminar: Critique: audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 2 | Hub: `audits/qa/` | Thresholds committed before you look at the comparison; manifest and changelog committed. Picked the body you might address. |
+| Tue Mar 9 | Seminar: Engineering's duty to the public. [Lab: test the audit](labs/lab-week-10.qmd), part 1 | Week 10 readings | Reading response posted. Shape, range, and regression tests pass; impossible values screened; deliberate bug caught. |
+| **Thu Mar 11** | Seminar: Counter-records and civic technoscience. [Lab: test the audit](labs/lab-week-10.qmd), part 2 | Hub: `.github/workflows/` | Continuous integration green; post-incident review of a Hub quality audit written. Any product not on the list cleared with the instructor. |
 | Mar 15–19 | Spring Break: no class | | Rest. If you work, draft your scope and criteria. |
-| Tue Mar 23 | Seminar: The audit, with a guest. Workshop: draft the scope, criteria, and opinion of your Piece 3 audit | Ch 8 (the audit), Ch 15 | Reading response posted. Body named; scope, criteria, and overall opinion drafted. |
+| Tue Mar 23 | Seminar: The audit, with a guest. Workshop: draft the scope, criteria, and opinion of your Piece 3 audit | Week 12 readings | Reading response posted. Body named; scope, criteria, and overall opinion drafted. |
 | **Thu Mar 25** | Studio: Piece 3 (full meeting) | | Full draft of the audit; artifact runs from a fresh clone. |
 | **Fri Mar 26** | | | **Submit by 11:59 pm.** |
 
