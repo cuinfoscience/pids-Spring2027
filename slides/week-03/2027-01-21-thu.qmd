@@ -7,9 +7,9 @@ subtitle: "Week 3 · Thu January 21, 2027 · Module 1: Journalism"
 
 By the end of class you can:
 
-1. Explain the limits of the industry self-reports that "Sacrifice Zones" rests on, using de Marchi and Hamilton (2006).
+1. Explain the limits of the industry self-reports that "Sacrifice Zones" rests on, using ProPublica's 2025 follow-up (Song 2025).
 2. Use Zong and Matias's "data refusal from below" to argue when refusal is a legitimate counter-move.
-3. Analyze how Forbidden Stories' "Green Blood" governed a cross-border investigation of mining.
+3. Analyze how Forbidden Stories' "Green Blood" (additional reading) governed a cross-border investigation of mining.
 4. Document where your numbers diverge from your story's and why, and start a provenance file.
 
 ## Agenda (75 min) {.smaller .scrollable}
@@ -17,10 +17,10 @@ By the end of class you can:
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Self-reported data: the Toxics Release Inventory and "Sacrifice Zones" |
+| 10 | Self-reported data: "Sacrifice Zones" and Song (2025) |
 | 5 | Data refusal from below |
-| 5 | Case: Forbidden Stories' "Green Blood" (non-US) |
-| 10 | Discussion: Zong and Matias (2024) and de Marchi and Hamilton (2006) |
+| 5 | Case: Forbidden Stories' "Green Blood" (non-US, additional reading) |
+| 10 | Discussion: Song (2025), Zong and Matias (2024), and Younes et al. (2021) |
 |  | **Lab, part 2 (45 min): document the divergences** |
 | 5 | Check part 1: your number, site, and date range |
 | 10 | Side by side with the story's number |
@@ -31,10 +31,10 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M1, Journalism (Weeks 3–5)
+- **Module:** M1, Journalism (Weeks 3 to 5)
 - **Hub work:** **collect**
-- **Cases:** "Sacrifice Zones" (anchor, US); Forbidden Stories' "Green Blood" (non-US)
-- **Hub case:** Mullane (2026), The Colorado Sun: the Colorado River's "bleak" low at Palisade, a story the streamflow pipeline can test
+- **Cases:** "Sacrifice Zones" (anchor, US); ProPublica's 2025 finding on self-reported emissions (US); Forbidden Stories' "Green Blood" (non-US, additional reading)
+- **Hub case:** Mullane (2026, additional reading), The Colorado Sun: the Colorado River's "bleak" low at Palisade, a story the streamflow pipeline can test
 - **Pressure → value:** Enclosure → **Openness**: a reproduction is only as open as the data under it
 - **Genre:** op-ed; this week you build the "reproduce one finding" half of Piece 1's technical artifact
 - **Piece 1 due:** **Fri Feb 5, 11:59 pm**
@@ -42,13 +42,14 @@ By the end of class you can:
 ## Self-reported data
 
 - "Sacrifice Zones" maps risk from emissions that facilities **report themselves** to EPA's Toxics Release Inventory.
-- de Marchi and Hamilton (2006) test the accuracy of those self-reports against independent evidence.
+- Song (2025): ProPublica compiled 37 sets of fence-line monitoring data that EPA required at 20 facilities.
+- Self-reported estimates, built from emission factors, understated emissions in **97%** of cases.
 - A reproduction can match the story exactly and still inherit every error in the self-reports.
 - **Corroboration** (Tuesday) is the standard at stake: what independent evidence could check a self-report?
 - Prompt: **When you reproduce a number, what exactly have you verified?**
 
 ::: {.notes}
-TODO: before class, confirm the exact methods and findings of de Marchi and Hamilton (2006) (which independent data they compared TRI reports with, and what they found) and put one sentence on the slide. Tie to the Hub: its pipelines check sources against each other (streamflow compares USGS with DWR for the same gauge; snowpack compares SNOTEL with nearby snow courses). That is corroboration built into code, and Module 3 (verify) returns to it.
+Source: Song (2025), ProPublica, Oct 30, 2025 (updated Nov 25, 2025), a sequel to "Sacrifice Zones" by one of its authors. de Marchi and Hamilton (2006), an additional reading, is the classic study of Toxics Release Inventory accuracy. TODO: confirm its methods and findings before citing any detail from it. Tie to the Hub: its pipelines check sources against each other (streamflow compares USGS with DWR for the same gauge; snowpack compares SNOTEL with nearby snow courses). That is corroboration built into code, and Module 3 (verify) returns to it.
 :::
 
 ## Data refusal from below
@@ -58,10 +59,10 @@ TODO: before class, confirm the exact methods and findings of de Marchi and Hami
 - Prompt: **Bruns describes researchers losing access; Zong and Matias describe people refusing access. Are these the same pressure seen from two sides, or opposites?**
 
 ::: {.notes}
-Forward reference: Book Ch 13 (refusal as design) in Module 4. Ask whether the Hub's own refusal (no news article text or journalist records until its gates are met) is "from below" or "from above."
+Forward reference: refusal as design returns in Module 4 (Week 14). Ask whether the Hub's own refusal (no news article text or journalist records until its gates are met) is "from below" or "from above."
 :::
 
-## Non-US case: Forbidden Stories, "Green Blood"
+## Counter-case (additional reading): Forbidden Stories, "Green Blood"
 
 ::: {.case-nonus}
 - Forbidden Stories continues the work of journalists who are threatened, jailed, or killed, by sharing it with partner newsrooms.
@@ -71,19 +72,19 @@ Forward reference: Book Ch 13 (refusal as design) in Module 4. Ask whether the H
 :::
 
 ::: {.notes}
-Figures are from the Forbidden Stories case page cited in references.bib (forbiddenstories.org/case/green-blood/ and "About Green Blood"). Tiered openness sets up tiered access (Book Ch 5, ownership) in Module 4. Ask: whose data did Green Blood rely on, when official records were missing or untrustworthy?
+Figures are from the Forbidden Stories case page cited in references.bib (forbiddenstories.org/case/green-blood/ and "About Green Blood"). Tiered openness sets up tiered access (ownership) in Module 4. Ask: whose data did Green Blood rely on, when official records were missing or untrustworthy?
 :::
 
-## Discussion: the critical readings
+## Discussion: self-reports and refusal
 
-**Critical:** Zong and Matias (2024), "Data refusal from below" **Critical:** de Marchi and Hamilton (2006), "Assessing the accuracy of self-reported data" **Case:** Forbidden Stories (2019), "Green Blood"
+**Readings:** Song (2025); Zong and Matias (2024); Younes et al. (2021)
 
-1. If the polluter writes the record, who can refuse it, and how?
-2. Who near a "sacrifice zone" could not refuse to be measured, or could not get measured at all?
-3. Which journalism standard (sourcing, corroboration, right of reply, documentation) would most improve a data science paper you have read?
+1. Song found that self-reported estimates understated emissions in 97% of cases. What does that do to a map built on those estimates?
+2. If the polluter writes the record, who can refuse it, and how?
+3. Who near a "sacrifice zone" could not refuse to be measured, or could not get measured at all?
 
 ::: {.notes}
-Small groups of 3–4, one prompt each, 5 minutes; 5 minutes report-out.
+Small groups of 3 to 4, one prompt each, 5 minutes; 5 minutes report-out.
 :::
 
 ## Lab goal, part 2
@@ -158,8 +159,7 @@ git push
 
 ## Before next time (Tue Jan 26)
 
-- **Read:** Book Ch 3 (openness).
-- **Read:** Keegan (2026), "Openness" and Case 1, "Mining municipal archives."
+- **Read:** the Week 4 readings (see the schedule): Keegan (2026), "Openness" and Case 1, "Mining municipal archives"; Jha and La Nauze (2022); PurpleAir (2023); Guo (2025); Markus (2026).
 - **Post your reading response** (about 150 words) before class.
 - Push your divergence log and provenance file today.
 - Piece 1: pick a **second catalog source** that could extend your finding, and note its `id`, `license`, and flags.

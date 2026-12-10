@@ -84,9 +84,9 @@ Address each review comment with a commit or a reply, on the same branch. Do not
 Read the book's contribution contract, [`claude.md`](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book/blob/main/claude.md), in full before you write the proposal, and again before you open the pull request. A revised chapter must still meet it. In short:
 
 - **Voice.** Second person, formal but approachable; dry humor sparingly; concrete over abstract, anchored to a named dataset, a dated filing, or a specific endpoint.
-- **Structure.** An opening conceptual frame, a transition into a technical problem, a runnable tutorial, interpretive reflection, 4–5 graduated exercises (at least one runnable on a laptop against real public data), a closing reflection, and a curated "Further Reading and Resources" list.
+- **Structure.** An opening conceptual frame, a transition into a technical problem, a runnable tutorial, interpretive reflection, 4 to 5 graduated exercises (at least one runnable on a laptop against real public data), a closing reflection, and a curated "Further Reading and Resources" list.
 - **Callouts.** At least one "Missing Manual" (`::: {.callout-tip title="The Missing Manual"}`) and at least one "In the Public Interest" (`::: {.callout-note title="In the Public Interest"}`) that names openness, oversight, or ownership and makes a specific claim.
-- **Length.** About 3,000 words (2,700–3,300) for most chapters; check `claude.md` for the chapters with different ranges.
+- **Length.** About 3,000 words (2,700 to 3,300) for most chapters; check `claude.md` for the chapters with different ranges.
 - **Code.** Python with the book's default toolkit, not executed at build time, with expected output as comments (`# => 42`). Run every block yourself and paste real output.
 - **References.** Every citation key resolves against `references.bib`, and every source is one you opened. Do not invent citations, datasets, or URLs; flag gaps with `TODO:`.
 - **Out-of-order reading.** The course assigns chapters out of order, so the chapter must make sense to a reader who arrives at it directly: name the concepts it relies on and cross-reference the chapters that develop them.

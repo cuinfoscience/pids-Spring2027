@@ -18,7 +18,7 @@ When something changes (a date, a case, a weight, a reading), edit `syllabus/syl
 
 ## Pre-term checklist
 
-- [ ] Re-check the dates against the Registrar's Spring 2027 academic calendar (classes begin Thu Jan 7; reading day Thu Feb 25; spring break Mar 15–19; last class Thu Apr 22; finals Apr 26–30).
+- [ ] Re-check the dates against the Registrar's Spring 2027 academic calendar (classes begin Thu Jan 7; reading day Thu Feb 25; spring break Mar 15 to 19; last class Thu Apr 22; finals Apr 26 to 30).
 - [ ] Re-check SB 26-189 (which repealed and reenacted the Colorado AI Act, SB 24-205; effective January 1, 2027) and any court challenge.
 - [ ] Choose the target agencies for the class's CORA requests (filed Fri Jan 29), check each one's CORA page and fees, and update `handouts/module-2/cora-requests.qmd`. (Decided: student teams file in their own names after the instructor approves the text; the instructor decides fees case by case.)
 - [ ] Set the rules for optional final-project CORA requests.

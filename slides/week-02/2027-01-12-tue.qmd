@@ -30,7 +30,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2)
+- **Module:** Opening (Weeks 1 to 2)
 - **Hub work:** **join**: today you read the Hub's catalog; Thursday you open your first pull request
 - **Hub case:** the Hub's catalog, `README.md`, and `INSTALLED-BASE.md`
 - **Pressure → value:** all three pressures and all three values, introduced today
@@ -144,7 +144,7 @@ The course design names "five lineages" (journalism, law, accounting, engineerin
 3. The Hub's `INSTALLED-BASE.md` applies the framework to itself. Is that accountability, or a checklist that looks like it?
 
 ::: {.notes}
-No critical reading is assigned for today; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16. Draw on two or three reading responses to open the discussion.
+Today starts from the framework itself; play devil's advocate. Ask: is "infrastructuring" just a new word for bureaucracy? Hold the five critiques for Week 16. Draw on two or three reading responses to open the discussion.
 :::
 
 ## Lab goal: a first request

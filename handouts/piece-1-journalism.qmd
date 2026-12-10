@@ -6,7 +6,7 @@ description: "Assignment sheet for Portfolio Piece 1: reproduce one finding from
 
 | | |
 |---|---|
-| **Module** | 1: Journalism (Weeks 3–5) |
+| **Module** | 1: Journalism (Weeks 3 to 5) |
 | **Hub work** | Collect |
 | **Pressure → value** | Enclosure → openness |
 | **Genre** | Op-ed, with a pitch |
@@ -89,7 +89,7 @@ A pull request is not a required part of this piece, but this piece often produc
 
 ### Public text: op-ed and pitch
 
-- A **750-word op-ed** (aim for 700–800) for a **named local outlet**: for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun. Read that outlet's opinion submission guidelines and follow them.
+- A **750-word op-ed** (aim for 700 to 800) for a **named local outlet**: for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun. Read that outlet's opinion submission guidelines and follow them.
 - A **pitch** to that outlet's opinion editor: one paragraph with the argument in one sentence, why now, why you, and the word count.
 - The structure of an op-ed: a hook, a nut graf, an argument built on your evidence, and a concrete **ask** of a body or official that can act: for example, an agency that could open a dataset, keep one alive, or publish it with better documentation.
 
@@ -124,7 +124,7 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 - [ ] Every source has a provenance record with URL, retrieval time, hash, license or terms, and transformations.
 - [ ] Your collection code identifies itself, respects `robots.txt`, rate-limits, and keeps API keys out of the repository.
 - [ ] No article text or journalist records were added to the Hub.
-- [ ] `public-text.md` holds the op-ed (700–800 words) and the pitch, and names the outlet.
+- [ ] `public-text.md` holds the op-ed (700 to 800 words) and the pitch, and names the outlet.
 - [ ] The op-ed makes a concrete ask of a named body or official.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-1/` at your final commit.
 

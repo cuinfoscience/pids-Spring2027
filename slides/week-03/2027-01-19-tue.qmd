@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M1, Journalism (Weeks 3–5)
+- **Module:** M1, Journalism (Weeks 3 to 5)
 - **Hub work:** **collect**
 - **Anchor:** ProPublica, "Sacrifice Zones" (US). **Counter-cases:** Forbidden Stories' "Green Blood" (Thursday, additional reading); US embassy air-quality feeds and #BeijingAir (Week 4). **Enclosure case:** PurpleAir's API pricing (Week 4)
 - **Hub case:** Colorado water stories on the instructor's shortlist; catalog sources flagged for enclosure

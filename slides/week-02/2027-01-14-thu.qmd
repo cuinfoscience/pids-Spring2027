@@ -30,7 +30,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2); the lab ends with the "setup and first Hub pull request" deliverable
+- **Module:** Opening (Weeks 1 to 2); the lab ends with the "setup and first Hub pull request" deliverable
 - **Hub work:** **join**: your first public pull request to the Hub
 - **Cases:** EDGI, DataRefuge, and the 2025 screening-tool rescue (US); Climate.gov rebuilt as Climate.us (US); Canada's federal science library closures (non-US); Boulder's federal climate labs (local)
 - **Pressure → value:** preview of erosion → ownership and enclosure → openness
@@ -53,7 +53,7 @@ The Hub's pipeline READMEs place them in "the civic data-liberation tradition" a
 ::: {.case-us}
 - After the 2016 election, EDGI and DataRefuge organized volunteers to archive federal environmental data and monitor agency websites (Walker et al. 2018).
 - In 2025, the White House took down the Climate and Economic Justice Screening Tool (CEJST) the day after the inauguration. Volunteer data scientists had a working, unofficial copy up within about 48 hours (Beamer 2025).
-- The coalition had already flagged more than 200 federal data resources as at risk. The Hub's catalog records that EPA removed EJScreen in February 2025 and points to archived copies.
+- The coalition had flagged more than 200 federal data resources as at risk. The Hub's catalog records that EPA removed EJScreen in February 2025 and points to archived copies.
 - Prompt: **A rescued copy has no agency behind it. Who keeps it current, and who answers for it?**
 :::
 

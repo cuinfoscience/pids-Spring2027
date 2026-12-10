@@ -45,7 +45,7 @@ Piece 1 is a **technical artifact** plus a **public text**:
 - Late work loses one letter grade per day without an approved excuse.
 
 ::: {.notes}
-The syllabus's piece description is the checklist; nothing beyond it is required. The module's cases ("Sacrifice Zones," "Green Blood," PurpleAir, #BeijingAir) are good material for the op-ed's argument but are not a requirement. A divergence from the original story, honestly documented, is a strength, not a failure.
+The syllabus's piece description is the checklist; nothing beyond it is required. The module's cases ("Sacrifice Zones," ProPublica's 2025 self-report finding, "Green Blood," PurpleAir, #BeijingAir and the end of embassy monitoring, the failed Colorado records bill) are good material for the op-ed's argument but are not a requirement. A divergence from the original story, honestly documented, is a strength, not a failure.
 :::
 
 ## Peer-review protocol {.smaller .scrollable}
@@ -98,9 +98,7 @@ TODO: confirm the file-naming convention and whether to tag a release. A substan
 ## Before next time (Tue Feb 9)
 
 - **Submit Piece 1** by Fri Feb 5, 11:59 pm.
-- **Read:** Book Ch 4 (exemption) and Ch 7.
-- **Read (framing):** Pasquale (2015), *The Black Box Society*, selections.
-- **Supplementary:** Sax (1970), "The public trust doctrine in natural resource law."
+- **Read:** the Week 6 readings (see the schedule): Mu et al. (2026), framing sections; Gabrys et al. (2016); The Colorado Sun (2023); The Colorado Sun (2025); Kelly (2025).
 - **Post your reading response** (about 150 words) before class.
 - Tuesday's lab builds a water-rights table in SQLite from Colorado's Decision Support Systems (CDSS); bring a laptop with your Python environment working.
 - Watch for responses to the class CORA requests; the instructor will share them as they arrive.

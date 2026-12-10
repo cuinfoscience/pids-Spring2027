@@ -51,8 +51,8 @@ A text in the module's genre, written for a **named audience**. "Named" means a 
 |---|---|---|---|
 | 1 | Op-ed, plus a pitch | 750 words | A named local outlet |
 | 2 | Testimony | About 1,000 words | A public hearing |
-| 3 | Audit: scope and criteria, methods, findings, an overall opinion, recommendations | 1,000–2,000 words | A named body that can act |
-| 4 | Proposal: aims, approach, budget, data management plan | 1,000–2,000 words | A named funder or public body |
+| 3 | Audit: scope and criteria, methods, findings, an overall opinion, recommendations | 1,000 to 2,000 words | A named body that can act |
+| 4 | Proposal: aims, approach, budget, data management plan | 1,000 to 2,000 words | A named funder or public body |
 
 ## What goes in each piece folder
 

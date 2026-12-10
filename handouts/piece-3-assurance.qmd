@@ -1,7 +1,7 @@
 ---
 title: "Piece 3: Assurance"
-subtitle: "Disaggregated audit plus a written audit of 1,000–2,000 words. Due Fri Mar 26, 2027, 11:59 pm"
-description: "Assignment sheet for Portfolio Piece 3: audit an agency's data product with Hub data in a disaggregated audit with a manifest and thresholds, written up as an audit of 1,000–2,000 words for a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations."
+subtitle: "Disaggregated audit plus a written audit of 1,000 to 2,000 words. Due Fri Mar 26, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 3: audit an agency's data product with Hub data in a disaggregated audit with a manifest and thresholds, written up as an audit of 1,000 to 2,000 words for a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations."
 ---
 
 | | |
@@ -9,11 +9,11 @@ description: "Assignment sheet for Portfolio Piece 3: audit an agency's data pro
 | **Module** | 3: Assurance, meaning accounting and engineering (Weeks 9, 10, and 12) |
 | **Hub work** | Verify |
 | **Pressure → value** | Exemption through audit-washing → oversight through independent verification, testing, and incident learning |
-| **Genre** | Audit (1,000–2,000 words) for a named body that can act |
+| **Genre** | Audit (1,000 to 2,000 words) for a named body that can act |
 | **Weight** | 15% of the course grade |
 | **Due** | **Friday, March 26, 2027, 11:59 pm** |
 
-Spring break (March 15–19) falls in the middle of this module on purpose: you run the audit before the break and write it up after it.
+Spring break (March 15 to 19) falls in the middle of this module on purpose: you run the audit before the break and write it up after it.
 
 ## The question
 
@@ -58,7 +58,7 @@ The labs add more: a changelog (Week 9), and shape, range, and regression tests,
 
 ### Public text: the audit
 
-A **written audit of 1,000–2,000 words** for a **named body that can act** on your findings: for example, the agency that publishes the product, a board or committee that oversees it, or a body that relies on it to make decisions. Name the body and say why it is the right one: what power it has over the product you audited. The Hub's quality audits in `audits/qa/` show one way to lay out scope, checklists, a verdict for each item, and the evidence behind it. The audit has five parts:
+A **written audit of 1,000 to 2,000 words** for a **named body that can act** on your findings: for example, the agency that publishes the product, a board or committee that oversees it, or a body that relies on it to make decisions. Name the body and say why it is the right one: what power it has over the product you audited. The Hub's quality audits in `audits/qa/` show one way to lay out scope, checklists, a verdict for each item, and the evidence behind it. The audit has five parts:
 
 1. **Scope and criteria.** What you audited (the product, the data, the period) and what you did not. The criteria you audited against: your thresholds, and where each comes from (a statute, a standard, the agency's own stated method, or your own stated reasoning). Say who you are and what your relationship is to the product, because independence is part of what makes an audit credible.
 2. **Methods.** How you tested the product against the criteria, what evidence you used, and what you could not test. Say what the Hub data can and cannot check. Link to the artifact and its manifest so a reader can rerun your work.
@@ -82,7 +82,7 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 | **Thu Mar 4** | Seminar: Critique: audit-washing. [Lab: a disaggregated audit](labs/lab-week-09.qmd), part 2 | Hub: `audits/qa/` | Thresholds committed before you look at the comparison; manifest and changelog committed. Picked the body you might address. |
 | Tue Mar 9 | Seminar: Engineering's duty to the public. [Lab: test the audit](labs/lab-week-10.qmd), part 1 | Week 10 readings | Reading response posted. Shape, range, and regression tests pass; impossible values screened; deliberate bug caught. |
 | **Thu Mar 11** | Seminar: Counter-records and civic technoscience. [Lab: test the audit](labs/lab-week-10.qmd), part 2 | Hub: `.github/workflows/` | Continuous integration green; post-incident review of a Hub quality audit written. Any product not on the list cleared with the instructor. |
-| Mar 15–19 | Spring Break: no class | | Rest. If you work, draft your scope and criteria. |
+| Mar 15 to 19 | Spring Break: no class | | Rest. If you work, draft your scope and criteria. |
 | Tue Mar 23 | Seminar: The audit, with a guest. Workshop: draft the scope, criteria, and opinion of your Piece 3 audit | Week 12 readings | Reading response posted. Body named; scope, criteria, and overall opinion drafted. |
 | **Thu Mar 25** | Studio: Piece 3 (full meeting) | | Full draft of the audit; artifact runs from a fresh clone. |
 | **Fri Mar 26** | | | **Submit by 11:59 pm.** |
@@ -95,7 +95,7 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 - [ ] `manifest.yaml` and `thresholds.yaml` are committed, and the thresholds were set before you looked at the comparison (your commit history shows when).
 - [ ] You checked the Hub data you rely on, and you report any problems you found in it.
 - [ ] The artifact runs from a fresh clone.
-- [ ] `public-text.md` holds an audit of 1,000–2,000 words, addressed to a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations.
+- [ ] `public-text.md` holds an audit of 1,000 to 2,000 words, addressed to a named body that can act, with scope and criteria, methods, findings, an overall opinion, and recommendations.
 - [ ] Every finding states its criterion, and the overall opinion follows from the findings.
 - [ ] Every recommendation ties to a finding and is something the named body can do.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-3/` at your final commit.

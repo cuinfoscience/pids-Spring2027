@@ -8,7 +8,7 @@ description: "Apply the Colorado Environmental Data Hub to a public interest tas
 |---|---|
 | **Hub work** | Apply |
 | **Weight** | 25% of the course grade |
-| **Due** | **Thursday, April 29, 2027, 11:59 pm** (finals period is April 26–30) |
+| **Due** | **Thursday, April 29, 2027, 11:59 pm** (finals period is April 26 to 30) |
 | **Folder** | `final-project/` in your portfolio repository |
 
 ## The idea
@@ -56,7 +56,7 @@ The README names the Hub commit and pipelines you used, and links any Hub pull r
 |---|---|
 | **Tue Apr 20** | Seminar: The limits of the framework. Studio: plan your final project. Have chosen your piece, how you will deepen it, and your new genre. |
 | **Thu Apr 22** | Hub showcase and final studio. Present your contributions to the Hub: what you changed, why, and what the Hub still gets wrong. Bring your recast draft. |
-| Apr 23–28 | Finish the deepened artifact and the recast text. |
+| Apr 23 to 28 | Finish the deepened artifact and the recast text. |
 | **Thu Apr 29** | **Submit by 11:59 pm.** |
 
 ## Submission checklist

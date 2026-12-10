@@ -23,8 +23,8 @@ Handouts are the reference pages for the course: how to set up, what each portfo
 |---|---|---|
 | [Piece 1: Journalism](piece-1-journalism.qmd) | **Collect.** Reproduce a Colorado water story from the shortlist with Hub data, extend it with a second catalog source and a provenance file, and write an op-ed. | Fri Feb 5 |
 | [Piece 2: Law](piece-2-law.qmd) | **Document.** Turn water-rights records from CDSS and the responses to the class's CORA requests into a documented table, and write testimony for a public hearing. | Fri Feb 26 |
-| [Piece 3: Assurance](piece-3-assurance.qmd) | **Verify.** Audit an agency's data product with Hub data, with a manifest, thresholds, and tests, and write it up as an audit of 1,000–2,000 words for a named body that can act. | Fri Mar 26 |
-| [Piece 4: Planning](piece-4-planning.qmd) | **Sustain.** Choose an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself; write a datasheet and a stewardship plan or a refusal specification, and a proposal of 1,000–2,000 words to a named funder or public body. | Fri Apr 16 |
+| [Piece 3: Assurance](piece-3-assurance.qmd) | **Verify.** Audit an agency's data product with Hub data, with a manifest, thresholds, and tests, and write it up as an audit of 1,000 to 2,000 words for a named body that can act. | Fri Mar 26 |
+| [Piece 4: Planning](piece-4-planning.qmd) | **Sustain.** Choose an eroding catalog source, a catalog source with no pipeline yet, or the Hub itself; write a datasheet and a stewardship plan or a refusal specification, and a proposal of 1,000 to 2,000 words to a named funder or public body. | Fri Apr 16 |
 | [Final project](final-project.qmd) | **Apply.** Deepen one piece and recast it in a new genre: the Hub applied to a public interest task. | Thu Apr 29 |
 
 ## Module 2

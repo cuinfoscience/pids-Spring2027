@@ -10,10 +10,10 @@ This term, every reading, case, and lab is environmental. The course opens with 
 
 |  |  |
 |---|---|
-| **Meets** | Tuesdays and Thursdays, 12:30–1:45 pm (January 7 – April 22, 2027) |
+| **Meets** | Tuesdays and Thursdays, 12:30 to 1:45 pm (January 7 to April 22, 2027) |
 | **Classroom** | [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824) |
 | **Instructor** | Brian Keegan, Ph.D. · <brian.keegan@colorado.edu> |
-| **Office hours** | Tuesdays and Thursdays, 11:00 am–12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office) |
+| **Office hours** | Tuesdays and Thursdays, 11:00 am to 12:00 pm MT, in [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) (the instructor's office) |
 | **Readings** | Scholarly and news readings by the week (see the [schedule](schedule.qmd)); no required textbook. The open-source [*Public Interest Data Science*](https://github.com/cuinfoscience/Public-Interest-Data-Science-Book) book is optional. |
 | **Shared project** | The [Colorado Environmental Data Hub](https://github.com/CUPIDS-Lab/co-water-data) (MIT License) |
 | **Syllabus** | [PDF](syllabus/syllabus.pdf) |
@@ -25,11 +25,11 @@ The course has four three-week modules. Each module borrows the methods of one p
 
 | Module | Weeks | Lineage | Hub work | Pressure → value | Genre | Piece due |
 |---|---|---|---|---|---|---|
-| Opening | 1–2 | All five | Join: rescue and liberation | All six, introduced | | |
-| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed | Fri Feb 5 |
-| M2 | 6–8 | Law | Document | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
-| M3 | 9–10, 12 | Assurance (accounting and engineering) | Verify | Audit-washing → oversight (verification) | Audit | Fri Mar 26 |
-| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal | Fri Apr 16 |
+| Opening | 1 to 2 | All five | Join: rescue and liberation | All six, introduced | | |
+| M1 | 3 to 5 | Journalism | Collect | Enclosure → openness | Op-ed | Fri Feb 5 |
+| M2 | 6 to 8 | Law | Document | Exemption → oversight (remedy) | Testimony | Fri Feb 26 |
+| M3 | 9, 10, 12 | Assurance (accounting and engineering) | Verify | Audit-washing → oversight (verification) | Audit | Fri Mar 26 |
+| M4 | 13 to 15 | Planning | Sustain | Erosion → ownership | Proposal | Fri Apr 16 |
 | Closing | 16 | | Apply | Limits of the framework | | Final project Thu Apr 29 |
 
 Every meeting is a hybrid: about 30 minutes of **seminar** on the readings and cases, then about 45 minutes of **lab** on the Hub that follows the lab handout and the Hub's documentation. Do the week's readings before Tuesday's class. Each lab runs in two parts, started on Tuesday and finished on Thursday. Post a short **reading response** (about 150 words) before each Tuesday. In the last week of each module, Tuesday's seminar is a guest lecture by a practitioner of the module's genre, Tuesday's lab is a workshop on the genre, and the meeting before the piece is due is a full **studio** for the piece.

@@ -31,7 +31,7 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** Opening (Weeks 1–2): the contested public interest, rescue, and liberation
+- **Module:** Opening (Weeks 1 to 2): the contested public interest, rescue, and liberation
 - **Hub work:** **join** (clone the Hub today; your first pull request next Thursday)
 - **Cases:** the Shoshone water right (Colorado); the 2027 data center bills (Colorado); the Hetch Hetchy dam and the Narmada dams as history (additional readings)
 - **Pressure → value:** all six introduced next week (enclosure, exemption, erosion → openness, oversight, ownership)
@@ -52,21 +52,23 @@ Open with a short personal story about why the instructor teaches this course. T
 
 ## "The public interest" is contested
 
-- Dadashpoor and Sheydayi (2021) review how planning has defined the term: there is no single settled definition.
-- **Aggregative** view: the public interest is the sum of individual interests (whose are counted? how are they weighed?).
-- **Unitary / common-good** view: some interests belong to the public as a whole (who speaks for it?).
-- **Procedural** view: the public interest is whatever comes out of a fair process (fair to whom?).
+- Dadashpoor and Sheydayi (2021) review how planning has defined the term: there is no single settled definition. They sort the definitions into four groups:
+    - **Ethics:** what planners owe, as a duty or for its outcomes.
+    - **Normative substance:** what a good plan should contain.
+    - **Procedure:** whatever comes out of a fair process (fair to whom?).
+    - **Political discourse:** whatever the political context makes it.
+- The groups differ on what the public interest is, **who defines it**, how, and what it is used for.
 - Emancipatory history: used to win regulation, disclosure, and access for people without market power.
 - Exclusionary history: used to justify displacement and decisions made *for* communities rather than *with* them.
 - Question to pose: **Who gets to say what the public interest is, and who gets to say no?**
 
 ::: {.notes}
-Keep this brisk (5 minutes, with the next slide); the readings carry the detail. TODO: verify that the three-way typology on this slide matches the labels Dadashpoor and Sheydayi (2021) use; adjust if the review uses different terms. Züger and Asghari (2023) also review the theory (Bozeman's normative, consensualist, and process accounts, after Cochran). Cochran (1974) and Washington and Cheung (2024) are additional readings with more of the history.
+Keep this brisk (5 minutes, with the next slide); the readings carry the detail. The four groups follow the review's conclusion (definitions based on planning ethics, normative planning substance, planning procedure, and political discourse). TODO: pick one example definition from each group in the review's Table 1. Züger and Asghari (2023) also review the theory (Bozeman's normative, consensualist, and process accounts, after Cochran). Cochran (1974) and Washington and Cheung (2024) are additional readings with more of the history.
 :::
 
 ## Who decides, and who claims to speak for it?
 
-- **Züger and Asghari (2023):** in public interest theory, the public interest is settled through a legitimate process, not declared by an expert or a firm.
+- **Züger and Asghari (2023):** in public interest theory, the public interest is settled through a legitimate process.
 - Their five-part test for "public interest" technology: **public justification**; **equality**; **deliberation and co-design**; **technical safeguards**; **openness to validation**.
 - **Chambers (2025):** interviews with advocacy technologists in nonprofits and civil society (not government or Big Tech): who claims to do "public interest technology," and how they act as critics and translators.
 - Prompt: **Which part of the five-part test would the Hub pass today? Which would it fail?**
@@ -144,11 +146,11 @@ Fold this into the 10-minute case block: 3 minutes in pairs on one prompt, then 
 
 | Module | Weeks | Lineage | Hub work | Pressure → value | Genre |
 |---|---|---|---|---|---|
-| Opening | 1–2 | All | Join | All six, introduced | n/a |
-| M1 | 3–5 | Journalism | Collect | Enclosure → openness | Op-ed |
-| M2 | 6–8 | Law | Document | Exemption → oversight (remedy) | Testimony |
-| M3 | 9–10, 12 | Assurance | Verify | Audit-washing → oversight (verification) | Audit |
-| M4 | 13–15 | Planning | Sustain | Erosion → ownership | Proposal |
+| Opening | 1 to 2 | All | Join | All six, introduced | n/a |
+| M1 | 3 to 5 | Journalism | Collect | Enclosure → openness | Op-ed |
+| M2 | 6 to 8 | Law | Document | Exemption → oversight (remedy) | Testimony |
+| M3 | 9 to 10, 12 | Assurance | Verify | Audit-washing → oversight (verification) | Audit |
+| M4 | 13 to 15 | Planning | Sustain | Erosion → ownership | Proposal |
 | Closing | 16 | Limits of the framework | Apply | n/a | n/a |
 
 - **Every meeting is a hybrid:** about 30 minutes of **seminar** (readings and cases), then about 45 minutes of **lab** (hands-on work on the Hub).
@@ -180,8 +182,8 @@ Each piece is a **technical artifact** plus a **public text** in the module's ge
 
 1. **Journalism (collect):** reproduce one finding from a Colorado water story on the instructor's shortlist with Hub pipeline data; extend it with a second catalog source and a provenance file; a 750-word op-ed for a named local outlet, with a pitch.
 2. **Law (document):** water-rights records from Colorado's Decision Support Systems plus the responses to the class's CORA requests, as a documented table; about 1,000 words of testimony for a public hearing.
-3. **Assurance (verify):** audit an agency's data product with Hub data; an **audit** of 1,000–2,000 words for a named body that can act.
-4. **Planning (sustain):** an eroding catalog source, a new pipeline for a catalog source, or the Hub itself: an erosion evaluation and a stewardship plan or refusal specification; a **proposal** of 1,000–2,000 words to a named funder or public body.
+3. **Assurance (verify):** audit an agency's data product with Hub data; an **audit** of 1,000 to 2,000 words for a named body that can act.
+4. **Planning (sustain):** an eroding catalog source, a new pipeline for a catalog source, or the Hub itself: an erosion evaluation and a stewardship plan or refusal specification; a **proposal** of 1,000 to 2,000 words to a named funder or public body.
 
 **Final project (25%):** choose one piece, **deepen** the analysis, and **recast** it in a different genre, applying the Hub. Due **Thu Apr 29, 11:59 pm**.
 
@@ -204,7 +206,7 @@ A substantive pull request counts when the student responds to its review, wheth
 ## Logistics
 
 - Attendance is required; tell the instructor in advance if you cannot attend.
-- Classroom: CLRE 104. Office hours: Tuesdays and Thursdays, 11:00 am–12:00 pm MT, INFO 203.
+- Classroom: CLRE 104. Office hours: Tuesdays and Thursdays, 11:00 am to 12:00 pm MT, INFO 203.
 - Generative AI policy, in-class confidentiality, and CU Boulder required statements: see the syllabus.
 - TODO: communication channel.
 

@@ -13,16 +13,16 @@ This document expands the syllabus into a working design for the course. The syl
 | Course | INFO 4871 (undergraduate) / INFO 5871 (graduate), cross-listed |
 | Title | Public Interest Data Science |
 | Term | Spring 2027, University of Colorado Boulder |
-| Meetings | Tuesdays and Thursdays, 12:30–1:45 pm |
+| Meetings | Tuesdays and Thursdays, 12:30 to 1:45 pm |
 | Classroom | [CLRE 104](https://www.colorado.edu/map?id=336#!m/193824) |
 | First class | Thursday, January 7, 2027 |
-| No class | Thursday, February 25 (Midsemester Reading Day); March 16 and 18 (Spring Break, March 15–19) |
+| No class | Thursday, February 25 (Midsemester Reading Day); March 16 and 18 (Spring Break, March 15 to 19) |
 | Last class | Thursday, April 22, 2027 |
-| Final project due | Thursday, April 29, 2027, 11:59 pm (finals period is April 26–30) |
+| Final project due | Thursday, April 29, 2027, 11:59 pm (finals period is April 26 to 30) |
 | Meetings in total | 28 |
 | Instructor | Brian C. Keegan, Ph.D., Associate Professor, Information Science |
 | Office | [INFO 203](https://www.colorado.edu/map/?id=336#!m/193981) |
-| Office hours | Tuesdays and Thursdays, 11:00 am–12:00 pm MT, in INFO 203 |
+| Office hours | Tuesdays and Thursdays, 11:00 am to 12:00 pm MT, in INFO 203 |
 | Shared project | The Colorado Environmental Data Hub, a CUPIDS Lab repository: [CUPIDS-Lab/co-water-data](https://github.com/CUPIDS-Lab/co-water-data) |
 
 Dates come from the CU Boulder Spring 2027 Main Campus Academic Calendar (Registrar). Re-check them before the term starts.
@@ -51,11 +51,11 @@ Graduate students (INFO 5871) also submit a **major revision of a chapter** of t
 
 | Module | Weeks | Lineage | Hub work | Pressure → Value | Genre | Portfolio piece |
 |---|---|---|---|---|---|---|
-| Opening | 1–2 | (all) | Join | All six, introduced | | Setup and first Hub pull request |
-| **M1** | 3–5 | Journalism | **Collect** | Enclosure → Openness | **Op-ed** | Piece 1 |
-| **M2** | 6–8 | Law | **Document** | Exemption → Oversight (remedy) | **Testimony** | Piece 2 |
-| **M3** | 9–10, 12 | Assurance (accounting + engineering) | **Verify** | Exemption (audit-washing) → Oversight (verification) | **Audit** | Piece 3 |
-| **M4** | 13–15 | Planning | **Sustain** | Erosion → Ownership | **Proposal** | Piece 4 |
+| Opening | 1 to 2 | (all) | Join | All six, introduced | | Setup and first Hub pull request |
+| **M1** | 3 to 5 | Journalism | **Collect** | Enclosure → Openness | **Op-ed** | Piece 1 |
+| **M2** | 6 to 8 | Law | **Document** | Exemption → Oversight (remedy) | **Testimony** | Piece 2 |
+| **M3** | 9, 10, 12 | Assurance (accounting + engineering) | **Verify** | Exemption (audit-washing) → Oversight (verification) | **Audit** | Piece 3 |
+| **M4** | 13 to 15 | Planning | **Sustain** | Erosion → Ownership | **Proposal** | Piece 4 |
 | Closing | 16 | | **Apply** | Limits of the framework | | Final project |
 
 Week 11 is spring break. Module 3 straddles it on purpose: students run the audit before the break and write it up as an audit after it.
@@ -628,8 +628,8 @@ Each module ends in one piece: a technical artifact plus a public text. Each pie
 |---|---|---|
 | 1. Journalism (collect) | Reproduce one finding from a Colorado water story on the instructor's shortlist with data from a Hub pipeline; extend it with responsibly collected data from another catalog source and a provenance file | 750-word op-ed for a named local outlet, with a pitch |
 | 2. Law (document) | Combine Colorado water-rights records (rights, decrees, and administrative calls in CDSS) with records from the class's CORA requests; turn them into a documented table with a data dictionary and a provenance file | Testimony of about 1,000 words for a public hearing |
-| 3. Assurance (verify) | Audit an agency's data product (for example, a basin snowpack report or a drought declaration) with Hub data: a disaggregated audit with a manifest and thresholds | An audit of 1,000–2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations |
-| 4. Planning (sustain) | Choose one: an eroding catalog source, a catalog source with no Hub pipeline yet, or the Hub itself. Evaluate its erosion and write a stewardship plan or a refusal specification | A proposal of 1,000–2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan |
+| 3. Assurance (verify) | Audit an agency's data product (for example, a basin snowpack report or a drought declaration) with Hub data: a disaggregated audit with a manifest and thresholds | An audit of 1,000 to 2,000 words for a named body that can act: scope and criteria, methods, findings, an overall opinion, and recommendations |
+| 4. Planning (sustain) | Choose one: an eroding catalog source, a catalog source with no Hub pipeline yet, or the Hub itself. Evaluate its erosion and write a stewardship plan or a refusal specification | A proposal of 1,000 to 2,000 words to a named funder or public body to steward, recover, or build it: aims, approach, budget, and a data management plan |
 
 Labs may teach ledgers, tests, and continuous integration; these are not piece requirements. Each piece's README discloses any AI use (Section 7).
 

@@ -8,18 +8,20 @@ subtitle: "Week 4 · Thu January 28, 2027 · Module 1: Journalism"
 By the end of class you can:
 
 1. Explain enclosure as a shift in *who can observe*, using PurpleAir's 2023 API pricing.
-2. Contrast it with the US embassy air-quality feeds in China (#BeijingAir), where publishing data changed what a government measured.
-3. Collect a second catalog source to extend your Piece 1 finding, with a provenance file.
-4. Draft the class's CORA requests to water bodies, to be filed by **Fri Jan 29**.
+2. Contrast it with the US embassy air-quality feeds in China (#BeijingAir), where publishing data changed what a government measured, and explain what their end in 2025 shows (Guo 2025).
+3. Connect both to records available only by request in Colorado, using the failed 2026 records bill (Markus 2026).
+4. Collect a second catalog source to extend your Piece 1 finding, with a provenance file.
+5. Draft the class's CORA requests to water bodies, to be filed by **Fri Jan 29**.
 
 ## Agenda (75 min) {.smaller .scrollable}
 
 | Min | Block |
 |---:|---|
 |  | **Seminar (30 min)** |
-| 10 | Case: PurpleAir's API pricing (US) |
-| 10 | Case: US embassy air-quality feeds and China's PM2.5 monitoring (non-US) |
-| 10 | Discussion: who owns what a sensor sees? |
+| 8 | Case: PurpleAir's API pricing (US) |
+| 8 | Case: US embassy air-quality feeds, China's PM2.5 monitoring, and the end of embassy monitoring in 2025 (non-US) |
+| 4 | Local case: the failed 2026 Colorado records bill |
+| 10 | Discussion: who owns what a sensor sees, and who pays for a record? |
 |  | **Lab, part 2 (45 min): collect a second source; draft the CORA requests** |
 | 20 | Collect your second catalog source, with a provenance file |
 | 5 | Preview Module 2: records requests, and request metadata as data |
@@ -29,9 +31,9 @@ By the end of class you can:
 
 ## Where we are
 
-- **Module:** M1, Journalism (Weeks 3–5), with a hand-off to M2
+- **Module:** M1, Journalism (Weeks 3 to 5), with a hand-off to M2
 - **Hub work:** **collect**; the CORA requests preview Module 2's **document**
-- **Cases:** PurpleAir's API pricing (US enclosure case); US embassy feeds and #BeijingAir (non-US counter-case); your second catalog source (Hub case)
+- **Cases:** PurpleAir's API pricing (US enclosure case); US embassy feeds, #BeijingAir, and their end in 2025 (non-US counter-case); the failed 2026 Colorado records bill (local); your second catalog source (Hub case)
 - **Pressure → value:** **Enclosure** → Openness; the CORA requests preview Exemption → Oversight
 - **Genre:** op-ed (Piece 1); today finishes the "extend with a second catalog source, with a provenance file" half
 - **Due:** **class CORA requests filed Fri Jan 29** · **Piece 1 due Fri Feb 5** · Piece 2 due Fri Feb 26
@@ -49,27 +51,43 @@ By the end of class you can:
 Source: PurpleAir (2023), "API Pricing," PurpleAir Community forum, May 24, 2023. TODO: confirm the current terms (free allowances, pricing for researchers) before class; do not state prices until verified. PurpleAir is not in the Hub's catalog; ask whether it should be, and how its enclosure flag would read. Connect to Bruns (2019): the same APIcalypse pattern, in environmental data.
 :::
 
-## Non-US case: US embassy feeds and #BeijingAir
+## Non-US case: US embassy feeds, #BeijingAir, and their end
 
 ::: {.case-nonus}
 - The US Embassy in Beijing posted hourly fine-particle (PM2.5) readings from its own monitor on Twitter (#BeijingAir).
-- The readings often disagreed with official descriptions of the air; China later expanded its own PM2.5 monitoring and publication.
+- The readings often disagreed with official descriptions of the air; China later built its own PM2.5 monitoring network.
 - Jha and La Nauze (2022) link US embassy air-quality monitoring to later health benefits in host cities.
-- Prompt: **Here, publishing data opened what a government had kept narrow. When does one independent sensor have that power, and when does it not?**
+- In March 2025 the embassy monitoring was switched off for "budget constraints," and the AirNow pages went dark (Guo 2025).
+- Prompt: **Publishing data opened what a government had kept narrow, and a budget line closed it. What would have made this openness last?**
 :::
 
 ::: {.notes}
-Source: Jha and La Nauze (2022), PNAS. TODO: verify the start date of #BeijingAir and the timing of China's PM2.5 expansion from a cited source, and confirm the paper's design and main estimate before putting any number on the slide. Contrast with PurpleAir: one case closes access to community data; the other opens access through a single foreign monitor.
+Sources: Jha and La Nauze (2022), PNAS; Guo (2025), NBC News, Mar 5, 2025. Guo dates China's own PM2.5 network to 2011; TODO: confirm that date in the article, verify the start date of #BeijingAir, and confirm the paper's design and main estimate before putting any number on the slide. Cartier (2025), Eos, an additional reading, covers the loss of the archived records. Contrast with PurpleAir: one case closes access to community data; the other opened access through a single foreign monitor, until it was switched off. Openness that was never written into an installed base ended overnight.
+:::
+
+## Local case: a records bill dies again
+
+::: {.case-local}
+- In 2026, a bill to lengthen response times under the Colorado Open Records Act (CORA) failed for the third straight year (Markus 2026).
+- Local governments complained about the volume of requests; advocates described high costs, delays, and denials.
+- Tomorrow the class files its own CORA requests to water bodies.
+- Prompt: **When a record is available only by request, who pays for openness: the agency, the requester, or the public?**
+:::
+
+::: {.notes}
+Source: Markus (2026), Colorado Capitol News Alliance, read on the KUNC copy (Mar 8, 2026); the story first appeared at CPR News. Advocates' phrase in the story is "exorbitant costs." TODO: check whether a similar bill is filed in the 2027 session before class. Keep to 4 minutes; the CORA preview in the lab picks this up.
 :::
 
 ## Discussion: the enclosure cases
 
+**Readings:** PurpleAir (2023); Jha and La Nauze (2022); Guo (2025); Markus (2026)
+
 1. Bruns (2019) described the APIcalypse for social media. Is PurpleAir's pricing the same story in environmental data, or a different one?
-2. The embassy feed worked because it was public and simple. What would it take for a Colorado community's sensors to have the same effect?
+2. The embassy feed worked because it was public and simple, and it ended with a budget decision (Guo). What would it take for a Colorado community's sensors to have the same effect, and to last?
 3. Your Piece 1 data come from a public agency. What would enclosure of your source look like, and how would you notice? (Check its `enclosure_flag` and `erosion_flag`.)
 
 ::: {.notes}
-No new framing reading this Thursday; the discussion draws on Bruns (2019) and Zong and Matias (2024). Small groups, one prompt each, 5 minutes; 5 minutes report-out.
+Thursday starts from the week's news and cases; prompt 1 also draws on Bruns (2019) from Week 3. Small groups, one prompt each, 5 minutes; 5 minutes report-out.
 :::
 
 ## Lab goal, part 2
@@ -104,7 +122,7 @@ write([rec], Path("data/provenance.csv"))
 ```
 
 ::: {.notes}
-Verified in December 2026 inside `pipelines/streamflow` with `uv run python`. The columns match the Hub's own `provenance.csv`, so a classmate can read both the same way. Habits from Book Ch 3: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice. A gap in the source's documentation is evidence for the op-ed.
+Verified in December 2026 inside `pipelines/streamflow` with `uv run python`. The columns match the Hub's own `provenance.csv`, so a classmate can read both the same way. Habits: keep originals next to cleaned columns; coerce and count, never silently drop; document each choice. A gap in the source's documentation is evidence for the op-ed.
 :::
 
 ## Preview Module 2: records by request
@@ -158,10 +176,7 @@ git push
 
 ## Before next time (Tue Feb 2)
 
-- **Read:** Book Ch 14.
-- **Read (framing):** The OpEd Project, "Op-ed writing: the basics."
-- **Read (critical):** McMillan Cottom (2019), *Thick*, selections.
-- **Cases:** Shearston (2025), The Conversation, "Colorado is tackling air pollution in vulnerable neighborhoods by regulating 5 air toxics"; Wichmann (2016), The Conversation, "Africa has an air pollution problem but lacks the data to tackle it."
+- **Read:** the Week 5 readings (see the schedule): The OpEd Project, "Op-Ed Writing: The Basics"; Harp et al. (2014); Mitchell (2026); Seiden (2026).
 - **Post your reading response** (about 150 words) before class.
 - Read one recent op-ed in a Colorado outlet (for example, Boulder Reporting Lab, the Daily Camera, Denverite, or The Colorado Sun); bring the link.
 - Piece 1: finish the reproduction and the extension so Tuesday you can outline the argument.

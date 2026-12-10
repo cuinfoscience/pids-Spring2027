@@ -1,15 +1,15 @@
 ---
 title: "Piece 4: Planning"
-subtitle: "Erosion evaluation plus a proposal of 1,000–2,000 words. Due Fri Apr 16, 2027, 11:59 pm"
-description: "Assignment sheet for Portfolio Piece 4: choose an eroding source in the Hub's catalog, a catalog source with no Hub pipeline yet, or the Hub itself; evaluate its erosion, write a datasheet and a stewardship plan or a refusal specification, and write a proposal of 1,000–2,000 words to a named funder or public body to steward, recover, or build it, with aims, approach, budget, and a data management plan."
+subtitle: "Erosion evaluation plus a proposal of 1,000 to 2,000 words. Due Fri Apr 16, 2027, 11:59 pm"
+description: "Assignment sheet for Portfolio Piece 4: choose an eroding source in the Hub's catalog, a catalog source with no Hub pipeline yet, or the Hub itself; evaluate its erosion, write a datasheet and a stewardship plan or a refusal specification, and write a proposal of 1,000 to 2,000 words to a named funder or public body to steward, recover, or build it, with aims, approach, budget, and a data management plan."
 ---
 
 | | |
 |---|---|
-| **Module** | 4: Planning (Weeks 13–15) |
+| **Module** | 4: Planning (Weeks 13 to 15) |
 | **Hub work** | Sustain |
 | **Pressure → value** | Erosion → ownership (stewardship, collective governance, sovereignty, and refusal) |
-| **Genre** | Proposal (1,000–2,000 words) to a named funder or public body |
+| **Genre** | Proposal (1,000 to 2,000 words) to a named funder or public body |
 | **Weight** | 15% of the course grade |
 | **Due** | **Friday, April 16, 2027, 11:59 pm** |
 
@@ -55,7 +55,7 @@ If your evaluation finds broken links or an out-of-date erosion flag in the cata
 
 ### Public text: proposal
 
-A **proposal of 1,000–2,000 words** to a **named funder or public body** to **steward, recover, or build** your subject. Name the funder or body and say why it is the right one: what it funds or holds, and why your subject falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
+A **proposal of 1,000 to 2,000 words** to a **named funder or public body** to **steward, recover, or build** your subject. Name the funder or body and say why it is the right one: what it funds or holds, and why your subject falls within its mission or authority. Examples of the kind of body that fits include a federal or state agency, a state archive or library, a university library or data repository, or a private foundation; choose a real one and read what it says it funds.
 
 The proposal has four parts:
 
@@ -96,7 +96,7 @@ Every meeting is about 30 minutes of seminar and about 45 minutes of lab, and ea
 - [ ] What could and could not be recovered is recorded.
 - [ ] A datasheet for your subject, modeled on the Hub's data card, is committed.
 - [ ] A stewardship plan (tiered access and threat model; retention, custody, wind-down) or a refusal specification is committed.
-- [ ] `public-text.md` holds a proposal of 1,000–2,000 words to a named funder or public body, with aims, approach, budget, and a data management plan.
+- [ ] `public-text.md` holds a proposal of 1,000 to 2,000 words to a named funder or public body, with aims, approach, budget, and a data management plan.
 - [ ] The proposal draws on your erosion evaluation, your datasheet, and your plan or specification, and every budget line is justified.
 - [ ] Everything is committed and pushed, and your Canvas submission links to `piece-4/` at your final commit.
 
