@@ -679,7 +679,8 @@ The book [*Public Interest Data Science*](https://github.com/cuinfoscience/Publi
 - [ ] Post the reference NRCS basin reports and dates for the Week 9 audit lab.
 - [ ] Confirm the Hub's canonical repository name and URL; parts of its README still link to `CUPIDS-Lab/co-environmental-data`.
 - [ ] Decide how students get portfolio repositories (GitHub Classroom or self-created).
-- [ ] Review and approve the draft final-project rubric in `handouts/final-project.qmd` ([#8](https://github.com/cuinfoscience/pids-Spring2027/issues/8)). Then write the rubrics for Pieces 1 to 4: all four handouts still say "Rubric: to be decided."
+- [x] Approve the final-project rubric in `handouts/final-project.qmd` ([#8](https://github.com/cuinfoscience/pids-Spring2027/issues/8); approved December 10, 2026).
+- [ ] Write the rubrics for Pieces 1 to 4 ([#17](https://github.com/cuinfoscience/pids-Spring2027/issues/17)): all four piece handouts and the portfolio guide still say "Rubric: to be decided."
 - [ ] Decide the INFO 5871 major chapter revision: what it must include, when it is due, and how it is graded within participation.
 - [ ] Resolve the syllabus's AI policy point (4), which still refers to "the memo accompanying the final project" although the final project no longer has a reflection memo.
 - [ ] Decide the handout rules that the design does not yet state: asking before submitting an op-ed or testifying for real; no requests to the Sheriff or District Attorney.
